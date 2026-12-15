@@ -54,6 +54,7 @@ function parseLabel(label: string): { formats: Format[]; bundle: boolean } {
 
 function slugify(title: string): string {
   const s = title
+    .replace(/[™®©]/g, "") // NFKD would turn ™ into "tm"
     .normalize("NFKD")
     .replace(/[̀-ͯ]/g, "")
     .toLowerCase()
