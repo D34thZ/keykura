@@ -16,6 +16,9 @@ const LEVELS = [
   { cls: "", label: "ยังไม่ยืนยัน", desc: "ยังไม่มีแหล่งข้อมูล เราไม่เดา" },
 ];
 
+// SOCIAL.facebook is still the bare facebook.com placeholder until the page username is set
+const hasFacebookPage = !/^https:\/\/www\.facebook\.com\/?$/.test(SOCIAL.facebook);
+
 export default function Page() {
   return (
     <div className={`container ${s.page}`}>
@@ -28,7 +31,7 @@ export default function Page() {
             รองรับภาษาไทยไหม อัปเกรดข้ามเครื่องได้หรือเปล่า และราคาในไทยเท่าไร
           </p>
         </div>
-        <img className={s.kagi} src="/brand/kagi.webp" alt="คางิ มาสคอตของ Keykura ชูตราประทับ k" width={412} height={1024} decoding="async" />
+        <img className={s.kagi} src="/brand/kagi.webp" alt="คางิ มาสคอตของ Keykura" width={412} height={1024} decoding="async" />
       </section>
 
       <section className={s.sec} aria-labelledby="verify">
@@ -77,10 +80,14 @@ export default function Page() {
             <p id="r-note" className={s.note}>ระบบรับแจ้งจะเปิดเร็วๆ นี้</p>
           </div>
         </form>
-        <p>
-          ระหว่างนี้แจ้งเราได้ที่{" "}
-          <a className={s.fb} href={SOCIAL.facebook} target="_blank" rel="noopener">เพจ Facebook ของ Keykura</a>
-        </p>
+        {hasFacebookPage ? (
+          <p>
+            ระหว่างนี้แจ้งเราได้ที่{" "}
+            <a className={s.fb} href={SOCIAL.facebook} target="_blank" rel="noopener">เพจ Facebook ของ Keykura</a>
+          </p>
+        ) : (
+          <p>ระหว่างนี้ค้นหาเพจ “Keykura - คลังข้อมูลเกมภาษาไทย” บน Facebook แล้วส่งข้อความหาเราได้</p>
+        )}
       </section>
 
       <section className={s.sec} aria-labelledby="disclaimer">
