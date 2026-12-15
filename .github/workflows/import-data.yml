@@ -12,6 +12,7 @@ on:
           - import:nintendo-th
           - import:upgrade-prices
           - import:playstation-th
+          - import:steam-th
       ref:
         description: "Branch that has the importer script"
         required: false
