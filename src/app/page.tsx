@@ -166,7 +166,7 @@ export default function Home() {
             {PLATFORMS.map((p, i) => (
               <Link
                 key={p.slug}
-                href={p.slug === "ps5" ? "/playstation" : p.ready ? `/games?platform=${p.slug}` : "#"}
+                href={p.slug === "ps5" ? "/playstation" : p.slug === "pc" ? "/pc" : p.ready ? `/games?platform=${p.slug}` : "#"}
                 aria-disabled={!p.ready}
                 className={`reveal ${s.platform} ${p.ready ? "" : s.platformSoon}`}
                 style={{ ["--i" as string]: i }}

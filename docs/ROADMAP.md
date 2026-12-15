@@ -26,12 +26,12 @@ Note: `/games` and `/games/[slug]` are done as the JSON version (Nintendo TH dat
 
 ## Phase 4 – Growth
 - [ ] Thai eShop price history (prices table) + "ลดราคาอยู่" badge
-- [ ] Open PS5 and PC (`platforms.is_active = true`)
+- [x] Open PS5 and PC (`platforms.is_active = true`)
 - [ ] Admin page for verifying boxes (Supabase Auth, `admins` table)
 
 ## Phase 5 – Vision (see `docs/VISION.md`, needs the owner's go-ahead per item)
-- [ ] PS5 pages on the site (data in `src/data/playstation-th/`, PR #17) with PlayStation blue theme + "มีภาษาไทย" filter
-- [ ] Steam/PC data: Thai support + THB prices, PC black theme
+- [x] PS5 pages on the site (data in `src/data/playstation-th/`, PR #17) with PlayStation blue theme + "มีภาษาไทย" filter
+- [x] Steam/PC data: Thai support + THB prices, PC black theme
 - [ ] Replace USD upgrade prices with THB from Thai stores (with sources); never convert currency and call it a Thai price
 - [ ] Price history graphs by month + filters (year/month/day); sale-season patterns from real history
 - [ ] TH/EN language switch

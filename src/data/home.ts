@@ -1,3 +1,6 @@
+import { PC_CHECKED_AT } from "@/lib/pc";
+import { PS5_GAMES } from "@/lib/ps5";
+
 // Home page content. Every figure here has a source in `SOURCES`.
 // When Supabase is connected, these come from the `release_catalog` view instead.
 
@@ -16,6 +19,16 @@ export const SOURCES = {
     label: "Nintendo Everything – ราคา Upgrade Pack ทุกเกม",
     url: "https://nintendoeverything.com/list-of-all-prices-for-nintendo-switch-2-upgrade-packs/",
     checked: "2026-12-14",
+  },
+  playstation: {
+    label: "PlayStation Thailand – เกม PS5",
+    url: "https://www.playstation.com/th-th/ps5/games/",
+    checked: PS5_GAMES.map((g) => g.checkedAt).sort().at(-1)!.slice(0, 10),
+  },
+  steam: {
+    label: "Steam – ร้านค้าไทย (ภาษา ราคา รีวิว)",
+    url: "https://store.steampowered.com/",
+    checked: PC_CHECKED_AT.slice(0, 10),
   },
 } as const;
 
