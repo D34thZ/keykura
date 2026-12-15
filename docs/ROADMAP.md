@@ -17,7 +17,7 @@ Agents: take the first unchecked item in the current phase, open a PR, tick it i
 ## Phase 3 – Pages
 - [ ] `/games` – search + filters (platform, format, Thai language, genre), URL-driven
 - [ ] `/games/[slug]` – one game, all platforms, formats per region, upgrade, prices, sources
-- [ ] `/editions` – 106 Switch 2 Editions, free vs paid, price
+- [x] `/editions` – 106 Switch 2 Editions, free vs paid, price
 - [ ] `/guides/game-key-card` – how to read the box, with our own photos
 - [ ] `/about` – who we are, how we verify, report-an-error form
 
