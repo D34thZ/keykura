@@ -18,6 +18,8 @@ Upgrade reminders emitted by this project's installed Next.js CLI during `next d
 
 # Keykura – rules for every coding agent (Claude Code, Codex, others)
 
+Long-term vision and scope: `docs/VISION.md` (read it before proposing features).
+
 Keykura (คีย์คุระ) is a Thai-language game-info site: for each game it shows whether it is a full cartridge,
 Game-Key Card, code-in-box or digital-only, whether it supports Thai, cross-console upgrades, and Thai prices.
 Every fact must have a source. Users are Thai gamers of all ages, on phones up to 4K TVs.
