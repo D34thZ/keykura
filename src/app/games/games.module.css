@@ -91,3 +91,7 @@
 .link:hover { color: var(--accent); }
 .details summary { cursor: pointer; min-height: 2.75rem; display: flex; align-items: center; font-weight: 600; color: var(--accent-ink); }
 .details p { overflow-wrap: anywhere; font-size: 0.9rem; }
+
+.price { margin: 0.2em 0 0; font-size: 1.05rem; }
+.price strong { font-size: 1.25rem; }
+.price s { color: var(--mute); margin-inline: 0.2em; }

@@ -5,10 +5,12 @@ import { CATALOG, type CatalogEntry, gameHref, getEntry, samePublisher } from "@
 import { PRICE_SOURCE_URL, formatUsd } from "@/lib/editions";
 import { formatThaiDate } from "@/lib/games";
 import { Ps5Detail } from "./Ps5Detail";
+import { PcDetail } from "./PcDetail";
+import { formatBaht } from "@/lib/pc";
 import { platformLabel, thaiBadges } from "@/lib/ps5";
 import s from "../games.module.css";
 
-type NintendoEntry = Exclude<CatalogEntry, { kind: "ps5" }>;
+type NintendoEntry = Exclude<CatalogEntry, { kind: "ps5" | "pc" }>;
 const SITE = "https://keykura.com";
 const PLATFORM_GAME = "Nintendo Switch 2";
 const PLATFORM_EDITION = "Switch 2 Edition (อัปเกรดจาก Switch 1)";
@@ -42,6 +44,18 @@ export async function generateMetadata({ params }: PageProps<"/games/[slug]">): 
       openGraph: { url, title: `${g.title} – ${platformLabel(g)}` },
     };
   }
+  if (e.kind === "pc") {
+    const g = e.pc;
+    const url = `/games/${e.slug}`;
+    const thai = g.thai.interface ? "มีภาษาไทย" : g.thai.audio ? "มีเสียงไทย" : "ไม่มีภาษาไทย";
+    const price = g.price ? (g.price.free ? "เล่นฟรี" : formatBaht(g.price.final)) : null;
+    return {
+      title: { absolute: `${g.title} – ภาษาไทยและราคาบน Steam | Keykura` },
+      description: [`${g.title} โดย ${e.publisher}`, "PC (Steam)", thai, price && `ราคา Steam ไทย ${price}`, "ข้อมูลจาก Steam"].filter(Boolean).join(" · "),
+      alternates: { canonical: url },
+      openGraph: { url, title: `${g.title} – PC (Steam)` },
+    };
+  }
   const name = displayTitle(e);
   const parts = [`${name} โดย ${e.publisher}`];
   const date = releaseDate(e);
@@ -67,6 +81,8 @@ export default async function Page({ params }: PageProps<"/games/[slug]">) {
 
   if (e.kind === "ps5") return <Ps5Detail game={e.ps5} more={samePublisher(e)} />;
 
+  if (e.kind === "pc") return <PcDetail game={e.pc} more={samePublisher(e)} />;
+
   const isEdition = e.kind === "edition";
   const name = displayTitle(e);
   const formats = formatsOf(e);
@@ -78,7 +94,7 @@ export default async function Page({ params }: PageProps<"/games/[slug]">) {
   const listLabel = isEdition ? "Switch 2 Edition" : "เกมทั้งหมด";
   const srcUrl = e.kind === "game" ? e.game.sourceUrl : e.edition.sourceUrl;
   const srcChecked = e.kind === "game" ? e.game.checkedAt : e.edition.checkedAt;
-  const more = samePublisher(e).filter((m): m is NintendoEntry => m.kind !== "ps5");
+  const more = samePublisher(e).filter((m): m is NintendoEntry => m.kind !== "ps5" && m.kind !== "pc");
 
   const jsonLd: Record<string, string> = {
     "@context": "https://schema.org",
