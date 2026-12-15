@@ -14,7 +14,7 @@ test.describe("/games/[slug]", () => {
     await expect(page.getByRole("heading", { level: 1 })).toContainText("Mario Kart World");
     await expect(page.getByText("ตลับ · รอยืนยัน").first()).toBeVisible();
     await expect(page.getByText("ดาวน์โหลดจาก Nintendo eShop")).toBeVisible();
-    await expect(page.getByRole("link", { name: "เจอข้อมูลผิด?" })).toHaveAttribute("href", "/about");
+    await expect(page.getByRole("link", { name: "เจอข้อมูลผิด?" })).toHaveAttribute("href", "/about#report");
     await expect(page).toHaveTitle(/ตลับหรือดาวน์โหลด\? \| Keykura$/);
     const ld = JSON.parse((await page.locator('script[type="application/ld+json"]').textContent()) ?? "{}");
     expect(ld["@type"]).toBe("VideoGame");

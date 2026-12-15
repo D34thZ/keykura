@@ -1,0 +1,30 @@
+.page { padding-block: clamp(40px, 6vw, 88px) clamp(64px, 10vw, 128px); display: grid; gap: clamp(40px, 6vw, 80px); }
+.sec { max-width: 52rem; min-width: 0; }
+.sec h2 { font-size: clamp(1.5rem, 1.1rem + 1.6vw, 2.4rem); font-weight: 700; margin-top: 0.3em; }
+.sec p { color: var(--mute); font-size: clamp(1rem, 0.95rem + 0.3vw, 1.2rem); margin-top: 0.75em; }
+.intro { display: grid; gap: 24px; align-items: center; grid-template-columns: 1fr; }
+@media (min-width: 700px) { .intro { grid-template-columns: 1fr auto; } }
+.kagi { width: clamp(7rem, 5rem + 8vw, 14rem); height: auto; justify-self: center; }
+.levels { list-style: none; padding: 0; margin: 20px 0 0; display: grid; gap: 12px; }
+.levels li {
+  display: grid; gap: 8px; justify-items: start; padding: 18px 20px;
+  border: 1px solid var(--line); border-radius: var(--radius-m); background: #fff;
+}
+.levels li p { margin: 0; color: var(--ink-2); font-size: 1rem; }
+.sources { list-style: none; padding: 0; margin: 20px 0 0; display: grid; gap: 12px; }
+.sources li { padding: 16px 20px; border: 1px solid var(--line); border-radius: var(--radius-m); background: var(--bg-soft); }
+.sources a { display: inline-block; min-height: 2.75rem; line-height: 2.75rem; text-decoration: underline; text-underline-offset: 3px; font-weight: 600; overflow-wrap: anywhere; }
+.sources span { display: block; color: var(--mute); font-size: 0.9rem; }
+.form { display: grid; gap: 16px; margin-top: 24px; }
+.field { display: grid; gap: 6px; }
+.field label { font-weight: 600; color: var(--ink-2); }
+.field input, .field textarea {
+  width: 100%; min-height: 2.75rem; padding: 0.7em 1em; font: inherit; color: var(--ink);
+  border: 1px solid var(--line); border-radius: var(--radius-s); background: #fff;
+}
+.field textarea { min-height: 7rem; resize: vertical; }
+.field input:focus-visible, .field textarea:focus-visible { border-color: var(--red); outline: 3px solid rgb(227 38 47 / 0.25); outline-offset: 2px; }
+.submit { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 16px; }
+.submit button:disabled { opacity: 0.55; cursor: not-allowed; box-shadow: none; }
+.note { color: var(--ink-2); font-weight: 600; margin: 0; }
+.fb { display: inline-block; min-height: 2.75rem; line-height: 2.75rem; text-decoration: underline; text-underline-offset: 3px; font-weight: 600; }

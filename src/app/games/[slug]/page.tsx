@@ -166,7 +166,7 @@ export default async function Page({ params }: PageProps<"/games/[slug]">) {
           </ul>
         </div>
 
-        <p><Link className={s.report} href="/about">เจอข้อมูลผิด?</Link></p>
+        <p><Link className={s.report} href="/about#report">เจอข้อมูลผิด?</Link></p>
       </div>
 
       {more.length > 0 && (
