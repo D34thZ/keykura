@@ -7,9 +7,9 @@ import { EDITIONS, FORMATS, SOURCES, SPOTLIGHT, STATS } from "@/data/home";
 import s from "./home.module.css";
 
 const CHIPS = [
-  { label: "ตลับเต็ม", href: "/games?format=full-cartridge" },
-  { label: "Game-Key Card", href: "/games?format=game-key-card" },
-  { label: "รองรับภาษาไทย", href: "/games?thai=1" },
+  { label: "มีแบบตลับ", href: "/games?format=cartridge" },
+  { label: "ดาวน์โหลดอย่างเดียว", href: "/games?format=digital" },
+  { label: "เกมใหม่ล่าสุด", href: "/games?sort=latest" },
   { label: "Switch 2 Edition", href: "/editions" },
 ];
 

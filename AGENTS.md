@@ -59,6 +59,6 @@ Every fact must have a source. Users are Thai gamers of all ages, on phones up t
 
 ## PR checklist (copy into every PR)
 - [ ] `npm run check` passes locally
-- [ ] Screenshots: phone + desktop (+ TV if layout changed)
+- [ ] Screenshots: phone + desktop (+ TV if layout changed) – attach them to the PR, do not commit image files
 - [ ] Every new fact on screen has a source
 - [ ] No new heavy dependency / animation outside the budget
