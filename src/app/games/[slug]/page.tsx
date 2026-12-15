@@ -33,7 +33,10 @@ export async function generateMetadata({ params }: PageProps<"/games/[slug]">): 
   const date = releaseDate(e);
   if (date) parts.push(`วางจำหน่ายในไทย ${formatThaiDate(date)}`);
   const f = formatsOf(e);
-  parts.push(f.includes("cartridge") ? "มีแบบตลับและดาวน์โหลดตาม Nintendo TH (รอยืนยันชนิดตลับ)" : "ดาวน์โหลดจาก Nintendo eShop เท่านั้น");
+  const box = e.kind === "edition" ? "กล่อง Switch 2 Edition" : "แบบตลับ";
+  if (f.includes("cartridge") && f.includes("digital")) parts.push(`มี${box}และดาวน์โหลดตาม Nintendo TH (รอยืนยันชนิดตลับ)`);
+  else if (f.includes("cartridge")) parts.push(`มี${box}ตาม Nintendo TH (รอยืนยันชนิดตลับ)`);
+  else parts.push("ดาวน์โหลดจาก Nintendo eShop เท่านั้น");
   const url = `/games/${e.slug}`;
   return {
     title: { absolute: `${name} – ตลับหรือดาวน์โหลด? | Keykura` },
@@ -100,12 +103,12 @@ export default async function Page({ params }: PageProps<"/games/[slug]">) {
           <ul className={s.rows}>
             {formats.includes("cartridge") ? (
               <li className={s.row}>
-                <div className={s.badges}><span className="badge badge-warn">ตลับ · รอยืนยันว่าเป็นตลับเต็มหรือ Game-Key Card</span></div>
+                <div className={s.badges}><span className="badge badge-warn">{isEdition ? "กล่อง Switch 2 Edition" : "ตลับ"} · รอยืนยันว่าเป็นตลับเต็มหรือ Game-Key Card</span></div>
                 <p className={s.note}>Nintendo TH ระบุว่ามี “แบบตลับ” เรายังต้องเช็กจากกล่องจริงว่าเป็นตลับเต็มหรือ Game-Key Card</p>
               </li>
             ) : (
               <li className={s.row}>
-                <div className={s.badges}><span className="badge badge-red">ไม่มีตลับวางขายในไทย (ตามหน้า Nintendo TH)</span></div>
+                <div className={s.badges}><span className="badge badge-red">{isEdition ? "ไม่มีกล่อง Switch 2 Edition วางขายในไทย" : "ไม่มีตลับวางขายในไทย"} (ตามหน้า Nintendo TH)</span></div>
               </li>
             )}
             {formats.includes("digital") && (
