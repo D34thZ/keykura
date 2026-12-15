@@ -39,6 +39,16 @@ const UA = "Keykura-importer/1.0 (+https://github.com/D34thZ/keykura; Thai game-
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 
 // Same slug function as import-nintendo-th.ts.
+// PlayStation TH appends the language list to some titles, e.g. "Aces of Thunder (English)".
+// The same list is stored in languagesRaw, so drop it from the title only when every word is a language word.
+const LANG_WORDS = /^(?:english|thai|japanese|korean|chinese|simplified|traditional|french|german|italian|spanish|portuguese|russian|polish|arabic|dutch|turkish|indonesian|vietnamese|malay|brazil|brazilian|mexico|latin|american|france|and)$/i;
+function cleanTitle(raw: string): string {
+  const m = raw.match(/^(.*\S)\s*\(([^()]*)\)\s*$/);
+  if (!m) return raw;
+  const words = m[2].split(/[\s,/&]+/).filter(Boolean);
+  return words.length > 0 && words.every((w) => LANG_WORDS.test(w)) ? m[1] : raw;
+}
+
 function slugify(title: string): string {
   const s = title
     .replace(/[™®©]/g, "")
@@ -149,7 +159,7 @@ function toRecord(raw: RawPage, url: string, checkedAt: string): Omit<GameRecord
   const text = raw.subtitles ? hasThai(raw.subtitles) : null;
   const voice = raw.voice ? hasThai(raw.voice) : null;
   return {
-    title: raw.title,
+    title: cleanTitle(raw.title),
     platforms,
     publisher: raw.publisher,
     releaseDate: parseDate(raw.release),
