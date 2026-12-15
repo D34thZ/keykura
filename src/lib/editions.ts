@@ -16,6 +16,8 @@ export type Edition = {
   title: string; // without "– Nintendo Switch 2 Edition"
   fullTitle: string;
   publisher: string;
+  releaseDateTh: string;
+  bundle: boolean;
   formats: string[];
   sourceUrl: string;
   checkedAt: string;
@@ -35,12 +37,14 @@ export function cleanTitle(t: string): string {
 
 const prices = new Map((pricesRaw as PriceRecord[]).map((p) => [p.editionSlug, p]));
 
-export const EDITIONS: Edition[] = (editionsRaw as { slug: string; title: string; publisher: string; formats: string[]; sourceUrl: string; checkedAt: string }[])
+export const EDITIONS: Edition[] = (editionsRaw as { slug: string; title: string; publisher: string; releaseDateTh: string; bundle?: boolean; formats: string[]; sourceUrl: string; checkedAt: string }[])
   .map((e) => ({
     slug: e.slug,
     title: cleanTitle(e.title),
     fullTitle: e.title,
     publisher: e.publisher,
+    releaseDateTh: e.releaseDateTh,
+    bundle: e.bundle === true,
     formats: e.formats,
     sourceUrl: e.sourceUrl,
     checkedAt: e.checkedAt,

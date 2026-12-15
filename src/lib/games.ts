@@ -5,6 +5,7 @@ export type Game = {
   title: string;
   publisher: string;
   releaseDateTh: string; // YYYY-MM-DD
+  bundle?: boolean;
   formats: string[];
   sourceUrl: string;
   checkedAt: string;

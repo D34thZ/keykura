@@ -1,3 +1,5 @@
+import Link from "next/link";
+import { gameHref } from "@/lib/catalog";
 import { type Edition, formatUsd, hasBox } from "@/lib/editions";
 import s from "../games/games.module.css";
 
@@ -10,7 +12,7 @@ export function EditionCard({ edition, index }: { edition: Edition; index: numbe
         <span>{initials}</span>
       </div>
       <div className={s.body}>
-        <h3>{edition.title}</h3>
+        <h3><Link href={gameHref(edition.slug)}>{edition.title}</Link></h3>
         <p>{edition.publisher}</p>
         <div className={s.badges}>
           {!up && <span className="badge">ราคาอัปเกรด: ยังไม่ยืนยัน</span>}

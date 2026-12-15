@@ -1,3 +1,5 @@
+import Link from "next/link";
+import { gameHref } from "@/lib/catalog";
 import { type Game, formatThaiDate, hasCartridge } from "@/lib/games";
 import s from "./games.module.css";
 
@@ -9,7 +11,7 @@ export function GameCard({ game, index }: { game: Game; index: number }) {
         <span>{initials}</span>
       </div>
       <div className={s.body}>
-        <h3>{game.title}</h3>
+        <h3><Link href={gameHref(game.slug)}>{game.title}</Link></h3>
         <p>{game.publisher}</p>
         <p>
           วางจำหน่าย <time dateTime={game.releaseDateTh}>{formatThaiDate(game.releaseDateTh)}</time>
