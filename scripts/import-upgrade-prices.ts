@@ -36,6 +36,20 @@ function decodeEntities(s: string): string {
     .replace(/&quot;/g, '"').replace(/&nbsp;/g, " ");
 }
 
+/**
+ * Same game, different name on the two sources (checked by Friday against both pages, 2026-12-15).
+ * Key = normalized Nintendo TH title, value = normalized Nintendo Everything title.
+ */
+const ALIASES: Record<string, string> = {
+  "romancing saga 2 revenge of the seven": "romancing saga 2",
+  "braid anniversary": "braid anniversary edition",
+  "planet of lana ii": "planet of lana 2",
+  "hades ii": "hades 2",
+  "unrailed 2 back on track": "unrailed 2",
+  "sora no kiseki the 1st": "trails in the sky 1st chapter", // Japanese title of Trails in the Sky 1st Chapter
+  "alphadia iii": "alphadia 3",
+};
+
 /** Drop edition suffixes, "+ subtitle", ™®, accents, case and punctuation. */
 export function normalizeTitle(title: string): string {
   return title
@@ -86,7 +100,8 @@ async function main() {
   const unmatched: string[] = [];
   const ambiguous: string[] = [];
   for (const e of editions) {
-    const key = normalizeTitle(e.title);
+    const own = normalizeTitle(e.title);
+    const key = ALIASES[own] ?? own;
     const hits = bySource.get(key) ?? [];
     if (hits.length === 0) { unmatched.push(e.title); continue; }
     if (hits.length > 1) { ambiguous.push(e.title); continue; } // never guess between duplicates
