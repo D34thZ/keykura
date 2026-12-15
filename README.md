@@ -1,36 +1,37 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Keykura (คีย์คุระ)
 
-## Getting Started
+คลังข้อมูลเกมภาษาไทย: Switch / PS5 / PC · Next.js + Supabase + Vercel
 
-First, run the development server:
+## เริ่มบนคอมเครื่องไหนก็ได้
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+git clone <repo-url> keykura && cd keykura
+npm ci
+cp .env.example .env.local   # ใส่ค่า Supabase (ตอนนี้ยังไม่บังคับ)
+npm run dev                  # http://localhost:3000
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+ต้องใช้ Node.js 22 ขึ้นไป
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## คำสั่ง
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+| คำสั่ง | ทำอะไร |
+| --- | --- |
+| `npm run dev` | เปิดเว็บในเครื่อง |
+| `npm run check` | ตรวจทั้งหมด: lint, type, build, ทดสอบ 5 ขนาดจอ |
+| `npm run build:static` | ทำเว็บแบบ static ไว้พรีวิวในโฟลเดอร์ `out/` |
 
-## Learn More
+## ทีม AI
 
-To learn more about Next.js, take a look at the following resources:
+กฎทั้งหมดอยู่ใน `AGENTS.md` (Claude Code และ Codex อ่านไฟล์นี้) งานที่ต้องทำอยู่ใน `docs/ROADMAP.md`
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- สั่งงาน: เปิด Issue จากเทมเพลต "Task for an AI builder" แล้วแท็ก `@claude`
+- ตรวจงาน: PR ทุกอันจะแท็ก `@codex review` ให้อัตโนมัติจากเทมเพลต
+- CI ทดสอบทุก PR บนมือถือ แท็บเล็ต แล็ปท็อป เดสก์ท็อป และทีวี 4K
+- บอสเป็นคนกด Merge เท่านั้น
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## โครงสร้าง
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- `src/app` หน้าเว็บ · `src/components` ชิ้นส่วน · `src/data` ข้อมูลชั่วคราวก่อนต่อ Supabase
+- `supabase/migrations` โครงสร้างฐานข้อมูล · `supabase/seed.sql` ข้อมูลตั้งต้น
+- `tests` Playwright

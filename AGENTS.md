@@ -15,3 +15,48 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 Upgrade reminders emitted by this project's installed Next.js CLI during `next dev` or `next build` are part of the `experimental.agentUpgrade` workflow. Follow these reminders' instructions while respecting user instructions declining upgrades.
 
 <!-- END:nextjs-agent-upgrade -->
+
+# Keykura – rules for every coding agent (Claude Code, Codex, others)
+
+Keykura (คีย์คุระ) is a Thai-language game-info site: for each game it shows whether it is a full cartridge,
+Game-Key Card, code-in-box or digital-only, whether it supports Thai, cross-console upgrades, and Thai prices.
+Every fact must have a source. Users are Thai gamers of all ages, on phones up to 4K TVs.
+
+## Roles
+- **Project lead / reviewer: Friday (Claude in the owner's chat).** Writes the plan in `docs/ROADMAP.md`,
+  reviews every PR against this file, and has the final say on design and data accuracy.
+- **Builders: Claude Code and Codex.** Pick one unchecked task from `docs/ROADMAP.md` (or the issue you were
+  tagged on), work on a branch `feat/<short-name>` or `fix/<short-name>`, open a PR. Never push to `main`.
+- **Tester: the other agent.** Claude builds → Codex reviews (`@codex review`), Codex builds → Claude reviews.
+- **Owner (บอส):** merges PRs. Nothing reaches the live site without his merge.
+
+## Commands
+- `npm run dev` – local dev server
+- `npm run check` – lint + typecheck + build + Playwright on 5 screen sizes. Must pass before a PR is ready.
+- `npm run build:static` – static copy in `out/` for previews
+- Local Playwright with system Chrome: `PW_CHROME=/path/to/chrome npm run test:e2e`
+
+## Non-negotiables (review rules – treat a break as P1)
+1. **Data accuracy.** Never invent game facts, prices, dates or formats. Every value shown to users must
+   come from a row with a `source_id` (see `supabase/migrations`). Unknown = show "ยังไม่ยืนยัน", not a guess.
+   Nintendo TH "แบบตลับ" means `cartridge` (unverified), never `full-cartridge`, until a real box is checked.
+2. **Performance budget.**
+   - Only animate `transform` and `opacity`. No layout-triggering animations, no `filter: blur` on moving things.
+   - The hero canvas (`src/components/GameBackdrop.tsx`) must pause when off-screen or the tab is hidden,
+     must not run with `prefers-reduced-motion`, and must keep the device-pixel budget (≤ 3.2M px per frame).
+   - No new client-side dependency over 15 KB gzip without a note in the PR explaining why.
+   - Pages are static by default. Server work only where data must be fresh.
+3. **Every screen size.** Test 390 px phone → 4K TV (the Playwright projects). Use `rem`/`clamp()` for sizes
+   that should grow on TVs; keep tap targets ≥ 44 px; focus states must stay visible (TV remotes use them).
+4. **Design language.** Red `#E3262F` + white, lots of space, rounded cards (Apple calm × Nintendo friendly).
+   Thai font: Anuphan. One idea per section. Fun = small touches (key glint, unlock pop), never clutter.
+5. **Accessibility.** Real headings in order, `alt` on images, labels on inputs, colour is never the only signal.
+6. **Legal/brand.** No Nintendo/Sony logos, box art or character art in our UI. Game names in text are fine.
+   Footer disclaimer stays on every page. Mascot "Kagi" and the k-key logo are ours.
+7. **Next.js version.** This project uses a recent Next.js; read `node_modules/next/dist/docs/` before using an API.
+
+## PR checklist (copy into every PR)
+- [ ] `npm run check` passes locally
+- [ ] Screenshots: phone + desktop (+ TV if layout changed)
+- [ ] Every new fact on screen has a source
+- [ ] No new heavy dependency / animation outside the budget
