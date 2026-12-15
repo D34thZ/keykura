@@ -112,8 +112,11 @@
 }
 .gameCard {
   scroll-snap-align: start; background: #fff; border-radius: var(--radius-l); overflow: hidden;
-  box-shadow: var(--shadow-1); transition: transform 300ms var(--ease), box-shadow 300ms;
+  box-shadow: var(--shadow-1); transition: transform 300ms var(--ease), box-shadow 300ms; position: relative;
 }
+.gameCard h3 a::after { content: ""; position: absolute; inset: 0; }
+.gameCard:has(a:focus-visible) { outline: 3px solid var(--red); outline-offset: 2px; }
+.gameCard h3 a:focus-visible { outline: none; }
 .gameCard:hover { transform: translateY(-6px); box-shadow: var(--shadow-2); }
 .cover {
   aspect-ratio: 4 / 3; display: grid; place-items: center;

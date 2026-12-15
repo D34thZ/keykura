@@ -4,6 +4,7 @@ import { CountUp } from "@/components/CountUp";
 import { RailControls } from "@/components/RailControls";
 import { PLATFORMS, SOCIAL } from "@/data/site";
 import { EDITIONS, FORMATS, SOURCES, SPOTLIGHT, STATS } from "@/data/home";
+import { gameHref, slugForTitle } from "@/lib/catalog";
 import s from "./home.module.css";
 
 const CHIPS = [
@@ -102,7 +103,12 @@ export default function Home() {
                 <span>{g.title.split(" ").slice(0, 2).map((w) => w[0]).join("")}</span>
               </div>
               <div className={s.gameBody}>
-                <h3>{g.title}</h3>
+                <h3>
+                  {(() => {
+                    const slug = slugForTitle(g.title);
+                    return slug ? <Link href={gameHref(slug)}>{g.title}</Link> : g.title;
+                  })()}
+                </h3>
                 <p>{g.publisher} · {g.genre}</p>
                 <div className={s.badges}>
                   {g.formats.includes("cartridge") && <span className="badge badge-warn">ตลับ · รอยืนยัน</span>}
