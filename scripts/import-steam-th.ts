@@ -12,7 +12,8 @@ import { fileURLToPath } from "node:url";
 const TOP_SELLERS_TH = 300; // list A: top sellers in Thailand
 const THAI_LIST_SIZE = 500; // list B: top sellers that support Thai
 const REQUIRED_TYPE = "game";
-const MIN_REVIEWS = 10_000;
+// Owner (15 Dec 2026): big, well-loved games only -> at least 50,000 reviews
+const MIN_REVIEWS = 50_000;
 const MIN_POSITIVE_RATIO = 0.8;
 const ADULT_DESCRIPTOR_IDS = [3, 4]; // Steam content descriptors for adult content
 const PAGE_SIZE = 50;
