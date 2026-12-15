@@ -1,0 +1,2555 @@
+[
+  {
+    "slug": "dota-2",
+    "appid": 570,
+    "title": "Dota 2",
+    "developers": [
+      "Valve"
+    ],
+    "publishers": [
+      "Valve"
+    ],
+    "releaseDate": "2013-07-09",
+    "releaseDateRaw": "9 Jul, 2013",
+    "thai": {
+      "interface": true,
+      "audio": false
+    },
+    "languagesRaw": "Bulgarian, Czech, Danish, Dutch, English * , Finnish, French, German, Greek, Hungarian, Italian, Japanese, Korean * , Norwegian, Polish, Portuguese - Portugal, Portuguese - Brazil, Romanian, Russian, Simplified Chinese * , Spanish - Spain, Swedish, Thai, Traditional Chinese, Turkish, Ukrainian, Spanish - Latin America, Vietnamese",
+    "price": {
+      "free": true
+    },
+    "reviews": {
+      "total": 849945,
+      "positivePct": 87,
+      "summary": "Very Positive",
+      "source": "steam-search"
+    },
+    "lists": {
+      "topSellerRankTh": 4,
+      "thaiList": true
+    },
+    "sourceUrl": "https://store.steampowered.com/app/570/",
+    "checkedAt": "2026-12-15T13:48:54.039Z"
+  },
+  {
+    "slug": "grand-theft-auto-v-enhanced",
+    "appid": 3240220,
+    "title": "Grand Theft Auto V Enhanced",
+    "developers": [
+      "Rockstar North"
+    ],
+    "publishers": [
+      "Rockstar Games"
+    ],
+    "releaseDate": "2025-03-04",
+    "releaseDateRaw": "4 Mar, 2025",
+    "thai": {
+      "interface": false,
+      "audio": false
+    },
+    "languagesRaw": "English * , French, Italian, German, Spanish - Spain, Japanese, Korean, Polish, Portuguese - Brazil, Russian, Simplified Chinese, Spanish - Latin America, Traditional Chinese",
+    "price": {
+      "free": false,
+      "currency": "THB",
+      "initial": 959,
+      "final": 479.5,
+      "discountPercent": 50
+    },
+    "reviews": {
+      "total": 87898,
+      "positivePct": 82,
+      "summary": "Very Positive",
+      "source": "steam-search"
+    },
+    "lists": {
+      "topSellerRankTh": 10,
+      "thaiList": false
+    },
+    "sourceUrl": "https://store.steampowered.com/app/3240220/",
+    "checkedAt": "2026-12-15T13:48:54.039Z"
+  },
+  {
+    "slug": "resident-evil-requiem-pc",
+    "appid": 3764200,
+    "title": "Resident Evil Requiem",
+    "developers": [
+      "CAPCOM Co., Ltd."
+    ],
+    "publishers": [
+      "CAPCOM Co., Ltd."
+    ],
+    "releaseDate": "2026-02-26",
+    "releaseDateRaw": "26 Feb, 2026",
+    "thai": {
+      "interface": false,
+      "audio": false
+    },
+    "languagesRaw": "English * , French * , Italian * , German * , Spanish - Spain * , Arabic, Spanish - Latin America * , Portuguese - Brazil * , Polish, Russian * , Simplified Chinese * , Traditional Chinese, Japanese * , Korean",
+    "price": {
+      "free": false,
+      "currency": "THB",
+      "initial": 1890,
+      "final": 1077.3,
+      "discountPercent": 43
+    },
+    "reviews": {
+      "total": 59332,
+      "positivePct": 96,
+      "summary": "Overwhelmingly Positive",
+      "source": "steam-search"
+    },
+    "lists": {
+      "topSellerRankTh": 15,
+      "thaiList": false
+    },
+    "sourceUrl": "https://store.steampowered.com/app/3764200/",
+    "checkedAt": "2026-12-15T13:48:54.039Z"
+  },
+  {
+    "slug": "counter-strike-2",
+    "appid": 730,
+    "title": "Counter-Strike 2",
+    "developers": [
+      "Valve"
+    ],
+    "publishers": [
+      "Valve"
+    ],
+    "releaseDate": "2012-08-21",
+    "releaseDateRaw": "21 Aug, 2012",
+    "thai": {
+      "interface": true,
+      "audio": false
+    },
+    "languagesRaw": "Czech, Danish, Dutch, English * , Finnish, French, German, Hungarian, Italian, Japanese, Korean, Norwegian, Polish, Portuguese - Portugal, Portuguese - Brazil, Romanian, Russian, Simplified Chinese, Spanish - Spain, Swedish, Thai, Traditional Chinese, Turkish, Bulgarian, Ukrainian, Greek, Spanish - Latin America, Vietnamese, Indonesian",
+    "price": {
+      "free": true
+    },
+    "reviews": {
+      "total": 2660117,
+      "positivePct": 85,
+      "summary": "Very Positive",
+      "source": "steam-search"
+    },
+    "lists": {
+      "topSellerRankTh": 16,
+      "thaiList": true
+    },
+    "sourceUrl": "https://store.steampowered.com/app/730/",
+    "checkedAt": "2026-12-15T13:48:54.039Z"
+  },
+  {
+    "slug": "warframe-pc",
+    "appid": 230410,
+    "title": "Warframe",
+    "developers": [
+      "Digital Extremes"
+    ],
+    "publishers": [
+      "Digital Extremes"
+    ],
+    "releaseDate": "2013-03-25",
+    "releaseDateRaw": "25 Mar, 2013",
+    "thai": {
+      "interface": true,
+      "audio": false
+    },
+    "languagesRaw": "English * , German, French, Italian, Korean, Spanish - Spain, Simplified Chinese, Russian, Japanese, Polish, Portuguese - Brazil, Traditional Chinese, Turkish, Ukrainian, Thai",
+    "price": {
+      "free": true
+    },
+    "reviews": {
+      "total": 306350,
+      "positivePct": 91,
+      "summary": "Very Positive",
+      "source": "steam-search"
+    },
+    "lists": {
+      "topSellerRankTh": 17,
+      "thaiList": true
+    },
+    "sourceUrl": "https://store.steampowered.com/app/230410/",
+    "checkedAt": "2026-12-15T13:48:54.039Z"
+  },
+  {
+    "slug": "palworld-pc",
+    "appid": 1623730,
+    "title": "Palworld",
+    "developers": [
+      "Pocketpair"
+    ],
+    "publishers": [
+      "Pocketpair"
+    ],
+    "releaseDate": "2026-07-09",
+    "releaseDateRaw": "9 Jul, 2026",
+    "thai": {
+      "interface": true,
+      "audio": false
+    },
+    "languagesRaw": "English, Simplified Chinese, Traditional Chinese, Japanese, French, Italian, German, Spanish - Spain, Portuguese - Brazil, Russian, Korean, Indonesian, Spanish - Latin America, Thai, Turkish, Vietnamese, Polish",
+    "price": {
+      "free": false,
+      "currency": "THB",
+      "initial": 590,
+      "final": 413,
+      "discountPercent": 30
+    },
+    "reviews": {
+      "total": 191708,
+      "positivePct": 95,
+      "summary": "Overwhelmingly Positive",
+      "source": "steam-search"
+    },
+    "lists": {
+      "topSellerRankTh": 19,
+      "thaiList": true
+    },
+    "sourceUrl": "https://store.steampowered.com/app/1623730/",
+    "checkedAt": "2026-12-15T13:48:54.039Z"
+  },
+  {
+    "slug": "resident-evil-4",
+    "appid": 2050650,
+    "title": "Resident Evil 4",
+    "developers": [
+      "CAPCOM Co., Ltd."
+    ],
+    "publishers": [
+      "CAPCOM Co., Ltd."
+    ],
+    "releaseDate": "2023-03-23",
+    "releaseDateRaw": "23 Mar, 2023",
+    "thai": {
+      "interface": false,
+      "audio": false
+    },
+    "languagesRaw": "English * , French * , Italian * , German * , Spanish - Spain * , Arabic, Japanese * , Korean, Portuguese - Brazil * , Russian * , Simplified Chinese * , Traditional Chinese, Spanish - Latin America * , Polish",
+    "price": {
+      "free": false,
+      "currency": "THB",
+      "initial": 1090,
+      "final": 272.5,
+      "discountPercent": 75
+    },
+    "reviews": {
+      "total": 75434,
+      "positivePct": 96,
+      "summary": "Overwhelmingly Positive",
+      "source": "steam-search"
+    },
+    "lists": {
+      "topSellerRankTh": 23,
+      "thaiList": false
+    },
+    "sourceUrl": "https://store.steampowered.com/app/2050650/",
+    "checkedAt": "2026-12-15T13:48:54.039Z"
+  },
+  {
+    "slug": "project-zomboid",
+    "appid": 108600,
+    "title": "Project Zomboid",
+    "developers": [
+      "The Indie Stone"
+    ],
+    "publishers": [
+      "The Indie Stone"
+    ],
+    "releaseDate": "2013-11-08",
+    "releaseDateRaw": "8 Nov, 2013",
+    "thai": {
+      "interface": true,
+      "audio": false
+    },
+    "languagesRaw": "English, French, Italian, German, Spanish - Spain, Danish, Dutch, Hungarian, Norwegian, Polish, Portuguese - Portugal, Russian, Turkish, Japanese, Simplified Chinese, Portuguese - Brazil, Finnish, Korean, Thai, Traditional Chinese, Ukrainian, Czech, Indonesian, Spanish - Latin America",
+    "price": {
+      "free": false,
+      "currency": "THB",
+      "initial": 459,
+      "final": 459,
+      "discountPercent": 0
+    },
+    "reviews": {
+      "total": 165459,
+      "positivePct": 93,
+      "summary": "Very Positive",
+      "source": "steam-search"
+    },
+    "lists": {
+      "topSellerRankTh": 24,
+      "thaiList": true
+    },
+    "sourceUrl": "https://store.steampowered.com/app/108600/",
+    "checkedAt": "2026-12-15T13:48:54.039Z"
+  },
+  {
+    "slug": "where-winds-meet-pc",
+    "appid": 3564740,
+    "title": "Where Winds Meet",
+    "developers": [
+      "Everstone Studio"
+    ],
+    "publishers": [
+      "NetEase Games"
+    ],
+    "releaseDate": "2025-11-14",
+    "releaseDateRaw": "14 Nov, 2025",
+    "thai": {
+      "interface": true,
+      "audio": false
+    },
+    "languagesRaw": "English * , Japanese, Simplified Chinese * , Traditional Chinese * , Korean, French, German, Spanish - Latin America, Portuguese - Brazil, Thai, Vietnamese, Russian",
+    "price": {
+      "free": true
+    },
+    "reviews": {
+      "total": 66190,
+      "positivePct": 86,
+      "summary": "Very Positive",
+      "source": "steam-search"
+    },
+    "lists": {
+      "topSellerRankTh": 27,
+      "thaiList": true
+    },
+    "sourceUrl": "https://store.steampowered.com/app/3564740/",
+    "checkedAt": "2026-12-15T13:48:54.039Z"
+  },
+  {
+    "slug": "monster-hunter-world",
+    "appid": 582010,
+    "title": "Monster Hunter: World",
+    "developers": [
+      "CAPCOM Co., Ltd."
+    ],
+    "publishers": [
+      "CAPCOM Co., Ltd."
+    ],
+    "releaseDate": "2018-08-08",
+    "releaseDateRaw": "8 Aug, 2018",
+    "thai": {
+      "interface": false,
+      "audio": false
+    },
+    "languagesRaw": "English * , French * , Italian * , German * , Spanish - Spain * , Arabic, Portuguese - Brazil, Polish, Traditional Chinese, Japanese * , Korean, Russian, Simplified Chinese, Spanish - Latin America",
+    "price": {
+      "free": false,
+      "currency": "THB",
+      "initial": 810,
+      "final": 210.6,
+      "discountPercent": 74
+    },
+    "reviews": {
+      "total": 117172,
+      "positivePct": 92,
+      "summary": "Very Positive",
+      "source": "steam-search"
+    },
+    "lists": {
+      "topSellerRankTh": 31,
+      "thaiList": false
+    },
+    "sourceUrl": "https://store.steampowered.com/app/582010/",
+    "checkedAt": "2026-12-15T13:48:54.039Z"
+  },
+  {
+    "slug": "once-human",
+    "appid": 2139460,
+    "title": "Once Human",
+    "developers": [
+      "Starry Studio"
+    ],
+    "publishers": [
+      "Starry Studio",
+      "NetEase Games"
+    ],
+    "releaseDate": "2024-07-09",
+    "releaseDateRaw": "9 Jul, 2024",
+    "thai": {
+      "interface": false,
+      "audio": false
+    },
+    "languagesRaw": "English * , Simplified Chinese * , French, German, Japanese, Korean, Traditional Chinese, Portuguese - Brazil, Spanish - Latin America, Russian",
+    "price": {
+      "free": true
+    },
+    "reviews": {
+      "total": 96754,
+      "positivePct": 81,
+      "summary": "Very Positive",
+      "source": "steam-search"
+    },
+    "lists": {
+      "topSellerRankTh": 33,
+      "thaiList": false
+    },
+    "sourceUrl": "https://store.steampowered.com/app/2139460/",
+    "checkedAt": "2026-12-15T13:48:54.039Z"
+  },
+  {
+    "slug": "astroneer",
+    "appid": 361420,
+    "title": "ASTRONEER",
+    "developers": [
+      "System Era Softworks"
+    ],
+    "publishers": [
+      "System Era Softworks"
+    ],
+    "releaseDate": "2019-02-05",
+    "releaseDateRaw": "5 Feb, 2019",
+    "thai": {
+      "interface": false,
+      "audio": false
+    },
+    "languagesRaw": "English, French, Italian, German, Spanish - Spain, Dutch, Japanese, Korean, Polish, Russian, Simplified Chinese, Portuguese - Brazil, Turkish",
+    "price": {
+      "free": false,
+      "currency": "THB",
+      "initial": 590,
+      "final": 59,
+      "discountPercent": 90
+    },
+    "reviews": {
+      "total": 54438,
+      "positivePct": 91,
+      "summary": "Very Positive",
+      "source": "steam-search"
+    },
+    "lists": {
+      "topSellerRankTh": 34,
+      "thaiList": false
+    },
+    "sourceUrl": "https://store.steampowered.com/app/361420/",
+    "checkedAt": "2026-12-15T13:48:54.039Z"
+  },
+  {
+    "slug": "mount-and-blade-ii-bannerlord",
+    "appid": 261550,
+    "title": "Mount & Blade II: Bannerlord",
+    "developers": [
+      "TaleWorlds Entertainment"
+    ],
+    "publishers": [
+      "TaleWorlds Entertainment"
+    ],
+    "releaseDate": "2022-10-25",
+    "releaseDateRaw": "25 Oct, 2022",
+    "thai": {
+      "interface": false,
+      "audio": false
+    },
+    "languagesRaw": "English * , Simplified Chinese, Turkish, Traditional Chinese, French, Italian, Japanese, Korean, Polish, Portuguese - Brazil, Russian, Spanish - Latin America, German",
+    "price": {
+      "free": false,
+      "currency": "THB",
+      "initial": 1499,
+      "final": 599.6,
+      "discountPercent": 60
+    },
+    "reviews": {
+      "total": 99699,
+      "positivePct": 87,
+      "summary": "Very Positive",
+      "source": "steam-search"
+    },
+    "lists": {
+      "topSellerRankTh": 40,
+      "thaiList": false
+    },
+    "sourceUrl": "https://store.steampowered.com/app/261550/",
+    "checkedAt": "2026-12-15T13:48:54.039Z"
+  },
+  {
+    "slug": "tom-clancys-rainbow-six-siege",
+    "appid": 359550,
+    "title": "Tom Clancy's Rainbow Six Siege",
+    "developers": [
+      "Ubisoft Montreal"
+    ],
+    "publishers": [
+      "Ubisoft"
+    ],
+    "releaseDate": "2015-12-01",
+    "releaseDateRaw": "1 Dec, 2015",
+    "thai": {
+      "interface": true,
+      "audio": false
+    },
+    "languagesRaw": "English * , French * , Italian * , German * , Spanish - Spain * , Czech, Dutch, Japanese * , Korean, Polish, Portuguese - Brazil * , Russian * , Traditional Chinese, Simplified Chinese, Turkish, Thai",
+    "price": {
+      "free": true
+    },
+    "reviews": {
+      "total": 834082,
+      "positivePct": 81,
+      "summary": "Very Positive",
+      "source": "steam-search"
+    },
+    "lists": {
+      "topSellerRankTh": 42,
+      "thaiList": true
+    },
+    "sourceUrl": "https://store.steampowered.com/app/359550/",
+    "checkedAt": "2026-12-15T13:48:54.039Z"
+  },
+  {
+    "slug": "rust",
+    "appid": 252490,
+    "title": "Rust",
+    "developers": [
+      "Facepunch Studios"
+    ],
+    "publishers": [
+      "Facepunch Studios"
+    ],
+    "releaseDate": "2018-02-08",
+    "releaseDateRaw": "8 Feb, 2018",
+    "thai": {
+      "interface": false,
+      "audio": false
+    },
+    "languagesRaw": "English * , French * , Italian * , German * , Spanish - Spain * , Japanese * , Korean * , Russian * , Simplified Chinese * , Ukrainian * , Polish * , Portuguese - Portugal * , Turkish * , Arabic, Czech, Danish, Dutch, Finnish, Greek, Norwegian, Portuguese - Brazil, Spanish - Latin America, Swedish, Traditional Chinese, Vietnamese",
+    "price": {
+      "free": false,
+      "currency": "THB",
+      "initial": 790,
+      "final": 395,
+      "discountPercent": 50
+    },
+    "reviews": {
+      "total": 536932,
+      "positivePct": 86,
+      "summary": "Very Positive",
+      "source": "steam-search"
+    },
+    "lists": {
+      "topSellerRankTh": 48,
+      "thaiList": false
+    },
+    "sourceUrl": "https://store.steampowered.com/app/252490/",
+    "checkedAt": "2026-12-15T13:48:54.039Z"
+  },
+  {
+    "slug": "red-dead-redemption-2",
+    "appid": 1174180,
+    "title": "Red Dead Redemption 2",
+    "developers": [
+      "Rockstar Games"
+    ],
+    "publishers": [
+      "Rockstar Games"
+    ],
+    "releaseDate": "2019-12-05",
+    "releaseDateRaw": "5 Dec, 2019",
+    "thai": {
+      "interface": false,
+      "audio": false
+    },
+    "languagesRaw": "English * , French, Italian, German, Spanish - Spain, Japanese, Korean, Polish, Russian, Simplified Chinese, Spanish - Latin America, Traditional Chinese, Portuguese - Brazil",
+    "price": {
+      "free": false,
+      "currency": "THB",
+      "initial": 1899,
+      "final": 1899,
+      "discountPercent": 0
+    },
+    "reviews": {
+      "total": 331577,
+      "positivePct": 92,
+      "summary": "Very Positive",
+      "source": "steam-search"
+    },
+    "lists": {
+      "topSellerRankTh": 49,
+      "thaiList": false
+    },
+    "sourceUrl": "https://store.steampowered.com/app/1174180/",
+    "checkedAt": "2026-12-15T13:48:54.039Z"
+  },
+  {
+    "slug": "crimson-desert-enhanced",
+    "appid": 3321460,
+    "title": "Crimson Desert Enhanced",
+    "developers": [
+      "Pearl Abyss"
+    ],
+    "publishers": [
+      "Pearl Abyss"
+    ],
+    "releaseDate": "2026-03-19",
+    "releaseDateRaw": "19 Mar, 2026",
+    "thai": {
+      "interface": false,
+      "audio": false
+    },
+    "languagesRaw": "English * , French * , Italian, German * , Spanish - Spain * , Japanese * , Korean * , Polish, Russian, Simplified Chinese * , Spanish - Latin America, Traditional Chinese, Portuguese - Brazil * , Turkish, Arabic",
+    "price": {
+      "free": false,
+      "currency": "THB",
+      "initial": 1990,
+      "final": 1990,
+      "discountPercent": 0
+    },
+    "reviews": {
+      "total": 69045,
+      "positivePct": 87,
+      "summary": "Very Positive",
+      "source": "steam-search"
+    },
+    "lists": {
+      "topSellerRankTh": 72,
+      "thaiList": false
+    },
+    "sourceUrl": "https://store.steampowered.com/app/3321460/",
+    "checkedAt": "2026-12-15T13:48:54.039Z"
+  },
+  {
+    "slug": "phasmophobia",
+    "appid": 739630,
+    "title": "Phasmophobia",
+    "developers": [
+      "Kinetic Games"
+    ],
+    "publishers": [
+      "Kinetic Games"
+    ],
+    "releaseDate": "2020-09-18",
+    "releaseDateRaw": "18 Sep, 2020",
+    "thai": {
+      "interface": false,
+      "audio": false
+    },
+    "languagesRaw": "English * , Portuguese - Portugal, Spanish - Spain, Portuguese - Brazil, German, French, Italian, Bulgarian, Czech, Danish, Dutch, Finnish, Greek, Hungarian, Japanese, Korean, Norwegian, Polish, Romanian, Russian, Simplified Chinese, Swedish, Traditional Chinese, Turkish, Ukrainian, Catalan, Arabic, Spanish - Latin America",
+    "price": {
+      "free": false,
+      "currency": "THB",
+      "initial": 399,
+      "final": 279.3,
+      "discountPercent": 30
+    },
+    "reviews": {
+      "total": 362108,
+      "positivePct": 94,
+      "summary": "Very Positive",
+      "source": "steam-search"
+    },
+    "lists": {
+      "topSellerRankTh": 82,
+      "thaiList": false
+    },
+    "sourceUrl": "https://store.steampowered.com/app/739630/",
+    "checkedAt": "2026-12-15T13:48:54.039Z"
+  },
+  {
+    "slug": "assassins-creed-odyssey",
+    "appid": 812140,
+    "title": "Assassin's Creed® Odyssey",
+    "developers": [
+      "Ubisoft Quebec",
+      "Ubisoft Montreal",
+      "Ubisoft Bucharest",
+      "Ubisoft Singapore",
+      "Ubisoft Montpellier",
+      "Ubisoft Kiev",
+      "Ubisoft Shanghai"
+    ],
+    "publishers": [
+      "Ubisoft"
+    ],
+    "releaseDate": "2018-10-05",
+    "releaseDateRaw": "5 Oct, 2018",
+    "thai": {
+      "interface": false,
+      "audio": false
+    },
+    "languagesRaw": "English * , French * , Italian * , German * , Spanish - Spain * , Arabic, Czech, Dutch, Japanese * , Korean, Polish, Portuguese - Brazil * , Russian * , Simplified Chinese, Traditional Chinese",
+    "price": {
+      "free": false,
+      "currency": "THB",
+      "initial": 1600,
+      "final": 320,
+      "discountPercent": 80
+    },
+    "reviews": {
+      "total": 60861,
+      "positivePct": 89,
+      "summary": "Very Positive",
+      "source": "steam-search"
+    },
+    "lists": {
+      "topSellerRankTh": 84,
+      "thaiList": false
+    },
+    "sourceUrl": "https://store.steampowered.com/app/812140/",
+    "checkedAt": "2026-12-15T13:48:54.039Z"
+  },
+  {
+    "slug": "ark-survival-evolved",
+    "appid": 346110,
+    "title": "ARK: Survival Evolved",
+    "developers": [
+      "Studio Wildcard",
+      "Instinct Games",
+      "Efecto Studios",
+      "Virtual Basement LLC"
+    ],
+    "publishers": [
+      "Studio Wildcard",
+      "Snail Games USA"
+    ],
+    "releaseDate": "2017-08-27",
+    "releaseDateRaw": "27 Aug, 2017",
+    "thai": {
+      "interface": true,
+      "audio": true
+    },
+    "languagesRaw": "English * , French * , Italian * , German * , Spanish - Spain * , Russian * , Portuguese - Brazil * , Simplified Chinese * , Czech * , Danish * , Dutch * , Hungarian * , Polish * , Swedish * , Thai * , Traditional Chinese * , Turkish * , Ukrainian * , Finnish * , Japanese * , Korean *",
+    "price": {
+      "free": false,
+      "currency": "THB",
+      "initial": 315,
+      "final": 315,
+      "discountPercent": 0
+    },
+    "reviews": {
+      "total": 257352,
+      "positivePct": 80,
+      "summary": "Very Positive",
+      "source": "steam-search"
+    },
+    "lists": {
+      "topSellerRankTh": 85,
+      "thaiList": true
+    },
+    "sourceUrl": "https://store.steampowered.com/app/346110/",
+    "checkedAt": "2026-12-15T13:48:54.039Z"
+  },
+  {
+    "slug": "r-e-p-o",
+    "appid": 3241660,
+    "title": "R.E.P.O.",
+    "developers": [
+      "semiwork"
+    ],
+    "publishers": [
+      "semiwork"
+    ],
+    "releaseDate": "2025-02-26",
+    "releaseDateRaw": "26 Feb, 2025",
+    "thai": {
+      "interface": true,
+      "audio": false
+    },
+    "languagesRaw": "English * , French, Italian, German, Spanish - Spain, Arabic, Danish, Finnish, Japanese, Korean, Polish, Portuguese - Brazil, Portuguese - Portugal, Russian, Simplified Chinese, Spanish - Latin America, Swedish, Thai, Traditional Chinese, Turkish, Ukrainian",
+    "price": {
+      "free": false,
+      "currency": "THB",
+      "initial": 199,
+      "final": 129.35,
+      "discountPercent": 35
+    },
+    "reviews": {
+      "total": 144374,
+      "positivePct": 96,
+      "summary": "Overwhelmingly Positive",
+      "source": "steam-search"
+    },
+    "lists": {
+      "topSellerRankTh": 90,
+      "thaiList": true
+    },
+    "sourceUrl": "https://store.steampowered.com/app/3241660/",
+    "checkedAt": "2026-12-15T13:48:54.039Z"
+  },
+  {
+    "slug": "resident-evil-2",
+    "appid": 883710,
+    "title": "Resident Evil 2",
+    "developers": [
+      "CAPCOM Co., Ltd."
+    ],
+    "publishers": [
+      "CAPCOM Co., Ltd."
+    ],
+    "releaseDate": "2019-01-24",
+    "releaseDateRaw": "24 Jan, 2019",
+    "thai": {
+      "interface": true,
+      "audio": false
+    },
+    "languagesRaw": "English * , French * , Italian * , German * , Spanish - Spain * , Polish, Russian, Simplified Chinese * , Traditional Chinese, Japanese * , Korean, Portuguese - Brazil, Arabic, Thai, Spanish - Latin America",
+    "price": {
+      "free": false,
+      "currency": "THB",
+      "initial": 1090,
+      "final": 218,
+      "discountPercent": 80
+    },
+    "reviews": {
+      "total": 61547,
+      "positivePct": 96,
+      "summary": "Overwhelmingly Positive",
+      "source": "steam-search"
+    },
+    "lists": {
+      "topSellerRankTh": 95,
+      "thaiList": true
+    },
+    "sourceUrl": "https://store.steampowered.com/app/883710/",
+    "checkedAt": "2026-12-15T13:48:54.039Z"
+  },
+  {
+    "slug": "hollow-knight-silksong",
+    "appid": 1030300,
+    "title": "Hollow Knight: Silksong",
+    "developers": [
+      "Team Cherry"
+    ],
+    "publishers": [
+      "Team Cherry"
+    ],
+    "releaseDate": "2025-09-04",
+    "releaseDateRaw": "4 Sep, 2025",
+    "thai": {
+      "interface": false,
+      "audio": false
+    },
+    "languagesRaw": "English * , French * , Italian * , German * , Spanish - Spain * , Japanese * , Korean * , Portuguese - Brazil * , Russian * , Simplified Chinese * , Traditional Chinese *",
+    "price": {
+      "free": false,
+      "currency": "THB",
+      "initial": 400,
+      "final": 400,
+      "discountPercent": 0
+    },
+    "reviews": {
+      "total": 153741,
+      "positivePct": 93,
+      "summary": "Very Positive",
+      "source": "steam-search"
+    },
+    "lists": {
+      "topSellerRankTh": 104,
+      "thaiList": false
+    },
+    "sourceUrl": "https://store.steampowered.com/app/1030300/",
+    "checkedAt": "2026-12-15T13:48:54.039Z"
+  },
+  {
+    "slug": "limbus-company",
+    "appid": 1973530,
+    "title": "Limbus Company",
+    "developers": [
+      "ProjectMoon"
+    ],
+    "publishers": [
+      "ProjectMoon"
+    ],
+    "releaseDate": "2023-02-26",
+    "releaseDateRaw": "26 Feb, 2023",
+    "thai": {
+      "interface": false,
+      "audio": false
+    },
+    "languagesRaw": "English, Japanese, Korean *",
+    "price": {
+      "free": true
+    },
+    "reviews": {
+      "total": 56326,
+      "positivePct": 92,
+      "summary": "Very Positive",
+      "source": "steam-search"
+    },
+    "lists": {
+      "topSellerRankTh": 106,
+      "thaiList": false
+    },
+    "sourceUrl": "https://store.steampowered.com/app/1973530/",
+    "checkedAt": "2026-12-15T13:48:54.039Z"
+  },
+  {
+    "slug": "dying-light",
+    "appid": 239140,
+    "title": "Dying Light",
+    "developers": [
+      "Techland"
+    ],
+    "publishers": [
+      "Techland"
+    ],
+    "releaseDate": "2015-01-26",
+    "releaseDateRaw": "26 Jan, 2015",
+    "thai": {
+      "interface": true,
+      "audio": false
+    },
+    "languagesRaw": "English * , French * , Italian * , German * , Spanish - Spain * , Dutch, Polish * , Portuguese - Brazil * , Russian, Korean, Simplified Chinese, Spanish - Latin America, Japanese, Thai, Traditional Chinese, Turkish, Czech",
+    "price": {
+      "free": false,
+      "currency": "THB",
+      "initial": 748,
+      "final": 74.8,
+      "discountPercent": 90
+    },
+    "reviews": {
+      "total": 100741,
+      "positivePct": 94,
+      "summary": "Very Positive",
+      "source": "steam-search"
+    },
+    "lists": {
+      "topSellerRankTh": 107,
+      "thaiList": true
+    },
+    "sourceUrl": "https://store.steampowered.com/app/239140/",
+    "checkedAt": "2026-12-15T13:48:54.039Z"
+  },
+  {
+    "slug": "team-fortress-2",
+    "appid": 440,
+    "title": "Team Fortress 2",
+    "developers": [
+      "Valve"
+    ],
+    "publishers": [
+      "Valve"
+    ],
+    "releaseDate": "2007-10-10",
+    "releaseDateRaw": "10 Oct, 2007",
+    "thai": {
+      "interface": true,
+      "audio": false
+    },
+    "languagesRaw": "English * , Danish, Dutch, Finnish, French, German, Italian, Japanese, Norwegian, Polish, Portuguese - Portugal, Russian, Simplified Chinese, Spanish - Spain, Swedish, Traditional Chinese, Korean, Czech, Hungarian, Portuguese - Brazil, Turkish, Greek, Bulgarian, Romanian, Thai, Ukrainian, Spanish - Latin America",
+    "price": {
+      "free": true
+    },
+    "reviews": {
+      "total": 748299,
+      "positivePct": 90,
+      "summary": "Very Positive",
+      "source": "steam-search"
+    },
+    "lists": {
+      "topSellerRankTh": 114,
+      "thaiList": true
+    },
+    "sourceUrl": "https://store.steampowered.com/app/440/",
+    "checkedAt": "2026-12-15T13:48:54.039Z"
+  },
+  {
+    "slug": "black-myth-wukong",
+    "appid": 2358720,
+    "title": "Black Myth: Wukong",
+    "developers": [
+      "Game Science"
+    ],
+    "publishers": [
+      "Game Science"
+    ],
+    "releaseDate": "2024-08-19",
+    "releaseDateRaw": "19 Aug, 2024",
+    "thai": {
+      "interface": true,
+      "audio": false
+    },
+    "languagesRaw": "English * , French, German, Spanish - Spain, Japanese, Korean, Polish, Portuguese - Brazil, Russian, Simplified Chinese * , Traditional Chinese, Italian, Turkish, Thai, Czech",
+    "price": {
+      "free": false,
+      "currency": "THB",
+      "initial": 1799,
+      "final": 1799,
+      "discountPercent": 0
+    },
+    "reviews": {
+      "total": 72117,
+      "positivePct": 93,
+      "summary": "Very Positive",
+      "source": "steam-search"
+    },
+    "lists": {
+      "topSellerRankTh": 124,
+      "thaiList": true
+    },
+    "sourceUrl": "https://store.steampowered.com/app/2358720/",
+    "checkedAt": "2026-12-15T13:48:54.039Z"
+  },
+  {
+    "slug": "the-sims-4",
+    "appid": 1222670,
+    "title": "The Sims™ 4",
+    "developers": [
+      "Maxis"
+    ],
+    "publishers": [
+      "Electronic Arts"
+    ],
+    "releaseDate": "2020-06-18",
+    "releaseDateRaw": "18 Jun, 2020",
+    "thai": {
+      "interface": false,
+      "audio": false
+    },
+    "languagesRaw": "English, French, Italian, German, Spanish - Spain, Czech, Danish, Dutch, Japanese, Norwegian, Polish, Portuguese - Brazil, Russian, Swedish, Finnish, Traditional Chinese, Simplified Chinese, Korean",
+    "price": {
+      "free": true
+    },
+    "reviews": {
+      "total": 108838,
+      "positivePct": 86,
+      "summary": "Very Positive",
+      "source": "steam-search"
+    },
+    "lists": {
+      "topSellerRankTh": 131,
+      "thaiList": false
+    },
+    "sourceUrl": "https://store.steampowered.com/app/1222670/",
+    "checkedAt": "2026-12-15T13:48:54.039Z"
+  },
+  {
+    "slug": "warhammer-40-000-space-marine-2",
+    "appid": 2183900,
+    "title": "Warhammer 40,000: Space Marine 2",
+    "developers": [
+      "Saber Interactive"
+    ],
+    "publishers": [
+      "Focus Entertainment"
+    ],
+    "releaseDate": "2024-09-09",
+    "releaseDateRaw": "9 Sep, 2024",
+    "thai": {
+      "interface": true,
+      "audio": false
+    },
+    "languagesRaw": "English * , French * , Italian, German * , Spanish - Spain * , Russian * , Czech, Japanese * , Korean, Polish, Portuguese - Brazil, Simplified Chinese * , Spanish - Latin America, Traditional Chinese, Turkish, Ukrainian, Thai",
+    "price": {
+      "free": false,
+      "currency": "THB",
+      "initial": 1490,
+      "final": 1490,
+      "discountPercent": 0
+    },
+    "reviews": {
+      "total": 101008,
+      "positivePct": 86,
+      "summary": "Very Positive",
+      "source": "steam-search"
+    },
+    "lists": {
+      "topSellerRankTh": 141,
+      "thaiList": true
+    },
+    "sourceUrl": "https://store.steampowered.com/app/2183900/",
+    "checkedAt": "2026-12-15T13:48:54.039Z"
+  },
+  {
+    "slug": "terraria",
+    "appid": 105600,
+    "title": "Terraria",
+    "developers": [
+      "Re-Logic"
+    ],
+    "publishers": [
+      "Re-Logic"
+    ],
+    "releaseDate": "2011-05-16",
+    "releaseDateRaw": "16 May, 2011",
+    "thai": {
+      "interface": false,
+      "audio": false
+    },
+    "languagesRaw": "English, French, Italian, German, Spanish - Spain, Polish, Portuguese - Brazil, Russian, Simplified Chinese, Japanese, Korean, Traditional Chinese",
+    "price": {
+      "free": false,
+      "currency": "THB",
+      "initial": 220,
+      "final": 220,
+      "discountPercent": 0
+    },
+    "reviews": {
+      "total": 607455,
+      "positivePct": 97,
+      "summary": "Overwhelmingly Positive",
+      "source": "steam-search"
+    },
+    "lists": {
+      "topSellerRankTh": 142,
+      "thaiList": false
+    },
+    "sourceUrl": "https://store.steampowered.com/app/105600/",
+    "checkedAt": "2026-12-15T13:48:54.039Z"
+  },
+  {
+    "slug": "arc-raiders",
+    "appid": 1808500,
+    "title": "ARC Raiders",
+    "developers": [
+      "Embark Studios"
+    ],
+    "publishers": [
+      "Embark Studios"
+    ],
+    "releaseDate": "2025-10-30",
+    "releaseDateRaw": "30 Oct, 2025",
+    "thai": {
+      "interface": false,
+      "audio": false
+    },
+    "languagesRaw": "English * , French, Italian, German, Spanish - Spain, Japanese, Korean, Polish, Portuguese - Brazil, Russian, Simplified Chinese, Traditional Chinese, Turkish, Ukrainian",
+    "price": {
+      "free": false,
+      "currency": "THB",
+      "initial": 1049,
+      "final": 1049,
+      "discountPercent": 0
+    },
+    "reviews": {
+      "total": 207637,
+      "positivePct": 81,
+      "summary": "Very Positive",
+      "source": "steam-search"
+    },
+    "lists": {
+      "topSellerRankTh": 149,
+      "thaiList": false
+    },
+    "sourceUrl": "https://store.steampowered.com/app/1808500/",
+    "checkedAt": "2026-12-15T13:48:54.039Z"
+  },
+  {
+    "slug": "hollow-knight",
+    "appid": 367520,
+    "title": "Hollow Knight",
+    "developers": [
+      "Team Cherry"
+    ],
+    "publishers": [
+      "Team Cherry"
+    ],
+    "releaseDate": "2017-02-24",
+    "releaseDateRaw": "24 Feb, 2017",
+    "thai": {
+      "interface": false,
+      "audio": false
+    },
+    "languagesRaw": "English * , French * , German * , Spanish - Spain * , Korean * , Simplified Chinese * , Italian * , Portuguese - Brazil * , Russian * , Japanese * , Traditional Chinese *",
+    "price": {
+      "free": false,
+      "currency": "THB",
+      "initial": 315,
+      "final": 315,
+      "discountPercent": 0
+    },
+    "reviews": {
+      "total": 188156,
+      "positivePct": 97,
+      "summary": "Overwhelmingly Positive",
+      "source": "steam-search"
+    },
+    "lists": {
+      "topSellerRankTh": 152,
+      "thaiList": false
+    },
+    "sourceUrl": "https://store.steampowered.com/app/367520/",
+    "checkedAt": "2026-12-15T13:48:54.039Z"
+  },
+  {
+    "slug": "stardew-valley",
+    "appid": 413150,
+    "title": "Stardew Valley",
+    "developers": [
+      "ConcernedApe"
+    ],
+    "publishers": [
+      "ConcernedApe"
+    ],
+    "releaseDate": "2016-02-26",
+    "releaseDateRaw": "26 Feb, 2016",
+    "thai": {
+      "interface": false,
+      "audio": false
+    },
+    "languagesRaw": "English, German, Spanish - Spain, Japanese, Portuguese - Brazil, Russian, Simplified Chinese, French, Italian, Hungarian, Korean, Turkish",
+    "price": {
+      "free": false,
+      "currency": "THB",
+      "initial": 315,
+      "final": 315,
+      "discountPercent": 0
+    },
+    "reviews": {
+      "total": 399276,
+      "positivePct": 98,
+      "summary": "Overwhelmingly Positive",
+      "source": "steam-search"
+    },
+    "lists": {
+      "topSellerRankTh": 162,
+      "thaiList": false
+    },
+    "sourceUrl": "https://store.steampowered.com/app/413150/",
+    "checkedAt": "2026-12-15T13:48:54.039Z"
+  },
+  {
+    "slug": "cyberpunk-2077",
+    "appid": 1091500,
+    "title": "Cyberpunk 2077",
+    "developers": [
+      "CD PROJEKT RED"
+    ],
+    "publishers": [
+      "CD PROJEKT RED"
+    ],
+    "releaseDate": "2020-12-09",
+    "releaseDateRaw": "9 Dec, 2020",
+    "thai": {
+      "interface": true,
+      "audio": false
+    },
+    "languagesRaw": "English * , French * , Italian * , German * , Spanish - Spain * , Arabic, Czech, Hungarian, Japanese * , Korean * , Polish * , Portuguese - Brazil * , Russian * , Simplified Chinese * , Spanish - Latin America, Thai, Traditional Chinese, Turkish, Ukrainian",
+    "price": {
+      "free": false,
+      "currency": "THB",
+      "initial": 1799,
+      "final": 1799,
+      "discountPercent": 0
+    },
+    "reviews": {
+      "total": 408783,
+      "positivePct": 89,
+      "summary": "Very Positive",
+      "source": "steam-search"
+    },
+    "lists": {
+      "topSellerRankTh": 163,
+      "thaiList": true
+    },
+    "sourceUrl": "https://store.steampowered.com/app/1091500/",
+    "checkedAt": "2026-12-15T13:48:54.039Z"
+  },
+  {
+    "slug": "clair-obscur-expedition-33",
+    "appid": 1903340,
+    "title": "Clair Obscur: Expedition 33",
+    "developers": [
+      "Sandfall Interactive"
+    ],
+    "publishers": [
+      "Kepler Interactive"
+    ],
+    "releaseDate": "2025-04-24",
+    "releaseDateRaw": "24 Apr, 2025",
+    "thai": {
+      "interface": true,
+      "audio": false
+    },
+    "languagesRaw": "English * , French * , Italian, German, Spanish - Spain, Japanese, Korean, Polish, Portuguese - Brazil, Russian, Simplified Chinese, Traditional Chinese, Czech, Indonesian, Spanish - Latin America, Thai, Turkish, Ukrainian, Vietnamese, Arabic",
+    "price": {
+      "free": false,
+      "currency": "THB",
+      "initial": 1300,
+      "final": 1040,
+      "discountPercent": 20
+    },
+    "reviews": {
+      "total": 105043,
+      "positivePct": 96,
+      "summary": "Overwhelmingly Positive",
+      "source": "steam-search"
+    },
+    "lists": {
+      "topSellerRankTh": 166,
+      "thaiList": true
+    },
+    "sourceUrl": "https://store.steampowered.com/app/1903340/",
+    "checkedAt": "2026-12-15T13:48:54.039Z"
+  },
+  {
+    "slug": "rimworld",
+    "appid": 294100,
+    "title": "RimWorld",
+    "developers": [
+      "Ludeon Studios"
+    ],
+    "publishers": [
+      "Ludeon Studios"
+    ],
+    "releaseDate": "2018-10-17",
+    "releaseDateRaw": "17 Oct, 2018",
+    "thai": {
+      "interface": false,
+      "audio": false
+    },
+    "languagesRaw": "English, French, German, Polish, Russian, Italian, Spanish - Spain, Czech, Danish, Dutch, Hungarian, Japanese, Norwegian, Portuguese - Portugal, Portuguese - Brazil, Simplified Chinese, Swedish, Traditional Chinese, Turkish, Ukrainian, Finnish, Korean, Romanian, Spanish - Latin America",
+    "price": {
+      "free": false,
+      "currency": "THB",
+      "initial": 680,
+      "final": 680,
+      "discountPercent": 0
+    },
+    "reviews": {
+      "total": 121375,
+      "positivePct": 97,
+      "summary": "Overwhelmingly Positive",
+      "source": "steam-search"
+    },
+    "lists": {
+      "topSellerRankTh": 167,
+      "thaiList": false
+    },
+    "sourceUrl": "https://store.steampowered.com/app/294100/",
+    "checkedAt": "2026-12-15T13:48:54.039Z"
+  },
+  {
+    "slug": "undertale",
+    "appid": 391540,
+    "title": "Undertale",
+    "developers": [
+      "tobyfox"
+    ],
+    "publishers": [
+      "tobyfox"
+    ],
+    "releaseDate": "2015-09-15",
+    "releaseDateRaw": "15 Sep, 2015",
+    "thai": {
+      "interface": false,
+      "audio": false
+    },
+    "languagesRaw": "English, Japanese",
+    "price": {
+      "free": false,
+      "currency": "THB",
+      "initial": 219,
+      "final": 43.8,
+      "discountPercent": 80
+    },
+    "reviews": {
+      "total": 154815,
+      "positivePct": 96,
+      "summary": "Overwhelmingly Positive",
+      "source": "steam-search"
+    },
+    "lists": {
+      "topSellerRankTh": 169,
+      "thaiList": false
+    },
+    "sourceUrl": "https://store.steampowered.com/app/391540/",
+    "checkedAt": "2026-12-15T13:48:54.039Z"
+  },
+  {
+    "slug": "enshrouded",
+    "appid": 1203620,
+    "title": "Enshrouded",
+    "developers": [
+      "Keen Games GmbH"
+    ],
+    "publishers": [
+      "Keen Games GmbH"
+    ],
+    "releaseDate": "2026-10-15",
+    "releaseDateRaw": "15 Oct, 2026",
+    "thai": {
+      "interface": true,
+      "audio": false
+    },
+    "languagesRaw": "English, French, Italian, German, Spanish - Spain, Japanese, Korean, Polish, Portuguese - Brazil, Russian, Simplified Chinese, Traditional Chinese, Turkish, Ukrainian, Thai",
+    "price": {
+      "free": false,
+      "currency": "THB",
+      "initial": 789,
+      "final": 789,
+      "discountPercent": 0
+    },
+    "reviews": {
+      "total": 57056,
+      "positivePct": 87,
+      "summary": "Very Positive",
+      "source": "steam-search"
+    },
+    "lists": {
+      "topSellerRankTh": 170,
+      "thaiList": true
+    },
+    "sourceUrl": "https://store.steampowered.com/app/1203620/",
+    "checkedAt": "2026-12-15T13:48:54.039Z"
+  },
+  {
+    "slug": "euro-truck-simulator-2",
+    "appid": 227300,
+    "title": "Euro Truck Simulator 2",
+    "developers": [
+      "SCS Software"
+    ],
+    "publishers": [
+      "SCS Software"
+    ],
+    "releaseDate": "2012-10-12",
+    "releaseDateRaw": "12 Oct, 2012",
+    "thai": {
+      "interface": false,
+      "audio": false
+    },
+    "languagesRaw": "English, German, French, Italian, Korean, Spanish - Spain, Simplified Chinese, Russian, Japanese, Portuguese - Portugal, Polish, Danish, Dutch, Finnish, Norwegian, Swedish, Hungarian, Czech, Romanian, Turkish, Portuguese - Brazil, Bulgarian, Greek, Ukrainian, Traditional Chinese, Catalan, Lithuanian, Serbian, Slovak, Slovenian",
+    "price": {
+      "free": false,
+      "currency": "THB",
+      "initial": 429.99,
+      "final": 429.99,
+      "discountPercent": 0
+    },
+    "reviews": {
+      "total": 148998,
+      "positivePct": 97,
+      "summary": "Overwhelmingly Positive",
+      "source": "steam-search"
+    },
+    "lists": {
+      "topSellerRankTh": 174,
+      "thaiList": false
+    },
+    "sourceUrl": "https://store.steampowered.com/app/227300/",
+    "checkedAt": "2026-12-15T13:48:54.039Z"
+  },
+  {
+    "slug": "peak-pc",
+    "appid": 3527290,
+    "title": "PEAK",
+    "developers": [
+      "Team PEAK"
+    ],
+    "publishers": [
+      "Aggro Crab",
+      "Evil Landfall?"
+    ],
+    "releaseDate": "2025-06-16",
+    "releaseDateRaw": "16 Jun, 2025",
+    "thai": {
+      "interface": false,
+      "audio": false
+    },
+    "languagesRaw": "English, French, Italian, German, Spanish - Spain, Japanese, Korean, Portuguese - Brazil, Russian, Simplified Chinese, Spanish - Latin America, Ukrainian, Polish, Turkish, Traditional Chinese",
+    "price": {
+      "free": false,
+      "currency": "THB",
+      "initial": 159,
+      "final": 159,
+      "discountPercent": 0
+    },
+    "reviews": {
+      "total": 152067,
+      "positivePct": 95,
+      "summary": "Overwhelmingly Positive",
+      "source": "steam-search"
+    },
+    "lists": {
+      "topSellerRankTh": 181,
+      "thaiList": false
+    },
+    "sourceUrl": "https://store.steampowered.com/app/3527290/",
+    "checkedAt": "2026-12-15T13:48:54.039Z"
+  },
+  {
+    "slug": "dispatch",
+    "appid": 2592160,
+    "title": "Dispatch",
+    "developers": [
+      "AdHoc Studio"
+    ],
+    "publishers": [
+      "AdHoc Studio"
+    ],
+    "releaseDate": "2025-10-22",
+    "releaseDateRaw": "22 Oct, 2025",
+    "thai": {
+      "interface": true,
+      "audio": false
+    },
+    "languagesRaw": "English * , French, Italian, German, Spanish - Spain, Japanese, Korean, Simplified Chinese, Portuguese - Brazil, Russian, Traditional Chinese, Polish, Spanish - Latin America, Thai, Turkish, Ukrainian",
+    "price": {
+      "free": false,
+      "currency": "THB",
+      "initial": 550,
+      "final": 550,
+      "discountPercent": 0
+    },
+    "reviews": {
+      "total": 110689,
+      "positivePct": 97,
+      "summary": "Overwhelmingly Positive",
+      "source": "steam-search"
+    },
+    "lists": {
+      "topSellerRankTh": 190,
+      "thaiList": true
+    },
+    "sourceUrl": "https://store.steampowered.com/app/2592160/",
+    "checkedAt": "2026-12-15T13:48:54.039Z"
+  },
+  {
+    "slug": "elden-ring-nightreign",
+    "appid": 2622380,
+    "title": "ELDEN RING NIGHTREIGN",
+    "developers": [
+      "FromSoftware, Inc."
+    ],
+    "publishers": [
+      "FromSoftware, Inc.",
+      "Bandai Namco Entertainment"
+    ],
+    "releaseDate": "2025-05-29",
+    "releaseDateRaw": "29 May, 2025",
+    "thai": {
+      "interface": true,
+      "audio": false
+    },
+    "languagesRaw": "English * , Japanese, French, Italian, German, Spanish - Spain, Arabic, Korean, Polish, Portuguese - Brazil, Russian, Simplified Chinese, Spanish - Latin America, Thai, Traditional Chinese",
+    "price": {
+      "free": false,
+      "currency": "THB",
+      "initial": 1190,
+      "final": 1190,
+      "discountPercent": 0
+    },
+    "reviews": {
+      "total": 75815,
+      "positivePct": 87,
+      "summary": "Very Positive",
+      "source": "steam-search"
+    },
+    "lists": {
+      "topSellerRankTh": 193,
+      "thaiList": true
+    },
+    "sourceUrl": "https://store.steampowered.com/app/2622380/",
+    "checkedAt": "2026-12-15T13:48:54.039Z"
+  },
+  {
+    "slug": "beamng-drive-pc",
+    "appid": 284160,
+    "title": "BeamNG.drive",
+    "developers": [
+      "BeamNG"
+    ],
+    "publishers": [
+      "BeamNG"
+    ],
+    "releaseDate": "2015-05-29",
+    "releaseDateRaw": "29 May, 2015",
+    "thai": {
+      "interface": false,
+      "audio": false
+    },
+    "languagesRaw": "English, French, Japanese, Korean, Portuguese - Portugal, Portuguese - Brazil, Russian, Simplified Chinese, Spanish - Latin America, Traditional Chinese, Spanish - Spain, German, Polish",
+    "price": {
+      "free": false,
+      "currency": "THB",
+      "initial": 495,
+      "final": 495,
+      "discountPercent": 0
+    },
+    "reviews": {
+      "total": 218144,
+      "positivePct": 97,
+      "summary": "Overwhelmingly Positive",
+      "source": "steam-search"
+    },
+    "lists": {
+      "topSellerRankTh": 197,
+      "thaiList": false
+    },
+    "sourceUrl": "https://store.steampowered.com/app/284160/",
+    "checkedAt": "2026-12-15T13:48:54.039Z"
+  },
+  {
+    "slug": "cities-skylines",
+    "appid": 255710,
+    "title": "Cities: Skylines",
+    "developers": [
+      "Colossal Order"
+    ],
+    "publishers": [
+      "Paradox Interactive"
+    ],
+    "releaseDate": "2015-03-10",
+    "releaseDateRaw": "10 Mar, 2015",
+    "thai": {
+      "interface": false,
+      "audio": false
+    },
+    "languagesRaw": "English, French, German, Spanish - Spain, Polish, Portuguese - Brazil, Russian, Simplified Chinese, Korean, Japanese",
+    "price": {
+      "free": false,
+      "currency": "THB",
+      "initial": 819,
+      "final": 819,
+      "discountPercent": 0
+    },
+    "reviews": {
+      "total": 101212,
+      "positivePct": 92,
+      "summary": "Very Positive",
+      "source": "steam-search"
+    },
+    "lists": {
+      "topSellerRankTh": 200,
+      "thaiList": false
+    },
+    "sourceUrl": "https://store.steampowered.com/app/255710/",
+    "checkedAt": "2026-12-15T13:48:54.039Z"
+  },
+  {
+    "slug": "slay-the-spire-2",
+    "appid": 2868840,
+    "title": "Slay the Spire 2",
+    "developers": [
+      "Mega Crit"
+    ],
+    "publishers": [
+      "Mega Crit"
+    ],
+    "releaseDate": "2026-03-05",
+    "releaseDateRaw": "5 Mar, 2026",
+    "thai": {
+      "interface": true,
+      "audio": false
+    },
+    "languagesRaw": "English, French, Italian, German, Spanish - Spain, Japanese, Korean, Polish, Portuguese - Brazil, Russian, Simplified Chinese, Spanish - Latin America, Thai, Turkish",
+    "price": {
+      "free": false,
+      "currency": "THB",
+      "initial": 499,
+      "final": 499,
+      "discountPercent": 0
+    },
+    "reviews": {
+      "total": 86219,
+      "positivePct": 93,
+      "summary": "Very Positive",
+      "source": "steam-search"
+    },
+    "lists": {
+      "topSellerRankTh": 201,
+      "thaiList": true
+    },
+    "sourceUrl": "https://store.steampowered.com/app/2868840/",
+    "checkedAt": "2026-12-15T13:48:54.039Z"
+  },
+  {
+    "slug": "7-days-to-die",
+    "appid": 251570,
+    "title": "7 Days to Die",
+    "developers": [
+      "The Fun Pimps"
+    ],
+    "publishers": [
+      "The Fun Pimps Entertainment LLC"
+    ],
+    "releaseDate": "2024-07-25",
+    "releaseDateRaw": "25 Jul, 2024",
+    "thai": {
+      "interface": false,
+      "audio": false
+    },
+    "languagesRaw": "English, French, German, Spanish - Spain, Italian, Japanese, Korean, Polish, Portuguese - Brazil, Russian, Simplified Chinese, Spanish - Latin America, Traditional Chinese, Turkish",
+    "price": {
+      "free": false,
+      "currency": "THB",
+      "initial": 809,
+      "final": 444.95,
+      "discountPercent": 45
+    },
+    "reviews": {
+      "total": 125587,
+      "positivePct": 85,
+      "summary": "Very Positive",
+      "source": "steam-search"
+    },
+    "lists": {
+      "topSellerRankTh": 208,
+      "thaiList": false
+    },
+    "sourceUrl": "https://store.steampowered.com/app/251570/",
+    "checkedAt": "2026-12-15T13:48:54.039Z"
+  },
+  {
+    "slug": "raft",
+    "appid": 648800,
+    "title": "Raft",
+    "developers": [
+      "Redbeet Interactive"
+    ],
+    "publishers": [
+      "Axolot Games"
+    ],
+    "releaseDate": "2022-06-20",
+    "releaseDateRaw": "20 Jun, 2022",
+    "thai": {
+      "interface": false,
+      "audio": false
+    },
+    "languagesRaw": "English * , French, Italian, German, Spanish - Spain, Japanese, Korean, Polish, Portuguese - Brazil, Russian, Simplified Chinese, Swedish",
+    "price": {
+      "free": false,
+      "currency": "THB",
+      "initial": 369,
+      "final": 369,
+      "discountPercent": 0
+    },
+    "reviews": {
+      "total": 131051,
+      "positivePct": 93,
+      "summary": "Very Positive",
+      "source": "steam-search"
+    },
+    "lists": {
+      "topSellerRankTh": 210,
+      "thaiList": false
+    },
+    "sourceUrl": "https://store.steampowered.com/app/648800/",
+    "checkedAt": "2026-12-15T13:48:54.039Z"
+  },
+  {
+    "slug": "crusader-kings-iii",
+    "appid": 1158310,
+    "title": "Crusader Kings III",
+    "developers": [
+      "Paradox Development Studio"
+    ],
+    "publishers": [
+      "Paradox Interactive"
+    ],
+    "releaseDate": "2020-09-01",
+    "releaseDateRaw": "1 Sep, 2020",
+    "thai": {
+      "interface": false,
+      "audio": false
+    },
+    "languagesRaw": "English * , French, German, Spanish - Spain, Russian, Simplified Chinese, Korean, Polish, Japanese",
+    "price": {
+      "free": false,
+      "currency": "THB",
+      "initial": 1359,
+      "final": 1359,
+      "discountPercent": 0
+    },
+    "reviews": {
+      "total": 53041,
+      "positivePct": 86,
+      "summary": "Very Positive",
+      "source": "steam-search"
+    },
+    "lists": {
+      "topSellerRankTh": 228,
+      "thaiList": false
+    },
+    "sourceUrl": "https://store.steampowered.com/app/1158310/",
+    "checkedAt": "2026-12-15T13:48:54.039Z"
+  },
+  {
+    "slug": "star-wars-the-old-republic",
+    "appid": 1286830,
+    "title": "STAR WARS™: The Old Republic™",
+    "developers": [
+      "Broadsword"
+    ],
+    "publishers": [
+      "Electronic Arts"
+    ],
+    "releaseDate": "2020-07-21",
+    "releaseDateRaw": "21 Jul, 2020",
+    "thai": {
+      "interface": false,
+      "audio": false
+    },
+    "languagesRaw": "English * , French * , German *",
+    "price": {
+      "free": true
+    },
+    "reviews": {
+      "total": 53693,
+      "positivePct": 90,
+      "summary": "Very Positive",
+      "source": "steam-search"
+    },
+    "lists": {
+      "topSellerRankTh": 230,
+      "thaiList": false
+    },
+    "sourceUrl": "https://store.steampowered.com/app/1286830/",
+    "checkedAt": "2026-12-15T13:48:54.039Z"
+  },
+  {
+    "slug": "no-mans-sky-pc",
+    "appid": 275850,
+    "title": "No Man's Sky",
+    "developers": [
+      "Hello Games"
+    ],
+    "publishers": [
+      "Hello Games"
+    ],
+    "releaseDate": "2016-08-12",
+    "releaseDateRaw": "12 Aug, 2016",
+    "thai": {
+      "interface": false,
+      "audio": false
+    },
+    "languagesRaw": "English * , French * , Italian * , German * , Spanish - Spain * , Dutch, Japanese * , Korean * , Polish * , Portuguese - Portugal * , Portuguese - Brazil * , Russian * , Simplified Chinese * , Traditional Chinese *",
+    "price": {
+      "free": false,
+      "currency": "THB",
+      "initial": 1100,
+      "final": 440,
+      "discountPercent": 60
+    },
+    "reviews": {
+      "total": 190093,
+      "positivePct": 82,
+      "summary": "Very Positive",
+      "source": "steam-search"
+    },
+    "lists": {
+      "topSellerRankTh": 232,
+      "thaiList": false
+    },
+    "sourceUrl": "https://store.steampowered.com/app/275850/",
+    "checkedAt": "2026-12-15T13:48:54.039Z"
+  },
+  {
+    "slug": "schedule-i",
+    "appid": 3164500,
+    "title": "Schedule I",
+    "developers": [
+      "TVGS"
+    ],
+    "publishers": [
+      "TVGS"
+    ],
+    "releaseDate": "2025-03-24",
+    "releaseDateRaw": "24 Mar, 2025",
+    "thai": {
+      "interface": false,
+      "audio": false
+    },
+    "languagesRaw": "English *",
+    "price": {
+      "free": false,
+      "currency": "THB",
+      "initial": 400,
+      "final": 400,
+      "discountPercent": 0
+    },
+    "reviews": {
+      "total": 206519,
+      "positivePct": 97,
+      "summary": "Overwhelmingly Positive",
+      "source": "steam-search"
+    },
+    "lists": {
+      "topSellerRankTh": 242,
+      "thaiList": false
+    },
+    "sourceUrl": "https://store.steampowered.com/app/3164500/",
+    "checkedAt": "2026-12-15T13:48:54.039Z"
+  },
+  {
+    "slug": "dave-the-diver",
+    "appid": 1868140,
+    "title": "DAVE THE DIVER",
+    "developers": [
+      "MINTROCKET"
+    ],
+    "publishers": [
+      "MINTROCKET"
+    ],
+    "releaseDate": "2023-06-28",
+    "releaseDateRaw": "28 Jun, 2023",
+    "thai": {
+      "interface": true,
+      "audio": false
+    },
+    "languagesRaw": "English, Korean, Japanese, Simplified Chinese, German, Spanish - Spain, Traditional Chinese, French, Portuguese - Brazil, Italian, Russian, Polish, Thai, Turkish",
+    "price": {
+      "free": false,
+      "currency": "THB",
+      "initial": 400,
+      "final": 400,
+      "discountPercent": 0
+    },
+    "reviews": {
+      "total": 52172,
+      "positivePct": 96,
+      "summary": "Overwhelmingly Positive",
+      "source": "steam-search"
+    },
+    "lists": {
+      "topSellerRankTh": 250,
+      "thaiList": true
+    },
+    "sourceUrl": "https://store.steampowered.com/app/1868140/",
+    "checkedAt": "2026-12-15T13:48:54.039Z"
+  },
+  {
+    "slug": "teardown",
+    "appid": 1167630,
+    "title": "Teardown",
+    "developers": [
+      "Tuxedo Labs"
+    ],
+    "publishers": [
+      "Tuxedo Labs"
+    ],
+    "releaseDate": "2022-04-21",
+    "releaseDateRaw": "21 Apr, 2022",
+    "thai": {
+      "interface": false,
+      "audio": false
+    },
+    "languagesRaw": "English, French, Italian, German, Spanish - Spain, Japanese, Polish, Russian, Simplified Chinese",
+    "price": {
+      "free": false,
+      "currency": "THB",
+      "initial": 675,
+      "final": 337.5,
+      "discountPercent": 50
+    },
+    "reviews": {
+      "total": 77622,
+      "positivePct": 95,
+      "summary": "Overwhelmingly Positive",
+      "source": "steam-search"
+    },
+    "lists": {
+      "topSellerRankTh": 253,
+      "thaiList": false
+    },
+    "sourceUrl": "https://store.steampowered.com/app/1167630/",
+    "checkedAt": "2026-12-15T13:48:54.039Z"
+  },
+  {
+    "slug": "assetto-corsa",
+    "appid": 244210,
+    "title": "Assetto Corsa",
+    "developers": [
+      "Kunos Simulazioni"
+    ],
+    "publishers": [
+      "505 Games"
+    ],
+    "releaseDate": "2014-12-19",
+    "releaseDateRaw": "19 Dec, 2014",
+    "thai": {
+      "interface": false,
+      "audio": false
+    },
+    "languagesRaw": "English, Italian, Simplified Chinese, Traditional Chinese",
+    "price": {
+      "free": false,
+      "currency": "THB",
+      "initial": 400,
+      "final": 400,
+      "discountPercent": 0
+    },
+    "reviews": {
+      "total": 61676,
+      "positivePct": 93,
+      "summary": "Very Positive",
+      "source": "steam-search"
+    },
+    "lists": {
+      "topSellerRankTh": 255,
+      "thaiList": false
+    },
+    "sourceUrl": "https://store.steampowered.com/app/244210/",
+    "checkedAt": "2026-12-15T13:48:54.039Z"
+  },
+  {
+    "slug": "sea-of-thieves-2026-edition",
+    "appid": 1172620,
+    "title": "Sea of Thieves: 2026 Edition",
+    "developers": [
+      "Rare Ltd"
+    ],
+    "publishers": [
+      "Xbox Game Studios"
+    ],
+    "releaseDate": "2020-06-03",
+    "releaseDateRaw": "3 Jun, 2020",
+    "thai": {
+      "interface": true,
+      "audio": false
+    },
+    "languagesRaw": "English * , French, Italian, German, Spanish - Spain, Portuguese - Brazil, Russian, Simplified Chinese, Spanish - Latin America, Traditional Chinese, Korean, Polish, Japanese, Turkish, Thai",
+    "price": {
+      "free": false,
+      "currency": "THB",
+      "initial": 790,
+      "final": 790,
+      "discountPercent": 0
+    },
+    "reviews": {
+      "total": 148481,
+      "positivePct": 88,
+      "summary": "Very Positive",
+      "source": "steam-search"
+    },
+    "lists": {
+      "topSellerRankTh": 257,
+      "thaiList": true
+    },
+    "sourceUrl": "https://store.steampowered.com/app/1172620/",
+    "checkedAt": "2026-12-15T13:48:54.039Z"
+  },
+  {
+    "slug": "satisfactory",
+    "appid": 526870,
+    "title": "Satisfactory",
+    "developers": [
+      "Coffee Stain Studios"
+    ],
+    "publishers": [
+      "Coffee Stain Publishing"
+    ],
+    "releaseDate": "2024-09-10",
+    "releaseDateRaw": "10 Sep, 2024",
+    "thai": {
+      "interface": false,
+      "audio": false
+    },
+    "languagesRaw": "English * , French, Italian, German, Spanish - Spain, Japanese, Korean, Polish, Portuguese - Brazil, Russian, Simplified Chinese, Traditional Chinese, Ukrainian",
+    "price": {
+      "free": false,
+      "currency": "THB",
+      "initial": 719,
+      "final": 503.3,
+      "discountPercent": 30
+    },
+    "reviews": {
+      "total": 140508,
+      "positivePct": 97,
+      "summary": "Overwhelmingly Positive",
+      "source": "steam-search"
+    },
+    "lists": {
+      "topSellerRankTh": 263,
+      "thaiList": false
+    },
+    "sourceUrl": "https://store.steampowered.com/app/526870/",
+    "checkedAt": "2026-12-15T13:48:54.039Z"
+  },
+  {
+    "slug": "garrys-mod",
+    "appid": 4000,
+    "title": "Garry's Mod",
+    "developers": [
+      "Facepunch Studios"
+    ],
+    "publishers": [
+      "Valve"
+    ],
+    "releaseDate": "2006-11-29",
+    "releaseDateRaw": "29 Nov, 2006",
+    "thai": {
+      "interface": true,
+      "audio": false
+    },
+    "languagesRaw": "English * , French, Italian, German, Spanish - Spain, Bulgarian, Czech, Danish, Dutch, Finnish, Greek, Hungarian, Japanese, Korean, Norwegian, Polish, Portuguese - Portugal, Portuguese - Brazil, Russian, Simplified Chinese, Swedish, Thai, Traditional Chinese, Turkish, Ukrainian, Vietnamese, Croatian, Estonian, Hebrew, Lithuanian, Slovak",
+    "price": {
+      "free": false,
+      "currency": "THB",
+      "initial": 219,
+      "final": 219,
+      "discountPercent": 0
+    },
+    "reviews": {
+      "total": 545560,
+      "positivePct": 97,
+      "summary": "Overwhelmingly Positive",
+      "source": "steam-search"
+    },
+    "lists": {
+      "topSellerRankTh": 272,
+      "thaiList": true
+    },
+    "sourceUrl": "https://store.steampowered.com/app/4000/",
+    "checkedAt": "2026-12-15T13:48:54.039Z"
+  },
+  {
+    "slug": "subnautica-2",
+    "appid": 1962700,
+    "title": "Subnautica 2",
+    "developers": [
+      "Unknown Worlds"
+    ],
+    "publishers": [
+      "Unknown Worlds",
+      "KRAFTON, Inc."
+    ],
+    "releaseDate": "2026-05-14",
+    "releaseDateRaw": "14 May, 2026",
+    "thai": {
+      "interface": false,
+      "audio": false
+    },
+    "languagesRaw": "English * , German, Korean, Portuguese - Brazil, Spanish - Latin America, French, Japanese, Simplified Chinese, Italian, Russian, Ukrainian, Polish, Turkish",
+    "price": {
+      "free": false,
+      "currency": "THB",
+      "initial": 856,
+      "final": 856,
+      "discountPercent": 0
+    },
+    "reviews": {
+      "total": 80287,
+      "positivePct": 93,
+      "summary": "Very Positive",
+      "source": "steam-search"
+    },
+    "lists": {
+      "topSellerRankTh": 276,
+      "thaiList": false
+    },
+    "sourceUrl": "https://store.steampowered.com/app/1962700/",
+    "checkedAt": "2026-12-15T13:48:54.039Z"
+  },
+  {
+    "slug": "the-finals",
+    "appid": 2073850,
+    "title": "THE FINALS",
+    "developers": [
+      "Embark Studios"
+    ],
+    "publishers": [
+      "Embark Studios"
+    ],
+    "releaseDate": "2023-12-07",
+    "releaseDateRaw": "7 Dec, 2023",
+    "thai": {
+      "interface": false,
+      "audio": false
+    },
+    "languagesRaw": "English * , French, German, Spanish - Spain, Japanese, Korean, Portuguese - Brazil, Simplified Chinese, Traditional Chinese, Polish, Turkish",
+    "price": {
+      "free": true
+    },
+    "reviews": {
+      "total": 162809,
+      "positivePct": 80,
+      "summary": "Very Positive",
+      "source": "steam-search"
+    },
+    "lists": {
+      "topSellerRankTh": 277,
+      "thaiList": false
+    },
+    "sourceUrl": "https://store.steampowered.com/app/2073850/",
+    "checkedAt": "2026-12-15T13:48:54.039Z"
+  },
+  {
+    "slug": "hearts-of-iron-iv",
+    "appid": 394360,
+    "title": "Hearts of Iron IV",
+    "developers": [
+      "Paradox Development Studio"
+    ],
+    "publishers": [
+      "Paradox Interactive"
+    ],
+    "releaseDate": "2016-06-06",
+    "releaseDateRaw": "6 Jun, 2016",
+    "thai": {
+      "interface": false,
+      "audio": false
+    },
+    "languagesRaw": "English, French, German, Polish, Portuguese - Brazil, Russian, Spanish - Spain, Japanese, Simplified Chinese, Korean",
+    "price": {
+      "free": false,
+      "currency": "THB",
+      "initial": 1359,
+      "final": 1359,
+      "discountPercent": 0
+    },
+    "reviews": {
+      "total": 126150,
+      "positivePct": 90,
+      "summary": "Very Positive",
+      "source": "steam-search"
+    },
+    "lists": {
+      "topSellerRankTh": 288,
+      "thaiList": false
+    },
+    "sourceUrl": "https://store.steampowered.com/app/394360/",
+    "checkedAt": "2026-12-15T13:48:54.039Z"
+  },
+  {
+    "slug": "aimlabs",
+    "appid": 714010,
+    "title": "Aimlabs",
+    "developers": [
+      "Statespace"
+    ],
+    "publishers": [
+      "Statespace"
+    ],
+    "releaseDate": "2023-06-16",
+    "releaseDateRaw": "16 Jun, 2023",
+    "thai": {
+      "interface": true,
+      "audio": false
+    },
+    "languagesRaw": "English, Spanish - Spain, Spanish - Latin America, Portuguese - Brazil, French, Italian, German, Japanese, Korean, Polish, Russian, Simplified Chinese, Thai, Traditional Chinese, Turkish",
+    "price": {
+      "free": true
+    },
+    "reviews": {
+      "total": 67270,
+      "positivePct": 90,
+      "summary": "Very Positive",
+      "source": "steam-search"
+    },
+    "lists": {
+      "topSellerRankTh": null,
+      "thaiList": true
+    },
+    "sourceUrl": "https://store.steampowered.com/app/714010/",
+    "checkedAt": "2026-12-15T13:48:54.039Z"
+  },
+  {
+    "slug": "bloons-td-6",
+    "appid": 960090,
+    "title": "Bloons TD 6",
+    "developers": [
+      "Ninja Kiwi"
+    ],
+    "publishers": [
+      "Ninja Kiwi"
+    ],
+    "releaseDate": "2018-12-17",
+    "releaseDateRaw": "17 Dec, 2018",
+    "thai": {
+      "interface": true,
+      "audio": false
+    },
+    "languagesRaw": "English, French, Italian, German, Danish, Finnish, Japanese, Korean, Norwegian, Portuguese - Brazil, Russian, Simplified Chinese, Spanish - Latin America, Swedish, Traditional Chinese, Turkish, Polish, Spanish - Spain, Arabic, Dutch, Thai",
+    "price": {
+      "free": false,
+      "currency": "THB",
+      "initial": 229,
+      "final": 229,
+      "discountPercent": 0
+    },
+    "reviews": {
+      "total": 235305,
+      "positivePct": 97,
+      "summary": "Overwhelmingly Positive",
+      "source": "steam-search"
+    },
+    "lists": {
+      "topSellerRankTh": null,
+      "thaiList": true
+    },
+    "sourceUrl": "https://store.steampowered.com/app/960090/",
+    "checkedAt": "2026-12-15T13:48:54.039Z"
+  },
+  {
+    "slug": "elden-ring",
+    "appid": 1245620,
+    "title": "ELDEN RING",
+    "developers": [
+      "FromSoftware, Inc."
+    ],
+    "publishers": [
+      "FromSoftware, Inc.",
+      "Bandai Namco Entertainment"
+    ],
+    "releaseDate": "2022-02-24",
+    "releaseDateRaw": "24 Feb, 2022",
+    "thai": {
+      "interface": true,
+      "audio": false
+    },
+    "languagesRaw": "English * , French, Italian, German, Spanish - Spain, Japanese, Korean, Polish, Portuguese - Brazil, Russian, Simplified Chinese, Spanish - Latin America, Thai, Traditional Chinese, Arabic",
+    "price": {
+      "free": false,
+      "currency": "THB",
+      "initial": 1790,
+      "final": 1790,
+      "discountPercent": 0
+    },
+    "reviews": {
+      "total": 440849,
+      "positivePct": 94,
+      "summary": "Very Positive",
+      "source": "steam-search"
+    },
+    "lists": {
+      "topSellerRankTh": null,
+      "thaiList": true
+    },
+    "sourceUrl": "https://store.steampowered.com/app/1245620/",
+    "checkedAt": "2026-12-15T13:48:54.039Z"
+  },
+  {
+    "slug": "factorio",
+    "appid": 427520,
+    "title": "Factorio",
+    "developers": [
+      "Wube Software LTD."
+    ],
+    "publishers": [
+      "Wube Software LTD."
+    ],
+    "releaseDate": "2020-08-14",
+    "releaseDateRaw": "14 Aug, 2020",
+    "thai": {
+      "interface": true,
+      "audio": false
+    },
+    "languagesRaw": "English, French, Italian, German, Spanish - Spain, Hungarian, Dutch, Norwegian, Polish, Portuguese - Portugal, Portuguese - Brazil, Romanian, Finnish, Swedish, Czech, Russian, Ukrainian, Japanese, Simplified Chinese, Traditional Chinese, Korean, Turkish, Greek, Spanish - Latin America, Thai, Vietnamese, Belarusian, Catalan, Kazakh, Georgian",
+    "price": {
+      "free": false,
+      "currency": "THB",
+      "initial": 700,
+      "final": 700,
+      "discountPercent": 0
+    },
+    "reviews": {
+      "total": 119544,
+      "positivePct": 98,
+      "summary": "Overwhelmingly Positive",
+      "source": "steam-search"
+    },
+    "lists": {
+      "topSellerRankTh": null,
+      "thaiList": true
+    },
+    "sourceUrl": "https://store.steampowered.com/app/427520/",
+    "checkedAt": "2026-12-15T13:48:54.039Z"
+  },
+  {
+    "slug": "insurgency-sandstorm",
+    "appid": 581320,
+    "title": "Insurgency: Sandstorm",
+    "developers": [
+      "New World Interactive"
+    ],
+    "publishers": [
+      "Focus Entertainment"
+    ],
+    "releaseDate": "2018-12-12",
+    "releaseDateRaw": "12 Dec, 2018",
+    "thai": {
+      "interface": true,
+      "audio": false
+    },
+    "languagesRaw": "English * , French, Italian, German, Simplified Chinese, Russian, Spanish - Latin America, Spanish - Spain, Traditional Chinese, Korean, Danish, Finnish, Hungarian, Japanese, Norwegian, Dutch, Polish, Portuguese - Portugal, Portuguese - Brazil, Swedish, Czech, Thai, Turkish",
+    "price": {
+      "free": false,
+      "currency": "THB",
+      "initial": 690,
+      "final": 690,
+      "discountPercent": 0
+    },
+    "reviews": {
+      "total": 60207,
+      "positivePct": 86,
+      "summary": "Very Positive",
+      "source": "steam-search"
+    },
+    "lists": {
+      "topSellerRankTh": null,
+      "thaiList": true
+    },
+    "sourceUrl": "https://store.steampowered.com/app/581320/",
+    "checkedAt": "2026-12-15T13:48:54.039Z"
+  },
+  {
+    "slug": "left-4-dead-2",
+    "appid": 550,
+    "title": "Left 4 Dead 2",
+    "developers": [
+      "Valve"
+    ],
+    "publishers": [
+      "Valve"
+    ],
+    "releaseDate": "2009-11-16",
+    "releaseDateRaw": "16 Nov, 2009",
+    "thai": {
+      "interface": true,
+      "audio": false
+    },
+    "languagesRaw": "Danish, Dutch, English * , Finnish, French * , German * , Italian, Japanese, Korean, Norwegian, Polish, Portuguese - Portugal, Russian * , Simplified Chinese, Spanish - Spain * , Swedish, Traditional Chinese, Hungarian, Turkish, Bulgarian, Czech, Greek, Portuguese - Brazil, Romanian, Spanish - Latin America, Thai, Ukrainian, Vietnamese",
+    "price": {
+      "free": false,
+      "currency": "THB",
+      "initial": 189,
+      "final": 189,
+      "discountPercent": 0
+    },
+    "reviews": {
+      "total": 235978,
+      "positivePct": 97,
+      "summary": "Overwhelmingly Positive",
+      "source": "steam-search"
+    },
+    "lists": {
+      "topSellerRankTh": null,
+      "thaiList": true
+    },
+    "sourceUrl": "https://store.steampowered.com/app/550/",
+    "checkedAt": "2026-12-15T13:48:54.039Z"
+  },
+  {
+    "slug": "megabonk",
+    "appid": 3405340,
+    "title": "Megabonk",
+    "developers": [
+      "vedinad"
+    ],
+    "publishers": [
+      "vedinad"
+    ],
+    "releaseDate": "2025-09-18",
+    "releaseDateRaw": "18 Sep, 2025",
+    "thai": {
+      "interface": true,
+      "audio": false
+    },
+    "languagesRaw": "English, French, Italian, German, Spanish - Spain, Czech, Japanese, Korean, Polish, Portuguese - Brazil, Russian, Simplified Chinese, Spanish - Latin America, Thai, Traditional Chinese, Turkish, Ukrainian",
+    "price": {
+      "free": false,
+      "currency": "THB",
+      "initial": 220,
+      "final": 121,
+      "discountPercent": 45
+    },
+    "reviews": {
+      "total": 59246,
+      "positivePct": 93,
+      "summary": "Very Positive",
+      "source": "steam-search"
+    },
+    "lists": {
+      "topSellerRankTh": null,
+      "thaiList": true
+    },
+    "sourceUrl": "https://store.steampowered.com/app/3405340/",
+    "checkedAt": "2026-12-15T13:48:54.039Z"
+  },
+  {
+    "slug": "path-of-exile",
+    "appid": 238960,
+    "title": "Path of Exile",
+    "developers": [
+      "Grinding Gear Games"
+    ],
+    "publishers": [
+      "Grinding Gear Games"
+    ],
+    "releaseDate": "2013-10-23",
+    "releaseDateRaw": "23 Oct, 2013",
+    "thai": {
+      "interface": true,
+      "audio": false
+    },
+    "languagesRaw": "English * , Portuguese - Brazil, Russian, Thai, French, German, Spanish - Spain, Japanese, Korean",
+    "price": {
+      "free": true
+    },
+    "reviews": {
+      "total": 144156,
+      "positivePct": 88,
+      "summary": "Very Positive",
+      "source": "steam-search"
+    },
+    "lists": {
+      "topSellerRankTh": null,
+      "thaiList": true
+    },
+    "sourceUrl": "https://store.steampowered.com/app/238960/",
+    "checkedAt": "2026-12-15T13:48:54.039Z"
+  },
+  {
+    "slug": "portal",
+    "appid": 400,
+    "title": "Portal",
+    "developers": [
+      "Valve"
+    ],
+    "publishers": [
+      "Valve"
+    ],
+    "releaseDate": "2007-10-10",
+    "releaseDateRaw": "10 Oct, 2007",
+    "thai": {
+      "interface": true,
+      "audio": false
+    },
+    "languagesRaw": "English * , French * , German * , Russian * , Danish, Dutch, Finnish, Italian, Japanese, Norwegian, Polish, Portuguese - Portugal, Simplified Chinese, Spanish - Spain * , Swedish, Traditional Chinese * , Korean, Bulgarian, Czech, Greek, Hungarian, Portuguese - Brazil, Romanian, Spanish - Latin America, Thai, Turkish, Ukrainian",
+    "price": {
+      "free": false,
+      "currency": "THB",
+      "initial": 189,
+      "final": 189,
+      "discountPercent": 0
+    },
+    "reviews": {
+      "total": 85596,
+      "positivePct": 98,
+      "summary": "Overwhelmingly Positive",
+      "source": "steam-search"
+    },
+    "lists": {
+      "topSellerRankTh": null,
+      "thaiList": true
+    },
+    "sourceUrl": "https://store.steampowered.com/app/400/",
+    "checkedAt": "2026-12-15T13:48:54.039Z"
+  },
+  {
+    "slug": "slay-the-spire",
+    "appid": 646570,
+    "title": "Slay the Spire",
+    "developers": [
+      "Mega Crit"
+    ],
+    "publishers": [
+      "Mega Crit"
+    ],
+    "releaseDate": "2019-01-23",
+    "releaseDateRaw": "23 Jan, 2019",
+    "thai": {
+      "interface": true,
+      "audio": false
+    },
+    "languagesRaw": "English, Simplified Chinese, French, German, Korean, Russian, Japanese, Polish, Ukrainian, Spanish - Spain, Italian, Dutch, Traditional Chinese, Turkish, Thai, Portuguese - Brazil, Vietnamese",
+    "price": {
+      "free": false,
+      "currency": "THB",
+      "initial": 499,
+      "final": 124.75,
+      "discountPercent": 75
+    },
+    "reviews": {
+      "total": 77785,
+      "positivePct": 97,
+      "summary": "Overwhelmingly Positive",
+      "source": "steam-search"
+    },
+    "lists": {
+      "topSellerRankTh": null,
+      "thaiList": true
+    },
+    "sourceUrl": "https://store.steampowered.com/app/646570/",
+    "checkedAt": "2026-12-15T13:48:54.039Z"
+  }
+]
