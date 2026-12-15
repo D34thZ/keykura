@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { GameBackdrop } from "@/components/GameBackdrop";
 import { CountUp } from "@/components/CountUp";
+import { RailControls } from "@/components/RailControls";
 import { PLATFORMS, SOCIAL } from "@/data/site";
 import { EDITIONS, FORMATS, SOURCES, SPOTLIGHT, STATS } from "@/data/home";
 import s from "./home.module.css";
@@ -94,7 +95,7 @@ export default function Home() {
             <p>ป้าย &quot;ตลับ&quot; คือ Nintendo ไทยระบุว่ามีแบบตลับ เรากำลังยืนยันทีละเกมว่าเป็นตลับเต็มหรือ Game-Key</p>
           </div>
         </div>
-        <div className={s.rail} tabIndex={0} aria-label="รายการเกมเด่น เลื่อนซ้ายขวาได้">
+        <RailControls className={s.rail} label="รายการเกมเด่น เลื่อนซ้ายขวาได้">
           {SPOTLIGHT.map((g, i) => (
             <article key={g.title} className={`reveal ${s.gameCard}`} style={{ ["--i" as string]: i % 4 }}>
               <div className={s.cover} aria-hidden="true" style={{ ["--h" as string]: (i * 47) % 360 }}>
@@ -111,7 +112,7 @@ export default function Home() {
               </div>
             </article>
           ))}
-        </div>
+        </RailControls>
       </section>
 
       {/* 5. SWITCH 2 EDITION */}
