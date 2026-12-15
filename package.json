@@ -7,7 +7,7 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "typecheck": "tsc --noEmit",
+    "typecheck": "next typegen && tsc --noEmit",
     "test:e2e": "playwright test",
     "check": "npm run lint && npm run typecheck && npm run build && npm run test:e2e",
     "build:static": "STATIC_EXPORT=1 next build"
