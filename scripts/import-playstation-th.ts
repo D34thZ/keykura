@@ -11,6 +11,8 @@ import { fileURLToPath } from "node:url";
 type GameRecord = {
   slug: string;
   title: string;
+  productName: string;
+  thaiVersion: boolean;
   platforms: ("PS5" | "PS4")[];
   publisher: string | null;
   releaseDate: string | null;
@@ -39,14 +41,26 @@ const UA = "Keykura-importer/1.0 (+https://github.com/D34thZ/keykura; Thai game-
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 
 // Same slug function as import-nintendo-th.ts.
-// PlayStation TH appends the language list to some titles, e.g. "Aces of Thunder (English)".
-// The same list is stored in languagesRaw, so drop it from the title only when every word is a language word.
-const LANG_WORDS = /^(?:english|thai|japanese|korean|chinese|simplified|traditional|french|german|italian|spanish|portuguese|russian|polish|arabic|dutch|turkish|indonesian|vietnamese|malay|brazil|brazilian|mexico|latin|american|france|and)$/i;
+// PlayStation TH product names carry edition notes, e.g. "Aces of Thunder (English)",
+// "UNTIL DAWN 2 (ฉบับภาษาอังกฤษ จีน ญี่ปุ่น เกาหลี และไทย)" or "(Chinese/Korean Ver.)".
+// They are kept in `productName`; `title` drops only trailing language-version notes.
+const LANG_WORDS = /^(?:english|thai|japanese|korean|chinese|simplified|traditional|french|german|italian|spanish|portuguese|russian|polish|arabic|dutch|turkish|indonesian|vietnamese|malay|brazil|brazilian|mexico|latin|american|france|and|ver\.?|version|tc|sc|kr|jp|en)$/i;
+function isLangNote(note: string): boolean {
+  if (/^ฉบับภาษา/.test(note.trim())) return true;
+  const words = note.split(/[\s,/&]+/).filter(Boolean);
+  return words.length > 0 && words.every((w) => LANG_WORDS.test(w));
+}
 function cleanTitle(raw: string): string {
-  const m = raw.match(/^(.*\S)\s*\(([^()]*)\)\s*$/);
-  if (!m) return raw;
-  const words = m[2].split(/[\s,/&]+/).filter(Boolean);
-  return words.length > 0 && words.every((w) => LANG_WORDS.test(w)) ? m[1] : raw;
+  let t = raw.replace(/\s*PlayStation®?\s*Pre-Order Supply Pack\b/i, "");
+  for (;;) {
+    const m = t.match(/^(.*\S)\s*\(([^()]*)\)\s*$/);
+    if (!m || !isLangNote(m[2])) return t.trim();
+    t = m[1];
+  }
+}
+// "(ฉบับภาษา... ไทย ...)" in Sony's own product name = a Thai-language version is sold.
+function saysThaiVersion(raw: string): boolean {
+  return /\(ฉบับภาษา[^()]*ไทย[^()]*\)/.test(raw) || /\([^()]*\bThai\b[^()]*\)/i.test(raw);
 }
 
 function slugify(title: string): string {
@@ -160,6 +174,8 @@ function toRecord(raw: RawPage, url: string, checkedAt: string): Omit<GameRecord
   const voice = raw.voice ? hasThai(raw.voice) : null;
   return {
     title: cleanTitle(raw.title),
+    productName: raw.title,
+    thaiVersion: saysThaiVersion(raw.title),
     platforms,
     publisher: raw.publisher,
     releaseDate: parseDate(raw.release),
@@ -207,7 +223,8 @@ async function main() {
   const out: GameRecord[] = records
     .sort((a, b) => a.title.localeCompare(b.title) || a.sourceUrl.localeCompare(b.sourceUrl))
     .map((r) => {
-      const base = slugify(r.title);
+      // Sony's own URL segment is stable and readable even when the product name is Thai.
+      const base = slugify(new URL(r.sourceUrl).pathname.split("/").filter(Boolean).pop() ?? r.title);
       let slug = taken.has(base) ? `${base}-ps5` : base;
       for (let n = 2; used.has(slug); n++) slug = `${base}-ps5-${n}`;
       used.add(slug);
@@ -219,6 +236,7 @@ async function main() {
   console.log(
     `games: ${out.length} (skipped non-games/VR2-only/errors: ${skipped})\n` +
       `Thai text: ${out.filter((r) => r.thai.text === true).length}\n` +
+      `Thai version in product name: ${out.filter((r) => r.thaiVersion).length}\n` +
       `no language info: ${out.filter((r) => r.languagesRaw === null).length}`,
   );
 }
