@@ -4,8 +4,11 @@ import { notFound } from "next/navigation";
 import { CATALOG, type CatalogEntry, gameHref, getEntry, samePublisher } from "@/lib/catalog";
 import { PRICE_SOURCE_URL, formatUsd } from "@/lib/editions";
 import { formatThaiDate } from "@/lib/games";
+import { Ps5Detail } from "./Ps5Detail";
+import { platformLabel, thaiBadges } from "@/lib/ps5";
 import s from "../games.module.css";
 
+type NintendoEntry = Exclude<CatalogEntry, { kind: "ps5" }>;
 const SITE = "https://keykura.com";
 const PLATFORM_GAME = "Nintendo Switch 2";
 const PLATFORM_EDITION = "Switch 2 Edition (อัปเกรดจาก Switch 1)";
@@ -14,13 +17,13 @@ export function generateStaticParams() {
   return CATALOG.map((e) => ({ slug: e.slug }));
 }
 
-function releaseDate(e: CatalogEntry) {
+function releaseDate(e: NintendoEntry) {
   return e.kind === "game" ? e.game.releaseDateTh : e.edition.releaseDateTh;
 }
-function formatsOf(e: CatalogEntry) {
+function formatsOf(e: NintendoEntry) {
   return e.kind === "game" ? e.game.formats : e.edition.formats;
 }
-function displayTitle(e: CatalogEntry) {
+function displayTitle(e: NintendoEntry) {
   return e.kind === "game" ? e.title : e.edition.title;
 }
 
@@ -28,6 +31,17 @@ export async function generateMetadata({ params }: PageProps<"/games/[slug]">): 
   const { slug } = await params;
   const e = getEntry(slug);
   if (!e) return {};
+  if (e.kind === "ps5") {
+    const g = e.ps5;
+    const thai = thaiBadges(g).map((b) => b.label).join(" · ");
+    const url = `/games/${e.slug}`;
+    return {
+      title: { absolute: `${g.title} – ภาษาไทยและข้อมูลบน ${platformLabel(g)} | Keykura` },
+      description: [`${g.title} โดย ${g.publisher}`, `วางจำหน่าย ${formatThaiDate(g.releaseDate)}`, `${platformLabel(g)}`, thai, "ข้อมูลจาก PlayStation Thailand"].join(" · "),
+      alternates: { canonical: url },
+      openGraph: { url, title: `${g.title} – ${platformLabel(g)}` },
+    };
+  }
   const name = displayTitle(e);
   const parts = [`${name} โดย ${e.publisher}`];
   const date = releaseDate(e);
@@ -51,6 +65,8 @@ export default async function Page({ params }: PageProps<"/games/[slug]">) {
   const e = getEntry(slug);
   if (!e) notFound();
 
+  if (e.kind === "ps5") return <Ps5Detail game={e.ps5} more={samePublisher(e)} />;
+
   const isEdition = e.kind === "edition";
   const name = displayTitle(e);
   const formats = formatsOf(e);
@@ -62,7 +78,7 @@ export default async function Page({ params }: PageProps<"/games/[slug]">) {
   const listLabel = isEdition ? "Switch 2 Edition" : "เกมทั้งหมด";
   const srcUrl = e.kind === "game" ? e.game.sourceUrl : e.edition.sourceUrl;
   const srcChecked = e.kind === "game" ? e.game.checkedAt : e.edition.checkedAt;
-  const more = samePublisher(e);
+  const more = samePublisher(e).filter((m): m is NintendoEntry => m.kind !== "ps5");
 
   const jsonLd: Record<string, string> = {
     "@context": "https://schema.org",

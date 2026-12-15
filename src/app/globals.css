@@ -12,6 +12,11 @@
   --line: #e9e9ec;
   --bg: #ffffff;
   --bg-soft: #f6f6f7;
+  /* Platform theme: defaults to Keykura red; a [data-platform] wrapper overrides it (see below) */
+  --accent: var(--red);
+  --accent-ink: var(--red-ink);
+  --accent-soft: var(--red-soft);
+  --accent-ring: rgb(227 38 47 / 0.12);
   --ok: #1f9d55;
   --warn: #d97706;
 
@@ -64,9 +69,15 @@ button { font: inherit; color: inherit; }
 h1, h2, h3 { line-height: 1.2; margin: 0; letter-spacing: -0.01em; }
 p { margin: 0; }
 
+/* Platform themes – only inside a wrapper carrying data-platform; header/footer/logo stay red.
+   Text colours (--accent-ink) are >= 4.5:1 on white; --accent is used for fills with white text. */
+[data-platform="playstation"] { --accent: #0070d1; --accent-ink: #00539c; --accent-soft: #e6f1fb; --accent-ring: rgb(0 112 209 / 0.16); }
+[data-platform="pc"] { --accent: #111111; --accent-ink: #111111; --accent-soft: #efeff1; --accent-ring: rgb(17 17 17 / 0.14); }
+[data-platform="xbox"] { --accent: #107c10; --accent-ink: #0b5f0b; --accent-soft: #e8f4e8; --accent-ring: rgb(16 124 16 / 0.16); }
+
 /* Focus: clearly visible for keyboard and TV remotes */
 :focus-visible {
-  outline: 3px solid var(--red);
+  outline: 3px solid var(--accent);
   outline-offset: 3px;
   border-radius: 10px;
 }
@@ -105,14 +116,14 @@ p { margin: 0; }
   transition: transform 200ms var(--ease), background-color 200ms, box-shadow 200ms;
 }
 .btn:active { transform: scale(0.97); }
-.btn-primary { background: var(--red); color: #fff; box-shadow: 0 6px 18px rgb(227 38 47 / 0.28); }
-.btn-primary:hover { background: var(--red-ink); }
+.btn-primary { background: var(--accent); color: #fff; box-shadow: 0 6px 18px var(--accent-ring); }
+.btn-primary:hover { background: var(--accent-ink); }
 .btn-ghost { background: var(--bg-soft); color: var(--ink); }
 .btn-ghost:hover { background: #ececef; }
 
 .eyebrow {
   display: inline-block; font-size: 0.8rem; font-weight: 700; letter-spacing: 0.08em;
-  text-transform: uppercase; color: var(--red);
+  text-transform: uppercase; color: var(--accent-ink);
 }
 
 .badge {
@@ -121,7 +132,7 @@ p { margin: 0; }
   padding: 0.45em 0.7em; border-radius: var(--radius-pill);
   background: var(--bg-soft); color: var(--ink-2); white-space: nowrap;
 }
-.badge-red { background: var(--red-soft); color: var(--red-ink); }
+.badge-red { background: var(--accent-soft); color: var(--accent-ink); }
 .badge-ok { background: #e7f6ee; color: #137a42; }
 .badge-warn { background: #fdf1e2; color: #a65a05; }
 
