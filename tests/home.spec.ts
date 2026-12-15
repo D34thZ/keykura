@@ -58,4 +58,20 @@ test.describe("home page", () => {
       await expect(page.getByRole("navigation", { name: "เมนูหลัก" })).toBeVisible();
     }
   });
+
+  test("rail Next button scrolls the rail and Previous is disabled at the start", async ({ page }) => {
+    await page.goto("/");
+    const rail = page.getByLabel("รายการเกมเด่น เลื่อนซ้ายขวาได้");
+    const next = page.getByRole("button", { name: "ถัดไป" });
+    const prev = page.getByRole("button", { name: "ก่อนหน้า" });
+    await next.scrollIntoViewIfNeeded();
+    await expect(prev).toBeDisabled();
+    await next.click();
+    await expect.poll(() => rail.evaluate((el) => el.scrollLeft)).toBeGreaterThan(0);
+    await expect(prev).toBeEnabled();
+    await rail.focus();
+    const before = await rail.evaluate((el) => el.scrollLeft);
+    await page.keyboard.press("ArrowRight");
+    await expect.poll(() => rail.evaluate((el) => el.scrollLeft)).toBeGreaterThan(before);
+  });
 });

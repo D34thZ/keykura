@@ -1,0 +1,10 @@
+.controls { display: flex; justify-content: flex-end; gap: 12px; margin-bottom: 16px; }
+.btn {
+  width: 3rem; height: 3rem; min-width: 44px; min-height: 44px; border-radius: 50%;
+  display: grid; place-items: center; cursor: pointer;
+  background: #fff; color: var(--ink, #111); border: 1px solid var(--line);
+  transition: transform 200ms var(--ease), background-color 200ms, color 200ms;
+}
+.btn:hover:not(:disabled), .btn:focus-visible:not(:disabled) { background: var(--red); color: #fff; border-color: var(--red); transform: scale(1.06); }
+.btn:focus-visible { outline: 3px solid var(--red); outline-offset: 3px; }
+.btn:disabled { opacity: 0.4; cursor: default; }
