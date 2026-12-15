@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { Suspense } from "react";
 import { formatThaiDate } from "@/lib/games";
-import { PC_CHECKED_AT, PC_GAMES, STEAM_URL, filterPc } from "@/lib/pc";
+import { PC_CHECKED_AT, PC_PRICE_CHECKED_AT, PC_GAMES, STEAM_URL, filterPc } from "@/lib/pc";
 import { PcBrowser } from "./PcBrowser";
 import { PcCard } from "./PcCard";
 import s from "../games/games.module.css";
@@ -26,6 +26,7 @@ function StaticList() {
 
 export default function Page() {
   const date = <time dateTime={PC_CHECKED_AT}>{formatThaiDate(PC_CHECKED_AT)}</time>;
+  const priceDay = <time dateTime={PC_PRICE_CHECKED_AT}>{formatThaiDate(PC_PRICE_CHECKED_AT)}</time>;
   return (
     <section className={`container ${s.page}`} data-platform="pc">
       <span className="eyebrow">PC · Steam</span>
@@ -36,7 +37,7 @@ export default function Page() {
       <p className={s.source}>
         ข้อมูลจาก <a href={STEAM_URL} target="_blank" rel="noopener">Steam</a> · ตรวจล่าสุด {date}
       </p>
-      <p className={s.source}>ราคา Steam ไทย ณ {date} · ราคาเปลี่ยนได้ ตรวจราคาล่าสุดที่หน้า Steam ก่อนซื้อ</p>
+      <p className={s.source}>ราคา Steam ไทย ณ {priceDay} · ราคาเปลี่ยนได้ ตรวจราคาล่าสุดที่หน้า Steam ก่อนซื้อ</p>
       <Suspense fallback={<StaticList />}>
         <PcBrowser />
       </Suspense>

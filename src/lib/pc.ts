@@ -1,4 +1,5 @@
 import raw from "@/data/steam-th/pc-games.json";
+import history from "@/data/steam-th/price-history.json";
 import { normalize } from "@/lib/games";
 
 export type PcPrice =
@@ -20,10 +21,28 @@ export type PcGame = {
   lists: { topSellerRankTh: number | null; thaiList: boolean };
   sourceUrl: string;
   checkedAt: string;
+  priceCheckedAt?: string;
 };
 
 export const PC_GAMES = raw as unknown as PcGame[];
+/** Date shown next to prices: when the price was last fetched, else the general check date. */
+export function priceDate(g: PcGame): string {
+  return g.priceCheckedAt ?? g.checkedAt;
+}
 export const PC_CHECKED_AT = PC_GAMES.map((g) => g.checkedAt).sort().at(-1) ?? "";
+export const PC_PRICE_CHECKED_AT = PC_GAMES.map(priceDate).sort().at(-1) ?? "";
+
+type HistoryRow = [string, number, number, number];
+const HISTORY = history as unknown as { checks: string[]; games: Record<string, HistoryRow[]> };
+
+/** What Keykura has recorded for a game's Thai Steam price (change-points only). */
+export function priceStats(g: PcGame): { since: string | null; lowest: { price: number; date: string } | null } {
+  const rows = HISTORY.games[String(g.appid)] ?? [];
+  const since = HISTORY.checks[0] ?? rows[0]?.[0] ?? null;
+  if (rows.length < 2) return { since, lowest: null };
+  const low = rows.reduce((m, r) => (r[2] < m[2] ? r : m));
+  return { since, lowest: { price: low[2], date: low[0] } };
+}
 export const STEAM_URL = "https://store.steampowered.com/";
 
 export type PcThai = "all" | "interface" | "audio";

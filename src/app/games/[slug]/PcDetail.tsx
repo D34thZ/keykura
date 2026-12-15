@@ -2,7 +2,7 @@ import Link from "next/link";
 import { gameHref } from "@/lib/catalog";
 import type { CatalogEntry } from "@/lib/catalog";
 import { formatThaiDate } from "@/lib/games";
-import { type PcGame, pcPublisher, pcThaiBadge } from "@/lib/pc";
+import { type PcGame, formatBaht, pcPublisher, pcThaiBadge, priceDate, priceStats } from "@/lib/pc";
 import { PcPrice, reviewText } from "@/components/PcPrice";
 import s from "../games.module.css";
 
@@ -27,6 +27,8 @@ export function PcDetail({ game: g, more }: { game: PcGame; more: CatalogEntry[]
   if (thaiPrice !== null) ldObj.offers = { "@type": "Offer", price: thaiPrice, priceCurrency: "THB", url: g.sourceUrl };
   const ld = JSON.stringify(ldObj).replace(/</g, "\\u003c");
   const checked = <time dateTime={g.checkedAt}>{formatThaiDate(g.checkedAt)}</time>;
+  const priceDay = <time dateTime={priceDate(g)}>{formatThaiDate(priceDate(g))}</time>;
+  const stats = priceStats(g);
   const b = pcThaiBadge(g);
 
   return (
@@ -66,7 +68,17 @@ export function PcDetail({ game: g, more }: { game: PcGame; more: CatalogEntry[]
         <div className={s.panel}>
           <h2>ราคา Steam ไทย</h2>
           <PcPrice game={g} />
-          <p className={s.note}>ราคา Steam ไทย ณ {checked} · ราคาเปลี่ยนได้</p>
+          <p className={s.note}>ราคา Steam ไทย ณ {priceDay} · ราคาเปลี่ยนได้</p>
+          {stats.lowest && (
+            <p className={s.note}>
+              ราคาต่ำสุดที่ Keykura บันทึก: {formatBaht(stats.lowest.price)} (<time dateTime={stats.lowest.date}>{formatThaiDate(stats.lowest.date)}</time>)
+            </p>
+          )}
+          {stats.since && (
+            <p className={s.note}>
+              {stats.lowest ? "เริ่มบันทึกเมื่อ" : "เริ่มบันทึกราคาเมื่อ"} <time dateTime={stats.since}>{formatThaiDate(stats.since)}</time>
+            </p>
+          )}
         </div>
 
         <div className={s.panel}>
