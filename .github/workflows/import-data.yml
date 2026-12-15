@@ -1,0 +1,54 @@
+# Runs a data importer on GitHub (where the sites are reachable) and pushes the result
+# to a new branch `data/<importer>-<run id>`. Friday opens the PR; the owner approves data PRs.
+name: Import data
+on:
+  workflow_dispatch:
+    inputs:
+      importer:
+        description: "npm script to run, e.g. import:playstation-th"
+        required: true
+        type: choice
+        options:
+          - import:nintendo-th
+          - import:upgrade-prices
+          - import:playstation-th
+      ref:
+        description: "Branch that has the importer script"
+        required: false
+        default: main
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.ref }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+      - name: Run importer
+        run: npm run ${{ inputs.importer }} 2>&1 | tee import.log
+      - name: Push result to a data branch
+        env:
+          IMPORTER: ${{ inputs.importer }}
+        run: |
+          if git diff --quiet -- src/data; then echo "No data changes"; exit 0; fi
+          name="data/${IMPORTER#import:}-${GITHUB_RUN_ID}"
+          git config user.name "keykura-import"
+          git config user.email "actions@users.noreply.github.com"
+          git checkout -b "$name"
+          git add src/data
+          git commit -m "data: run $IMPORTER" -m "$(tail -n 20 import.log)"
+          git push origin "$name"
+          echo "Pushed $name" >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: import-log
+          path: import.log
