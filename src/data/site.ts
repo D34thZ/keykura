@@ -14,5 +14,5 @@ export const PLATFORMS = [
 ] as const;
 
 export const SOCIAL = {
-  facebook: "https://www.facebook.com/", // TODO: put the real page URL once the username is set
+  facebook: "https://www.facebook.com/keykura.official",
 };
