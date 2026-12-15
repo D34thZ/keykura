@@ -1,0 +1,2395 @@
+[
+  {
+    "slug": "ace-combat-8-wings-of-theve",
+    "title": "ACE COMBAT 8: WINGS OF THEVE",
+    "productName": "ACE COMBAT 8: WINGS OF THEVE (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
+    "thaiVersion": false,
+    "platforms": [
+      "PS5"
+    ],
+    "publisher": "Bandai Namco Entertainment Inc.",
+    "releaseDate": "2026-10-01",
+    "thai": {
+      "text": false,
+      "voice": false
+    },
+    "languagesRaw": "Voice: English, Japanese | Screen Languages: Chinese (Simplified), Chinese (Traditional), English, French (France), German, Italian, Japanese, Korean, Polish, Portuguese (Brazil), Russian, Spanish, Spanish (Mexico)",
+    "sourceUrl": "https://www.playstation.com/th-th/games/ace-combat-8-wings-of-theve/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "aces-of-thunder",
+    "title": "Aces of Thunder",
+    "productName": "Aces of Thunder (English)",
+    "thaiVersion": false,
+    "platforms": [
+      "PS5"
+    ],
+    "publisher": "Gaijin Distribution KFT",
+    "releaseDate": "2026-02-03",
+    "thai": {
+      "text": false,
+      "voice": false
+    },
+    "languagesRaw": "Voice: English | Screen Languages: English, French (France), German, Italian, Spanish",
+    "sourceUrl": "https://www.playstation.com/th-th/games/aces-of-thunder/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "alien-rogue-incursion",
+    "title": "Alien: Rogue Incursion VR",
+    "productName": "Alien: Rogue Incursion VR (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
+    "thaiVersion": false,
+    "platforms": [
+      "PS5"
+    ],
+    "publisher": "Survios, Inc.",
+    "releaseDate": "2024-12-19",
+    "thai": {
+      "text": false,
+      "voice": false
+    },
+    "languagesRaw": "Voice: English | Screen Languages: Chinese (Simplified), Chinese (Traditional), English, French (France), German, Italian, Japanese, Korean, Polish, Portuguese (Brazil), Russian, Spanish (Mexico)",
+    "sourceUrl": "https://www.playstation.com/th-th/games/alien-rogue-incursion/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "aliens-fireteam-elite-2",
+    "title": "Aliens: Fireteam Elite 2",
+    "productName": "Aliens: Fireteam Elite 2",
+    "thaiVersion": false,
+    "platforms": [
+      "PS5"
+    ],
+    "publisher": "Daybreak Games Company LLC",
+    "releaseDate": "2026-08-25",
+    "thai": {
+      "text": false,
+      "voice": false
+    },
+    "languagesRaw": "Voice: English | Screen Languages: Chinese (Simplified), Chinese (Traditional), English, French (France), German, Italian, Japanese, Korean, Spanish",
+    "sourceUrl": "https://www.playstation.com/th-th/games/aliens-fireteam-elite-2/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "ananta",
+    "title": "ANANTA (F2P)",
+    "productName": "ANANTA (F2P) PlayStation® Pre-Order Supply Pack (English/Chinese/Korean/Japanese Ver.)",
+    "thaiVersion": false,
+    "platforms": [
+      "PS5"
+    ],
+    "publisher": "NETEASE INTERACTIVE ENTERTAINMENT PTE.LTD",
+    "releaseDate": "2027-01-15",
+    "thai": {
+      "text": null,
+      "voice": null
+    },
+    "languagesRaw": null,
+    "sourceUrl": "https://www.playstation.com/th-th/games/ananta/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "aniimo",
+    "title": "Aniimo",
+    "productName": "Aniimo",
+    "thaiVersion": false,
+    "platforms": [
+      "PS5"
+    ],
+    "publisher": "PAWPRINT INTERACTIVE ENTERTAINMENT PTE. LTD.",
+    "releaseDate": "2026-09-16",
+    "thai": {
+      "text": true,
+      "voice": false
+    },
+    "languagesRaw": "Voice: Chinese, English, Japanese, Korean | Screen Languages: Chinese (Simplified), Chinese (Traditional), English, French (France), German, Indonesian, Japanese, Korean, Portuguese (Portugal), Russian, Spanish, Thai, Vietnamese",
+    "sourceUrl": "https://www.playstation.com/th-th/games/aniimo/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "apex-legends-ps5",
+    "title": "Apex Legends™ PS5",
+    "productName": "Apex Legends™ PS5 (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
+    "thaiVersion": false,
+    "platforms": [
+      "PS5"
+    ],
+    "publisher": "Electronic Arts Inc.",
+    "releaseDate": "2022-02-08",
+    "thai": {
+      "text": false,
+      "voice": false
+    },
+    "languagesRaw": "Voice: Chinese, English, French (France), German, Italian, Japanese, Korean, Polish, Russian, Spanish | Screen Languages: Arabic, Chinese (Simplified), Chinese (Traditional), English, French (France), German, Italian, Japanese, Korean, Polish, Portuguese (Brazil), Russian, Spanish",
+    "sourceUrl": "https://www.playstation.com/th-th/games/apex-legends/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "arizona-sunshine-2",
+    "title": "Arizona Sunshine 2®",
+    "productName": "Arizona Sunshine 2®",
+    "thaiVersion": false,
+    "platforms": [
+      "PS5"
+    ],
+    "publisher": "Vertigo Games B.V",
+    "releaseDate": "2023-12-05",
+    "thai": {
+      "text": false,
+      "voice": false
+    },
+    "languagesRaw": "Voice: English | Screen Languages: Chinese (Simplified), Chinese (Traditional), English, French (France), German, Italian, Japanese, Korean, Polish, Portuguese (Brazil), Spanish (Mexico)",
+    "sourceUrl": "https://www.playstation.com/th-th/games/arizona-sunshine-2/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "arknights-endfield",
+    "title": "Arknights: Endfield",
+    "productName": "Arknights: Endfield",
+    "thaiVersion": false,
+    "platforms": [
+      "PS5"
+    ],
+    "publisher": "Gryph Frontier PTE. LTD",
+    "releaseDate": "2026-01-22",
+    "thai": {
+      "text": true,
+      "voice": false
+    },
+    "languagesRaw": "Voice: Chinese, English, Japanese, Korean | Screen Languages: Chinese (Simplified), Chinese (Traditional), English, French (France), German, Indonesian, Italian, Japanese, Korean, Portuguese (Brazil), Russian, Spanish (Mexico), Thai, Vietnamese",
+    "sourceUrl": "https://www.playstation.com/th-th/games/arknights-endfield/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "assassins-creed-black-flag-resynced",
+    "title": "Assassin's Creed Black Flag Resynced",
+    "productName": "Assassin's Creed Black Flag Resynced (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
+    "thaiVersion": false,
+    "platforms": [
+      "PS5"
+    ],
+    "publisher": "Ubisoft",
+    "releaseDate": "2026-07-08",
+    "thai": {
+      "text": false,
+      "voice": false
+    },
+    "languagesRaw": "Voice: Chinese, English, French (France), German, Italian, Japanese, Portuguese (Brazil), Spanish | Screen Languages: Arabic, Chinese (Simplified), Chinese (Traditional), English, French (France), German, Italian, Japanese, Korean, Polish, Portuguese (Brazil), Russian, Spanish",
+    "sourceUrl": "https://www.playstation.com/th-th/games/assassins-creed-black-flag-resynced/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "astro-bot",
+    "title": "ASTRO BOT",
+    "productName": "ASTRO BOT (Simplified Chinese, English, Korean, Thai, Japanese, Traditional Chinese)",
+    "thaiVersion": true,
+    "platforms": [
+      "PS5"
+    ],
+    "publisher": "Sony Interactive Entertainment",
+    "releaseDate": "2024-09-05",
+    "thai": {
+      "text": true,
+      "voice": null
+    },
+    "languagesRaw": "Screen Languages: Arabic, Chinese (Simplified), Chinese (Traditional), Czech, Danish, Dutch, English, Finnish, French (Canada), French (France), German, Greek, Hungarian, Indonesian, Italian, Japanese, Korean, Norwegian, Polish, Portuguese (Brazil), Portuguese (Portugal), Romanian, Russian, Spanish, Spanish (Mexico), Swedish, Thai, Turkish, Ukrainian, Vietnamese",
+    "sourceUrl": "https://www.playstation.com/th-th/games/astro-bot/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "beamng-drive",
+    "title": "BeamNG.drive",
+    "productName": "BeamNG.drive (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
+    "thaiVersion": false,
+    "platforms": [
+      "PS5"
+    ],
+    "publisher": "BEAMNG GMBH",
+    "releaseDate": "2026-10-19",
+    "thai": {
+      "text": false,
+      "voice": false
+    },
+    "languagesRaw": "Voice: English | Screen Languages: Chinese (Simplified), Chinese (Traditional), English, French (France), German, Japanese, Korean, Polish, Portuguese (Brazil), Portuguese (Portugal), Russian, Spanish, Spanish (Mexico)",
+    "sourceUrl": "https://www.playstation.com/th-th/games/beamng-drive/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "beast-of-reincarnation",
+    "title": "Beast of Reincarnation",
+    "productName": "Beast of Reincarnation (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
+    "thaiVersion": false,
+    "platforms": [
+      "PS5"
+    ],
+    "publisher": "Fictions",
+    "releaseDate": "2026-08-04",
+    "thai": {
+      "text": false,
+      "voice": false
+    },
+    "languagesRaw": "Voice: English, Japanese | Screen Languages: Chinese (Simplified), Chinese (Traditional), English, French (France), German, Italian, Japanese, Korean, Portuguese (Brazil), Spanish, Spanish (Mexico)",
+    "sourceUrl": "https://www.playstation.com/th-th/games/beast-of-reincarnation/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "beat-saber",
+    "title": "Beat Saber",
+    "productName": "Beat Saber",
+    "thaiVersion": false,
+    "platforms": [
+      "PS5",
+      "PS4"
+    ],
+    "publisher": "Beat Games s.r.o.",
+    "releaseDate": "2023-05-24",
+    "thai": {
+      "text": false,
+      "voice": false
+    },
+    "languagesRaw": "Voice: English, French (France), German, Japanese, Korean, Spanish | Screen Languages: English, French (France), German, Japanese, Korean, Spanish",
+    "sourceUrl": "https://www.playstation.com/th-th/games/beat-saber/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "big-walk-ps5",
+    "title": "Big Walk",
+    "productName": "Big Walk (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
+    "thaiVersion": false,
+    "platforms": [
+      "PS5"
+    ],
+    "publisher": "Panic",
+    "releaseDate": "2026-08-04",
+    "thai": {
+      "text": false,
+      "voice": false
+    },
+    "languagesRaw": "Voice: English | Screen Languages: Chinese (Simplified), Chinese (Traditional), English, French (France), German, Italian, Japanese, Korean, Polish, Portuguese (Brazil), Russian, Spanish, Spanish (Mexico), Turkish",
+    "sourceUrl": "https://www.playstation.com/th-th/games/big-walk/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "cairn",
+    "title": "Cairn",
+    "productName": "Cairn",
+    "thaiVersion": false,
+    "platforms": [
+      "PS5"
+    ],
+    "publisher": "The Game Bakers",
+    "releaseDate": "2026-01-29",
+    "thai": {
+      "text": false,
+      "voice": false
+    },
+    "languagesRaw": "Voice: English | Screen Languages: Chinese (Simplified), Chinese (Traditional), English, French (France), German, Italian, Japanese, Korean, Portuguese (Brazil), Russian, Spanish",
+    "sourceUrl": "https://www.playstation.com/th-th/games/cairn/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "call-of-duty-modern-warfare-4",
+    "title": "Call of Duty®: Modern Warfare® 4",
+    "productName": "Call of Duty®: Modern Warfare® 4 (Simplified Chinese, English, Korean, Traditional Chinese)",
+    "thaiVersion": false,
+    "platforms": [
+      "PS5"
+    ],
+    "publisher": "Activision",
+    "releaseDate": "2026-10-22",
+    "thai": {
+      "text": false,
+      "voice": false
+    },
+    "languagesRaw": "Voice: English | Screen Languages: Chinese (Simplified), Chinese (Traditional), English, Korean",
+    "sourceUrl": "https://www.playstation.com/th-th/games/call-of-duty-modern-warfare-4/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "castlevania-belmonts-curse",
+    "title": "Castlevania: Belmont's Curse",
+    "productName": "Castlevania: Belmont's Curse (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
+    "thaiVersion": false,
+    "platforms": [
+      "PS5"
+    ],
+    "publisher": "KONAMI",
+    "releaseDate": "2026-10-14",
+    "thai": {
+      "text": false,
+      "voice": false
+    },
+    "languagesRaw": "Voice: English, Japanese | Screen Languages: Chinese (Simplified), Chinese (Traditional), English, French (France), German, Italian, Japanese, Korean, Portuguese (Brazil), Russian, Spanish",
+    "sourceUrl": "https://www.playstation.com/th-th/games/castlevania-belmonts-curse/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "code-vein-ii",
+    "title": "CODE VEIN II",
+    "productName": "CODE VEIN II (English, Japanese)",
+    "thaiVersion": false,
+    "platforms": [
+      "PS5"
+    ],
+    "publisher": "Bandai Namco Entertainment Inc.",
+    "releaseDate": "2026-01-28",
+    "thai": {
+      "text": false,
+      "voice": false
+    },
+    "languagesRaw": "Voice: English, Japanese | Screen Languages: English, Japanese",
+    "sourceUrl": "https://www.playstation.com/th-th/games/code-vein-ii/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "control-resonant",
+    "title": "CONTROL Resonant",
+    "productName": "CONTROL Resonant (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
+    "thaiVersion": false,
+    "platforms": [
+      "PS5"
+    ],
+    "publisher": "REMEDY ENTERTAINMENT LTD.",
+    "releaseDate": "2026-09-24",
+    "thai": {
+      "text": false,
+      "voice": false
+    },
+    "languagesRaw": "Voice: Chinese, English, French (France), German, Italian, Japanese, Portuguese (Brazil), Spanish | Screen Languages: Chinese (Simplified), Chinese (Traditional), English, French (France), German, Italian, Japanese, Korean, Polish, Portuguese (Brazil), Russian, Spanish, Spanish (Mexico), Turkish, Ukrainian",
+    "sourceUrl": "https://www.playstation.com/th-th/games/control-resonant/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "darwins-paradox-ps5",
+    "title": "Darwin's Paradox!",
+    "productName": "Darwin's Paradox!",
+    "thaiVersion": false,
+    "platforms": [
+      "PS5"
+    ],
+    "publisher": "KONAMI",
+    "releaseDate": "2026-04-02",
+    "thai": {
+      "text": false,
+      "voice": false
+    },
+    "languagesRaw": "Voice: English | Screen Languages: Chinese (Simplified), English, French (France), German, Italian, Portuguese (Brazil), Spanish",
+    "sourceUrl": "https://www.playstation.com/th-th/games/darwins-paradox/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "days-gone",
+    "title": "Days Gone Remastered",
+    "productName": "Days Gone Remastered (English, Korean, Traditional Chinese)",
+    "thaiVersion": false,
+    "platforms": [
+      "PS5"
+    ],
+    "publisher": "Sony Interactive Entertainment",
+    "releaseDate": "2025-04-24",
+    "thai": {
+      "text": false,
+      "voice": false
+    },
+    "languagesRaw": "Voice: English | Screen Languages: Chinese (Traditional), English, Korean",
+    "sourceUrl": "https://www.playstation.com/th-th/games/days-gone/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "dead-or-alive-6",
+    "title": "DEAD OR ALIVE 6 Last Round Core Fighters (Free Edition)",
+    "productName": "DEAD OR ALIVE 6 Last Round Core Fighters (Free Edition) (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
+    "thaiVersion": false,
+    "platforms": [
+      "PS5"
+    ],
+    "publisher": "KOEI TECMO GAMES CO., LTD.",
+    "releaseDate": "2026-06-24",
+    "thai": {
+      "text": false,
+      "voice": false
+    },
+    "languagesRaw": "Voice: English, Japanese | Screen Languages: Chinese (Simplified), Chinese (Traditional), English, French (France), German, Italian, Japanese, Korean, Russian, Spanish",
+    "sourceUrl": "https://www.playstation.com/th-th/games/dead-or-alive-6/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "death-stranding-2-on-the-beach",
+    "title": "DEATH STRANDING 2: ON THE BEACH",
+    "productName": "DEATH STRANDING 2: ON THE BEACH (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
+    "thaiVersion": false,
+    "platforms": [
+      "PS5"
+    ],
+    "publisher": "Sony Interactive Entertainment Inc.",
+    "releaseDate": "2025-06-25",
+    "thai": {
+      "text": false,
+      "voice": false
+    },
+    "languagesRaw": "Voice: Chinese, English, French (France), German, Italian, Japanese, Polish, Portuguese (Brazil), Portuguese (Portugal), Russian, Spanish, Spanish (Mexico) | Screen Languages: Arabic, Chinese (Simplified), Chinese (Traditional), Czech, Dutch, English, French (France), German, Greek, Italian, Japanese, Korean, Polish, Portuguese (Brazil), Portuguese (Portugal), Russian, Spanish, Spanish (Mexico)",
+    "sourceUrl": "https://www.playstation.com/th-th/games/death-stranding-2-on-the-beach/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "demons-souls",
+    "title": "Demon's Souls",
+    "productName": "Demon's Souls (Simplified Chinese, English, Korean, Traditional Chinese)",
+    "thaiVersion": false,
+    "platforms": [
+      "PS5"
+    ],
+    "publisher": "Sony Interactive Entertainment",
+    "releaseDate": "2020-11-11",
+    "thai": {
+      "text": false,
+      "voice": false
+    },
+    "languagesRaw": "Voice: English | Screen Languages: Chinese (Simplified), Chinese (Traditional), English, Korean",
+    "sourceUrl": "https://www.playstation.com/th-th/games/demons-souls/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "denshattack-ps5",
+    "title": "Denshattack!",
+    "productName": "Denshattack!",
+    "thaiVersion": false,
+    "platforms": [
+      "PS5"
+    ],
+    "publisher": "Fireshine Games",
+    "releaseDate": "2026-07-15",
+    "thai": {
+      "text": false,
+      "voice": false
+    },
+    "languagesRaw": "Voice: English, Japanese | Screen Languages: Catalan, Chinese (Simplified), Chinese (Traditional), English, French (France), German, Japanese, Korean, Portuguese (Brazil), Spanish",
+    "sourceUrl": "https://www.playstation.com/th-th/games/denshattack/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "destiny-2",
+    "title": "Destiny 2 PS4™ & PS5™",
+    "productName": "Destiny 2 PS4™ & PS5™ (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
+    "thaiVersion": false,
+    "platforms": [
+      "PS5",
+      "PS4"
+    ],
+    "publisher": "BUNGIE INC.",
+    "releaseDate": "2020-12-08",
+    "thai": {
+      "text": false,
+      "voice": false
+    },
+    "languagesRaw": "Voice: English, French (France), German, Italian, Japanese, Korean, Polish, Portuguese (Brazil), Russian, Spanish, Spanish (Mexico) | Screen Languages: Chinese (Simplified), Chinese (Traditional), English, French (France), German, Italian, Japanese, Korean, Polish, Portuguese (Brazil), Russian, Spanish, Spanish (Mexico)",
+    "sourceUrl": "https://www.playstation.com/th-th/games/destiny-2/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "directive-8020",
+    "title": "Directive 8020",
+    "productName": "Directive 8020 (Simplified Chinese, English, Korean, Traditional Chinese)",
+    "thaiVersion": false,
+    "platforms": [
+      "PS5"
+    ],
+    "publisher": "Avalanche Studios Group AB",
+    "releaseDate": "2026-05-12",
+    "thai": {
+      "text": false,
+      "voice": false
+    },
+    "languagesRaw": "Voice: English, French (France), German, Italian, Spanish | Screen Languages: Chinese (Simplified), Chinese (Traditional), English, French (France), German, Italian, Korean, Polish, Portuguese (Brazil), Russian, Spanish, Spanish (Mexico)",
+    "sourceUrl": "https://www.playstation.com/th-th/games/directive-8020/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "dune-awakening",
+    "title": "Dune: Awakening",
+    "productName": "Dune: Awakening (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
+    "thaiVersion": false,
+    "platforms": [
+      "PS5"
+    ],
+    "publisher": "Funcom Oslo AS",
+    "releaseDate": "2026-09-22",
+    "thai": {
+      "text": false,
+      "voice": false
+    },
+    "languagesRaw": "Voice: English | Screen Languages: Chinese (Simplified), Chinese (Traditional), English, French (France), German, Italian, Japanese, Korean, Polish, Portuguese (Brazil), Russian, Spanish, Turkish, Ukrainian",
+    "sourceUrl": "https://www.playstation.com/th-th/games/dune-awakening/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "ea-sports-fc-26-ps5",
+    "title": "EA SPORTS FC™ 26 Standard Edition PS4 & PS5",
+    "productName": "EA SPORTS FC™ 26 Standard Edition PS4 & PS5 (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
+    "thaiVersion": false,
+    "platforms": [
+      "PS5",
+      "PS4"
+    ],
+    "publisher": "Electronic Arts Inc.",
+    "releaseDate": "2025-09-25",
+    "thai": {
+      "text": null,
+      "voice": null
+    },
+    "languagesRaw": null,
+    "sourceUrl": "https://www.playstation.com/th-th/games/ea-sports-fc-26/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "ea-sports-fc",
+    "title": "EA SPORTS FC™ 27 Standard Edition PS4 & PS5",
+    "productName": "EA SPORTS FC™ 27 Standard Edition PS4 & PS5 (English, Korean, Traditional Chinese)",
+    "thaiVersion": false,
+    "platforms": [
+      "PS5",
+      "PS4"
+    ],
+    "publisher": "Electronic Arts Inc.",
+    "releaseDate": "2026-09-18",
+    "thai": {
+      "text": null,
+      "voice": null
+    },
+    "languagesRaw": null,
+    "sourceUrl": "https://www.playstation.com/th-th/games/ea-sports-fc/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "ea-sports-college-football",
+    "title": "EA SPORTS™ College Football 27",
+    "productName": "EA SPORTS™ College Football 27 (English)",
+    "thaiVersion": false,
+    "platforms": [
+      "PS5"
+    ],
+    "publisher": "Electronic Arts Inc.",
+    "releaseDate": "2026-07-09",
+    "thai": {
+      "text": false,
+      "voice": false
+    },
+    "languagesRaw": "Voice: English | Screen Languages: English",
+    "sourceUrl": "https://www.playstation.com/th-th/games/ea-sports-college-football/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "madden-nfl",
+    "title": "EA SPORTS™ Madden NFL 27",
+    "productName": "EA SPORTS™ Madden NFL 27 (English)",
+    "thaiVersion": false,
+    "platforms": [
+      "PS5"
+    ],
+    "publisher": "Electronic Arts Inc.",
+    "releaseDate": "2026-08-06",
+    "thai": {
+      "text": false,
+      "voice": false
+    },
+    "languagesRaw": "Voice: English | Screen Languages: English",
+    "sourceUrl": "https://www.playstation.com/th-th/games/madden-nfl/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "ea-sports-nhl",
+    "title": "EA SPORTS™ NHL® 26",
+    "productName": "EA SPORTS™ NHL® 26",
+    "thaiVersion": false,
+    "platforms": [
+      "PS5"
+    ],
+    "publisher": "Electronic Arts Inc.",
+    "releaseDate": "2025-09-12",
+    "thai": {
+      "text": false,
+      "voice": false
+    },
+    "languagesRaw": "Voice: English | Screen Languages: Czech, English, Finnish, French (France), German, Swedish",
+    "sourceUrl": "https://www.playstation.com/th-th/games/ea-sports-nhl/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "ea-sports-pga-tour",
+    "title": "EA SPORTS™ PGA TOUR™",
+    "productName": "EA SPORTS™ PGA TOUR™",
+    "thaiVersion": false,
+    "platforms": [
+      "PS5"
+    ],
+    "publisher": "Electronic Arts Inc.",
+    "releaseDate": "2023-04-06",
+    "thai": {
+      "text": false,
+      "voice": false
+    },
+    "languagesRaw": "Voice: English | Screen Languages: English",
+    "sourceUrl": "https://www.playstation.com/th-th/games/ea-sports-pga-tour/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "echoes-of-aincrad",
+    "title": "Echoes of Aincrad",
+    "productName": "Echoes of Aincrad (Simplified Chinese, English, Korean, Thai, Japanese, Traditional Chinese)",
+    "thaiVersion": true,
+    "platforms": [
+      "PS5"
+    ],
+    "publisher": "Bandai Namco Entertainment Inc.",
+    "releaseDate": "2026-07-08",
+    "thai": {
+      "text": true,
+      "voice": false
+    },
+    "languagesRaw": "Voice: English, Japanese | Screen Languages: Chinese (Simplified), Chinese (Traditional), English, French (France), German, Indonesian, Italian, Japanese, Korean, Portuguese (Brazil), Russian, Spanish, Spanish (Mexico), Thai",
+    "sourceUrl": "https://www.playstation.com/th-th/games/echoes-of-aincrad/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "efootball",
+    "title": "eFootball™",
+    "productName": "eFootball™ (Simplified Chinese, English, Korean, Malay, Thai, Japanese, Traditional Chinese)",
+    "thaiVersion": true,
+    "platforms": [
+      "PS5"
+    ],
+    "publisher": "KONAMI",
+    "releaseDate": "2021-09-30",
+    "thai": {
+      "text": true,
+      "voice": true
+    },
+    "languagesRaw": "Voice: Chinese, English, Japanese, Korean, Thai | Screen Languages: Chinese (Simplified), Chinese (Traditional), English, Indonesian, Japanese, Korean, Malay, Thai",
+    "sourceUrl": "https://www.playstation.com/th-th/games/efootball/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "f1",
+    "title": "F1® 25",
+    "productName": "F1® 25 (Simplified Chinese, English, Japanese)",
+    "thaiVersion": false,
+    "platforms": [
+      "PS5"
+    ],
+    "publisher": "Electronic Arts Inc.",
+    "releaseDate": "2025-05-30",
+    "thai": {
+      "text": false,
+      "voice": false
+    },
+    "languagesRaw": "Voice: Chinese, Dutch, English, French (France), German, Italian, Japanese, Portuguese (Brazil), Spanish | Screen Languages: Chinese (Simplified), Dutch, English, French (France), German, Italian, Japanese, Polish, Portuguese (Brazil), Spanish",
+    "sourceUrl": "https://www.playstation.com/th-th/games/f1/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "fable",
+    "title": "Fable Standard Edition",
+    "productName": "Fable Standard Edition (Simplified Chinese, English, Japanese)",
+    "thaiVersion": false,
+    "platforms": [
+      "PS5"
+    ],
+    "publisher": "Microsoft Corporation",
+    "releaseDate": "2027-02-23",
+    "thai": {
+      "text": null,
+      "voice": null
+    },
+    "languagesRaw": null,
+    "sourceUrl": "https://www.playstation.com/th-th/games/fable/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "fall-guys-ultimate-knockout",
+    "title": "Fall Guys",
+    "productName": "Fall Guys (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
+    "thaiVersion": false,
+    "platforms": [
+      "PS5",
+      "PS4"
+    ],
+    "publisher": "Epic Games",
+    "releaseDate": "2022-06-21",
+    "thai": {
+      "text": null,
+      "voice": null
+    },
+    "languagesRaw": null,
+    "sourceUrl": "https://www.playstation.com/th-th/games/fall-guys-ultimate-knockout/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "final-fantasy-vii-revelation",
+    "title": "FINAL FANTASY VII REVELATION",
+    "productName": "FINAL FANTASY VII REVELATION (TC/SC/KR ver) (Chinese/Korean Ver.)",
+    "thaiVersion": false,
+    "platforms": [
+      "PS5"
+    ],
+    "publisher": "SQUARE ENIX CO., LTD.",
+    "releaseDate": "2027-04-07",
+    "thai": {
+      "text": null,
+      "voice": null
+    },
+    "languagesRaw": null,
+    "sourceUrl": "https://www.playstation.com/th-th/games/final-fantasy-vii-revelation/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "fortnite",
+    "title": "Fortnite",
+    "productName": "Fortnite (English, Korean, Japanese)",
+    "thaiVersion": false,
+    "platforms": [
+      "PS5"
+    ],
+    "publisher": "Epic Games",
+    "releaseDate": "2017-07-21",
+    "thai": {
+      "text": false,
+      "voice": false
+    },
+    "languagesRaw": "Voice: Arabic, English, French (France), German, Italian, Japanese, Korean, Polish, Portuguese (Brazil), Russian, Spanish, Spanish (Mexico), Turkish | Screen Languages: Arabic, English, French (France), German, Italian, Japanese, Korean, Polish, Portuguese (Brazil), Russian, Spanish, Spanish (Mexico), Turkish",
+    "sourceUrl": "https://www.playstation.com/th-th/games/fortnite/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "forza-horizon-6",
+    "title": "Forza Horizon 6",
+    "productName": "Forza Horizon 6 (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
+    "thaiVersion": false,
+    "platforms": [
+      "PS5"
+    ],
+    "publisher": "Microsoft Corporation",
+    "releaseDate": "2027-01-26",
+    "thai": {
+      "text": null,
+      "voice": null
+    },
+    "languagesRaw": null,
+    "sourceUrl": "https://www.playstation.com/th-th/games/forza-horizon-6/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "genshin-impact",
+    "title": "Genshin Impact",
+    "productName": "Genshin Impact (Simplified Chinese, English, Korean, Thai, Japanese, Traditional Chinese)",
+    "thaiVersion": true,
+    "platforms": [
+      "PS5"
+    ],
+    "publisher": "COGNOSPHERE PTE. LTD.",
+    "releaseDate": "2021-04-27",
+    "thai": {
+      "text": true,
+      "voice": false
+    },
+    "languagesRaw": "Voice: Chinese, English, Japanese, Korean | Screen Languages: Chinese (Simplified), Chinese (Traditional), English, French (France), German, Indonesian, Italian, Japanese, Korean, Portuguese (Portugal), Russian, Spanish, Thai, Turkish, Vietnamese",
+    "sourceUrl": "https://www.playstation.com/th-th/games/genshin-impact/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "ghost-of-tsushima",
+    "title": "Ghost of Tsushima DIRECTOR’S CUT",
+    "productName": "Ghost of Tsushima DIRECTOR’S CUT",
+    "thaiVersion": false,
+    "platforms": [
+      "PS5",
+      "PS4"
+    ],
+    "publisher": "Sony Interactive Entertainment",
+    "releaseDate": "2021-08-19",
+    "thai": {
+      "text": null,
+      "voice": null
+    },
+    "languagesRaw": null,
+    "sourceUrl": "https://www.playstation.com/th-th/games/ghost-of-tsushima/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "ghostbusters-rise-of-the-ghost-lord",
+    "title": "Ghostbusters: Rise of the Ghost Lord",
+    "productName": "Ghostbusters: Rise of the Ghost Lord",
+    "thaiVersion": false,
+    "platforms": [
+      "PS5"
+    ],
+    "publisher": "Sony Pictures Virtual Reality (SPVR)",
+    "releaseDate": "2023-10-26",
+    "thai": {
+      "text": false,
+      "voice": false
+    },
+    "languagesRaw": "Voice: English | Screen Languages: Chinese (Simplified), Chinese (Traditional), English, French (France), German, Japanese, Korean, Spanish",
+    "sourceUrl": "https://www.playstation.com/th-th/games/ghostbusters-rise-of-the-ghost-lord/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "god-of-war-sons-of-sparta",
+    "title": "God of War Sons of Sparta",
+    "productName": "God of War Sons of Sparta (Simplified Chinese, English, Korean, Thai, Japanese, Traditional Chinese)",
+    "thaiVersion": true,
+    "platforms": [
+      "PS5",
+      "PS4"
+    ],
+    "publisher": "Sony Interactive Entertainment",
+    "releaseDate": "2026-02-12",
+    "thai": {
+      "text": true,
+      "voice": false
+    },
+    "languagesRaw": "Voice: Arabic, English, French (France), German, Greek, Italian, Japanese, Polish, Portuguese (Brazil), Portuguese (Portugal), Russian, Spanish, Spanish (Mexico) | Screen Languages: Arabic, Chinese (Simplified), Chinese (Traditional), Croatian, Czech, Dutch, English, French (France), German, Greek, Hungarian, Italian, Japanese, Korean, Polish, Portuguese (Brazil), Portuguese (Portugal), Russian, Spanish, Spanish (Mexico), Thai, Turkish",
+    "sourceUrl": "https://www.playstation.com/th-th/games/god-of-war-sons-of-sparta/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "gothic-1-remake",
+    "title": "Gothic 1 Remake",
+    "productName": "Gothic 1 Remake",
+    "thaiVersion": false,
+    "platforms": [
+      "PS5"
+    ],
+    "publisher": "THQ NORDIC GMBH",
+    "releaseDate": "2026-06-05",
+    "thai": {
+      "text": false,
+      "voice": false
+    },
+    "languagesRaw": "Voice: English, German, Polish, Russian | Screen Languages: Chinese (Simplified), English, French (France), German, Italian, Japanese, Polish, Portuguese (Brazil), Russian, Spanish",
+    "sourceUrl": "https://www.playstation.com/th-th/games/gothic-1-remake/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "gran-turismo-7",
+    "title": "Gran Turismo® 7",
+    "productName": "Gran Turismo® 7 (Simplified Chinese, English, Korean, Thai, Traditional Chinese)",
+    "thaiVersion": true,
+    "platforms": [
+      "PS5",
+      "PS4"
+    ],
+    "publisher": "Sony Interactive Entertainment",
+    "releaseDate": "2022-03-03",
+    "thai": {
+      "text": null,
+      "voice": null
+    },
+    "languagesRaw": null,
+    "sourceUrl": "https://www.playstation.com/th-th/games/gran-turismo-7/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "grand-theft-auto-vi",
+    "title": "Grand Theft Auto VI: Ultimate Edition",
+    "productName": "Grand Theft Auto VI: Ultimate Edition (Simplified Chinese, English, Korean, Traditional Chinese)",
+    "thaiVersion": false,
+    "platforms": [
+      "PS5"
+    ],
+    "publisher": "Rockstar Games",
+    "releaseDate": "2026-11-18",
+    "thai": {
+      "text": false,
+      "voice": false
+    },
+    "languagesRaw": "Voice: English | Screen Languages: Chinese (Simplified), Chinese (Traditional), English, French (France), German, Italian, Korean, Polish, Portuguese (Brazil), Russian, Spanish, Spanish (Mexico)",
+    "sourceUrl": "https://www.playstation.com/th-th/games/grand-theft-auto-vi/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "gundam-rogue-orbit",
+    "title": "GUNDAM ROGUE ORBIT",
+    "productName": "GUNDAM ROGUE ORBIT",
+    "thaiVersion": false,
+    "platforms": [
+      "PS5"
+    ],
+    "publisher": "Bandai Namco Entertainment Inc.",
+    "releaseDate": "2027-03-04",
+    "thai": {
+      "text": null,
+      "voice": null
+    },
+    "languagesRaw": null,
+    "sourceUrl": "https://www.playstation.com/th-th/games/gundam-rogue-orbit/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "halo-campaign-evolved",
+    "title": "Halo: Campaign Evolved",
+    "productName": "Halo: Campaign Evolved (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
+    "thaiVersion": false,
+    "platforms": [
+      "PS5"
+    ],
+    "publisher": "Microsoft Corporation",
+    "releaseDate": "2026-07-28",
+    "thai": {
+      "text": false,
+      "voice": false
+    },
+    "languagesRaw": "Voice: Chinese, English, French (France), German, Italian, Japanese, Korean, Spanish, Spanish (Mexico) | Screen Languages: Chinese (Simplified), Chinese (Traditional), English, French (France), German, Italian, Japanese, Korean, Polish, Portuguese (Brazil), Russian, Spanish, Spanish (Mexico)",
+    "sourceUrl": "https://www.playstation.com/th-th/games/halo-campaign-evolved/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "helldivers-2",
+    "title": "HELLDIVERS™ 2",
+    "productName": "HELLDIVERS™ 2 (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
+    "thaiVersion": false,
+    "platforms": [
+      "PS5"
+    ],
+    "publisher": "Sony Interactive Entertainment",
+    "releaseDate": "2024-02-08",
+    "thai": {
+      "text": false,
+      "voice": false
+    },
+    "languagesRaw": "Voice: Chinese, English, French (France), German, Italian, Japanese, Portuguese (Brazil), Spanish, Spanish (Mexico) | Screen Languages: Chinese (Simplified), Chinese (Traditional), English, French (France), German, Italian, Japanese, Korean, Polish, Portuguese (Brazil), Portuguese (Portugal), Russian, Spanish, Spanish (Mexico)",
+    "sourceUrl": "https://www.playstation.com/th-th/games/helldivers-2/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "honkai-star-rail",
+    "title": "Honkai: Star Rail",
+    "productName": "Honkai: Star Rail (Simplified Chinese, English, Korean, Thai, Japanese, Traditional Chinese)",
+    "thaiVersion": true,
+    "platforms": [
+      "PS5"
+    ],
+    "publisher": "COGNOSPHERE PTE. LTD.",
+    "releaseDate": "2023-10-10",
+    "thai": {
+      "text": true,
+      "voice": false
+    },
+    "languagesRaw": "Voice: Chinese, English, Japanese, Korean | Screen Languages: Chinese (Simplified), Chinese (Traditional), English, French (France), German, Indonesian, Japanese, Korean, Portuguese (Brazil), Russian, Spanish (Mexico), Thai, Vietnamese",
+    "sourceUrl": "https://www.playstation.com/th-th/games/honkai-star-rail/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "horizon-call-of-the-mountain",
+    "title": "Horizon Call of the Mountain",
+    "productName": "Horizon Call of the Mountain",
+    "thaiVersion": false,
+    "platforms": [
+      "PS5"
+    ],
+    "publisher": "Sony Interactive Entertainment",
+    "releaseDate": "2023-02-21",
+    "thai": {
+      "text": false,
+      "voice": false
+    },
+    "languagesRaw": "Voice: English | Screen Languages: Chinese (Simplified), Chinese (Traditional), English, Korean",
+    "sourceUrl": "https://www.playstation.com/th-th/games/horizon-call-of-the-mountain/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "horizon-zero-dawn",
+    "title": "Horizon Zero Dawn Remastered",
+    "productName": "Horizon Zero Dawn Remastered",
+    "thaiVersion": false,
+    "platforms": [
+      "PS5"
+    ],
+    "publisher": "Sony Interactive Entertainment",
+    "releaseDate": "2024-10-30",
+    "thai": {
+      "text": false,
+      "voice": false
+    },
+    "languagesRaw": "Voice: Arabic, English, French (France), German, Italian, Polish, Portuguese (Portugal), Russian, Spanish | Screen Languages: Arabic, Chinese (Simplified), Chinese (Traditional), Danish, Dutch, English, Finnish, French (France), German, Italian, Japanese, Korean, Norwegian, Polish, Portuguese (Brazil), Portuguese (Portugal), Russian, Spanish, Spanish (Mexico), Swedish",
+    "sourceUrl": "https://www.playstation.com/th-th/games/horizon-zero-dawn/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "hot-wheels-infinite-rush-ps5",
+    "title": "HOT WHEELS™ Infinite Rush",
+    "productName": "HOT WHEELS™ Infinite Rush (Simplified Chinese, English, Japanese, Traditional Chinese)",
+    "thaiVersion": false,
+    "platforms": [
+      "PS5"
+    ],
+    "publisher": "Milestone S.r.l.",
+    "releaseDate": "2026-09-09",
+    "thai": {
+      "text": false,
+      "voice": false
+    },
+    "languagesRaw": "Voice: Chinese, English, French (France), German, Italian, Japanese, Polish, Portuguese (Brazil), Spanish, Spanish (Mexico) | Screen Languages: Chinese (Simplified), Chinese (Traditional), English, French (France), German, Italian, Japanese, Polish, Portuguese (Brazil), Spanish, Spanish (Mexico), Turkish",
+    "sourceUrl": "https://www.playstation.com/th-th/games/hot-wheels-infinite-rush/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "infinity-nikki",
+    "title": "Infinity Nikki",
+    "productName": "Infinity Nikki (Simplified Chinese, English, Korean, Thai, Japanese, Traditional Chinese)",
+    "thaiVersion": true,
+    "platforms": [
+      "PS5"
+    ],
+    "publisher": "INFOLD PTE. LTD.",
+    "releaseDate": "2024-12-05",
+    "thai": {
+      "text": true,
+      "voice": false
+    },
+    "languagesRaw": "Voice: Chinese, English, Japanese | Screen Languages: Chinese (Simplified), Chinese (Traditional), English, French (France), German, Indonesian, Italian, Japanese, Korean, Portuguese (Brazil), Spanish (Mexico), Thai",
+    "sourceUrl": "https://www.playstation.com/th-th/games/infinity-nikki/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "invincible-vs",
+    "title": "Invincible VS",
+    "productName": "Invincible VS (English)",
+    "thaiVersion": false,
+    "platforms": [
+      "PS5"
+    ],
+    "publisher": "SKYBOUND INTERACTIVE, LLC",
+    "releaseDate": "2026-04-30",
+    "thai": {
+      "text": false,
+      "voice": false
+    },
+    "languagesRaw": "Voice: English | Screen Languages: English, French (France), German, Italian, Portuguese (Brazil), Spanish",
+    "sourceUrl": "https://www.playstation.com/th-th/games/invincible-vs/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "kiln",
+    "title": "Kiln",
+    "productName": "Kiln",
+    "thaiVersion": false,
+    "platforms": [
+      "PS5"
+    ],
+    "publisher": "DOUBLE FINE PRODUCTIONS",
+    "releaseDate": "2026-04-23",
+    "thai": {
+      "text": true,
+      "voice": false
+    },
+    "languagesRaw": "Voice: English | Screen Languages: Chinese (Simplified), Chinese (Traditional), Czech, Danish, Dutch, English, Finnish, French (France), German, Greek, Hungarian, Italian, Japanese, Korean, Norwegian, Polish, Portuguese (Brazil), Portuguese (Portugal), Russian, Spanish, Spanish (Mexico), Swedish, Thai, Turkish, Vietnamese",
+    "sourceUrl": "https://www.playstation.com/th-th/games/kiln/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "lego-fortnite",
+    "title": "LEGO® Fortnite: Odyssey",
+    "productName": "LEGO® Fortnite: Odyssey (English, Korean, Japanese)",
+    "thaiVersion": false,
+    "platforms": [
+      "PS5"
+    ],
+    "publisher": "Epic Games",
+    "releaseDate": "2023-12-07",
+    "thai": {
+      "text": false,
+      "voice": false
+    },
+    "languagesRaw": "Voice: Arabic, English, French (France), German, Italian, Japanese, Korean, Polish, Portuguese (Brazil), Russian, Spanish, Spanish (Mexico), Turkish | Screen Languages: Arabic, English, French (France), German, Italian, Japanese, Korean, Polish, Portuguese (Brazil), Russian, Spanish, Spanish (Mexico), Turkish",
+    "sourceUrl": "https://www.playstation.com/th-th/games/lego-fortnite/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "lego-horizon-adventures",
+    "title": "LEGO® ผจญภัยสุดเขตแดน",
+    "productName": "LEGO® ผจญภัยสุดเขตแดน",
+    "thaiVersion": false,
+    "platforms": [
+      "PS5"
+    ],
+    "publisher": "Sony Interactive Entertainment",
+    "releaseDate": "2024-11-13",
+    "thai": {
+      "text": true,
+      "voice": false
+    },
+    "languagesRaw": "Voice: Arabic, Danish, Dutch, English, Finnish, French (France), German, Italian, Japanese, Norwegian, Polish, Portuguese (Brazil), Portuguese (Portugal), Russian, Spanish, Spanish (Mexico), Swedish | Screen Languages: Arabic, Chinese (Simplified), Chinese (Traditional), Czech, Danish, Dutch, English, Finnish, French (France), German, Greek, Hungarian, Italian, Japanese, Korean, Norwegian, Polish, Portuguese (Brazil), Portuguese (Portugal), Russian, Spanish, Spanish (Mexico), Swedish, Thai, Turkish",
+    "sourceUrl": "https://www.playstation.com/th-th/games/lego-horizon-adventures/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "lost-soul-aside",
+    "title": "Lost Soul Aside™",
+    "productName": "Lost Soul Aside™ (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
+    "thaiVersion": false,
+    "platforms": [
+      "PS5"
+    ],
+    "publisher": "Sony Interactive Entertainment",
+    "releaseDate": "2025-08-28",
+    "thai": {
+      "text": false,
+      "voice": false
+    },
+    "languagesRaw": "Voice: Chinese, English, Japanese | Screen Languages: Chinese (Simplified), Chinese (Traditional), English, French (France), German, Italian, Japanese, Korean, Polish, Portuguese (Brazil), Portuguese (Portugal), Russian, Spanish, Spanish (Mexico)",
+    "sourceUrl": "https://www.playstation.com/th-th/games/lost-soul-aside/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "marathon",
+    "title": "Marathon",
+    "productName": "Marathon",
+    "thaiVersion": false,
+    "platforms": [
+      "PS5"
+    ],
+    "publisher": "BUNGIE INC.",
+    "releaseDate": "2026-03-05",
+    "thai": {
+      "text": false,
+      "voice": false
+    },
+    "languagesRaw": "Voice: English, French (France), German, Italian, Spanish | Screen Languages: Chinese (Simplified), Chinese (Traditional), English, French (France), German, Italian, Japanese, Korean, Polish, Portuguese (Brazil), Russian, Spanish, Spanish (Mexico)",
+    "sourceUrl": "https://www.playstation.com/th-th/games/marathon/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "marvel-rivals",
+    "title": "Marvel Rivals",
+    "productName": "Marvel Rivals (Simplified Chinese, English, Korean, Thai, Japanese, Traditional Chinese)",
+    "thaiVersion": true,
+    "platforms": [
+      "PS5"
+    ],
+    "publisher": "UK Netease Interactive Entertainment Limited",
+    "releaseDate": "2024-12-06",
+    "thai": {
+      "text": true,
+      "voice": false
+    },
+    "languagesRaw": "Voice: Chinese, English | Screen Languages: Arabic, Chinese (Simplified), Chinese (Traditional), English, French (France), German, Italian, Japanese, Korean, Polish, Portuguese (Brazil), Russian, Spanish, Spanish (Mexico), Thai, Turkish",
+    "sourceUrl": "https://www.playstation.com/th-th/games/marvel-rivals/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "marvel-tokon-fighting-souls",
+    "title": "MARVEL Tōkon: Fighting Souls",
+    "productName": "MARVEL Tōkon: Fighting Souls (Simplified Chinese, English, Korean, Thai, Japanese, Traditional Chinese)",
+    "thaiVersion": true,
+    "platforms": [
+      "PS5"
+    ],
+    "publisher": "Sony Interactive Entertainment",
+    "releaseDate": "2026-08-06",
+    "thai": {
+      "text": true,
+      "voice": false
+    },
+    "languagesRaw": "Voice: Chinese, English, French (France), German, Italian, Japanese, Korean, Portuguese (Brazil), Spanish, Spanish (Mexico) | Screen Languages: Arabic, Chinese (Simplified), Chinese (Traditional), English, French (France), German, Italian, Japanese, Korean, Polish, Portuguese (Brazil), Portuguese (Portugal), Russian, Spanish, Spanish (Mexico), Thai",
+    "sourceUrl": "https://www.playstation.com/th-th/games/marvel-tokon-fighting-souls/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "marvels-spider-man-2",
+    "title": "Marvel's Spider-Man 2",
+    "productName": "Marvel's Spider-Man 2 (ฉบับภาษาอังกฤษ จีน เกาหลี ไทย อินโดนีเซีย และเวียดนาม)",
+    "thaiVersion": true,
+    "platforms": [
+      "PS5"
+    ],
+    "publisher": "Sony Interactive Entertainment",
+    "releaseDate": "2023-10-19",
+    "thai": {
+      "text": true,
+      "voice": false
+    },
+    "languagesRaw": "Voice: English | Screen Languages: Chinese (Simplified), Chinese (Traditional), English, Indonesian, Korean, Thai, Vietnamese",
+    "sourceUrl": "https://www.playstation.com/th-th/games/marvels-spider-man-2/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "marvels-spider-man-miles-morales",
+    "title": "Marvel's Spider-Man: Miles Morales",
+    "productName": "Marvel's Spider-Man: Miles Morales",
+    "thaiVersion": false,
+    "platforms": [
+      "PS5",
+      "PS4"
+    ],
+    "publisher": "Sony Interactive Entertainment",
+    "releaseDate": "2020-11-11",
+    "thai": {
+      "text": false,
+      "voice": false
+    },
+    "languagesRaw": "Voice: English | Screen Languages: Chinese (Simplified), Chinese (Traditional), English, Korean",
+    "sourceUrl": "https://www.playstation.com/th-th/games/marvels-spider-man-miles-morales/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "marvels-wolverine",
+    "title": "Marvel’s Wolverine",
+    "productName": "Marvel’s Wolverine (ฉบับภาษาไทย อังกฤษ เกาหลี จีน)",
+    "thaiVersion": true,
+    "platforms": [
+      "PS5"
+    ],
+    "publisher": "Sony Interactive Entertainment",
+    "releaseDate": "2026-09-14",
+    "thai": {
+      "text": true,
+      "voice": false
+    },
+    "languagesRaw": "Voice: Arabic, English, French (France), German, Italian, Japanese, Polish, Portuguese (Brazil), Portuguese (Portugal), Russian, Spanish, Spanish (Mexico) | Screen Languages: Arabic, Chinese (Simplified), Chinese (Traditional), Czech, Dutch, English, French (France), German, Greek, Hungarian, Italian, Japanese, Korean, Polish, Portuguese (Brazil), Portuguese (Portugal), Russian, Spanish, Spanish (Mexico), Thai",
+    "sourceUrl": "https://www.playstation.com/th-th/games/marvels-wolverine/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "metal-gear-solid-master-collection-vol-2",
+    "title": "METAL GEAR SOLID: MASTER COLLECTION Vol.2",
+    "productName": "METAL GEAR SOLID: MASTER COLLECTION Vol.2 (English, Japanese)",
+    "thaiVersion": false,
+    "platforms": [
+      "PS5"
+    ],
+    "publisher": "KONAMI",
+    "releaseDate": "2026-08-26",
+    "thai": {
+      "text": false,
+      "voice": false
+    },
+    "languagesRaw": "Voice: English | Screen Languages: English, French (France), German, Italian, Japanese, Portuguese (Brazil), Spanish",
+    "sourceUrl": "https://www.playstation.com/th-th/games/metal-gear-solid-master-collection-vol-2/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "minecraft-dungeons-ii-ps5",
+    "title": "Minecraft Dungeons II",
+    "productName": "Minecraft Dungeons II (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
+    "thaiVersion": false,
+    "platforms": [
+      "PS5"
+    ],
+    "publisher": "MOJANG",
+    "releaseDate": "2026-09-29",
+    "thai": {
+      "text": false,
+      "voice": false
+    },
+    "languagesRaw": "Voice: English, French (France), German, Italian, Spanish | Screen Languages: Chinese (Simplified), Chinese (Traditional), Dutch, English, French (Canada), French (France), German, Italian, Japanese, Korean, Polish, Portuguese (Brazil), Russian, Spanish, Spanish (Mexico), Swedish, Turkish, Ukrainian",
+    "sourceUrl": "https://www.playstation.com/th-th/games/minecraft-dungeons-ii/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "mlb-the-show",
+    "title": "MLB® The Show™ 26",
+    "productName": "MLB® The Show™ 26 (English)",
+    "thaiVersion": false,
+    "platforms": [
+      "PS5"
+    ],
+    "publisher": "Sony Interactive Entertainment",
+    "releaseDate": "2026-03-17",
+    "thai": {
+      "text": false,
+      "voice": false
+    },
+    "languagesRaw": "Voice: English | Screen Languages: English",
+    "sourceUrl": "https://www.playstation.com/th-th/games/mlb-the-show/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "mouse-p-i-for-hire-ps5",
+    "title": "MOUSE: P.I. For Hire",
+    "productName": "MOUSE: P.I. For Hire",
+    "thaiVersion": false,
+    "platforms": [
+      "PS5"
+    ],
+    "publisher": "PlaySide Studios LTD",
+    "releaseDate": "2026-04-16",
+    "thai": {
+      "text": false,
+      "voice": false
+    },
+    "languagesRaw": "Voice: English | Screen Languages: Chinese (Simplified), Chinese (Traditional), English, French (France), German, Italian, Japanese, Korean, Polish, Portuguese (Brazil), Russian, Spanish, Turkish, Ukrainian",
+    "sourceUrl": "https://www.playstation.com/th-th/games/mouse-p-i-for-hire/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "mouthwashing",
+    "title": "Mouthwashing",
+    "productName": "Mouthwashing (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
+    "thaiVersion": false,
+    "platforms": [
+      "PS5"
+    ],
+    "publisher": "INPLERON LTD",
+    "releaseDate": "2026-10-29",
+    "thai": {
+      "text": false,
+      "voice": null
+    },
+    "languagesRaw": "Screen Languages: Chinese (Simplified), Chinese (Traditional), English, French (France), German, Italian, Japanese, Korean, Polish, Portuguese (Brazil), Portuguese (Portugal), Russian, Spanish, Spanish (Mexico), Turkish, Ukrainian, Vietnamese",
+    "sourceUrl": "https://www.playstation.com/th-th/games/mouthwashing/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "nba-2k",
+    "title": "NBA 2K27 Vice City Edition",
+    "productName": "NBA 2K27 Vice City Edition (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
+    "thaiVersion": false,
+    "platforms": [
+      "PS5"
+    ],
+    "publisher": "2K",
+    "releaseDate": "2026-11-27",
+    "thai": {
+      "text": false,
+      "voice": false
+    },
+    "languagesRaw": "Voice: English | Screen Languages: Chinese (Simplified), Chinese (Traditional), English, French (France), German, Italian, Japanese, Korean, Portuguese (Brazil), Spanish",
+    "sourceUrl": "https://www.playstation.com/th-th/games/nba-2k/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "no-mans-sky",
+    "title": "No Man's Sky",
+    "productName": "No Man's Sky",
+    "thaiVersion": false,
+    "platforms": [
+      "PS5",
+      "PS4"
+    ],
+    "publisher": "Hello Games Ltd",
+    "releaseDate": "2020-11-11",
+    "thai": {
+      "text": false,
+      "voice": null
+    },
+    "languagesRaw": "Screen Languages: Chinese (Simplified), Chinese (Traditional), English, Korean",
+    "sourceUrl": "https://www.playstation.com/th-th/games/no-mans-sky/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "onimusha-way-of-the-sword-ps5",
+    "title": "Onimusha: Way of the Sword",
+    "productName": "Onimusha: Way of the Sword",
+    "thaiVersion": false,
+    "platforms": [
+      "PS5"
+    ],
+    "publisher": "CAPCOM ASIA",
+    "releaseDate": "2026-09-03",
+    "thai": {
+      "text": false,
+      "voice": false
+    },
+    "languagesRaw": "Voice: Chinese, English, French (France), German, Italian, Japanese, Portuguese (Brazil), Russian, Spanish | Screen Languages: Arabic, Chinese (Simplified), Chinese (Traditional), English, French (France), German, Italian, Japanese, Korean, Polish, Portuguese (Brazil), Russian, Spanish, Spanish (Mexico)",
+    "sourceUrl": "https://www.playstation.com/th-th/games/onimusha-way-of-the-sword/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "overwatch-ps5",
+    "title": "Overwatch®",
+    "productName": "Overwatch® (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
+    "thaiVersion": false,
+    "platforms": [
+      "PS5"
+    ],
+    "publisher": "Blizzard Entertainment, Inc.",
+    "releaseDate": "2022-10-04",
+    "thai": {
+      "text": false,
+      "voice": false
+    },
+    "languagesRaw": "Voice: Chinese, English, French (France), German, Italian, Japanese, Korean, Polish, Portuguese (Portugal), Russian, Spanish | Screen Languages: Chinese (Simplified), Chinese (Traditional), English, French (France), German, Italian, Japanese, Korean, Polish, Portuguese (Brazil), Portuguese (Portugal), Russian, Spanish, Spanish (Mexico), Turkish",
+    "sourceUrl": "https://www.playstation.com/th-th/games/overwatch/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "palworld",
+    "title": "Palworld",
+    "productName": "Palworld (Simplified Chinese, English, Korean, Thai, Japanese, Traditional Chinese)",
+    "thaiVersion": true,
+    "platforms": [
+      "PS5"
+    ],
+    "publisher": "Pocketpair",
+    "releaseDate": "2024-09-24",
+    "thai": {
+      "text": true,
+      "voice": false
+    },
+    "languagesRaw": "Voice: English | Screen Languages: Chinese (Simplified), Chinese (Traditional), English, French (France), German, Indonesian, Italian, Japanese, Korean, Polish, Portuguese (Brazil), Russian, Spanish, Spanish (Mexico), Thai, Turkish, Vietnamese",
+    "sourceUrl": "https://www.playstation.com/th-th/games/palworld/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "persona-4-revival",
+    "title": "Persona 4 Revival",
+    "productName": "Persona 4 Revival",
+    "thaiVersion": false,
+    "platforms": [
+      "PS5"
+    ],
+    "publisher": "SEGA CORPORATION",
+    "releaseDate": "2027-02-17",
+    "thai": {
+      "text": null,
+      "voice": null
+    },
+    "languagesRaw": null,
+    "sourceUrl": "https://www.playstation.com/th-th/games/persona-4-revival/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "pga-tour-2k",
+    "title": "PGA TOUR 2K25",
+    "productName": "PGA TOUR 2K25 (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
+    "thaiVersion": false,
+    "platforms": [
+      "PS5"
+    ],
+    "publisher": "2K",
+    "releaseDate": "2025-02-27",
+    "thai": {
+      "text": false,
+      "voice": false
+    },
+    "languagesRaw": "Voice: English | Screen Languages: Chinese (Simplified), Chinese (Traditional), English, French (France), German, Italian, Japanese, Korean, Spanish",
+    "sourceUrl": "https://www.playstation.com/th-th/games/pga-tour-2k/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "phantom-blade-zero",
+    "title": "Phantom Blade Zero",
+    "productName": "Phantom Blade Zero (Simplified Chinese, English, Korean, Thai, Japanese, Traditional Chinese)",
+    "thaiVersion": true,
+    "platforms": [
+      "PS5"
+    ],
+    "publisher": "S-GAME Publishing",
+    "releaseDate": "2026-10-29",
+    "thai": {
+      "text": true,
+      "voice": false
+    },
+    "languagesRaw": "Voice: Chinese, English | Screen Languages: Chinese (Simplified), Chinese (Traditional), English, French (France), German, Italian, Japanese, Korean, Portuguese (Brazil), Portuguese (Portugal), Russian, Spanish, Spanish (Mexico), Thai, Vietnamese",
+    "sourceUrl": "https://www.playstation.com/th-th/games/phantom-blade-zero/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "playerunknowns-battlegrounds",
+    "title": "PUBG: BATTLEGROUNDS",
+    "productName": "PUBG: BATTLEGROUNDS",
+    "thaiVersion": false,
+    "platforms": [
+      "PS5"
+    ],
+    "publisher": "KRAFTON, Inc.",
+    "releaseDate": "2025-11-12",
+    "thai": {
+      "text": true,
+      "voice": null
+    },
+    "languagesRaw": "Screen Languages: Arabic, Chinese (Simplified), Chinese (Traditional), English, French (France), German, Indonesian, Irish, Italian, Japanese, Korean, Polish, Portuguese (Brazil), Portuguese (Portugal), Russian, Spanish, Thai, Turkish, Vietnamese",
+    "sourceUrl": "https://www.playstation.com/th-th/games/playerunknowns-battlegrounds/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "ratchet-and-clank-rift-apart",
+    "title": "Ratchet & Clank: Rift Apart",
+    "productName": "Ratchet & Clank: Rift Apart",
+    "thaiVersion": false,
+    "platforms": [
+      "PS5"
+    ],
+    "publisher": "Sony Interactive Entertainment",
+    "releaseDate": "2021-06-10",
+    "thai": {
+      "text": false,
+      "voice": false
+    },
+    "languagesRaw": "Voice: English | Screen Languages: Chinese (Simplified), Chinese (Traditional), English, Korean",
+    "sourceUrl": "https://www.playstation.com/th-th/games/ratchet-and-clank-rift-apart/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "rayman-legends-retold",
+    "title": "Rayman Legends Retold",
+    "productName": "Rayman Legends Retold (Simplified Chinese, English, Japanese, Traditional Chinese)",
+    "thaiVersion": false,
+    "platforms": [
+      "PS5"
+    ],
+    "publisher": "Ubisoft",
+    "releaseDate": "2026-12-02",
+    "thai": {
+      "text": false,
+      "voice": false
+    },
+    "languagesRaw": "Voice: Chinese, English, French (France), German, Japanese, Portuguese (Brazil), Spanish | Screen Languages: Chinese (Simplified), Chinese (Traditional), Dutch, English, French (France), German, Italian, Japanese, Polish, Portuguese (Brazil), Russian, Spanish",
+    "sourceUrl": "https://www.playstation.com/th-th/games/rayman-legends-retold/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "reanimal",
+    "title": "REANIMAL",
+    "productName": "REANIMAL (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
+    "thaiVersion": false,
+    "platforms": [
+      "PS5"
+    ],
+    "publisher": "THQ NORDIC GMBH",
+    "releaseDate": "2026-02-13",
+    "thai": {
+      "text": false,
+      "voice": false
+    },
+    "languagesRaw": "Voice: Chinese, English, French (France), German, Japanese, Polish, Portuguese (Brazil), Russian, Spanish (Mexico) | Screen Languages: Arabic, Chinese (Simplified), Chinese (Traditional), Czech, English, French (France), German, Italian, Japanese, Korean, Polish, Portuguese (Brazil), Russian, Spanish, Spanish (Mexico)",
+    "sourceUrl": "https://www.playstation.com/th-th/games/reanimal/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "rematch",
+    "title": "REMATCH",
+    "productName": "REMATCH (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
+    "thaiVersion": false,
+    "platforms": [
+      "PS5"
+    ],
+    "publisher": "SLOCLAP S.A.S",
+    "releaseDate": "2025-06-19",
+    "thai": {
+      "text": false,
+      "voice": false
+    },
+    "languagesRaw": "Voice: Chinese, English, French (France), German, Italian, Portuguese (Brazil), Spanish | Screen Languages: Arabic, Chinese (Simplified), Chinese (Traditional), English, French (France), German, Italian, Japanese, Korean, Polish, Portuguese (Brazil), Russian, Spanish, Turkish",
+    "sourceUrl": "https://www.playstation.com/th-th/games/rematch/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "resident-evil-4-remake",
+    "title": "Resident Evil 4 Remake",
+    "productName": "Resident Evil 4 Remake",
+    "thaiVersion": false,
+    "platforms": [
+      "PS5",
+      "PS4"
+    ],
+    "publisher": "CAPCOM ASIA",
+    "releaseDate": "2023-03-23",
+    "thai": {
+      "text": false,
+      "voice": false
+    },
+    "languagesRaw": "Voice: Chinese, English, French (France), German, Italian, Japanese, Portuguese (Brazil), Russian, Spanish, Spanish (Mexico) | Screen Languages: Arabic, Chinese (Simplified), Chinese (Traditional), English, French (France), German, Italian, Japanese, Korean, Polish, Portuguese (Brazil), Russian, Spanish, Spanish (Mexico)",
+    "sourceUrl": "https://www.playstation.com/th-th/games/resident-evil-4-remake/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "resonance-a-plague-tale-legacy",
+    "title": "Resonance: A Plague Tale Legacy",
+    "productName": "Resonance: A Plague Tale Legacy (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
+    "thaiVersion": false,
+    "platforms": [
+      "PS5"
+    ],
+    "publisher": "Focus Entertainment",
+    "releaseDate": "2026-08-27",
+    "thai": {
+      "text": false,
+      "voice": false
+    },
+    "languagesRaw": "Voice: Chinese, English, French (France), German, Spanish | Screen Languages: Arabic, Chinese (Simplified), Chinese (Traditional), Czech, English, French (France), German, Italian, Japanese, Korean, Polish, Portuguese (Brazil), Russian, Spanish, Spanish (Mexico), Turkish, Ukrainian",
+    "sourceUrl": "https://www.playstation.com/th-th/games/resonance-a-plague-tale-legacy/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "returnal",
+    "title": "Returnal",
+    "productName": "Returnal",
+    "thaiVersion": false,
+    "platforms": [
+      "PS5"
+    ],
+    "publisher": "Sony Interactive Entertainment",
+    "releaseDate": "2021-04-29",
+    "thai": {
+      "text": false,
+      "voice": false
+    },
+    "languagesRaw": "Voice: English | Screen Languages: Chinese (Simplified), Chinese (Traditional), English, Korean",
+    "sourceUrl": "https://www.playstation.com/th-th/games/returnal/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "rise-of-the-ronin",
+    "title": "Rise of the Ronin™",
+    "productName": "Rise of the Ronin™ (Simplified Chinese, English, Korean, Thai, Japanese, Traditional Chinese)",
+    "thaiVersion": true,
+    "platforms": [
+      "PS5"
+    ],
+    "publisher": "Sony Interactive Entertainment",
+    "releaseDate": "2024-03-21",
+    "thai": {
+      "text": true,
+      "voice": false
+    },
+    "languagesRaw": "Voice: English, Japanese | Screen Languages: Chinese (Simplified), Chinese (Traditional), English, Japanese, Korean, Thai",
+    "sourceUrl": "https://www.playstation.com/th-th/games/rise-of-the-ronin/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "roblox",
+    "title": "Roblox",
+    "productName": "Roblox (Simplified Chinese, English, Korean, Thai, Japanese, Traditional Chinese)",
+    "thaiVersion": true,
+    "platforms": [
+      "PS5"
+    ],
+    "publisher": "ROBLOX Corporation",
+    "releaseDate": "2026-04-14",
+    "thai": {
+      "text": true,
+      "voice": null
+    },
+    "languagesRaw": "Screen Languages: Arabic, Chinese (Simplified), Chinese (Traditional), Dutch, English, French (France), German, Indonesian, Italian, Japanese, Korean, Polish, Portuguese (Brazil), Spanish, Thai, Turkish, Vietnamese",
+    "sourceUrl": "https://www.playstation.com/th-th/games/roblox/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "sackboy-a-big-adventure",
+    "title": "Sackboy: A Big Adventure PS4 & PS5",
+    "productName": "Sackboy: A Big Adventure PS4 & PS5 (English, Korean, Traditional Chinese)",
+    "thaiVersion": false,
+    "platforms": [
+      "PS5",
+      "PS4"
+    ],
+    "publisher": "Sony Interactive Entertainment",
+    "releaseDate": "2020-11-11",
+    "thai": {
+      "text": null,
+      "voice": null
+    },
+    "languagesRaw": null,
+    "sourceUrl": "https://www.playstation.com/th-th/games/sackboy-a-big-adventure/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "saros",
+    "title": "SAROS",
+    "productName": "SAROS (Simplified Chinese, English, Korean, Thai, Traditional Chinese)",
+    "thaiVersion": true,
+    "platforms": [
+      "PS5"
+    ],
+    "publisher": "Sony Interactive Entertainment",
+    "releaseDate": "2026-04-29",
+    "thai": {
+      "text": true,
+      "voice": false
+    },
+    "languagesRaw": "Voice: English | Screen Languages: Chinese (Simplified), Chinese (Traditional), English, Korean, Thai",
+    "sourceUrl": "https://www.playstation.com/th-th/games/saros/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "screamer",
+    "title": "Screamer",
+    "productName": "Screamer (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
+    "thaiVersion": false,
+    "platforms": [
+      "PS5"
+    ],
+    "publisher": "Milestone S.r.l.",
+    "releaseDate": "2026-03-25",
+    "thai": {
+      "text": false,
+      "voice": false
+    },
+    "languagesRaw": "Voice: English, French (France), German, Italian, Spanish | Screen Languages: Chinese (Simplified), Chinese (Traditional), English, French (France), German, Italian, Japanese, Korean, Polish, Portuguese (Brazil), Spanish, Spanish (Mexico)",
+    "sourceUrl": "https://www.playstation.com/th-th/games/screamer/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "silent-hill-townfall",
+    "title": "SILENT HILL: Townfall",
+    "productName": "SILENT HILL: Townfall (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
+    "thaiVersion": false,
+    "platforms": [
+      "PS5"
+    ],
+    "publisher": "KONAMI",
+    "releaseDate": "2026-09-23",
+    "thai": {
+      "text": false,
+      "voice": false
+    },
+    "languagesRaw": "Voice: English, Japanese | Screen Languages: Chinese (Simplified), Chinese (Traditional), English, French (France), German, Italian, Japanese, Korean, Polish, Portuguese (Brazil), Russian, Spanish, Spanish (Mexico)",
+    "sourceUrl": "https://www.playstation.com/th-th/games/silent-hill-townfall/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "skate",
+    "title": "skate.™",
+    "productName": "skate.™ (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
+    "thaiVersion": false,
+    "platforms": [
+      "PS5",
+      "PS4"
+    ],
+    "publisher": "Electronic Arts Inc.",
+    "releaseDate": "2025-09-16",
+    "thai": {
+      "text": false,
+      "voice": false
+    },
+    "languagesRaw": "Voice: English, French (France), German | Screen Languages: Chinese (Simplified), Chinese (Traditional), English, French (France), German, Italian, Japanese, Korean, Portuguese (Brazil), Spanish",
+    "sourceUrl": "https://www.playstation.com/th-th/games/skate/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "smite-2",
+    "title": "SMITE 2",
+    "productName": "SMITE 2 (English)",
+    "thaiVersion": false,
+    "platforms": [
+      "PS5"
+    ],
+    "publisher": "Hi-Rez Studios",
+    "releaseDate": "2025-01-14",
+    "thai": {
+      "text": false,
+      "voice": null
+    },
+    "languagesRaw": "Screen Languages: English",
+    "sourceUrl": "https://www.playstation.com/th-th/games/smite-2/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "south-of-midnight",
+    "title": "South of Midnight",
+    "productName": "South of Midnight (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
+    "thaiVersion": false,
+    "platforms": [
+      "PS5"
+    ],
+    "publisher": "Compulsion Games ULC",
+    "releaseDate": "2026-10-28",
+    "thai": {
+      "text": false,
+      "voice": false
+    },
+    "languagesRaw": "Voice: English, French (France) | Screen Languages: Chinese (Simplified), Chinese (Traditional), Czech, Danish, Dutch, English, Finnish, French (France), German, Greek, Hungarian, Italian, Japanese, Korean, Norwegian, Polish, Portuguese (Brazil), Portuguese (Portugal), Russian, Spanish, Spanish (Mexico), Swedish, Turkish",
+    "sourceUrl": "https://www.playstation.com/th-th/games/south-of-midnight/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "spyro-a-realm-beyond",
+    "title": "Spyro: A Realm Beyond™",
+    "productName": "Spyro: A Realm Beyond™ (English/Chinese/Japanese Ver.)",
+    "thaiVersion": false,
+    "platforms": [
+      "PS5"
+    ],
+    "publisher": "Activision",
+    "releaseDate": "2027-04-01",
+    "thai": {
+      "text": null,
+      "voice": null
+    },
+    "languagesRaw": null,
+    "sourceUrl": "https://www.playstation.com/th-th/games/spyro-a-realm-beyond/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "star-wars-galactic-racer",
+    "title": "STAR WARS: Galactic Racer™",
+    "productName": "STAR WARS: Galactic Racer™ (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
+    "thaiVersion": false,
+    "platforms": [
+      "PS5"
+    ],
+    "publisher": "Secret Mode Limited",
+    "releaseDate": "2026-10-06",
+    "thai": {
+      "text": false,
+      "voice": false
+    },
+    "languagesRaw": "Voice: English | Screen Languages: Arabic, Chinese (Simplified), Chinese (Traditional), English, French (France), German, Italian, Japanese, Korean, Polish, Portuguese (Brazil), Spanish, Spanish (Mexico), Turkish",
+    "sourceUrl": "https://www.playstation.com/th-th/games/star-wars-galactic-racer/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "stellar-blade",
+    "title": "Stellar Blade™",
+    "productName": "Stellar Blade™",
+    "thaiVersion": false,
+    "platforms": [
+      "PS5"
+    ],
+    "publisher": "Sony Interactive Entertainment",
+    "releaseDate": "2024-04-25",
+    "thai": {
+      "text": true,
+      "voice": false
+    },
+    "languagesRaw": "Voice: Chinese, English, French (France), German, Italian, Japanese, Korean, Portuguese (Brazil), Spanish, Spanish (Mexico) | Screen Languages: Arabic, Chinese (Simplified), Chinese (Traditional), Danish, Dutch, English, Finnish, French (France), German, Italian, Japanese, Korean, Norwegian, Polish, Portuguese (Brazil), Portuguese (Portugal), Russian, Spanish, Spanish (Mexico), Swedish, Thai, Turkish",
+    "sourceUrl": "https://www.playstation.com/th-th/games/stellar-blade/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "stranger-than-heaven",
+    "title": "STRANGER THAN HEAVEN",
+    "productName": "STRANGER THAN HEAVEN (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
+    "thaiVersion": false,
+    "platforms": [
+      "PS5"
+    ],
+    "publisher": "SEGA CORPORATION",
+    "releaseDate": "2027-01-14",
+    "thai": {
+      "text": null,
+      "voice": null
+    },
+    "languagesRaw": null,
+    "sourceUrl": "https://www.playstation.com/th-th/games/stranger-than-heaven/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "suri-the-seventh-note",
+    "title": "SURI: The Seventh Note",
+    "productName": "SURI: The Seventh Note",
+    "thaiVersion": false,
+    "platforms": [
+      "PS5"
+    ],
+    "publisher": "Tathvamasi Studios Private Limited",
+    "releaseDate": "2026-10-29",
+    "thai": {
+      "text": true,
+      "voice": null
+    },
+    "languagesRaw": "Screen Languages: Chinese (Simplified), English, French (France), German, Japanese, Portuguese (Brazil), Spanish (Mexico), Thai",
+    "sourceUrl": "https://www.playstation.com/th-th/games/suri-the-seventh-note/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "synapse",
+    "title": "Synapse",
+    "productName": "Synapse",
+    "thaiVersion": false,
+    "platforms": [
+      "PS5"
+    ],
+    "publisher": "NDREAMS LTD",
+    "releaseDate": "2023-07-03",
+    "thai": {
+      "text": false,
+      "voice": false
+    },
+    "languagesRaw": "Voice: English | Screen Languages: English, French (France), German, Italian, Japanese, Korean, Portuguese (Brazil), Spanish",
+    "sourceUrl": "https://www.playstation.com/th-th/games/synapse/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "the-adventures-of-elliot-the-millennium-tales-ps5",
+    "title": "The Adventures of Elliot: The Millennium Tales",
+    "productName": "The Adventures of Elliot: The Millennium Tales",
+    "thaiVersion": false,
+    "platforms": [
+      "PS5"
+    ],
+    "publisher": "SQUARE ENIX CO., LTD.",
+    "releaseDate": "2026-06-17",
+    "thai": {
+      "text": false,
+      "voice": false
+    },
+    "languagesRaw": "Voice: English, Japanese | Screen Languages: Chinese (Simplified), Chinese (Traditional), Korean",
+    "sourceUrl": "https://www.playstation.com/th-th/games/the-adventures-of-elliot-the-millennium-tales/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "the-blood-of-dawnwalker",
+    "title": "The Blood of Dawnwalker",
+    "productName": "The Blood of Dawnwalker (Simplified Chinese, English, Korean, Traditional Chinese)",
+    "thaiVersion": false,
+    "platforms": [
+      "PS5"
+    ],
+    "publisher": "BANDAI NAMCO ENTERTAINMENT EUROPE",
+    "releaseDate": "2026-09-02",
+    "thai": {
+      "text": false,
+      "voice": false
+    },
+    "languagesRaw": "Voice: English, French (France), German, Italian, Polish, Spanish | Screen Languages: Chinese (Simplified), Chinese (Traditional), Czech, English, French (France), German, Hungarian, Italian, Korean, Polish, Portuguese (Brazil), Spanish, Spanish (Mexico), Turkish",
+    "sourceUrl": "https://www.playstation.com/th-th/games/the-blood-of-dawnwalker/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "the-last-of-us-part-i",
+    "title": "The Last of Us™ Part I",
+    "productName": "The Last of Us™ Part I (ฉบับภาษาอังกฤษ จีน เกาหลี และไทย)",
+    "thaiVersion": true,
+    "platforms": [
+      "PS5"
+    ],
+    "publisher": "Sony Interactive Entertainment",
+    "releaseDate": "2022-09-01",
+    "thai": {
+      "text": true,
+      "voice": false
+    },
+    "languagesRaw": "Voice: English | Screen Languages: Chinese (Simplified), Chinese (Traditional), English, Korean, Thai",
+    "sourceUrl": "https://www.playstation.com/th-th/games/the-last-of-us-part-i/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "the-last-of-us-part-ii-remastered",
+    "title": "The Last of Us™ Part II Remastered",
+    "productName": "The Last of Us™ Part II Remastered",
+    "thaiVersion": false,
+    "platforms": [
+      "PS5"
+    ],
+    "publisher": "Sony Interactive Entertainment",
+    "releaseDate": "2024-01-18",
+    "thai": {
+      "text": true,
+      "voice": false
+    },
+    "languagesRaw": "Voice: English | Screen Languages: Chinese (Simplified), Chinese (Traditional), English, Korean, Thai",
+    "sourceUrl": "https://www.playstation.com/th-th/games/the-last-of-us-part-ii-remastered/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "the-sinking-city-2",
+    "title": "The Sinking City 2",
+    "productName": "The Sinking City 2",
+    "thaiVersion": false,
+    "platforms": [
+      "PS5"
+    ],
+    "publisher": "FROGWARES IRELAND LTD",
+    "releaseDate": "2026-08-18",
+    "thai": {
+      "text": false,
+      "voice": false
+    },
+    "languagesRaw": "Voice: English | Screen Languages: Arabic, Chinese (Simplified), Chinese (Traditional), Czech, English, French (France), German, Italian, Japanese, Korean, Polish, Portuguese (Brazil), Spanish, Turkish, Ukrainian",
+    "sourceUrl": "https://www.playstation.com/th-th/games/the-sinking-city-2/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "tiger-blade",
+    "title": "Tiger Blade",
+    "productName": "Tiger Blade",
+    "thaiVersion": false,
+    "platforms": [
+      "PS5"
+    ],
+    "publisher": "Ikimasho SAS",
+    "releaseDate": "2023-12-19",
+    "thai": {
+      "text": false,
+      "voice": false
+    },
+    "languagesRaw": "Voice: Korean | Screen Languages: Chinese (Simplified), Chinese (Traditional), English, French (France), German, Italian, Japanese, Korean, Portuguese (Brazil), Spanish",
+    "sourceUrl": "https://www.playstation.com/th-th/games/tiger-blade/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "toem-2-ps5",
+    "title": "TOEM 2",
+    "productName": "TOEM 2 (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
+    "thaiVersion": false,
+    "platforms": [
+      "PS5"
+    ],
+    "publisher": "Something We Made AB",
+    "releaseDate": "2026-09-29",
+    "thai": {
+      "text": false,
+      "voice": null
+    },
+    "languagesRaw": "Screen Languages: Chinese (Simplified), Chinese (Traditional), English, French (France), German, Japanese, Korean, Portuguese (Brazil), Russian, Spanish, Swedish, Ukrainian",
+    "sourceUrl": "https://www.playstation.com/th-th/games/toem-2/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "tomb-raider-legacy-of-atlantis",
+    "title": "Tomb Raider: Legacy of Atlantis",
+    "productName": "Tomb Raider: Legacy of Atlantis (English/Chinese/Korean/Japanese Ver.)",
+    "thaiVersion": false,
+    "platforms": [
+      "PS5"
+    ],
+    "publisher": "Amazon Game Studios",
+    "releaseDate": "2027-02-12",
+    "thai": {
+      "text": null,
+      "voice": null
+    },
+    "languagesRaw": null,
+    "sourceUrl": "https://www.playstation.com/th-th/games/tomb-raider-legacy-of-atlantis/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "tony-hawks-pro-skater-3-4",
+    "title": "Tony Hawk's™ Pro Skater™ 3 + 4 - Cross-Gen Edition",
+    "productName": "Tony Hawk's™ Pro Skater™ 3 + 4 - Cross-Gen Edition (English, Japanese)",
+    "thaiVersion": false,
+    "platforms": [
+      "PS5",
+      "PS4"
+    ],
+    "publisher": "Activision",
+    "releaseDate": "2025-07-07",
+    "thai": {
+      "text": false,
+      "voice": false
+    },
+    "languagesRaw": "Voice: English, French (France), German, Portuguese (Brazil), Spanish (Mexico) | Screen Languages: English, French (France), German, Italian, Japanese, Portuguese (Brazil), Spanish, Spanish (Mexico)",
+    "sourceUrl": "https://www.playstation.com/th-th/games/tony-hawks-pro-skater-3-4/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "topspin-2k25",
+    "title": "TopSpin 2K25",
+    "productName": "TopSpin 2K25",
+    "thaiVersion": false,
+    "platforms": [
+      "PS5",
+      "PS4"
+    ],
+    "publisher": "2K",
+    "releaseDate": "2024-04-25",
+    "thai": {
+      "text": false,
+      "voice": false
+    },
+    "languagesRaw": "Voice: English, French (France), German, Italian, Spanish | Screen Languages: Chinese (Simplified), Chinese (Traditional), Czech, English, French (France), German, Italian, Japanese, Korean, Spanish, Spanish (Mexico)",
+    "sourceUrl": "https://www.playstation.com/th-th/games/topspin-2k25/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "tower-of-fantasy",
+    "title": "Tower of Fantasy",
+    "productName": "Tower of Fantasy",
+    "thaiVersion": false,
+    "platforms": [
+      "PS5"
+    ],
+    "publisher": "Perfect World Games",
+    "releaseDate": "2023-08-08",
+    "thai": {
+      "text": false,
+      "voice": false
+    },
+    "languagesRaw": "Voice: Chinese, English, Japanese, Korean, Portuguese (Portugal) | Screen Languages: Chinese (Simplified), Chinese (Traditional), English, French (France), German, Japanese, Korean, Portuguese (Brazil), Russian, Spanish (Mexico)",
+    "sourceUrl": "https://www.playstation.com/th-th/games/tower-of-fantasy/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "ea-sports-ufc",
+    "title": "UFC® 6",
+    "productName": "UFC® 6 (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
+    "thaiVersion": false,
+    "platforms": [
+      "PS5"
+    ],
+    "publisher": "EA Swiss Sarl",
+    "releaseDate": "2026-06-19",
+    "thai": {
+      "text": false,
+      "voice": false
+    },
+    "languagesRaw": "Voice: English, German | Screen Languages: Chinese (Simplified), Chinese (Traditional), English, French (France), German, Italian, Japanese, Korean, Polish, Portuguese (Brazil), Spanish",
+    "sourceUrl": "https://www.playstation.com/th-th/games/ea-sports-ufc/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "uncharted-legacy-of-thieves-collection",
+    "title": "UNCHARTED™: Legacy of Thieves Collection",
+    "productName": "UNCHARTED™: Legacy of Thieves Collection",
+    "thaiVersion": false,
+    "platforms": [
+      "PS5"
+    ],
+    "publisher": "Sony Interactive Entertainment",
+    "releaseDate": "2022-01-27",
+    "thai": {
+      "text": false,
+      "voice": false
+    },
+    "languagesRaw": "Voice: English | Screen Languages: Chinese (Simplified), Chinese (Traditional), English, Korean",
+    "sourceUrl": "https://www.playstation.com/th-th/games/uncharted-legacy-of-thieves-collection/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "undisputed",
+    "title": "Undisputed",
+    "productName": "Undisputed (Simplified Chinese, English, Traditional Chinese)",
+    "thaiVersion": false,
+    "platforms": [
+      "PS5"
+    ],
+    "publisher": "Deep Silver",
+    "releaseDate": "2024-10-11",
+    "thai": {
+      "text": false,
+      "voice": false
+    },
+    "languagesRaw": "Voice: English | Screen Languages: Chinese (Simplified), Chinese (Traditional), English, French (France), German, Italian, Polish, Russian, Spanish, Spanish (Mexico)",
+    "sourceUrl": "https://www.playstation.com/th-th/games/undisputed/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "until-dawn",
+    "title": "Until Dawn",
+    "productName": "Until Dawn",
+    "thaiVersion": false,
+    "platforms": [
+      "PS5"
+    ],
+    "publisher": "Sony Interactive Entertainment",
+    "releaseDate": "2024-10-03",
+    "thai": {
+      "text": false,
+      "voice": false
+    },
+    "languagesRaw": "Voice: English, French (France), German, Italian, Polish, Portuguese (Brazil), Portuguese (Portugal), Russian, Spanish, Spanish (Mexico) | Screen Languages: Chinese (Simplified), Chinese (Traditional), Danish, Dutch, English, Finnish, French (France), German, Italian, Japanese, Korean, Norwegian, Polish, Portuguese (Brazil), Portuguese (Portugal), Russian, Spanish, Spanish (Mexico), Swedish, Turkish",
+    "sourceUrl": "https://www.playstation.com/th-th/games/until-dawn/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "until-dawn-2",
+    "title": "UNTIL DAWN 2",
+    "productName": "UNTIL DAWN 2 (ฉบับภาษาอังกฤษ จีน ญี่ปุ่น เกาหลี และไทย)",
+    "thaiVersion": true,
+    "platforms": [
+      "PS5"
+    ],
+    "publisher": "Sony Interactive Entertainment",
+    "releaseDate": "2027-01-27",
+    "thai": {
+      "text": null,
+      "voice": null
+    },
+    "languagesRaw": null,
+    "sourceUrl": "https://www.playstation.com/th-th/games/until-dawn-2/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "valor-mortis",
+    "title": "Valor Mortis",
+    "productName": "Valor Mortis (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
+    "thaiVersion": false,
+    "platforms": [
+      "PS5"
+    ],
+    "publisher": "LYRICAL GAMES, LLC",
+    "releaseDate": "2026-10-13",
+    "thai": {
+      "text": false,
+      "voice": false
+    },
+    "languagesRaw": "Voice: English | Screen Languages: Chinese (Simplified), Chinese (Traditional), English, French (France), German, Italian, Japanese, Korean, Polish, Portuguese (Brazil), Russian, Spanish, Turkish, Ukrainian",
+    "sourceUrl": "https://www.playstation.com/th-th/games/valor-mortis/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "warframe",
+    "title": "Warframe",
+    "productName": "Warframe (English)",
+    "thaiVersion": false,
+    "platforms": [
+      "PS5"
+    ],
+    "publisher": "Digital Extremes",
+    "releaseDate": "2020-11-26",
+    "thai": {
+      "text": false,
+      "voice": false
+    },
+    "languagesRaw": "Voice: English | Screen Languages: English, French (France), German, Italian, Spanish",
+    "sourceUrl": "https://www.playstation.com/th-th/games/warframe/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "where-winds-meet",
+    "title": "Where Winds Meet (F2P)",
+    "productName": "Where Winds Meet (F2P) (Simplified Chinese, English, Korean, Japanese, Traditional Chinese)",
+    "thaiVersion": false,
+    "platforms": [
+      "PS5"
+    ],
+    "publisher": "NETEASE INTERACTIVE ENTERTAINMENT PTE.LTD",
+    "releaseDate": "2025-11-14",
+    "thai": {
+      "text": false,
+      "voice": false
+    },
+    "languagesRaw": "Voice: Chinese | Screen Languages: Chinese (Simplified), Chinese (Traditional), English, Japanese, Korean",
+    "sourceUrl": "https://www.playstation.com/th-th/games/where-winds-meet/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "wo-long-2-wings-of-ember",
+    "title": "Wo Long 2: Wings of Ember",
+    "productName": "Wo Long 2: Wings of Ember",
+    "thaiVersion": false,
+    "platforms": [
+      "PS5"
+    ],
+    "publisher": "KOEI TECMO GAMES CO., LTD.",
+    "releaseDate": "2027-03-03",
+    "thai": {
+      "text": null,
+      "voice": null
+    },
+    "languagesRaw": null,
+    "sourceUrl": "https://www.playstation.com/th-th/games/wo-long-2-wings-of-ember/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "ea-sports-wrc",
+    "title": "WRC",
+    "productName": "WRC",
+    "thaiVersion": false,
+    "platforms": [
+      "PS5"
+    ],
+    "publisher": "Electronic Arts Inc.",
+    "releaseDate": "2023-10-31",
+    "thai": {
+      "text": false,
+      "voice": false
+    },
+    "languagesRaw": "Voice: English, French (France), German, Italian, Spanish | Screen Languages: English, French (France), German, Italian, Spanish",
+    "sourceUrl": "https://www.playstation.com/th-th/games/ea-sports-wrc/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "wwe-2k",
+    "title": "WWE 2K26 Standard Edition",
+    "productName": "WWE 2K26 Standard Edition (English)",
+    "thaiVersion": false,
+    "platforms": [
+      "PS5"
+    ],
+    "publisher": "2K",
+    "releaseDate": "2026-03-12",
+    "thai": {
+      "text": false,
+      "voice": false
+    },
+    "languagesRaw": "Voice: English | Screen Languages: Arabic, English, French (France), German, Italian, Spanish",
+    "sourceUrl": "https://www.playstation.com/th-th/games/wwe-2k/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "zenless-zone-zero",
+    "title": "Zenless Zone Zero",
+    "productName": "Zenless Zone Zero (Simplified Chinese, English, Korean, Thai, Japanese, Traditional Chinese)",
+    "thaiVersion": true,
+    "platforms": [
+      "PS5"
+    ],
+    "publisher": "COGNOSPHERE PTE. LTD.",
+    "releaseDate": "2024-07-04",
+    "thai": {
+      "text": true,
+      "voice": false
+    },
+    "languagesRaw": "Voice: Chinese, English, Japanese, Korean | Screen Languages: Chinese (Simplified), Chinese (Traditional), English, French (France), German, Indonesian, Japanese, Korean, Portuguese (Brazil), Russian, Spanish (Mexico), Thai, Vietnamese",
+    "sourceUrl": "https://www.playstation.com/th-th/games/zenless-zone-zero/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "zero-parades-for-dead-spies",
+    "title": "ZERO PARADES: Director's Cut",
+    "productName": "ZERO PARADES: Director's Cut (Simplified Chinese, English)",
+    "thaiVersion": false,
+    "platforms": [
+      "PS5"
+    ],
+    "publisher": "ZAUM STUDIO LIMITED",
+    "releaseDate": "2026-11-03",
+    "thai": {
+      "text": false,
+      "voice": false
+    },
+    "languagesRaw": "Voice: English | Screen Languages: Chinese (Simplified), English, German, Russian, Spanish (Mexico)",
+    "sourceUrl": "https://www.playstation.com/th-th/games/zero-parades-for-dead-spies/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "god-of-war-ragnarok",
+    "title": "ก็อดออฟวอร์ แร็กนาร็อก",
+    "productName": "ก็อดออฟวอร์ แร็กนาร็อก (ฉบับภาษาอังกฤษ จีน เกาหลี และไทย)",
+    "thaiVersion": true,
+    "platforms": [
+      "PS5",
+      "PS4"
+    ],
+    "publisher": "Sony Interactive Entertainment",
+    "releaseDate": "2022-11-08",
+    "thai": {
+      "text": null,
+      "voice": null
+    },
+    "languagesRaw": null,
+    "sourceUrl": "https://www.playstation.com/th-th/games/god-of-war-ragnarok/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "god-of-war-laufey",
+    "title": "ก็อดออฟวอร์ เลาเฟย์",
+    "productName": "ก็อดออฟวอร์ เลาเฟย์ (ฉบับภาษาอังกฤษ จีน ญี่ปุ่น เกาหลี และไทย)",
+    "thaiVersion": true,
+    "platforms": [
+      "PS5"
+    ],
+    "publisher": "Sony Interactive Entertainment",
+    "releaseDate": "2027-05-19",
+    "thai": {
+      "text": null,
+      "voice": null
+    },
+    "languagesRaw": null,
+    "sourceUrl": "https://www.playstation.com/th-th/games/god-of-war-laufey/",
+    "checkedAt": "2026-12-15"
+  },
+  {
+    "slug": "horizon-forbidden-west",
+    "title": "ผจญภัยสุดเขตแดนต้องห้าม",
+    "productName": "ผจญภัยสุดเขตแดนต้องห้าม (ฉบับภาษาอังกฤษ จีน เกาหลี และไทย)",
+    "thaiVersion": true,
+    "platforms": [
+      "PS5",
+      "PS4"
+    ],
+    "publisher": "Sony Interactive Entertainment",
+    "releaseDate": "2022-02-17",
+    "thai": {
+      "text": null,
+      "voice": null
+    },
+    "languagesRaw": null,
+    "sourceUrl": "https://www.playstation.com/th-th/games/horizon-forbidden-west/",
+    "checkedAt": "2026-12-15"
+  }
+]

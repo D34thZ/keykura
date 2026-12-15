@@ -38,7 +38,7 @@ jobs:
         env:
           IMPORTER: ${{ inputs.importer }}
         run: |
-          if git diff --quiet -- src/data; then echo "No data changes"; exit 0; fi
+          if [ -z "$(git status --porcelain -- src/data)" ]; then echo "No data changes"; exit 0; fi
           name="data/${IMPORTER#import:}-${GITHUB_RUN_ID}"
           git config user.name "keykura-import"
           git config user.email "actions@users.noreply.github.com"
