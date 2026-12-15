@@ -28,7 +28,9 @@ Every fact must have a source. Users are Thai gamers of all ages, on phones up t
 - **Builders: Claude Code and Codex.** Pick one unchecked task from `docs/ROADMAP.md` (or the issue you were
   tagged on), work on a branch `feat/<short-name>` or `fix/<short-name>`, open a PR. Never push to `main`.
 - **Tester: the other agent.** Claude builds → Codex reviews (`@codex review`), Codex builds → Claude reviews.
-- **Owner (บอส):** merges PRs. Nothing reaches the live site without his merge.
+- **Merging:** Friday merges a PR only after (1) CI is green on all 5 screen sizes and (2) Friday has reviewed it
+  against this file. Anything touching data sources, money, secrets or deleting content waits for the owner.
+- **Owner (บอส):** sets direction, can veto or revert any merge, and approves the exceptions above.
 
 ## Commands
 - `npm run dev` – local dev server
