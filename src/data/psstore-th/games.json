@@ -1,0 +1,6063 @@
+[
+  {
+    "slug": "ace-combat-8-wings-of-theve",
+    "sourceUrl": "https://www.playstation.com/th-th/games/ace-combat-8-wings-of-theve/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "10011942",
+    "editions": [
+      {
+        "name": "Standard Edition",
+        "productId": "JP0700-PPSA24913_00-MAINGAME00000000",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 2190,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Deluxe Edition",
+        "productId": "JP0700-PPSA24913_00-ACEC8DLXEDITION0",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 2789,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      }
+    ],
+    "status": "ok",
+    "note": null
+  },
+  {
+    "slug": "aces-of-thunder",
+    "sourceUrl": "https://www.playstation.com/th-th/games/aces-of-thunder/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "10007306",
+    "editions": [
+      {
+        "name": "Aces of Thunder",
+        "productId": "EP4432-PPSA13699_00-0831321164147348",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 1059,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Deluxe Edition",
+        "productId": "EP4432-PPSA13699_00-EAT0020000000000",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 1701,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      }
+    ],
+    "status": "ok",
+    "note": null
+  },
+  {
+    "slug": "alien-rogue-incursion",
+    "sourceUrl": "https://www.playstation.com/th-th/games/alien-rogue-incursion/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "10004478",
+    "editions": [
+      {
+        "name": "Standard",
+        "productId": "UP2292-PPSA06449_00-0865562578846422",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 1380,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Deluxe",
+        "productId": "UP2292-PPSA06449_00-0059718315167970",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 1701,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      }
+    ],
+    "status": "ok",
+    "note": null
+  },
+  {
+    "slug": "aliens-fireteam-elite-2",
+    "sourceUrl": "https://www.playstation.com/th-th/games/aliens-fireteam-elite-2/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "10014695",
+    "editions": [
+      {
+        "name": "Standard Edition",
+        "productId": "UP0017-PPSA29920_00-0533005510215681",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 1487,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Premium Edition",
+        "productId": "UP0017-PPSA29920_00-0554726699371573",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 2022,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      }
+    ],
+    "status": "ok",
+    "note": null
+  },
+  {
+    "slug": "ananta",
+    "sourceUrl": "https://www.playstation.com/th-th/games/ananta/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "10009022",
+    "editions": [
+      {
+        "name": "ANANTA (F2P) PlayStation® Pre-Order Supply Pack",
+        "productId": "HP7588-PPSA18051_00-0779737801174498",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 388,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      }
+    ],
+    "status": "ok",
+    "note": null
+  },
+  {
+    "slug": "aniimo",
+    "sourceUrl": "https://www.playstation.com/th-th/games/aniimo/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "10018491",
+    "editions": [
+      {
+        "name": "Aniimo",
+        "productId": "JB2238-PPSA35870_00-0835919563151333",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "free"
+        },
+        "psPlus": []
+      }
+    ],
+    "status": "ok",
+    "note": null
+  },
+  {
+    "slug": "apex-legends-ps5",
+    "sourceUrl": "https://www.playstation.com/th-th/games/apex-legends/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "232352",
+    "editions": [
+      {
+        "name": "Apex Legends™ PS5",
+        "productId": "UP0006-PPSA04873_00-APEXLEGENDRSPWN1",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "free"
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Apex Legends™ PS4™",
+        "productId": "UP0006-CUSA12540_00-ASIA000000000001",
+        "platforms": [
+          "PS4"
+        ],
+        "price": {
+          "kind": "free"
+        },
+        "psPlus": []
+      }
+    ],
+    "status": "ok",
+    "note": null
+  },
+  {
+    "slug": "arizona-sunshine-2",
+    "sourceUrl": "https://www.playstation.com/th-th/games/arizona-sunshine-2/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "10008622",
+    "editions": [
+      {
+        "name": "Standard Edition",
+        "productId": "EP3392-PPSA17011_00-0397332954655301",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 1059,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": [
+          "Premium"
+        ]
+      },
+      {
+        "name": "Arizona Sunshine® VR - Freddy's Bundle",
+        "productId": "UP3535-PPSA17012_00-0859095698303824",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 1380,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Deluxe Edition",
+        "productId": "EP3392-PPSA17011_00-0909175311281079",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 1380,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      }
+    ],
+    "status": "ok",
+    "note": "มี Standard ที่ลง PS5 2 รายการ – ใช้ตัวแรกตามลำดับของร้านเป็นราคาหลัก"
+  },
+  {
+    "slug": "arknights-endfield",
+    "sourceUrl": "https://www.playstation.com/th-th/games/arknights-endfield/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "10009205",
+    "editions": [
+      {
+        "name": "Arknights: Endfield",
+        "productId": "UB0018-PPSA18538_00-ENDFIELD0000SIEA",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "free"
+        },
+        "psPlus": []
+      }
+    ],
+    "status": "ok",
+    "note": null
+  },
+  {
+    "slug": "assassins-creed-black-flag-resynced",
+    "sourceUrl": "https://www.playstation.com/th-th/games/assassins-creed-black-flag-resynced/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "10013987",
+    "editions": [
+      {
+        "name": "Standard Edition",
+        "productId": "EP0001-PPSA28183_00-GAME000000000000",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 2090,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Deluxe Edition",
+        "productId": "EP0001-PPSA28183_00-DELUXE0000000000",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 2390,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      }
+    ],
+    "status": "ok",
+    "note": null
+  },
+  {
+    "slug": "astro-bot",
+    "sourceUrl": "https://www.playstation.com/th-th/games/astro-bot/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "10002684",
+    "editions": [
+      {
+        "name": "Standard Edition",
+        "productId": "HP9000-PPSA21568_00-0000000000000000",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 1990,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": [
+          "Extra"
+        ]
+      },
+      {
+        "name": "Digital Deluxe Edition",
+        "productId": "HP9000-PPSA21568_00-DDE0000000000000",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 1625,
+          "regular": 2290,
+          "discountPercent": 29,
+          "saleEndsAt": "2026-12-21T14:59:00.000Z"
+        },
+        "psPlus": []
+      }
+    ],
+    "status": "ok",
+    "note": null
+  },
+  {
+    "slug": "beamng-drive",
+    "sourceUrl": "https://www.playstation.com/th-th/games/beamng-drive/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "10015321",
+    "editions": [
+      {
+        "name": "BeamNG.drive",
+        "productId": "UP2483-PPSA30451_00-0410525202069743",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 845,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      }
+    ],
+    "status": "ok",
+    "note": null
+  },
+  {
+    "slug": "beast-of-reincarnation",
+    "sourceUrl": "https://www.playstation.com/th-th/games/beast-of-reincarnation/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "10014719",
+    "editions": [
+      {
+        "name": "Standard Edition",
+        "productId": "UB1599-PPSA29346_00-AIBOUSIEJA000000",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 1499,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Digital Deluxe Edition",
+        "productId": "UB1599-PPSA29346_00-DELBUNDLESIEJA00",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 1698,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      }
+    ],
+    "status": "ok",
+    "note": "มี Standard ที่ลง PS5 2 รายการ – ใช้ตัวแรกตามลำดับของร้านเป็นราคาหลัก"
+  },
+  {
+    "slug": "beat-saber",
+    "sourceUrl": "https://www.playstation.com/th-th/games/beat-saber/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "232492",
+    "editions": [
+      {
+        "name": "Beat Saber + Britney Spears Music Pack",
+        "productId": "UP4882-PPSA14734_00-GP24XXXXXXXXXXXX",
+        "platforms": [
+          "PS4",
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 1059,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Beat Saber + BTS Music Pack",
+        "productId": "UP4882-PPSA14734_00-GP8V2XXXXXXXXXXX",
+        "platforms": [
+          "PS4",
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 1059,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Beat Saber + Daft Punk Music Pack",
+        "productId": "UP4882-PPSA14734_00-GP21XXXXXXXXXXXX",
+        "platforms": [
+          "PS4",
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 1059,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Beat Saber + Hip Hop Mixtape",
+        "productId": "UP4882-PPSA14734_00-GP22XXXXXXXXXXXX",
+        "platforms": [
+          "PS4",
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 1059,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Beat Saber + Linkin Park x Mike Shinoda Ultimate Bundle",
+        "productId": "UP4882-PPSA14734_00-GP7P19XXXXXXXXXX",
+        "platforms": [
+          "PS4",
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 1380,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Beat Saber + Metallica Music Pack",
+        "productId": "UP4882-PPSA14734_00-GP26XXXXXXXXXXXX",
+        "platforms": [
+          "PS4",
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 1166,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Beat Saber + Monstercat Mixtape 2",
+        "productId": "UP4882-PPSA14734_00-GP25XXXXXXXXXXXX",
+        "platforms": [
+          "PS4",
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 1059,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Beat Saber + Queen Music Pack",
+        "productId": "UP4882-PPSA14734_00-GP18XXXXXXXXXXXX",
+        "platforms": [
+          "PS4",
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 1059,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Beat Saber + The Rolling Stones Music Pack",
+        "productId": "UP4882-PPSA14734_00-GP20XXXXXXXXXXXX",
+        "platforms": [
+          "PS4",
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 1059,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Beat Saber",
+        "productId": "UP4882-PPSA14734_00-BEATSABERFULLPS5",
+        "platforms": [
+          "PS4",
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 738,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Beat Saber + Imagine Dragons Music Pack",
+        "productId": "UP4882-PPSA14734_00-GP2XXXXXXXXXXXXX",
+        "platforms": [
+          "PS4",
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 1059,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      }
+    ],
+    "status": "ok",
+    "note": "มี Standard ที่ลง PS5 9 รายการ – ใช้ตัวแรกตามลำดับของร้านเป็นราคาหลัก"
+  },
+  {
+    "slug": "big-walk-ps5",
+    "sourceUrl": "https://www.playstation.com/th-th/games/big-walk/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "10017189",
+    "editions": [
+      {
+        "name": "Big Walk",
+        "productId": "UP3971-PPSA33764_00-WALKWALKWALKWALK",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 738,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      }
+    ],
+    "status": "ok",
+    "note": null
+  },
+  {
+    "slug": "cairn",
+    "sourceUrl": "https://www.playstation.com/th-th/games/cairn/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "10014085",
+    "editions": [
+      {
+        "name": "Standard Edition",
+        "productId": "EP0771-PPSA28769_00-CAIRNGAMESTNOV25",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 1059,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Cairn - Deluxe Edition",
+        "productId": "EP0771-PPSA28769_00-DELUXEEDITION025",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 1166,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      }
+    ],
+    "status": "ok",
+    "note": null
+  },
+  {
+    "slug": "call-of-duty-modern-warfare-4",
+    "sourceUrl": "https://www.playstation.com/th-th/games/call-of-duty-modern-warfare-4/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "10001130",
+    "editions": [
+      {
+        "name": "MW4 Standard",
+        "productId": "HP0002-PPSA07953_00-CODMW4STANDARD01",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 2573,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Call of Duty®: Warzone™",
+        "productId": "HP0002-PPSA07953_00-CODWZ2BUNDLE0001",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "free"
+        },
+        "psPlus": []
+      },
+      {
+        "name": "MW4 Vault",
+        "productId": "HP0002-PPSA07953_00-CODMW4VAULT00001",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 3548,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      },
+      {
+        "name": "MWIII Cross-Gen",
+        "productId": "HP0002-PPSA07953_00-CODMW3CROSSGEN01",
+        "platforms": [
+          "PS4",
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 2322,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      },
+      {
+        "name": "MWII Cross-Gen",
+        "productId": "HP0002-PPSA07953_00-CODMW2CROSSGEN01",
+        "platforms": [
+          "PS4",
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 2322,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      },
+      {
+        "name": "BO7 Cross-Gen",
+        "productId": "HP0002-PPSA07953_00-CODBO7CROSSGEN01",
+        "platforms": [
+          "PS4",
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 2573,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      },
+      {
+        "name": "BO6 Cross-Gen",
+        "productId": "HP0002-PPSA07953_00-CODBO6CROSSGEN01",
+        "platforms": [
+          "PS4",
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 2449,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      }
+    ],
+    "status": "ok",
+    "note": "มี Standard ที่ลง PS5 2 รายการ – ใช้ตัวแรกตามลำดับของร้านเป็นราคาหลัก"
+  },
+  {
+    "slug": "castlevania-belmonts-curse",
+    "sourceUrl": "https://www.playstation.com/th-th/games/castlevania-belmonts-curse/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "10018186",
+    "editions": [
+      {
+        "name": "Standard Edition",
+        "productId": "JP0101-PPSA35399_00-CVBCAPP000000000",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 845,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Castlevania: Belmont's Curse Demo",
+        "productId": "JP0101-PPSA37039_00-CVBCDEMO00000000",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "free"
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Midnight Edition",
+        "productId": "JP0101-PPSA35399_00-CVBCDXDL00000000",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 1055,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      }
+    ],
+    "status": "ok",
+    "note": null
+  },
+  {
+    "slug": "code-vein-ii",
+    "sourceUrl": "https://www.playstation.com/th-th/games/code-vein-ii/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "10011448",
+    "editions": [
+      {
+        "name": "Standard Edition",
+        "productId": "JP0700-PPSA23905_00-MAINGAME00000000",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 2190,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      },
+      {
+        "name": "CODE VEIN II - Character Creator Demo",
+        "productId": "JP0700-PPSA29927_00-MAINGAMEDEMO0000",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "free"
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Deluxe Edition",
+        "productId": "JP0700-PPSA23905_00-CHRNSDLXEDITION0",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 2990,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Ultimate Edition",
+        "productId": "JP0700-PPSA23905_00-CHRNSULTEDITION0",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 1644,
+          "regular": 3289,
+          "discountPercent": 50,
+          "saleEndsAt": "2026-12-21T14:59:00.000Z"
+        },
+        "psPlus": []
+      }
+    ],
+    "status": "ok",
+    "note": null
+  },
+  {
+    "slug": "control-resonant",
+    "sourceUrl": "https://www.playstation.com/th-th/games/control-resonant/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "10017682",
+    "editions": [
+      {
+        "name": "Standard Edition",
+        "productId": "EP5291-PPSA34547_00-0210080241603648",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 1808,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": [
+          "Premium"
+        ]
+      },
+      {
+        "name": "Digital Deluxe Edition",
+        "productId": "EP5291-PPSA34547_00-0993602042148218",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 2022,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      }
+    ],
+    "status": "ok",
+    "note": null
+  },
+  {
+    "slug": "darwins-paradox-ps5",
+    "sourceUrl": "https://www.playstation.com/th-th/games/darwins-paradox/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "10014258",
+    "editions": [
+      {
+        "name": "Darwin's Paradox!",
+        "productId": "UP0101-PPSA36024_00-0453951512571586",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 795,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Darwin's Paradox! Tactical Octopus Action Demo",
+        "productId": "UP0101-PPSA29595_00-0921775211935640",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "free"
+        },
+        "psPlus": []
+      }
+    ],
+    "status": "ok",
+    "note": null
+  },
+  {
+    "slug": "days-gone",
+    "sourceUrl": "https://www.playstation.com/th-th/games/days-gone/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "229018",
+    "editions": [
+      {
+        "name": "Days Gone Remastered",
+        "productId": "HP9000-PPSA28184_00-DAYSGONEREMASTER",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 1690,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Days Gone Digital Deluxe Edition",
+        "productId": "HP9000-CUSA09115_00-ASIADD0000000000",
+        "platforms": [
+          "PS4"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 1690,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Days Gone Standard Edition",
+        "productId": "HP9000-CUSA09115_00-ASIAFULLGAME0000",
+        "platforms": [
+          "PS4"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 1290,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": [
+          "Extra"
+        ]
+      }
+    ],
+    "status": "ok",
+    "note": null
+  },
+  {
+    "slug": "dead-or-alive-6",
+    "sourceUrl": "https://www.playstation.com/th-th/games/dead-or-alive-6/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "231800",
+    "editions": [
+      {
+        "name": "DOA6 Last Round (PS5)",
+        "productId": "JP0106-PPSA34363_00-APPDOA6LR0000001",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 1327,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      },
+      {
+        "name": "DOA6LR Core Fighters (PS5)",
+        "productId": "JP0106-PPSA34363_00-APPDOA6LR0000000",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "free"
+        },
+        "psPlus": []
+      },
+      {
+        "name": "DOA6: Core Fighters (PS4)",
+        "productId": "JP0106-CUSA12040_00-ASIA000000000000",
+        "platforms": [
+          "PS4"
+        ],
+        "price": {
+          "kind": "free"
+        },
+        "psPlus": []
+      }
+    ],
+    "status": "ok",
+    "note": "มี Standard ที่ลง PS5 2 รายการ – ใช้ตัวแรกตามลำดับของร้านเป็นราคาหลัก"
+  },
+  {
+    "slug": "death-stranding-2-on-the-beach",
+    "sourceUrl": "https://www.playstation.com/th-th/games/death-stranding-2-on-the-beach/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "10001538",
+    "editions": [
+      {
+        "name": "Standard Edition",
+        "productId": "JP9000-PPSA02015_00-DS2OTB0000000001",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 2290,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": [
+          "Extra"
+        ]
+      },
+      {
+        "name": "Digital Deluxe Edition",
+        "productId": "JP9000-PPSA02015_00-DS2OTBDDE0000001",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 1667,
+          "regular": 2690,
+          "discountPercent": 38,
+          "saleEndsAt": "2026-12-21T14:59:00.000Z"
+        },
+        "psPlus": []
+      }
+    ],
+    "status": "ok",
+    "note": null
+  },
+  {
+    "slug": "demons-souls",
+    "sourceUrl": "https://www.playstation.com/th-th/games/demons-souls/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "10000368",
+    "editions": [
+      {
+        "name": "Standard Edition",
+        "productId": "HP9000-PPSA01340_00-DEMONSSOULS00000",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 2290,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": [
+          "Extra"
+        ]
+      },
+      {
+        "name": "Digital Deluxe Edition",
+        "productId": "HP9000-PPSA01340_00-DEMONSSOULSDX000",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 2890,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      }
+    ],
+    "status": "ok",
+    "note": null
+  },
+  {
+    "slug": "denshattack-ps5",
+    "sourceUrl": "https://www.playstation.com/th-th/games/denshattack/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "10015063",
+    "editions": [
+      {
+        "name": "Denshattack!",
+        "productId": "UP2660-PPSA29952_00-SIEESIEADSHA0000",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 399,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Digital Deluxe Edition",
+        "productId": "UP2660-PPSA29952_00-00DENSHATTACKDDX",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 499,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      }
+    ],
+    "status": "ok",
+    "note": null
+  },
+  {
+    "slug": "destiny-2",
+    "sourceUrl": "https://www.playstation.com/th-th/games/destiny-2/",
+    "checkedAt": "2026-12-16",
+    "conceptId": null,
+    "editions": [],
+    "status": "ambiguous",
+    "note": "หน้า Sony มี conceptId หลายตัว: 221852, 10073372"
+  },
+  {
+    "slug": "directive-8020",
+    "sourceUrl": "https://www.playstation.com/th-th/games/directive-8020/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "10008357",
+    "editions": [
+      {
+        "name": "Standard Edition",
+        "productId": "EP8253-PPSA16384_00-SMGDARKPICTURESE",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "free"
+        },
+        "psPlus": [
+          "Premium"
+        ]
+      },
+      {
+        "name": "Digital Deluxe Edition",
+        "productId": "EP8253-PPSA16384_00-SMGDARKPICSDLXB1",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 2022,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      }
+    ],
+    "status": "ok",
+    "note": null
+  },
+  {
+    "slug": "dune-awakening",
+    "sourceUrl": "https://www.playstation.com/th-th/games/dune-awakening/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "10001899",
+    "editions": [
+      {
+        "name": "Standard Edition",
+        "productId": "EP1833-PPSA02391_00-DUNEAWAKENING000",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 1701,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Deluxe Edition",
+        "productId": "EP1833-PPSA02391_00-DADELUXEEDITION0",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 2343,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Ultimate Edition",
+        "productId": "EP1833-PPSA02391_00-DAULTEDITION0000",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 2985,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      }
+    ],
+    "status": "ok",
+    "note": null
+  },
+  {
+    "slug": "ea-sports-fc-26-ps5",
+    "sourceUrl": "https://www.playstation.com/th-th/games/ea-sports-fc-26/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "10011898",
+    "editions": [
+      {
+        "name": "EA SPORTS FC™ 26 Standard Edition PS4 & PS5",
+        "productId": "UP0006-PPSA27360_00-26STANDARDBUNDLE",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 2299,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      }
+    ],
+    "status": "ok",
+    "note": null
+  },
+  {
+    "slug": "ea-sports-fc",
+    "sourceUrl": "https://www.playstation.com/th-th/games/ea-sports-fc/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "10017332",
+    "editions": [
+      {
+        "name": "Standard Edition",
+        "productId": "UP0006-PPSA34015_00-27STANDARDBUNDLE",
+        "platforms": [
+          "PS4",
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 2299,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      },
+      {
+        "name": "EA SPORTS FC 27 Lite",
+        "productId": "UP0006-PPSA34015_00-FC27FCLIVEBUNDLE",
+        "platforms": [
+          "PS4",
+          "PS5"
+        ],
+        "price": {
+          "kind": "free"
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Ultimate Edition",
+        "productId": "UP0006-PPSA34015_00-27ULTIMATEBUNDLE",
+        "platforms": [
+          "PS4",
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 1699,
+          "regular": 3399,
+          "discountPercent": 50,
+          "saleEndsAt": "2026-12-21T14:59:00.000Z"
+        },
+        "psPlus": []
+      },
+      {
+        "name": "EA SPORTS FC™ 27 Team of the Year Edition PS4 & PS5",
+        "productId": "UP0006-PPSA34015_00-FC27TOTYBUNDLE00",
+        "platforms": [
+          "PS4",
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 2985,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": [
+          "PS Plus"
+        ]
+      }
+    ],
+    "status": "ok",
+    "note": "มี Standard ที่ลง PS5 2 รายการ – ใช้ตัวแรกตามลำดับของร้านเป็นราคาหลัก"
+  },
+  {
+    "slug": "ea-sports-college-football",
+    "sourceUrl": "https://www.playstation.com/th-th/games/ea-sports-college-football/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "10016592",
+    "editions": [
+      {
+        "name": "Standard Edition",
+        "productId": "UP0006-PPSA32814_00-COLLEGEFOOTBAL27",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 2299,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      },
+      {
+        "name": "EA SPORTS™ Playoff Bundle",
+        "productId": "UP0006-PPSA32814_00-C27KICKOFFBUNDLE",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 3399,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Deluxe Edition",
+        "productId": "UP0006-PPSA32814_00-CFB27DLXEDTNBNDL",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 3399,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      },
+      {
+        "name": "MVP Bundle",
+        "productId": "UP0006-PPSA32814_00-CFB27MVPBUNDLE00",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 5199,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      }
+    ],
+    "status": "ok",
+    "note": "มี Standard ที่ลง PS5 2 รายการ – ใช้ตัวแรกตามลำดับของร้านเป็นราคาหลัก"
+  },
+  {
+    "slug": "madden-nfl",
+    "sourceUrl": "https://www.playstation.com/th-th/games/madden-nfl/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "10016736",
+    "editions": [
+      {
+        "name": "Standard Edition",
+        "productId": "UP0006-PPSA32904_00-MADDENNFL27GAME0",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 2299,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      },
+      {
+        "name": "EA SPORTS™ Playoff Bundle",
+        "productId": "UP0006-PPSA32904_00-M27KICKOFFBUNDLE",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 3399,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      },
+      {
+        "name": "EA SPORTS™ Madden NFL 27 Deluxe Edition",
+        "productId": "UP0006-PPSA32904_00-MADDEN27DELUXE00",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 3399,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      },
+      {
+        "name": "MVP Bundle",
+        "productId": "UP0006-PPSA32904_00-MADDN27MVPBUNDLE",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 5199,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      }
+    ],
+    "status": "ok",
+    "note": "มี Standard ที่ลง PS5 2 รายการ – ใช้ตัวแรกตามลำดับของร้านเป็นราคาหลัก"
+  },
+  {
+    "slug": "ea-sports-nhl",
+    "sourceUrl": "https://www.playstation.com/th-th/games/ea-sports-nhl/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "10012851",
+    "editions": [
+      {
+        "name": "NHL® 26 Standard Edition PS5",
+        "productId": "UP0006-PPSA26785_00-NHL26STANDARD000",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 2299,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      }
+    ],
+    "status": "ok",
+    "note": null
+  },
+  {
+    "slug": "ea-sports-pga-tour",
+    "sourceUrl": "https://www.playstation.com/th-th/games/ea-sports-pga-tour/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "10001789",
+    "editions": [
+      {
+        "name": "EA SPORTS™ PGA TOUR™",
+        "productId": "UP0006-PPSA02227_00-PGATOURDIGITAL23",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 2353,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Deluxe Edition",
+        "productId": "UP0006-PPSA02227_00-PSTDELUXEEDITION",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 2995,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      }
+    ],
+    "status": "ok",
+    "note": null
+  },
+  {
+    "slug": "echoes-of-aincrad",
+    "sourceUrl": "https://www.playstation.com/th-th/games/echoes-of-aincrad/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "10010956",
+    "editions": [
+      {
+        "name": "Standard Edition",
+        "productId": "JP0700-PPSA22969_00-SWORDARTONLINEV0",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 1990,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Deluxe Edition",
+        "productId": "JP0700-PPSA22969_00-SAOVEDLXEDITION0",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 2490,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Echoes of Aincrad DEMO Version",
+        "productId": "JP0700-PPSA33544_00-MAINGAMEDEMO0000",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "free"
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Ultimate Edition",
+        "productId": "JP0700-PPSA22969_00-SAOVEULTEDITION0",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 3289,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      }
+    ],
+    "status": "ok",
+    "note": null
+  },
+  {
+    "slug": "efootball",
+    "sourceUrl": "https://www.playstation.com/th-th/games/efootball/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "10002427",
+    "editions": [
+      {
+        "name": "eFootball™",
+        "productId": "HP0101-PPSA03071_00-EFOOTBALL0000000",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "free"
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Leo Messi Edition [Deluxe]",
+        "productId": "HP0101-CUSA26994_00-EDITION000000013",
+        "platforms": [
+          "PS4",
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 699,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Lamine Yamal Edition 2027",
+        "productId": "HP0101-CUSA26994_00-EDITION000000014",
+        "platforms": [
+          "PS4",
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 449,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Lamine Yamal Edition [DX]",
+        "productId": "HP0101-CUSA26994_00-EDITION000000015",
+        "platforms": [
+          "PS4",
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 699,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Leo Messi Edition 2027",
+        "productId": "HP0101-CUSA26994_00-EDITION000000012",
+        "platforms": [
+          "PS4",
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 449,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      },
+      {
+        "name": "eFootball™",
+        "productId": "HP0101-CUSA26994_00-EFOOTBALL0000000",
+        "platforms": [
+          "PS4"
+        ],
+        "price": {
+          "kind": "free"
+        },
+        "psPlus": []
+      }
+    ],
+    "status": "ok",
+    "note": null
+  },
+  {
+    "slug": "f1",
+    "sourceUrl": "https://www.playstation.com/th-th/games/f1/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "10011830",
+    "editions": [
+      {
+        "name": "Standard Edition",
+        "productId": "UP0006-PPSA24662_00-F12025PS5GAME000",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "free"
+        },
+        "psPlus": []
+      },
+      {
+        "name": "2026 Season Edition",
+        "productId": "UP0006-PPSA24662_00-2026SEASONEDITIO",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 1788,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      }
+    ],
+    "status": "ok",
+    "note": null
+  },
+  {
+    "slug": "fable",
+    "sourceUrl": "https://www.playstation.com/th-th/games/fable/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "10015869",
+    "editions": [
+      {
+        "name": "Fable Standard Edition",
+        "productId": "UP6312-PPSA31381_00-0202050640964065",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 2000,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Fable Premium Edition",
+        "productId": "UP6312-PPSA31381_00-0730774904492744",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 2999,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      }
+    ],
+    "status": "ok",
+    "note": null
+  },
+  {
+    "slug": "fall-guys-ultimate-knockout",
+    "sourceUrl": "https://www.playstation.com/th-th/games/fall-guys-ultimate-knockout/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "10003354",
+    "editions": [
+      {
+        "name": "Fall Guys",
+        "productId": "UP1477-PPSA04476_00-FALLGUYS00000000",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "free"
+        },
+        "psPlus": []
+      }
+    ],
+    "status": "ok",
+    "note": null
+  },
+  {
+    "slug": "final-fantasy-vii-revelation",
+    "sourceUrl": "https://www.playstation.com/th-th/games/final-fantasy-vii-revelation/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "10018084",
+    "editions": [
+      {
+        "name": "Standard (JP/EN ver)",
+        "productId": "JP0082-PPSA37329_00-0230363907481835",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 2290,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Trilogy  (JP/EN ver)",
+        "productId": "JP0082-PPSA37329_00-0780452152443749",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 2789,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Trilogy (TC/SC/KR ver)",
+        "productId": "HP0082-PPSA37340_00-0780452152443749",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 2789,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Standard (TC/SC/KR ver)",
+        "productId": "HP0082-PPSA37340_00-0230363907481835",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 2290,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Premium Plus (JP/EN ver)",
+        "productId": "JP0082-PPSA37329_00-0139969750985353",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 3591,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Premium (JP/EN ver)",
+        "productId": "JP0082-PPSA37329_00-0841710007780278",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 3291,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Premium (TC/SC/KR ver)",
+        "productId": "HP0082-PPSA37340_00-0841710007780278",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 3291,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Premium Plus (TC/SC/KR ver)",
+        "productId": "HP0082-PPSA37340_00-0139969750985353",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 3591,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      }
+    ],
+    "status": "ok",
+    "note": "มี Standard ที่ลง PS5 4 รายการ – ใช้ตัวแรกตามลำดับของร้านเป็นราคาหลัก"
+  },
+  {
+    "slug": "fortnite",
+    "sourceUrl": "https://www.playstation.com/th-th/games/fortnite/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "228748",
+    "editions": [
+      {
+        "name": "Fortnite",
+        "productId": "UP1477-PPSA01922_00-FNBNDL0000000000",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "free"
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Fortnite Battle Royale",
+        "productId": "UP1477-PPSA01922_00-FNBRBNDL00000000",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "free"
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Fortnite Festival",
+        "productId": "UP1477-PPSA01922_00-SPARKSBNDL000000",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "free"
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Fortnite Save the World",
+        "productId": "UP1477-PPSA01922_00-FNSTWBNDL0000000",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "free"
+        },
+        "psPlus": []
+      },
+      {
+        "name": "LEGO® Fortnite Brick Life",
+        "productId": "UP1477-PPSA01922_00-LFNBLBNDL0000000",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "free"
+        },
+        "psPlus": []
+      },
+      {
+        "name": "LEGO® Fortnite: Odyssey",
+        "productId": "UP1477-PPSA01922_00-JUNOBNDL00000000",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "free"
+        },
+        "psPlus": []
+      }
+    ],
+    "status": "ok",
+    "note": null
+  },
+  {
+    "slug": "forza-horizon-6",
+    "sourceUrl": "https://www.playstation.com/th-th/games/forza-horizon-6/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "10016335",
+    "editions": [
+      {
+        "name": "Standard Edition",
+        "productId": "UP6312-PPSA32152_00-0081086881064115",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 2000,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Deluxe Edition",
+        "productId": "UP6312-PPSA32152_00-0915536134724905",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 2900,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Premium Edition",
+        "productId": "UP6312-PPSA32152_00-0930725187413160",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 3500,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      }
+    ],
+    "status": "ok",
+    "note": "มี Standard ที่ลง PS5 2 รายการ – ใช้ตัวแรกตามลำดับของร้านเป็นราคาหลัก"
+  },
+  {
+    "slug": "genshin-impact",
+    "sourceUrl": "https://www.playstation.com/th-th/games/genshin-impact/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "10000896",
+    "editions": [
+      {
+        "name": "Genshin Impact",
+        "productId": "EP6261-PPSA02584_00-OSRELSIEEGENSHIN",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "free"
+        },
+        "psPlus": []
+      }
+    ],
+    "status": "ok",
+    "note": null
+  },
+  {
+    "slug": "ghost-of-tsushima",
+    "sourceUrl": "https://www.playstation.com/th-th/games/ghost-of-tsushima/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "235227",
+    "editions": [
+      {
+        "name": "Ghost of Tsushima DIRECTOR’S CUT",
+        "productId": "HP9000-PPSA03210_00-GHOSTDIRECTORPS5",
+        "platforms": [
+          "PS4",
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 961,
+          "regular": 2290,
+          "discountPercent": 58,
+          "saleEndsAt": "2026-12-21T14:59:00.000Z"
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Ghost of Tsushima DIRECTOR’S CUT (PlayStation Plus)",
+        "productId": "HP9000-PPSA05033_00-GHOSTDCPS5PSPLUS",
+        "platforms": [
+          "PS4",
+          "PS5"
+        ],
+        "price": null,
+        "psPlus": [
+          "Extra"
+        ]
+      },
+      {
+        "name": "Ghost of Tsushima: Legends",
+        "productId": "HP9000-PPSA03210_00-GHOSTSHIP0000000",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 690,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Ghost of Tsushima DIRECTOR’S CUT",
+        "productId": "HP9000-CUSA16972_00-GHOSTDIRECTORPS4",
+        "platforms": [
+          "PS4"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 656,
+          "regular": 1990,
+          "discountPercent": 67,
+          "saleEndsAt": "2026-12-21T14:59:00.000Z"
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Ghost of Tsushima Bonus Content",
+        "productId": "HP9000-CUSA18333_00-GHOSTBONUS000001",
+        "platforms": [
+          "PS4"
+        ],
+        "price": {
+          "kind": "free"
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Ghost of Tsushima: Legends",
+        "productId": "HP9000-CUSA16972_00-GHOSTSHIP0000001",
+        "platforms": [
+          "PS4"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 690,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      }
+    ],
+    "status": "ok",
+    "note": "มี Standard ที่ลง PS5 3 รายการ – ใช้ตัวแรกตามลำดับของร้านเป็นราคาหลัก"
+  },
+  {
+    "slug": "ghostbusters-rise-of-the-ghost-lord",
+    "sourceUrl": "https://www.playstation.com/th-th/games/ghostbusters-rise-of-the-ghost-lord/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "10007130",
+    "editions": [
+      {
+        "name": "Standard Edition",
+        "productId": "HP3384-PPSA13335_00-0714595322119373",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 1059,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Full Containment Edition",
+        "productId": "HP3384-PPSA13335_00-0219756072186278",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 1808,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      }
+    ],
+    "status": "ok",
+    "note": null
+  },
+  {
+    "slug": "god-of-war-sons-of-sparta",
+    "sourceUrl": "https://www.playstation.com/th-th/games/god-of-war-sons-of-sparta/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "10012744",
+    "editions": [
+      {
+        "name": "Standard Edition",
+        "productId": "UP9000-PPSA28997_00-SONSOFSPARTAPS50",
+        "platforms": [
+          "PS4",
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 1059,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Digital Deluxe Edition",
+        "productId": "UP9000-PPSA28997_00-SONSOFSPARTADLUX",
+        "platforms": [
+          "PS4",
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 1380,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      }
+    ],
+    "status": "ok",
+    "note": null
+  },
+  {
+    "slug": "gothic-1-remake",
+    "sourceUrl": "https://www.playstation.com/th-th/games/gothic-1-remake/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "10005976",
+    "editions": [
+      {
+        "name": "Standard",
+        "productId": "EP4389-PPSA09827_00-GOTHIC1REMAKE000",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 2022,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Gothic 1 Remake - Demo",
+        "productId": "EP4389-PPSA29309_00-GOTHICREMAKEDEMO",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "free"
+        },
+        "psPlus": []
+      }
+    ],
+    "status": "ok",
+    "note": null
+  },
+  {
+    "slug": "gran-turismo-7",
+    "sourceUrl": "https://www.playstation.com/th-th/games/gran-turismo-7/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "10000956",
+    "editions": [
+      {
+        "name": "Standard Edition",
+        "productId": "HP9000-PPSA01318_00-GT7STD0000000PS5",
+        "platforms": [
+          "PS4",
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 961,
+          "regular": 2290,
+          "discountPercent": 58,
+          "saleEndsAt": "2026-12-21T14:59:00.000Z"
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Digital Deluxe Edition",
+        "productId": "HP9000-PPSA01318_00-GT7DDE0000000PS5",
+        "platforms": [
+          "PS4",
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 2890,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Standard Edition",
+        "productId": "HP9000-CUSA24771_00-GT7STD0000000PS4",
+        "platforms": [
+          "PS4"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 656,
+          "regular": 1990,
+          "discountPercent": 67,
+          "saleEndsAt": "2026-12-21T14:59:00.000Z"
+        },
+        "psPlus": []
+      }
+    ],
+    "status": "ok",
+    "note": null
+  },
+  {
+    "slug": "grand-theft-auto-vi",
+    "sourceUrl": "https://www.playstation.com/th-th/games/grand-theft-auto-vi/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "10000730",
+    "editions": [
+      {
+        "name": "Standard Edition",
+        "productId": "EP1004-PPSA01547_00-GTAVISTANDARD001",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 2690,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Ultimate Edition",
+        "productId": "EP1004-PPSA01547_00-GTAVIULTIMATE001",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 3390,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      }
+    ],
+    "status": "ok",
+    "note": null
+  },
+  {
+    "slug": "gundam-rogue-orbit",
+    "sourceUrl": "https://www.playstation.com/th-th/games/gundam-rogue-orbit/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "10006022",
+    "editions": [
+      {
+        "name": "Standard Edition",
+        "productId": "JP0700-PPSA09840_00-MAINGAME00000000",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 1790,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Deluxe Edition",
+        "productId": "JP0700-PPSA09840_00-GUNRODLXEDITION0",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 2490,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      }
+    ],
+    "status": "ok",
+    "note": null
+  },
+  {
+    "slug": "halo-campaign-evolved",
+    "sourceUrl": "https://www.playstation.com/th-th/games/halo-campaign-evolved/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "10013884",
+    "editions": [
+      {
+        "name": "Standard Edition",
+        "productId": "UP6312-PPSA28038_00-0375433414453693",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 1600,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Premium Edition",
+        "productId": "UP6312-PPSA28038_00-0852289516883701",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 2200,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      }
+    ],
+    "status": "ok",
+    "note": null
+  },
+  {
+    "slug": "helldivers-2",
+    "sourceUrl": "https://www.playstation.com/th-th/games/helldivers-2/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "10000657",
+    "editions": [
+      {
+        "name": "Standard Edition",
+        "productId": "HP9000-PPSA06020_00-HELLDIVERS200000",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 1290,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": [
+          "Extra"
+        ]
+      },
+      {
+        "name": "Super Citizen Edition",
+        "productId": "HP9000-PPSA06020_00-HELLDIVERS2SCE00",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 1492,
+          "regular": 1990,
+          "discountPercent": 25,
+          "saleEndsAt": "2026-12-21T14:59:00.000Z"
+        },
+        "psPlus": []
+      }
+    ],
+    "status": "ok",
+    "note": null
+  },
+  {
+    "slug": "honkai-star-rail",
+    "sourceUrl": "https://www.playstation.com/th-th/games/honkai-star-rail/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "10005275",
+    "editions": [
+      {
+        "name": "Honkai: Star Rail",
+        "productId": "EP7476-PPSA08458_00-OSSIEESTARRAIL00",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "free"
+        },
+        "psPlus": []
+      }
+    ],
+    "status": "ok",
+    "note": null
+  },
+  {
+    "slug": "horizon-call-of-the-mountain",
+    "sourceUrl": "https://www.playstation.com/th-th/games/horizon-call-of-the-mountain/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "10004029",
+    "editions": [
+      {
+        "name": "Horizon Call of the Mountain™",
+        "productId": "HP9000-PPSA09557_00-HZVRCALLMOUNTAIN",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "free"
+        },
+        "psPlus": []
+      }
+    ],
+    "status": "ok",
+    "note": null
+  },
+  {
+    "slug": "horizon-zero-dawn",
+    "sourceUrl": "https://www.playstation.com/th-th/games/horizon-zero-dawn/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "221727",
+    "editions": [
+      {
+        "name": "Horizon Zero Dawn™ Remastered",
+        "productId": "UP9000-PPSA13428_00-HORIZONREMASTERA",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 1690,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": [
+          "Extra"
+        ]
+      },
+      {
+        "name": "Horizon Zero Dawn™",
+        "productId": "HP9000-CUSA05682_00-ASIAPLACEHOLDER0",
+        "platforms": [
+          "PS4"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 845,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Horizon Zero Dawn™: Complete Edition PlayStation®Hits",
+        "productId": "HP9000-CUSA10218_00-HRZCE00000000000",
+        "platforms": [
+          "PS4"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 1290,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": [
+          "Extra"
+        ]
+      }
+    ],
+    "status": "ok",
+    "note": null
+  },
+  {
+    "slug": "hot-wheels-infinite-rush-ps5",
+    "sourceUrl": "https://www.playstation.com/th-th/games/hot-wheels-infinite-rush/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "10010731",
+    "editions": [
+      {
+        "name": "Standard Edition",
+        "productId": "EP4356-PPSA22408_00-HWINFINITERUSH00",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 1701,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Deluxe Edition",
+        "productId": "EP4356-PPSA22408_00-HWINFINITERUSHDX",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 2664,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Ultimate Edition",
+        "productId": "EP4356-PPSA22408_00-HWINFINITERUSHUL",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 3306,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      }
+    ],
+    "status": "ok",
+    "note": null
+  },
+  {
+    "slug": "infinity-nikki",
+    "sourceUrl": "https://www.playstation.com/th-th/games/infinity-nikki/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "10004842",
+    "editions": [
+      {
+        "name": "Infinity Nikki",
+        "productId": "HB0901-PPSA26357_00-PRODUCTIONGLOBAL",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "free"
+        },
+        "psPlus": []
+      }
+    ],
+    "status": "ok",
+    "note": null
+  },
+  {
+    "slug": "invincible-vs",
+    "sourceUrl": "https://www.playstation.com/th-th/games/invincible-vs/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "10015370",
+    "editions": [
+      {
+        "name": "Standard Edition",
+        "productId": "UP2908-PPSA30568_00-INVINCIBLEVSMAIN",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 1059,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Omni-Edition",
+        "productId": "UP2908-PPSA30568_00-INVINCIBLEVSOMNI",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 1701,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Deluxe Edition",
+        "productId": "UP2908-PPSA30568_00-INVINCIBLEVSDLXE",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 1380,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      }
+    ],
+    "status": "ok",
+    "note": "มี Standard ที่ลง PS5 2 รายการ – ใช้ตัวแรกตามลำดับของร้านเป็นราคาหลัก"
+  },
+  {
+    "slug": "kiln",
+    "sourceUrl": "https://www.playstation.com/th-th/games/kiln/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "10017667",
+    "editions": [
+      {
+        "name": "Kiln",
+        "productId": "UP6312-PPSA34512_00-KILN000000000000",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 364,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Kiln Fired Up Edition",
+        "productId": "UP6312-PPSA34512_00-KILN000000000003",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 364,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      }
+    ],
+    "status": "ok",
+    "note": null
+  },
+  {
+    "slug": "lego-fortnite",
+    "sourceUrl": "https://www.playstation.com/th-th/games/lego-fortnite/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "228748",
+    "editions": [
+      {
+        "name": "Fortnite",
+        "productId": "UP1477-PPSA01922_00-FNBNDL0000000000",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "free"
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Fortnite Battle Royale",
+        "productId": "UP1477-PPSA01922_00-FNBRBNDL00000000",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "free"
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Fortnite Festival",
+        "productId": "UP1477-PPSA01922_00-SPARKSBNDL000000",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "free"
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Fortnite Save the World",
+        "productId": "UP1477-PPSA01922_00-FNSTWBNDL0000000",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "free"
+        },
+        "psPlus": []
+      },
+      {
+        "name": "LEGO® Fortnite Brick Life",
+        "productId": "UP1477-PPSA01922_00-LFNBLBNDL0000000",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "free"
+        },
+        "psPlus": []
+      },
+      {
+        "name": "LEGO® Fortnite: Odyssey",
+        "productId": "UP1477-PPSA01922_00-JUNOBNDL00000000",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "free"
+        },
+        "psPlus": []
+      }
+    ],
+    "status": "ok",
+    "note": null
+  },
+  {
+    "slug": "lego-horizon-adventures",
+    "sourceUrl": "https://www.playstation.com/th-th/games/lego-horizon-adventures/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "10007722",
+    "editions": [
+      {
+        "name": "Standard Edition",
+        "productId": "EP9000-PPSA14632_00-LEGOHZNADVENTURE",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 1290,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": [
+          "Extra"
+        ]
+      },
+      {
+        "name": "Digital Deluxe Edition",
+        "productId": "EP9000-PPSA14632_00-LEGOHORIZONDELUX",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 1691,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      }
+    ],
+    "status": "ok",
+    "note": null
+  },
+  {
+    "slug": "lost-soul-aside",
+    "sourceUrl": "https://www.playstation.com/th-th/games/lost-soul-aside/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "10012778",
+    "editions": [
+      {
+        "name": "Standard Edition",
+        "productId": "HP9000-PPSA26358_00-LOSTSOULASIDE000",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 1990,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": [
+          "Premium"
+        ]
+      },
+      {
+        "name": "Digital Deluxe Edition",
+        "productId": "HP9000-PPSA26358_00-LOSTSOULASIDEDDE",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 1122,
+          "regular": 2290,
+          "discountPercent": 51,
+          "saleEndsAt": "2026-12-21T14:59:00.000Z"
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Lost Soul Aside™ demo",
+        "productId": "HP9000-PPSA31743_00-0000000000000000",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "free"
+        },
+        "psPlus": []
+      }
+    ],
+    "status": "ok",
+    "note": null
+  },
+  {
+    "slug": "marathon",
+    "sourceUrl": "https://www.playstation.com/th-th/games/marathon/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "10008864",
+    "editions": [
+      {
+        "name": "Marathon",
+        "productId": "JP9200-PPSA24487_00-MARBUNDLE0000001",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "free"
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Deluxe Edition",
+        "productId": "JP9200-PPSA24487_00-MARBUNDLE0000003",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 1499,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Deluxe Upgrade",
+        "productId": "JP9200-PPSA24487_00-MARDELUXEUPGRADE",
+        "platforms": [
+          "PS5"
+        ],
+        "price": null,
+        "psPlus": []
+      }
+    ],
+    "status": "ok",
+    "note": null
+  },
+  {
+    "slug": "marvel-rivals",
+    "sourceUrl": "https://www.playstation.com/th-th/games/marvel-rivals/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "10010451",
+    "editions": [
+      {
+        "name": "Marvel Rivals",
+        "productId": "UB0335-PPSA21669_00-0320312678245089",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "free"
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Marvel Rivals",
+        "productId": "UB1229-CUSA55048_00-0731814509669742",
+        "platforms": [
+          "PS4"
+        ],
+        "price": {
+          "kind": "free"
+        },
+        "psPlus": []
+      }
+    ],
+    "status": "ok",
+    "note": null
+  },
+  {
+    "slug": "marvel-tokon-fighting-souls",
+    "sourceUrl": "https://www.playstation.com/th-th/games/marvel-tokon-fighting-souls/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "10008019",
+    "editions": [
+      {
+        "name": "Standard Edition",
+        "productId": "JP9000-PPSA15595_00-MTFS000000000000",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 1990,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": [
+          "Premium"
+        ]
+      },
+      {
+        "name": "Ultimate Edition",
+        "productId": "JP9000-PPSA15595_00-MTFSUE0000000000",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 2373,
+          "regular": 3390,
+          "discountPercent": 30,
+          "saleEndsAt": "2026-12-21T14:59:00.000Z"
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Digital Deluxe Edition",
+        "productId": "JP9000-PPSA15595_00-MTFSDDE000000000",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 2849,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      }
+    ],
+    "status": "ok",
+    "note": null
+  },
+  {
+    "slug": "marvels-spider-man-2",
+    "sourceUrl": "https://www.playstation.com/th-th/games/marvels-spider-man-2/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "10002456",
+    "editions": [
+      {
+        "name": "Standard Edition",
+        "productId": "HP9000-PPSA08340_00-MARVELSPIDERMAN2",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 2290,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": [
+          "Extra"
+        ]
+      },
+      {
+        "name": "Digital Deluxe Edition",
+        "productId": "HP9000-PPSA08340_00-MSM2DDE000000000",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 1295,
+          "regular": 2590,
+          "discountPercent": 50,
+          "saleEndsAt": "2026-12-21T14:59:00.000Z"
+        },
+        "psPlus": []
+      }
+    ],
+    "status": "ok",
+    "note": null
+  },
+  {
+    "slug": "marvels-spider-man-miles-morales",
+    "sourceUrl": "https://www.playstation.com/th-th/games/marvels-spider-man-miles-morales/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "10000649",
+    "editions": [
+      {
+        "name": "Standard Edition",
+        "productId": "HP9000-PPSA01419_00-MARVELSSMMORALES",
+        "platforms": [
+          "PS4",
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 1808,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": [
+          "Extra"
+        ]
+      },
+      {
+        "name": "Ultimate Edition",
+        "productId": "HP9000-PPSA01419_00-MARVELSSMMDDE000",
+        "platforms": [
+          "PS4",
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 2290,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      }
+    ],
+    "status": "ok",
+    "note": null
+  },
+  {
+    "slug": "marvels-wolverine",
+    "sourceUrl": "https://www.playstation.com/th-th/games/marvels-wolverine/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "10002861",
+    "editions": [
+      {
+        "name": "Standard Edition",
+        "productId": "UP9000-PPSA03671_00-MARVELSWOLVERINE",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 2290,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Digital Deluxe Edition",
+        "productId": "UP9000-PPSA03671_00-WOLVERINEDELUXE0",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 2690,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      }
+    ],
+    "status": "ok",
+    "note": null
+  },
+  {
+    "slug": "metal-gear-solid-master-collection-vol-2",
+    "sourceUrl": "https://www.playstation.com/th-th/games/metal-gear-solid-master-collection-vol-2/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "10009075",
+    "editions": [
+      {
+        "name": "METAL GEAR SOLID: MASTER COLLECTION Vol.2",
+        "productId": "UP0101-PPSA18194_00-MGSCOLLECTION002",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 1380,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      },
+      {
+        "name": "METAL GEAR SOLID 4: Guns of the Patriots - Master Collection Version",
+        "productId": "UP0101-PPSA18194_00-METALGEARSOLID04",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 850,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      },
+      {
+        "name": "METAL GEAR SOLID: Peace Walker - Master Collection Version",
+        "productId": "UP0101-PPSA18216_00-METALGEARSOLIDPW",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 531,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      }
+    ],
+    "status": "ok",
+    "note": "มี Standard ที่ลง PS5 3 รายการ – ใช้ตัวแรกตามลำดับของร้านเป็นราคาหลัก"
+  },
+  {
+    "slug": "minecraft-dungeons-ii-ps5",
+    "sourceUrl": "https://www.playstation.com/th-th/games/minecraft-dungeons-ii/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "10008220",
+    "editions": [
+      {
+        "name": "Standard Edition",
+        "productId": "EP4433-PPSA16064_00-SWPS500000000000",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 899,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Deluxe Edition",
+        "productId": "EP4433-PPSA16064_00-0424848725030098",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 1499,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      }
+    ],
+    "status": "ok",
+    "note": null
+  },
+  {
+    "slug": "mlb-the-show",
+    "sourceUrl": "https://www.playstation.com/th-th/games/mlb-the-show/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "10015430",
+    "editions": [
+      {
+        "name": "Standard Edition",
+        "productId": "UP9000-PPSA30630_00-MLBTHESHOW26SHIP",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 676,
+          "regular": 1691,
+          "discountPercent": 60,
+          "saleEndsAt": "2026-12-21T14:59:00.000Z"
+        },
+        "psPlus": [
+          "Premium"
+        ]
+      },
+      {
+        "name": "Digital Deluxe Edition",
+        "productId": "UP9000-PPSA30630_00-MLBTHESHOW26DGDL",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 1290,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      }
+    ],
+    "status": "ok",
+    "note": null
+  },
+  {
+    "slug": "mouse-p-i-for-hire-ps5",
+    "sourceUrl": "https://www.playstation.com/th-th/games/mouse-p-i-for-hire/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "10012945",
+    "editions": [
+      {
+        "name": "MOUSE: P.I. For Hire",
+        "productId": "UP2430-PPSA26578_00-PLYXFUMIMOUSEPS5",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 1059,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      }
+    ],
+    "status": "ok",
+    "note": null
+  },
+  {
+    "slug": "mouthwashing",
+    "sourceUrl": "https://www.playstation.com/th-th/games/mouthwashing/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "10014081",
+    "editions": [
+      {
+        "name": "Mouthwashing",
+        "productId": "UP7176-PPSA34836_00-0893827677310778",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 364,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Mouthwashing",
+        "productId": "UP7176-CUSA57726_00-0251100268419666",
+        "platforms": [
+          "PS4"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 364,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      }
+    ],
+    "status": "ok",
+    "note": null
+  },
+  {
+    "slug": "nba-2k",
+    "sourceUrl": "https://www.playstation.com/th-th/games/nba-2k/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "10018502",
+    "editions": [
+      {
+        "name": "Standard Edition",
+        "productId": "UP1001-PPSA35889_00-NBA2K27000000000",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 2390,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": [
+          "Premium"
+        ]
+      },
+      {
+        "name": "Vice City Edition",
+        "productId": "UP1001-PPSA35889_00-NBA2K27HOLIDAYED",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 2750,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": [
+          "PS Plus"
+        ]
+      },
+      {
+        "name": "Deluxe Edition",
+        "productId": "UP1001-PPSA35889_00-NBA2K27SUPERED00",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 3789,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      }
+    ],
+    "status": "ok",
+    "note": null
+  },
+  {
+    "slug": "no-mans-sky",
+    "sourceUrl": "https://www.playstation.com/th-th/games/no-mans-sky/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "216600",
+    "editions": [
+      {
+        "name": "No Man's Sky PS4 & PS5",
+        "productId": "HP2034-PPSA02112_00-NOMANSSKYHG00001",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 2022,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      }
+    ],
+    "status": "ok",
+    "note": null
+  },
+  {
+    "slug": "onimusha-way-of-the-sword-ps5",
+    "sourceUrl": "https://www.playstation.com/th-th/games/onimusha-way-of-the-sword/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "10013248",
+    "editions": [
+      {
+        "name": "Standard Edition",
+        "productId": "UP0102-PPSA27836_00-0000000000000001",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 1890,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": [
+          "Premium"
+        ]
+      },
+      {
+        "name": "Onimusha: Way of the Sword DEMO",
+        "productId": "UP0102-PPSA27836_00-DEMO000000000002",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "free"
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Premium Deluxe Edition",
+        "productId": "UP0102-PPSA27836_00-0000000000000003",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 2390,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Deluxe Edition",
+        "productId": "UP0102-PPSA27836_00-0000000000000002",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 2190,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      }
+    ],
+    "status": "ok",
+    "note": "มี Standard ที่ลง PS5 2 รายการ – ใช้ตัวแรกตามลำดับของร้านเป็นราคาหลัก"
+  },
+  {
+    "slug": "overwatch-ps5",
+    "sourceUrl": "https://www.playstation.com/th-th/games/overwatch/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "216627",
+    "editions": [
+      {
+        "name": "Overwatch®",
+        "productId": "UP0002-PPSA07805_00-OWORIGINS0000000",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "free"
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Overwatch®",
+        "productId": "UP0002-CUSA01842_00-OWORIGINS0000000",
+        "platforms": [
+          "PS4"
+        ],
+        "price": {
+          "kind": "free"
+        },
+        "psPlus": []
+      }
+    ],
+    "status": "ok",
+    "note": null
+  },
+  {
+    "slug": "palworld",
+    "sourceUrl": "https://www.playstation.com/th-th/games/palworld/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "10011027",
+    "editions": [
+      {
+        "name": "Palworld",
+        "productId": "UP6360-PPSA23126_00-0112788005082769",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 845,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": [
+          "Premium"
+        ]
+      }
+    ],
+    "status": "ok",
+    "note": null
+  },
+  {
+    "slug": "persona-4-revival",
+    "sourceUrl": "https://www.playstation.com/th-th/games/persona-4-revival/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "10011107",
+    "editions": [
+      {
+        "name": "Persona 4 Revival",
+        "productId": "JP0005-PPSA23593_00-APPLICATION00000",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 1890,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Digital Premium Edition",
+        "productId": "JP0005-PPSA23593_00-ADDCONTENT000015",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 2789,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Digital Deluxe Edition",
+        "productId": "JP0005-PPSA23593_00-ADDCONTENT000014",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 2340,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      }
+    ],
+    "status": "ok",
+    "note": null
+  },
+  {
+    "slug": "pga-tour-2k",
+    "sourceUrl": "https://www.playstation.com/th-th/games/pga-tour-2k/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "10008972",
+    "editions": [
+      {
+        "name": "Standard Edition",
+        "productId": "UP1001-PPSA17952_00-PGATOUR2K25GBL00",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 1280,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      },
+      {
+        "name": "PGA TOUR 2K25 First Look",
+        "productId": "UP1001-PPSA24544_00-PGATOUR2K25DEMO0",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "free"
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Legend Edition Year 2",
+        "productId": "UP1001-PPSA17952_00-PGA2K25LEGENDYR2",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 2219,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Pro Edition",
+        "productId": "UP1001-PPSA17952_00-PGA2K25PRO000000",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 1898,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      }
+    ],
+    "status": "ok",
+    "note": null
+  },
+  {
+    "slug": "phantom-blade-zero",
+    "sourceUrl": "https://www.playstation.com/th-th/games/phantom-blade-zero/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "10017620",
+    "editions": [
+      {
+        "name": "Standard Edition",
+        "productId": "UB2134-PPSA34579_00-0622032276386943",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 1491,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": [
+          "Premium"
+        ]
+      },
+      {
+        "name": "Digital Deluxe Edition",
+        "productId": "UB2134-PPSA34579_00-0679049422108833",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 1890,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      }
+    ],
+    "status": "ok",
+    "note": null
+  },
+  {
+    "slug": "playerunknowns-battlegrounds",
+    "sourceUrl": "https://www.playstation.com/th-th/games/playerunknowns-battlegrounds/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "232860",
+    "editions": [
+      {
+        "name": "PUBG: BATTLEGROUNDS",
+        "productId": "UP5082-PPSA27363_00-PUBGPS5000000000",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "free"
+        },
+        "psPlus": []
+      }
+    ],
+    "status": "ok",
+    "note": null
+  },
+  {
+    "slug": "ratchet-and-clank-rift-apart",
+    "sourceUrl": "https://www.playstation.com/th-th/games/ratchet-and-clank-rift-apart/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "10000669",
+    "editions": [
+      {
+        "name": "Standard Edition",
+        "productId": "HP9000-PPSA01476_00-RATCHETCLANKRIFT",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 2290,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": [
+          "Extra"
+        ]
+      },
+      {
+        "name": "Digital Deluxe Edition",
+        "productId": "HP9000-PPSA01476_00-RIFTDIGITALDELUX",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 1295,
+          "regular": 2590,
+          "discountPercent": 50,
+          "saleEndsAt": "2026-12-21T14:59:00.000Z"
+        },
+        "psPlus": []
+      }
+    ],
+    "status": "ok",
+    "note": null
+  },
+  {
+    "slug": "rayman-legends-retold",
+    "sourceUrl": "https://www.playstation.com/th-th/games/rayman-legends-retold/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "10017364",
+    "editions": [
+      {
+        "name": "Rayman Legends Retold",
+        "productId": "EP0001-PPSA34056_00-STBSTD0000000000",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 1390,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Deluxe Edition",
+        "productId": "EP0001-PPSA34056_00-STBDLX0000000000",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 1691,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Rayman Legends Retold - Deluxe Upgrade",
+        "productId": "EP0001-PPSA34056_00-STBDLXUP00000000",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 339,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      }
+    ],
+    "status": "ok",
+    "note": null
+  },
+  {
+    "slug": "reanimal",
+    "sourceUrl": "https://www.playstation.com/th-th/games/reanimal/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "10010999",
+    "editions": [
+      {
+        "name": "Standard",
+        "productId": "EP4389-PPSA23372_00-ANIMALGAMEGLOBAL",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "free"
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Digital Deluxe Edition",
+        "productId": "EP4389-PPSA23372_00-REANIMALDIGDELUX",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 2022,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      },
+      {
+        "name": "REANIMAL DEMO",
+        "productId": "EP4389-PPSA29683_00-REANIMALGAMEDEMO",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "free"
+        },
+        "psPlus": []
+      }
+    ],
+    "status": "ok",
+    "note": null
+  },
+  {
+    "slug": "rematch",
+    "sourceUrl": "https://www.playstation.com/th-th/games/rematch/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "10011349",
+    "editions": [
+      {
+        "name": "REMATCH",
+        "productId": "EP2566-PPSA23770_00-REMATCH000000PS5",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 845,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      },
+      {
+        "name": "ELITE EDITION",
+        "productId": "EP2566-PPSA23770_00-REMATCHULTIMATE0",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 594,
+          "regular": 1487,
+          "discountPercent": 60,
+          "saleEndsAt": "2026-12-21T14:59:00.000Z"
+        },
+        "psPlus": []
+      },
+      {
+        "name": "PRO EDITION",
+        "productId": "EP2566-PPSA23770_00-REMATCHDELUXE000",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 1166,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      }
+    ],
+    "status": "ok",
+    "note": null
+  },
+  {
+    "slug": "resident-evil-4-remake",
+    "sourceUrl": "https://www.playstation.com/th-th/games/resident-evil-4-remake/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "10004473",
+    "editions": [
+      {
+        "name": "Standard Edition",
+        "productId": "HP0102-PPSA09418_00-RE4RMAINGAME0000",
+        "platforms": [
+          "PS4",
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 1398,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Remake Trilogy",
+        "productId": "HP0102-PPSA09418_00-BHB0000000000003",
+        "platforms": [
+          "PS4",
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 1890,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Gold Edition",
+        "productId": "HP0102-PPSA09418_00-RE4GOLDEDITION00",
+        "platforms": [
+          "PS4",
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 1683,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Resident Evil 4 Chainsaw Demo PS4 & PS5",
+        "productId": "HP0102-PPSA13659_00-RE4RDEMO00000000",
+        "platforms": [
+          "PS4",
+          "PS5"
+        ],
+        "price": {
+          "kind": "free"
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Resident Evil 4 VR Mode Gameplay Demo",
+        "productId": "HP0102-PPSA19002_00-RE4RDEMOVR000000",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "free"
+        },
+        "psPlus": []
+      }
+    ],
+    "status": "ok",
+    "note": null
+  },
+  {
+    "slug": "resonance-a-plague-tale-legacy",
+    "sourceUrl": "https://www.playstation.com/th-th/games/resonance-a-plague-tale-legacy/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "10015413",
+    "editions": [
+      {
+        "name": "Resonance: A Plague Tale Legacy",
+        "productId": "EP4133-PPSA30601_00-RESONANCEAPLAGUE",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 2022,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": [
+          "Premium"
+        ]
+      }
+    ],
+    "status": "ok",
+    "note": null
+  },
+  {
+    "slug": "returnal",
+    "sourceUrl": "https://www.playstation.com/th-th/games/returnal/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "10000176",
+    "editions": [
+      {
+        "name": "Standard Edition",
+        "productId": "HP9000-PPSA01287_00-RETURNALGAME0001",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 2290,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": [
+          "Extra"
+        ]
+      },
+      {
+        "name": "Digital Deluxe Edition",
+        "productId": "HP9000-PPSA01287_00-RETURNALDDE00001",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 1295,
+          "regular": 2590,
+          "discountPercent": 50,
+          "saleEndsAt": "2026-12-21T14:59:00.000Z"
+        },
+        "psPlus": []
+      }
+    ],
+    "status": "ok",
+    "note": null
+  },
+  {
+    "slug": "rise-of-the-ronin",
+    "sourceUrl": "https://www.playstation.com/th-th/games/rise-of-the-ronin/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "10003386",
+    "editions": [
+      {
+        "name": "Standard Edition",
+        "productId": "HP9000-PPSA04558_00-RONINFULLGAME001",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 2290,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": [
+          "Extra"
+        ]
+      },
+      {
+        "name": "Rise of the Ronin™ Demo",
+        "productId": "HP9000-PPSA04558_00-RONINDEMO0000000",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "free"
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Digital Deluxe Edition",
+        "productId": "HP9000-PPSA04558_00-RONINDDELUXE0001",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 1709,
+          "regular": 2590,
+          "discountPercent": 34,
+          "saleEndsAt": "2026-12-21T14:59:00.000Z"
+        },
+        "psPlus": []
+      }
+    ],
+    "status": "ok",
+    "note": "มี Standard ที่ลง PS5 2 รายการ – ใช้ตัวแรกตามลำดับของร้านเป็นราคาหลัก"
+  },
+  {
+    "slug": "roblox",
+    "sourceUrl": "https://www.playstation.com/th-th/games/roblox/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "223118",
+    "editions": [
+      {
+        "name": "Roblox",
+        "productId": "UP1821-PPSA10990_00-1887411884729257",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "free"
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Roblox",
+        "productId": "UP1821-CUSA06122_00-0000040810600000",
+        "platforms": [
+          "PS4"
+        ],
+        "price": {
+          "kind": "free"
+        },
+        "psPlus": []
+      }
+    ],
+    "status": "ok",
+    "note": null
+  },
+  {
+    "slug": "sackboy-a-big-adventure",
+    "sourceUrl": "https://www.playstation.com/th-th/games/sackboy-a-big-adventure/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "10000177",
+    "editions": [
+      {
+        "name": "Standard Edition",
+        "productId": "HP9000-PPSA01292_00-SACKBOYADVENTURE",
+        "platforms": [
+          "PS4",
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 1990,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": [
+          "Extra"
+        ]
+      },
+      {
+        "name": "Digital Deluxe Edition",
+        "productId": "HP9000-PPSA01292_00-DIGITALDELUXE001",
+        "platforms": [
+          "PS4",
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 961,
+          "regular": 2290,
+          "discountPercent": 58,
+          "saleEndsAt": "2026-12-21T14:59:00.000Z"
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Sackboy: A Big Adventure - Digital Deluxe Edition Upgrade",
+        "productId": "HP9000-PPSA01292_00-DIGITALDELUXEUPG",
+        "platforms": [
+          "PS4",
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 300,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      }
+    ],
+    "status": "ok",
+    "note": null
+  },
+  {
+    "slug": "saros",
+    "sourceUrl": "https://www.playstation.com/th-th/games/saros/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "10005069",
+    "editions": [
+      {
+        "name": "Standard Edition",
+        "productId": "HP9000-PPSA07634_00-SAROS00000000000",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 2290,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": [
+          "Premium"
+        ]
+      },
+      {
+        "name": "Digital Deluxe Edition",
+        "productId": "HP9000-PPSA07634_00-SAROSDELUXE00000",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 2690,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      }
+    ],
+    "status": "ok",
+    "note": null
+  },
+  {
+    "slug": "screamer",
+    "sourceUrl": "https://www.playstation.com/th-th/games/screamer/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "10012598",
+    "editions": [
+      {
+        "name": "Screamer",
+        "productId": "EP4356-PPSA26092_00-SCREAMERFULLGAME",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 2022,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": [
+          "Premium"
+        ]
+      },
+      {
+        "name": "Screamer - Demo",
+        "productId": "EP4356-PPSA37211_00-SCREAMERDEMO0000",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "free"
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Digital Deluxe Edition",
+        "productId": "EP4356-PPSA26092_00-SCREAMERDELUXEED",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 2343,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      }
+    ],
+    "status": "ok",
+    "note": null
+  },
+  {
+    "slug": "silent-hill-townfall",
+    "sourceUrl": "https://www.playstation.com/th-th/games/silent-hill-townfall/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "10016947",
+    "editions": [
+      {
+        "name": "Standard Edition",
+        "productId": "JP0101-PPSA33286_00-TOWNFALLSIEJ0000",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 1484,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Deluxe Edition",
+        "productId": "JP0101-PPSA33286_00-SHTOWNFALLDELUXE",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 1805,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      }
+    ],
+    "status": "ok",
+    "note": null
+  },
+  {
+    "slug": "skate",
+    "sourceUrl": "https://www.playstation.com/th-th/games/skate/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "10006353",
+    "editions": [
+      {
+        "name": "skate.™",
+        "productId": "UP0006-PPSA10793_00-SKATEPS5GAME0000",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "free"
+        },
+        "psPlus": []
+      }
+    ],
+    "status": "ok",
+    "note": null
+  },
+  {
+    "slug": "smite-2",
+    "sourceUrl": "https://www.playstation.com/th-th/games/smite-2/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "10009245",
+    "editions": [
+      {
+        "name": "SMITE 2",
+        "productId": "UP0334-PPSA18619_00-SMITE2XXXXXXXXXX",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "free"
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Deluxe Founder's Edition",
+        "productId": "UP0334-PPSA18619_00-S2DELUXEFOUNDERB",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 2022,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      },
+      {
+        "name": "SMITE 2 Founder's Edition",
+        "productId": "UP0334-PPSA18619_00-S2FOUNDERSEDITIB",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 1059,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Ultimate Founder's Edition",
+        "productId": "UP0334-PPSA18619_00-S2ULTIMATEFOUNDB",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 3306,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      }
+    ],
+    "status": "ok",
+    "note": null
+  },
+  {
+    "slug": "south-of-midnight",
+    "sourceUrl": "https://www.playstation.com/th-th/games/south-of-midnight/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "10014874",
+    "editions": [
+      {
+        "name": "Standard Edition",
+        "productId": "UP6312-PPSA29642_00-0514019496666397",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 1166,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Premium Edition",
+        "productId": "UP6312-PPSA29642_00-0031868794271950",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 1380,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      }
+    ],
+    "status": "ok",
+    "note": null
+  },
+  {
+    "slug": "spyro-a-realm-beyond",
+    "sourceUrl": "https://www.playstation.com/th-th/games/spyro-a-realm-beyond/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "10012907",
+    "editions": [
+      {
+        "name": "Spyro™ Standard",
+        "productId": "UP0002-PPSA26526_00-SARBGAME00000001",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 1691,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Spyro™ Deluxe",
+        "productId": "UP0002-PPSA26526_00-SPYROARBDELUXE00",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 2000,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Realms and Reignited Bundle",
+        "productId": "UP0002-PPSA26526_00-SPYRODELUXESRT00",
+        "platforms": [
+          "PS4",
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 2290,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      }
+    ],
+    "status": "ok",
+    "note": null
+  },
+  {
+    "slug": "star-wars-galactic-racer",
+    "sourceUrl": "https://www.playstation.com/th-th/games/star-wars-galactic-racer/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "10014146",
+    "editions": [
+      {
+        "name": "Standard Edition",
+        "productId": "UP8737-PPSA28416_00-SWGALACTICRACER1",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 2022,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": [
+          "Premium"
+        ]
+      },
+      {
+        "name": "Deluxe Edition",
+        "productId": "UP8737-PPSA28416_00-SWGRDELUXEBUNDLE",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 2664,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      }
+    ],
+    "status": "ok",
+    "note": null
+  },
+  {
+    "slug": "stellar-blade",
+    "sourceUrl": "https://www.playstation.com/th-th/games/stellar-blade/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "10006891",
+    "editions": [
+      {
+        "name": "Standard Edition",
+        "productId": "HP9000-PPSA13198_00-STELLARBLADE0000",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 2290,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": [
+          "Premium"
+        ]
+      },
+      {
+        "name": "Complete Edition",
+        "productId": "HP9000-PPSA13198_00-STELLARBLADECE00",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 2990,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      }
+    ],
+    "status": "ok",
+    "note": null
+  },
+  {
+    "slug": "stranger-than-heaven",
+    "sourceUrl": "https://www.playstation.com/th-th/games/stranger-than-heaven/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "10017939",
+    "editions": [
+      {
+        "name": "Standard Edition",
+        "productId": "JP0177-PPSA34972_00-MAINGAME00000000",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 1890,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      },
+      {
+        "name": "DELUXE EDITION",
+        "productId": "JP0177-PPSA34972_00-DELUXEEDITION000",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 2490,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      }
+    ],
+    "status": "ok",
+    "note": null
+  },
+  {
+    "slug": "suri-the-seventh-note",
+    "sourceUrl": "https://www.playstation.com/th-th/games/suri-the-seventh-note/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "10010699",
+    "editions": [
+      {
+        "name": "Standard",
+        "productId": "UB0289-PPSA38219_00-0697163834453593",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 738,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Digital Deluxe Edition",
+        "productId": "UB0289-PPSA38219_00-0832989115896074",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 845,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      }
+    ],
+    "status": "ok",
+    "note": null
+  },
+  {
+    "slug": "synapse",
+    "sourceUrl": "https://www.playstation.com/th-th/games/synapse/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "10006846",
+    "editions": [
+      {
+        "name": "Synapse",
+        "productId": "UP2985-PPSA13628_00-0558420118704168",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 1059,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      }
+    ],
+    "status": "ok",
+    "note": null
+  },
+  {
+    "slug": "the-adventures-of-elliot-the-millennium-tales-ps5",
+    "sourceUrl": "https://www.playstation.com/th-th/games/the-adventures-of-elliot-the-millennium-tales/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "10007935",
+    "editions": [
+      {
+        "name": "The Adventures of Elliot: The Millennium Tales",
+        "productId": "UP0082-PPSA32193_00-MILLENNIUMTALEUP",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 1990,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Standard Edition (TC/SC/KR)",
+        "productId": "HP0082-PPSA32310_00-MILLENNIUMTALEHP",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 1990,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Deluxe Edition (TC/SC/KR)",
+        "productId": "HP0082-PPSA32310_00-ELLIOTDDX00000HP",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 2290,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Digital Deluxe Edition",
+        "productId": "UP0082-PPSA32193_00-ELLIOTDDX00000UP",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 2290,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      },
+      {
+        "name": "The Adventures of Elliot: The Millennium Tales Prologue Demo",
+        "productId": "UP0082-PPSA34260_00-ELLIOTDEMO0000UP",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "free"
+        },
+        "psPlus": []
+      },
+      {
+        "name": "The Adventures of Elliot: The Millennium Tales Prologue Demo",
+        "productId": "HP0082-PPSA34262_00-ELLIOTDEMO0000HP",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "free"
+        },
+        "psPlus": []
+      }
+    ],
+    "status": "ok",
+    "note": "มี Standard ที่ลง PS5 2 รายการ – ใช้ตัวแรกตามลำดับของร้านเป็นราคาหลัก"
+  },
+  {
+    "slug": "the-blood-of-dawnwalker",
+    "sourceUrl": "https://www.playstation.com/th-th/games/the-blood-of-dawnwalker/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "10013855",
+    "editions": [
+      {
+        "name": "Standard Edition",
+        "productId": "EP0700-PPSA28000_00-DAWNWALKER00GAME",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 1990,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Eclipse Edition",
+        "productId": "EP0700-PPSA28000_00-DAWNWALKER000DLX",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 2390,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      }
+    ],
+    "status": "ok",
+    "note": null
+  },
+  {
+    "slug": "the-last-of-us-part-i",
+    "sourceUrl": "https://www.playstation.com/th-th/games/the-last-of-us-part-i/",
+    "checkedAt": "2026-12-16",
+    "conceptId": null,
+    "editions": [],
+    "status": "ambiguous",
+    "note": "หน้า Sony มี conceptId หลายตัว: 10002694, 10014811"
+  },
+  {
+    "slug": "the-last-of-us-part-ii-remastered",
+    "sourceUrl": "https://www.playstation.com/th-th/games/the-last-of-us-part-ii-remastered/",
+    "checkedAt": "2026-12-16",
+    "conceptId": null,
+    "editions": [],
+    "status": "ambiguous",
+    "note": "หน้า Sony มี conceptId หลายตัว: 230079, 10014811"
+  },
+  {
+    "slug": "the-sinking-city-2",
+    "sourceUrl": "https://www.playstation.com/th-th/games/the-sinking-city-2/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "10009208",
+    "editions": [
+      {
+        "name": "Standard Edition",
+        "productId": "EP5205-PPSA18543_00-TSC2000000000PS5",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 1701,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": [
+          "Premium"
+        ]
+      },
+      {
+        "name": "Deluxe Edition",
+        "productId": "EP5205-PPSA18543_00-TSC2DELUXE000PS5",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 1356,
+          "regular": 1808,
+          "discountPercent": 25,
+          "saleEndsAt": "2026-12-21T14:59:00.000Z"
+        },
+        "psPlus": [
+          "PS Plus"
+        ]
+      },
+      {
+        "name": "Premium Edition",
+        "productId": "EP5205-PPSA18543_00-TSC2PREMIUM00PS5",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 2022,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      }
+    ],
+    "status": "ok",
+    "note": null
+  },
+  {
+    "slug": "tiger-blade",
+    "sourceUrl": "https://www.playstation.com/th-th/games/tiger-blade/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "10007116",
+    "editions": [
+      {
+        "name": "Tiger Blade",
+        "productId": "UP6137-PPSA13222_00-0345056419524540",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 845,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      }
+    ],
+    "status": "ok",
+    "note": null
+  },
+  {
+    "slug": "toem-2-ps5",
+    "sourceUrl": "https://www.playstation.com/th-th/games/toem-2/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "10018631",
+    "editions": [
+      {
+        "name": "TOEM 2",
+        "productId": "UP6990-PPSA36135_00-0588617673499554",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 738,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      }
+    ],
+    "status": "ok",
+    "note": null
+  },
+  {
+    "slug": "tomb-raider-legacy-of-atlantis",
+    "sourceUrl": "https://www.playstation.com/th-th/games/tomb-raider-legacy-of-atlantis/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "10014491",
+    "editions": [
+      {
+        "name": "Standard Edition",
+        "productId": "UP5267-PPSA29000_00-TRLOASTND0000000",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 2022,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Deluxe Edition",
+        "productId": "UP5267-PPSA29000_00-TRLOADELX0000000",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 2343,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      }
+    ],
+    "status": "ok",
+    "note": null
+  },
+  {
+    "slug": "tony-hawks-pro-skater-3-4",
+    "sourceUrl": "https://www.playstation.com/th-th/games/tony-hawks-pro-skater-3-4/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "10009018",
+    "editions": [
+      {
+        "name": "TH12R+TH34R Standard",
+        "productId": "UP0002-PPSA18010_00-TH1234RSTNDBDL01",
+        "platforms": [
+          "PS4",
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 2412,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      },
+      {
+        "name": "TH34R Cross-Gen",
+        "productId": "UP0002-PPSA18010_00-TH34RSTNDBUNDL01",
+        "platforms": [
+          "PS4",
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 1749,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": [
+          "Essential"
+        ]
+      },
+      {
+        "name": "TH12R+TH34R Deluxe",
+        "productId": "UP0002-PPSA18010_00-TH1234RDLXBDL001",
+        "platforms": [
+          "PS4",
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 3224,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      },
+      {
+        "name": "TH34R Deluxe",
+        "productId": "UP0002-PPSA18010_00-TH34RDLXBUNDL001",
+        "platforms": [
+          "PS4",
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 2449,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      }
+    ],
+    "status": "ok",
+    "note": "มี Standard ที่ลง PS5 2 รายการ – ใช้ตัวแรกตามลำดับของร้านเป็นราคาหลัก"
+  },
+  {
+    "slug": "topspin-2k25",
+    "sourceUrl": "https://www.playstation.com/th-th/games/topspin-2k25/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "10004708",
+    "editions": [
+      {
+        "name": "Cross-Gen Edition",
+        "productId": "UP1001-PPSA06898_00-TS2K25CROSSGENED",
+        "platforms": [
+          "PS4",
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 640,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Grand Slam® Edition",
+        "productId": "UP1001-PPSA06898_00-TS2K25GRANDSLAME",
+        "platforms": [
+          "PS4",
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 1280,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Deluxe Edition",
+        "productId": "UP1001-PPSA06898_00-TS2K25DELUXEEDIT",
+        "platforms": [
+          "PS4",
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 960,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Standard Edition",
+        "productId": "UP1001-CUSA32747_00-BASEGAME00000000",
+        "platforms": [
+          "PS4"
+        ],
+        "price": null,
+        "psPlus": [
+          "Premium"
+        ]
+      }
+    ],
+    "status": "ok",
+    "note": null
+  },
+  {
+    "slug": "tower-of-fantasy",
+    "sourceUrl": "https://www.playstation.com/th-th/games/tower-of-fantasy/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "10005364",
+    "editions": [
+      {
+        "name": "Tower of Fantasy",
+        "productId": "UP5337-PPSA08346_00-7760470781083404",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "free"
+        },
+        "psPlus": []
+      }
+    ],
+    "status": "ok",
+    "note": null
+  },
+  {
+    "slug": "ea-sports-ufc",
+    "sourceUrl": "https://www.playstation.com/th-th/games/ea-sports-ufc/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "10011247",
+    "editions": [
+      {
+        "name": "Standard Edition",
+        "productId": "EP0006-PPSA23566_00-BASEUFC6GAME0000",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 2299,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Ultimate Edition",
+        "productId": "EP0006-PPSA23566_00-ULTIMATEEDITION0",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 1699,
+          "regular": 3399,
+          "discountPercent": 50,
+          "saleEndsAt": "2026-12-17T14:59:00.000Z"
+        },
+        "psPlus": []
+      }
+    ],
+    "status": "ok",
+    "note": null
+  },
+  {
+    "slug": "uncharted-legacy-of-thieves-collection",
+    "sourceUrl": "https://www.playstation.com/th-th/games/uncharted-legacy-of-thieves-collection/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "205354",
+    "editions": [
+      {
+        "name": "UNCHARTED: Legacy of Thieves Collection",
+        "productId": "HP9000-PPSA05686_00-UNCHARTED4R00000",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 1690,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": [
+          "Extra"
+        ]
+      },
+      {
+        "name": "UNCHARTED 4: A Thief's End™ PlayStation®Hits",
+        "productId": "HP9000-CUSA00912_00-ASIAPLACEHOLDER0",
+        "platforms": [
+          "PS4"
+        ],
+        "price": null,
+        "psPlus": [
+          "Extra"
+        ]
+      },
+      {
+        "name": "UNCHARTED 4: A Thief’s End & UNCHARTED: The Lost Legacy Digital Bundle",
+        "productId": "HP9000-CUSA00912_00-U4UTLLBUNDLE0000",
+        "platforms": [
+          "PS4"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 1290,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      },
+      {
+        "name": "UNCHARTED: The Lost Legacy™",
+        "productId": "HP9000-CUSA08352_00-UNCHD4LOSTLEGACY",
+        "platforms": [
+          "PS4"
+        ],
+        "price": null,
+        "psPlus": [
+          "Extra"
+        ]
+      }
+    ],
+    "status": "ok",
+    "note": null
+  },
+  {
+    "slug": "undisputed",
+    "sourceUrl": "https://www.playstation.com/th-th/games/undisputed/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "10009297",
+    "editions": [
+      {
+        "name": "Undisputed",
+        "productId": "EP4062-PPSA21914_00-UNDISPUTEDPS5EU1",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 1701,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": [
+          "Premium"
+        ]
+      },
+      {
+        "name": "Championship Edition",
+        "productId": "EP4062-PPSA21914_00-UNDCHMPEDITIONEU",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 799,
+          "regular": 2664,
+          "discountPercent": 70,
+          "saleEndsAt": "2026-12-21T14:59:00.000Z"
+        },
+        "psPlus": []
+      }
+    ],
+    "status": "ok",
+    "note": null
+  },
+  {
+    "slug": "until-dawn",
+    "sourceUrl": "https://www.playstation.com/th-th/games/until-dawn/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "10007897",
+    "editions": [
+      {
+        "name": "Until Dawn™",
+        "productId": "EP9000-PPSA15421_00-FULLGAME00000001",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 995,
+          "regular": 1990,
+          "discountPercent": 50,
+          "saleEndsAt": "2026-12-21T14:59:00.000Z"
+        },
+        "psPlus": [
+          "Extra"
+        ]
+      }
+    ],
+    "status": "ok",
+    "note": null
+  },
+  {
+    "slug": "until-dawn-2",
+    "sourceUrl": "https://www.playstation.com/th-th/games/until-dawn-2/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "10004067",
+    "editions": [
+      {
+        "name": "Standard Edition",
+        "productId": "EP9000-PPSA05719_00-UNTILDAWN2000001",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 1690,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Digital Deluxe Edition",
+        "productId": "EP9000-PPSA05719_00-UNTILDAWN2DDE001",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 1990,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      }
+    ],
+    "status": "ok",
+    "note": null
+  },
+  {
+    "slug": "valor-mortis",
+    "sourceUrl": "https://www.playstation.com/th-th/games/valor-mortis/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "10016571",
+    "editions": [
+      {
+        "name": "Valor Mortis",
+        "productId": "EB2076-PPSA32793_00-VALORMORTIS00000",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 1059,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": [
+          "Premium"
+        ]
+      },
+      {
+        "name": "Valor Mortis Deluxe Edition",
+        "productId": "EB2076-PPSA32793_00-VALORMORTIS00001",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 1487,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      }
+    ],
+    "status": "ok",
+    "note": null
+  },
+  {
+    "slug": "warframe",
+    "sourceUrl": "https://www.playstation.com/th-th/games/warframe/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "205342",
+    "editions": [
+      {
+        "name": "Warframe (PS5)",
+        "productId": "UP2097-PPSA01737_00-WARFRAMEPS500000",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "free"
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Warframe",
+        "productId": "UP2097-CUSA00080_00-ASIARAMEFINAL001",
+        "platforms": [
+          "PS4"
+        ],
+        "price": {
+          "kind": "free"
+        },
+        "psPlus": []
+      }
+    ],
+    "status": "ok",
+    "note": null
+  },
+  {
+    "slug": "where-winds-meet",
+    "sourceUrl": "https://www.playstation.com/th-th/games/where-winds-meet/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "10011142",
+    "editions": [
+      {
+        "name": "Where Winds Meet (F2P)",
+        "productId": "HP7588-PPSA23355_00-0871010185341048",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "free"
+        },
+        "psPlus": []
+      }
+    ],
+    "status": "ok",
+    "note": null
+  },
+  {
+    "slug": "wo-long-2-wings-of-ember",
+    "sourceUrl": "https://www.playstation.com/th-th/games/wo-long-2-wings-of-ember/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "10017860",
+    "editions": [
+      {
+        "name": "Standard Edition",
+        "productId": "JP0106-PPSA34857_00-WOLONG2000000000",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 2290,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Digital Deluxe Edition",
+        "productId": "JP0106-PPSA34857_00-WOLONG2DDX000000",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 3273,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      }
+    ],
+    "status": "ok",
+    "note": null
+  },
+  {
+    "slug": "ea-sports-wrc",
+    "sourceUrl": "https://www.playstation.com/th-th/games/ea-sports-wrc/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "10004258",
+    "editions": [
+      {
+        "name": "EA SPORTS™ WRC 24",
+        "productId": "UP0006-PPSA06093_00-WRC2023PS5GAME00",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 1788,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      }
+    ],
+    "status": "ok",
+    "note": null
+  },
+  {
+    "slug": "wwe-2k",
+    "sourceUrl": "https://www.playstation.com/th-th/games/wwe-2k/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "10015300",
+    "editions": [
+      {
+        "name": "Standard Edition",
+        "productId": "UP1001-PPSA34299_00-WWE2K26000000000",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 2290,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": [
+          "Extra"
+        ]
+      },
+      {
+        "name": "Monday Night War Edition",
+        "productId": "UP1001-PPSA34299_00-WWE2K26MONNWEDIT",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 4780,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Attitude Era Edition",
+        "productId": "UP1001-PPSA34299_00-WWE2K26TUDEEDITN",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 4190,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      },
+      {
+        "name": "King of Kings Edition",
+        "productId": "UP1001-PPSA34299_00-WWE2K26KINGEDITN",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 3190,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      }
+    ],
+    "status": "ok",
+    "note": null
+  },
+  {
+    "slug": "zenless-zone-zero",
+    "sourceUrl": "https://www.playstation.com/th-th/games/zenless-zone-zero/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "10009763",
+    "editions": [
+      {
+        "name": "Zenless Zone Zero",
+        "productId": "EP7711-PPSA20599_00-OSSIEEZENLESS000",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "free"
+        },
+        "psPlus": []
+      }
+    ],
+    "status": "ok",
+    "note": null
+  },
+  {
+    "slug": "zero-parades-for-dead-spies",
+    "sourceUrl": "https://www.playstation.com/th-th/games/zero-parades-for-dead-spies/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "10016673",
+    "editions": [
+      {
+        "name": "ZERO PARADES: Director's Cut",
+        "productId": "UP6758-PPSA33676_00-0239741088161292",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 1380,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      }
+    ],
+    "status": "ok",
+    "note": null
+  },
+  {
+    "slug": "god-of-war-ragnarok",
+    "sourceUrl": "https://www.playstation.com/th-th/games/god-of-war-ragnarok/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "10001850",
+    "editions": [
+      {
+        "name": "Standard Edition",
+        "productId": "HP9000-PPSA08334_00-GOWRAGNAROK00000",
+        "platforms": [
+          "PS4",
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 2290,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": [
+          "Extra"
+        ]
+      },
+      {
+        "name": "Digital Deluxe Edition",
+        "productId": "HP9000-PPSA08334_00-GOWRAGNAROKDELUX",
+        "platforms": [
+          "PS4",
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 2590,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Standard Edition",
+        "productId": "HP9000-CUSA34394_00-GOWRAGNAROK00000",
+        "platforms": [
+          "PS4"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 1990,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": [
+          "Extra"
+        ]
+      }
+    ],
+    "status": "ok",
+    "note": null
+  },
+  {
+    "slug": "god-of-war-laufey",
+    "sourceUrl": "https://www.playstation.com/th-th/games/god-of-war-laufey/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "10009461",
+    "editions": [
+      {
+        "name": "Standard Edition",
+        "productId": "UP9000-PPSA19249_00-LAUFEY0000000000",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 2290,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Digital Deluxe Upgrade",
+        "productId": "UP9000-PPSA19249_00-LAUFEYDDEUPGRADE",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 400,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Digital Deluxe Edition",
+        "productId": "UP9000-PPSA19249_00-LAUFEYDDE0000000",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 2690,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      }
+    ],
+    "status": "ok",
+    "note": null
+  },
+  {
+    "slug": "horizon-forbidden-west",
+    "sourceUrl": "https://www.playstation.com/th-th/games/horizon-forbidden-west/",
+    "checkedAt": "2026-12-16",
+    "conceptId": "10000886",
+    "editions": [
+      {
+        "name": "Standard Edition",
+        "productId": "EP9000-PPSA01521_00-FORBIDDENWESTPS5",
+        "platforms": [
+          "PS4",
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 1690,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": [
+          "Extra"
+        ]
+      },
+      {
+        "name": "Complete Edition",
+        "productId": "EP9000-PPSA17903_00-HFWCE00000000000",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 1990,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Standard Edition",
+        "productId": "EP9000-CUSA24705_00-FORBIDDENWESTPS4",
+        "platforms": [
+          "PS4"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 1290,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": [
+          "Extra"
+        ]
+      }
+    ],
+    "status": "ok",
+    "note": null
+  }
+]
