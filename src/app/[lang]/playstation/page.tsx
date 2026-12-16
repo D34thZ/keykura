@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Suspense } from "react";
+import { ListFallback } from "@/components/ListFallback";
 import { alternatesFor, fill, formatDate, getDictionary, langOf, plain, type Locale } from "@/i18n";
 import { PS5_GAMES, PS5_LIST_URL, filterPs5 } from "@/lib/ps5";
 import { Ps5Browser } from "./Ps5Browser";
@@ -38,7 +39,7 @@ function Content({ lang }: { lang: Locale }) {
         {t.dataFrom} <a href={PS5_LIST_URL} target="_blank" rel="noopener">PlayStation Thailand</a> · {t.checked}{" "}
         <time dateTime={checkedAt}>{formatDate(lang, checkedAt)}</time>
       </p>
-      <Suspense fallback={<StaticList lang={lang} />}>
+      <Suspense fallback={<ListFallback loading={dict.list.loading}><StaticList lang={lang} /></ListFallback>}>
         <Ps5Browser lang={lang} l={dict.list} t={plain(t)} />
       </Suspense>
     </section>

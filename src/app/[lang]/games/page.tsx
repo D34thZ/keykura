@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Suspense } from "react";
+import { ListFallback } from "@/components/ListFallback";
 import { alternatesFor, fill, formatDate, getDictionary, langOf, plain, type Locale } from "@/i18n";
 import { GAMES, filterGames } from "@/lib/games";
 import { GameCard } from "./GameCard";
@@ -39,7 +40,7 @@ function Content({ lang }: { lang: Locale }) {
         {t.dataFrom} <a href={sourceUrl} target="_blank" rel="noopener">Nintendo Thailand</a> · {t.checked}{" "}
         <time dateTime={checkedAt}>{formatDate(lang, checkedAt)}</time>
       </p>
-      <Suspense fallback={<StaticList lang={lang} />}>
+      <Suspense fallback={<ListFallback loading={dict.list.loading}><StaticList lang={lang} /></ListFallback>}>
         <GamesBrowser lang={lang} l={dict.list} t={plain(t)} />
       </Suspense>
     </section>

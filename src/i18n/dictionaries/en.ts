@@ -36,7 +36,7 @@ export const en: Dictionary = {
     tagline: "Thai game-info database. Know before you buy.",
     linksAria: "Footer links",
     disclaimer:
-      "Keykura is a fan-made website and is not affiliated with Nintendo, Sony or any game developer. All game names and trademarks belong to their respective owners. Every fact lists its source and the date it was checked.",
+      "Keykura is a fan-made website and is not affiliated with Nintendo, Sony, Valve (Steam), Microsoft (Xbox) or any game developer. All game names and trademarks belong to their respective owners. Every fact lists its source and the date it was checked.",
   },
   notFound: {
     eyebrow: "404",
@@ -75,7 +75,7 @@ export const en: Dictionary = {
     },
     stats: {
       aria: "Numbers in the database",
-      labels: ["Switch 2 games in Thailand", "Games with a cartridge", "Games with a Switch 2 Edition"],
+      labels: { switch2: "Switch 2 games in Thailand", cartridge: "Games with a cartridge (type pending)", editions: "Games with a Switch 2 Edition", ps5: "PS5 games in Thailand", pc: "PC games on Steam", thb: "Items with a baht price from official stores" },
       from: "Data from",
       checked: "last checked",
     },
@@ -177,6 +177,7 @@ export const en: Dictionary = {
   },
   list: {
     searchLabel: "Search games",
+    loading: "Loading the list…",
     count: "{n} games found",
     emptyTitle: "No games match your search",
     emptyDesc: "Try a shorter spelling, or clear the filters to see every game again.",
@@ -232,6 +233,7 @@ export const en: Dictionary = {
     discountAria: "{percent}% off",
     regularPrice: "Regular price {price}",
     placeholder: "Type a game name, e.g. Super Mario Bros. Wonder",
+    boxLegend: "Box edition",
     priceLegend: "Upgrade price",
     filters: { all: "All", free: "Free upgrade", paid: "Paid", box: "Box in Thailand" },
     upgradeUnconfirmed: "Upgrade price: Not confirmed",

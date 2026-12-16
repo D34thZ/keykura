@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import { SOURCES } from "@/data/home";
 import { SOCIAL } from "@/data/site";
 import { alternatesFor, formatDate, getDictionary, langOf, type Locale } from "@/i18n";
@@ -34,7 +35,7 @@ function AboutContent({ lang }: { lang: Locale }) {
           <h1 id="what" style={{ fontSize: "clamp(1.9rem, 1.3rem + 2.4vw, 3.2rem)", marginTop: "0.3em" }}>{a.h1}</h1>
           <p>{a.intro}</p>
         </div>
-        <img className={s.kagi} src="/brand/kagi.webp" alt={a.kagiAlt} width={412} height={1024} decoding="async" />
+        <Image className={s.kagi} src="/brand/kagi.webp" alt={a.kagiAlt} width={412} height={1024} />
       </section>
 
       <section className={s.sec} aria-labelledby="verify">
