@@ -1,0 +1,5 @@
+# รายการลิงก์สินค้าแผ่นเกม PS5 จาก Sony Store ไทย (ใช้ดึงราคาแผ่น)
+# วิธีเพิ่ม: กดรูปดินสอ (Edit) ด้านบน แล้วเพิ่ม 1 บรรทัด = 1 ลิงก์ ต้องขึ้นต้นด้วย https://store.sony.co.th/products/
+# บรรทัดว่าง หรือบรรทัดที่ขึ้นต้นด้วย # = ข้าม  จากนั้นกด Commit changes แล้วบอก Friday
+# ตัวอย่าง:
+https://store.sony.co.th/products/ps5-god-of-war-ragnarok-standard
