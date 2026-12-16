@@ -1,5 +1,6 @@
 import { PC_CHECKED_AT } from "@/lib/pc";
 import { PS5_GAMES } from "@/lib/ps5";
+import { EDITIONS as ALL_EDITIONS, TH_PRICE_CHECKED_AT, ESHOP_TH_URL } from "@/lib/editions";
 
 // Home page content. Every figure here has a source in `SOURCES`.
 // When Supabase is connected, these come from the `release_catalog` view instead.
@@ -15,8 +16,13 @@ export const SOURCES = {
     url: "https://www.nintendo.com/th/games/switch2/lineup/index.html?category=edition",
     checked: "2026-12-14",
   },
+  eshopTh: {
+    label: "Nintendo eShop ไทย – ราคาแพ็กอัปเกรด",
+    url: ESHOP_TH_URL,
+    checked: TH_PRICE_CHECKED_AT,
+  },
   upgradePrices: {
-    label: "Nintendo Everything – ราคา Upgrade Pack ทุกเกม",
+    label: "Nintendo Everything – ราคาอ้างอิงสหรัฐฯ (Upgrade Pack)",
     url: "https://nintendoeverything.com/list-of-all-prices-for-nintendo-switch-2-upgrade-packs/",
     checked: "2026-12-14",
   },
@@ -68,10 +74,14 @@ export const SPOTLIGHT: Spotlight[] = [
 export const EDITIONS = {
   free: ["Red Dead Redemption", "Hollow Knight: Silksong", "Hades II", "No Man's Sky", "Cult of the Lamb"],
   paid: [
-    { title: "Super Mario Bros. Wonder", usd: 19.99 },
-    { title: "Kirby and the Forgotten Land", usd: 19.99 },
-    { title: "Pokémon Legends: Z-A", usd: 9.99 },
-    { title: "Zelda: Tears of the Kingdom", usd: 9.99, note: "ฟรีกับ NSO + Expansion Pack" },
-    { title: "Animal Crossing: New Horizons", usd: 4.99 },
-  ],
+    { title: "Super Mario Bros. Wonder", slug: "super-mario-bros-wonder-nintendo-switch-2-edition-meetup-in-bellabel-park" },
+    { title: "Kirby and the Forgotten Land", slug: "kirby-and-the-forgotten-land-nintendo-switch-2-edition-star-crossed-world" },
+    { title: "Pokémon Legends: Z-A", slug: "pokemon-legends-z-a-nintendo-switch-2-edition" },
+    { title: "Zelda: Tears of the Kingdom", slug: "the-legend-of-zelda-tears-of-the-kingdom-nintendo-switch-2-edition", note: "ฟรีกับ NSO + Expansion Pack (ตามรายการสหรัฐฯ)" },
+    { title: "Animal Crossing: New Horizons", slug: "animal-crossing-new-horizons-nintendo-switch-2-edition" },
+  ].flatMap((p) => {
+    // Thai eShop price (THB). Skipped if we have no confirmed Thai price – never fall back to a guess.
+    const th = ALL_EDITIONS.find((e) => e.slug === p.slug)?.thPrice;
+    return th?.kind === "paid" ? [{ title: p.title, note: p.note, thb: th.amount }] : [];
+  }),
 };

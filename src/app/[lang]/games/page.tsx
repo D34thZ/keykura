@@ -1,0 +1,52 @@
+import type { Metadata } from "next";
+import { Suspense } from "react";
+import { alternatesFor, fill, formatDate, getDictionary, langOf, plain, type Locale } from "@/i18n";
+import { GAMES, filterGames } from "@/lib/games";
+import { GameCard } from "./GameCard";
+import { GamesBrowser } from "./GamesBrowser";
+import s from "./games.module.css";
+
+export async function generateMetadata({ params }: PageProps<"/[lang]/games">): Promise<Metadata> {
+  const lang = await langOf(params);
+  const t = getDictionary(lang).games;
+  return { title: t.title, description: t.description, alternates: alternatesFor(lang, "/games") };
+}
+
+// Shown in the static HTML (and until the client hydrates): the full, unfiltered list.
+function StaticList({ lang }: { lang: Locale }) {
+  const { list } = getDictionary(lang);
+  const all = filterGames(GAMES, "", "all", "latest");
+  return (
+    <>
+      <p className={s.count}>{fill(list.count, { n: all.length })}</p>
+      <ul className={s.grid}>
+        {all.map((g, i) => <GameCard key={g.slug} game={g} index={i} lang={lang} l={list} />)}
+      </ul>
+    </>
+  );
+}
+
+function Content({ lang }: { lang: Locale }) {
+  const dict = getDictionary(lang);
+  const t = dict.games;
+  const { sourceUrl, checkedAt } = GAMES[0];
+  return (
+    <section className={`container ${s.page}`}>
+      <span className="eyebrow">{t.eyebrow}</span>
+      <h1 style={{ fontSize: "clamp(1.9rem, 1.3rem + 2.4vw, 3.2rem)", marginTop: "0.3em" }}>{t.h1}</h1>
+      <p className={s.lead}>{t.lead}</p>
+      <p className={s.source}>
+        {t.dataFrom} <a href={sourceUrl} target="_blank" rel="noopener">Nintendo Thailand</a> · {t.checked}{" "}
+        <time dateTime={checkedAt}>{formatDate(lang, checkedAt)}</time>
+      </p>
+      <Suspense fallback={<StaticList lang={lang} />}>
+        <GamesBrowser lang={lang} l={dict.list} t={plain(t)} />
+      </Suspense>
+    </section>
+  );
+}
+
+export default async function Page({ params }: PageProps<"/[lang]/games">) {
+  const lang = await langOf(params);
+  return <Content lang={lang} />;
+}

@@ -63,17 +63,13 @@ export function isOnSale(g: PcGame): boolean {
   return g.price?.free === false && g.price.discountPercent > 0;
 }
 
-export function pcThaiBadge(g: PcGame): { label: string; ok: boolean } {
-  if (g.thai.interface === true) return { label: "ภาษาไทย", ok: true };
-  if (g.thai.audio === true) return { label: "เสียงไทย", ok: true };
-  return { label: "ไม่มีภาษาไทย", ok: false };
+export function pcThaiBadge(g: PcGame): { key: "interface" | "audio" | "none"; ok: boolean } {
+  if (g.thai.interface === true) return { key: "interface", ok: true };
+  if (g.thai.audio === true) return { key: "audio", ok: true };
+  return { key: "none", ok: false };
 }
 
-const BAHT = new Intl.NumberFormat("th-TH", { style: "currency", currency: "THB", currencyDisplay: "narrowSymbol", minimumFractionDigits: 0, maximumFractionDigits: 2 });
-/** ฿1,799 or ฿1,274.25 – decimals only when present. */
-export function formatBaht(n: number): string {
-  return BAHT.format(n).replace(/\s/g, "");
-}
+export { formatBaht } from "./money";
 
 function priceKey(g: PcGame): number {
   if (!g.price) return Number.POSITIVE_INFINITY;

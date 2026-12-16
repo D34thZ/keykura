@@ -1,0 +1,110 @@
+"use client";
+
+import { useRouter, usePathname, useSearchParams } from "next/navigation";
+import { useMemo, useState } from "react";
+import { EDITIONS, filterEditions, parsePrice, parseSort, type EditionSort, type PriceFilter } from "@/lib/editions";
+import { EditionCard } from "./EditionCard";
+import { fill } from "@/i18n/format";
+import type { Locale } from "@/i18n/config";
+import type { Dictionary, Plain } from "@/i18n";
+import s from "../games/games.module.css";
+
+type Props = { lang: Locale; l: Dictionary["list"]; t: Plain<Dictionary["editionsPage"]> };
+
+export function EditionsBrowser({ lang, l, t }: Props) {
+  const FILTERS: [PriceFilter, string][] = [
+    ["all", t.filters.all],
+    ["free", t.filters.free],
+    ["paid", t.filters.paid],
+    ["box", t.filters.box],
+  ];
+  const SORTS: [EditionSort, string][] = [
+    ["title", t.sorts.title],
+    ["price", t.sorts.price],
+  ];
+  const router = useRouter();
+  const pathname = usePathname();
+  const params = useSearchParams();
+  const q = params.get("q") ?? "";
+  const price = parsePrice(params.get("price"));
+  const sort = parseSort(params.get("sort"));
+
+  const [text, setText] = useState(q);
+  const [seenQ, setSeenQ] = useState(q);
+  if (q !== seenQ) {
+    setSeenQ(q);
+    setText(q);
+  }
+
+  const results = useMemo(() => filterEditions(EDITIONS, q, price, sort), [q, price, sort]);
+
+  function go(next: { q?: string; price?: PriceFilter; sort?: EditionSort }, mode: "push" | "replace") {
+    const p = new URLSearchParams();
+    const nq = (next.q ?? q).trim();
+    const np = next.price ?? price;
+    if (nq) p.set("q", nq);
+    if (np !== "all") p.set("price", np);
+    const ns = next.sort ?? sort;
+    if (ns !== "title") p.set("sort", ns);
+    const qs = p.toString();
+    const url = qs ? `${pathname}?${qs}` : pathname;
+    if (mode === "push") router.push(url, { scroll: false });
+    else router.replace(url, { scroll: false });
+  }
+
+  return (
+    <>
+      <div className={s.tools}>
+        <form className={s.search} role="search" onSubmit={(e) => { e.preventDefault(); go({ q: text }, "replace"); }}>
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" strokeWidth="2" />
+            <path d="M20 20l-4-4" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
+          </svg>
+          <label htmlFor="editions-q" className="sr-only">{l.searchLabel}</label>
+          <input
+            id="editions-q"
+            type="search"
+            value={text}
+            placeholder={t.placeholder}
+            autoComplete="off"
+            onChange={(e) => { setText(e.target.value); go({ q: e.target.value }, "replace"); }}
+          />
+        </form>
+        <div className={s.groups}>
+          <fieldset className={s.group}>
+            <legend>{t.priceLegend}</legend>
+            {FILTERS.map(([v, label]) => (
+              <button key={v} type="button" className={s.chip} aria-pressed={price === v} onClick={() => go({ price: v }, "push")}>
+                {label}
+              </button>
+            ))}
+          </fieldset>
+          <fieldset className={s.group}>
+            <legend>{t.sortLegend}</legend>
+            {SORTS.map(([v, label]) => (
+              <button key={v} type="button" className={s.chip} aria-pressed={sort === v} onClick={() => go({ sort: v }, "push")}>
+                {label}
+              </button>
+            ))}
+          </fieldset>
+        </div>
+      </div>
+
+      <p className={s.count} aria-live="polite" role="status">{fill(l.count, { n: results.length })}</p>
+
+      {results.length ? (
+        <ul className={s.grid}>
+          {results.map((e, i) => <EditionCard key={e.slug} edition={e} index={i} lang={lang} l={l} t={t} />)}
+        </ul>
+      ) : (
+        <div className={s.empty}>
+          <h3>{l.emptyTitle}</h3>
+          <p>{l.emptyDesc}</p>
+          <button type="button" className="btn btn-primary" onClick={() => { setText(""); router.push(pathname, { scroll: false }); }}>
+            {l.clear}
+          </button>
+        </div>
+      )}
+    </>
+  );
+}

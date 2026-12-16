@@ -1,18 +1,23 @@
 import { type PcGame, formatBaht } from "@/lib/pc";
-import s from "@/app/games/games.module.css";
+import { fill } from "@/i18n/format";
+import type { Locale } from "@/i18n/config";
+import type { Dictionary, Plain } from "@/i18n";
+import s from "@/app/[lang]/games/games.module.css";
 
-/** Price block shared by the PC card and detail page. Never invents a price. */
-export function PcPrice({ game }: { game: PcGame }) {
+export type PcText = Plain<Dictionary["pc"]>;
+
+/** Price block shared by the PC card and detail page. Never invents a price. Amounts stay in baht in both languages. */
+export function PcPrice({ game, t }: { game: PcGame; t: PcText }) {
   const p = game.price;
-  if (!p) return <p className={s.price}>ราคา: ยังไม่ยืนยัน</p>;
-  if (p.free) return <p className={s.price}><strong>เล่นฟรี</strong></p>;
+  if (!p) return <p className={s.price}>{t.priceUnconfirmed}</p>;
+  if (p.free) return <p className={s.price}><strong>{t.free}</strong></p>;
   return (
     <p className={s.price}>
       <strong>{formatBaht(p.final)}</strong>
       {p.discountPercent > 0 && (
         <>
           {" "}
-          <s aria-label={`ราคาเดิม ${formatBaht(p.initial)}`}>{formatBaht(p.initial)}</s>{" "}
+          <s aria-label={fill(t.originalPrice, { price: formatBaht(p.initial) })}>{formatBaht(p.initial)}</s>{" "}
           <span className="badge badge-red">-{p.discountPercent}%</span>
         </>
       )}
@@ -20,6 +25,8 @@ export function PcPrice({ game }: { game: PcGame }) {
   );
 }
 
-export function reviewText(g: PcGame): string {
-  return g.reviews ? `รีวิวบวก ${g.reviews.positivePct}% จาก ${new Intl.NumberFormat("th-TH").format(g.reviews.total)} รีวิว` : "รีวิว: ยังไม่ยืนยัน";
+export function reviewText(g: PcGame, lang: Locale, t: PcText): string {
+  if (!g.reviews) return t.reviewUnconfirmed;
+  const total = new Intl.NumberFormat(lang === "th" ? "th-TH" : "en-GB").format(g.reviews.total);
+  return fill(t.reviewPositive, { pct: g.reviews.positivePct, total });
 }

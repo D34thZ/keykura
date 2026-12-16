@@ -13,6 +13,8 @@ on:
           - import:upgrade-prices
           - import:playstation-th
           - import:steam-th
+          - import:eshop-th
+          - import:eshop-th-games
       ref:
         description: "Branch that has the importer script"
         required: false
