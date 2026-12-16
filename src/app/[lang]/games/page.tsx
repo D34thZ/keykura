@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { Suspense } from "react";
 import { ListFallback } from "@/components/ListFallback";
-import { alternatesFor, fill, formatDate, getDictionary, langOf, plain, type Locale } from "@/i18n";
+import { alternatesFor, openGraphFor, fill, formatDate, getDictionary, langOf, plain, type Locale } from "@/i18n";
 import { GAMES, filterGames } from "@/lib/games";
 import { GameCard } from "./GameCard";
 import { GamesBrowser } from "./GamesBrowser";
@@ -10,7 +10,7 @@ import s from "./games.module.css";
 export async function generateMetadata({ params }: PageProps<"/[lang]/games">): Promise<Metadata> {
   const lang = await langOf(params);
   const t = getDictionary(lang).games;
-  return { title: t.title, description: t.description, alternates: alternatesFor(lang, "/games") };
+  return { title: t.title, description: t.description, alternates: alternatesFor(lang, "/games"), openGraph: openGraphFor(lang, "/games") };
 }
 
 // Shown in the static HTML (and until the client hydrates): the full, unfiltered list.

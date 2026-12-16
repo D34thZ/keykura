@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { SITE_URL } from "@/lib/site";
 import { gameHref } from "@/lib/catalog";
 import type { CatalogEntry } from "@/lib/catalog";
 import { formatDate, getDictionary, localeHref, plain, type Locale } from "@/i18n";
@@ -6,7 +7,6 @@ import { type PcGame, formatBaht, pcPublisher, pcThaiBadge, priceDate, priceStat
 import { PcPrice, reviewText } from "@/components/PcPrice";
 import s from "../games.module.css";
 
-const SITE = "https://keykura.com";
 
 function ThaiRow({ label, value, d }: { label: string; value: boolean | null; d: { yes: string; no: string; unconfirmed: string } }) {
   const [text, cls] = value === true ? [d.yes, "badge badge-ok"] : value === false ? [d.no, "badge"] : [d.unconfirmed, "badge badge-warn"];
@@ -25,7 +25,7 @@ export function PcDetail({ game: g, more, lang }: { game: PcGame; more: CatalogE
     publisher: { "@type": "Organization", name: pcPublisher(g) },
     gamePlatform: "PC",
     inLanguage: lang,
-    url: `${SITE}${localeHref(lang, gameHref(g.slug))}`,
+    url: `${SITE_URL}${localeHref(lang, gameHref(g.slug))}`,
   };
   if (g.releaseDate) ldObj.datePublished = g.releaseDate;
   if (thaiPrice !== null) ldObj.offers = { "@type": "Offer", price: thaiPrice, priceCurrency: "THB", url: g.sourceUrl };

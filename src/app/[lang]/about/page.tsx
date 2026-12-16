@@ -2,13 +2,13 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import { SOURCES } from "@/data/home";
 import { SOCIAL } from "@/data/site";
-import { alternatesFor, formatDate, getDictionary, langOf, type Locale } from "@/i18n";
+import { alternatesFor, openGraphFor, formatDate, getDictionary, langOf, type Locale } from "@/i18n";
 import s from "./about.module.css";
 
 export async function generateMetadata({ params }: PageProps<"/[lang]/about">): Promise<Metadata> {
   const lang = await langOf(params);
   const t = getDictionary(lang).about;
-  return { title: t.title, description: t.description, alternates: alternatesFor(lang, "/about") };
+  return { title: t.title, description: t.description, alternates: alternatesFor(lang, "/about"), openGraph: openGraphFor(lang, "/about") };
 }
 
 // SOCIAL.facebook is still the bare facebook.com placeholder until the page username is set
