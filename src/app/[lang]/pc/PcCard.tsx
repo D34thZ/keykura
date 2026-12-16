@@ -1,10 +1,11 @@
 import Link from "next/link";
 import { gameHref } from "@/lib/catalog";
 import { type PcGame, pcThaiBadge } from "@/lib/pc";
-import { PcPrice, reviewText } from "@/components/PcPrice";
+import { PcPrice, reviewText, type PcText } from "@/components/PcPrice";
+import { localeHref, type Locale } from "@/i18n/config";
 import s from "../games/games.module.css";
 
-export function PcCard({ game, index }: { game: PcGame; index: number }) {
+export function PcCard({ game, index, lang, t }: { game: PcGame; index: number; lang: Locale; t: PcText }) {
   const initials = game.title.replace(/[^\p{L}\p{N} ]/gu, "").split(" ").filter(Boolean).slice(0, 2).map((w) => w[0]).join("");
   const b = pcThaiBadge(game);
   const dev = game.developers.join(", ");
@@ -15,12 +16,12 @@ export function PcCard({ game, index }: { game: PcGame; index: number }) {
         <span>{initials}</span>
       </div>
       <div className={s.body}>
-        <h3><Link href={gameHref(game.slug)}>{game.title}</Link></h3>
+        <h3><Link href={localeHref(lang, gameHref(game.slug))}>{game.title}</Link></h3>
         <p>{dev === pub || !pub ? dev : `${dev} · ${pub}`}</p>
-        <PcPrice game={game} />
-        {game.reviews && <p title={`Steam: ${game.reviews.summary}`}>{reviewText(game)}</p>}
+        <PcPrice game={game} t={t} />
+        {game.reviews && <p title={`Steam: ${game.reviews.summary}`}>{reviewText(game, lang, t)}</p>}
         <div className={s.badges}>
-          <span className={b.ok ? "badge badge-ok" : "badge"}>{b.label}</span>
+          <span className={b.ok ? "badge badge-ok" : "badge"}>{t.badges[b.key]}</span>
         </div>
       </div>
     </li>

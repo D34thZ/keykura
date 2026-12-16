@@ -20,7 +20,8 @@ const MONTHS = ["ม.ค.", "ก.พ.", "มี.ค.", "เม.ย.", "พ.ค."
 
 /** "2025-06-26" -> "26 มิ.ย. 2025" (no Date object, so no timezone surprises) */
 export function formatThaiDate(iso: string): string {
-  const [y, m, d] = iso.split("-").map(Number);
+  // Steam data stores full timestamps ("2026-12-15T13:48:54.039Z"); only the date part is shown
+  const [y, m, d] = iso.slice(0, 10).split("-").map(Number);
   if (!y || !m || !d) return "ยังไม่ยืนยัน";
   return `${d} ${MONTHS[m - 1]} ${y}`;
 }

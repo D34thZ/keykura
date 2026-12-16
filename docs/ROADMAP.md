@@ -34,9 +34,10 @@ Note: `/games` and `/games/[slug]` are done as the JSON version (Nintendo TH dat
 - [x] Steam/PC data: Thai support + THB prices, PC black theme
 - [ ] Replace USD upgrade prices with THB from Thai stores (with sources); never convert currency and call it a Thai price
 - [ ] Price history graphs by month + filters (year/month/day); sale-season patterns from real history
-- [ ] TH/EN language switch
-  - Round 1 done: `app/[lang]` + `src/proxy.ts` (Thai keeps bare URLs via rewrite, English at `/en/...`, no Accept-Language redirect), type-safe dictionaries in `src/i18n/`, header switch button, header/footer/home/about/404/ComingSoon translated, hreflang + canonical, `tests/i18n.spec.ts`.
-  - Round 2 todo: translate `/games`, `/games/[slug]`, `/editions`, `/playstation`, `/pc`, guides (they show a "not yet available in English" note on `/en/...` until then; remove `UntranslatedNote` per page); localise client browsers' links; `build:static` has no proxy, so it needs its own plan for `/` vs `/th`.
+- [x] TH/EN language switch
+  - Round 1: `app/[lang]` + `src/proxy.ts` (Thai keeps bare URLs via rewrite, English at `/en/...`, no Accept-Language redirect), type-safe dictionaries in `src/i18n/`, header switch button, header/footer/home/about/404/ComingSoon translated, hreflang + canonical, `tests/i18n.spec.ts`.
+  - Round 2: `/games`, `/games/[slug]` (Switch 2, Switch 2 Edition, PS5, PC), `/editions`, `/playstation`, `/pc`, `/guides/game-key-card` translated (metadata, hreflang/canonical, JSON-LD `inLanguage`, links via `localeHref`); `UntranslatedNote` removed; unknown slugs still get their real 404 from `src/proxy.ts` (`dynamicParams` is unsupported with Cache Components, and a page-level `notFound()` answered 200 on the first cold request, so the Next 16 docs' Proxy check stays).
+  - Still open: `build:static` has no proxy, so it needs its own plan for `/` vs `/th`.
 - [ ] Authenticity guides per platform (PS1/PS2/Xbox first), our own photos + sources
 - [ ] Xbox news section
 - [ ] Marketplace: used discs/cartridges, consoles, accessories; affiliate links (owner approval, PDPA)

@@ -1,9 +1,12 @@
 import Link from "next/link";
 import { gameHref } from "@/lib/catalog";
-import { type Game, formatThaiDate, hasCartridge } from "@/lib/games";
+import { type Game, hasCartridge } from "@/lib/games";
+import { formatDate } from "@/i18n/format";
+import { localeHref, type Locale } from "@/i18n/config";
+import type { Dictionary } from "@/i18n";
 import s from "./games.module.css";
 
-export function GameCard({ game, index }: { game: Game; index: number }) {
+export function GameCard({ game, index, lang, l }: { game: Game; index: number; lang: Locale; l: Dictionary["list"] }) {
   const initials = game.title.replace(/[^\p{L}\p{N} ]/gu, "").split(" ").filter(Boolean).slice(0, 2).map((w) => w[0]).join("");
   return (
     <li className={s.card}>
@@ -11,18 +14,18 @@ export function GameCard({ game, index }: { game: Game; index: number }) {
         <span>{initials}</span>
       </div>
       <div className={s.body}>
-        <h3><Link href={gameHref(game.slug)}>{game.title}</Link></h3>
+        <h3><Link href={localeHref(lang, gameHref(game.slug))}>{game.title}</Link></h3>
         <p>{game.publisher}</p>
         <p>
-          วางจำหน่าย <time dateTime={game.releaseDateTh}>{formatThaiDate(game.releaseDateTh)}</time>
+          {l.released} <time dateTime={game.releaseDateTh}>{formatDate(lang, game.releaseDateTh)}</time>
         </p>
         <div className={s.badges}>
           {hasCartridge(game) ? (
-            <span className="badge badge-warn">ตลับ · รอยืนยัน</span>
+            <span className="badge badge-warn">{l.cartridgePending}</span>
           ) : (
-            <span className="badge badge-red">ไม่มีตลับในไทย</span>
+            <span className="badge badge-red">{l.noCartridge}</span>
           )}
-          {game.formats.includes("digital") && <span className="badge">ดาวน์โหลด</span>}
+          {game.formats.includes("digital") && <span className="badge">{l.download}</span>}
         </div>
       </div>
     </li>
