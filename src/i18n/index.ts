@@ -40,3 +40,14 @@ export async function langOf(params: Promise<{ lang: string }>): Promise<Locale>
   if (!hasLocale(lang)) notFound();
   return lang;
 }
+
+/** Full openGraph block (a page-level `openGraph` replaces the layout's whole object, so siteName/locale must be repeated). */
+export function openGraphFor(lang: Locale, path: string, title?: string): NonNullable<Metadata["openGraph"]> {
+  return {
+    type: "website",
+    siteName: "Keykura",
+    locale: dictionaries[lang].meta.ogLocale,
+    url: localeHref(lang, path),
+    ...(title && { title }),
+  };
+}

@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { SITE_URL } from "@/lib/site";
 import { gameHref } from "@/lib/catalog";
 import { ThPrice } from "@/components/ThPrice";
 import { formatBaht } from "@/lib/money";
@@ -8,7 +9,6 @@ import { fill, formatDate, getDictionary, localeHref, type Locale } from "@/i18n
 import { type Ps5Game, platformLabel, psPrice, sonyDisc, thaiBadges } from "@/lib/ps5";
 import s from "../games.module.css";
 
-const SITE = "https://keykura.com";
 
 function ThaiRow({ label, value, d }: { label: string; value: boolean | null; d: { yes: string; no: string; unconfirmed: string } }) {
   const [text, cls] = value === true ? [d.yes, "badge badge-ok"] : value === false ? [d.no, "badge"] : [d.unconfirmed, "badge badge-warn"];
@@ -35,7 +35,7 @@ export function Ps5Detail({ game: g, more, lang }: { game: Ps5Game; more: Catalo
     gamePlatform: platforms,
     datePublished: g.releaseDate,
     inLanguage: lang,
-    url: `${SITE}${localeHref(lang, gameHref(g.slug))}`,
+    url: `${SITE_URL}${localeHref(lang, gameHref(g.slug))}`,
     ...(main?.price && {
       offers: {
         "@type": "Offer",
