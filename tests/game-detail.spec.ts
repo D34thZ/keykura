@@ -61,7 +61,7 @@ test.describe("/games/[slug]", () => {
     for (const path of ["/games/this-game-does-not-exist", "/en/games/this-game-does-not-exist"]) {
       const res = await request.get(path);
       expect(res.status(), path).toBe(404);
-      expect(await res.text()).toContain("NEXT_HTTP_ERROR_FALLBACK;404");
+      expect(await res.text()).toMatch(/<h1[^>]*>/); // full HTML, not an error shell (see not-found.spec.ts)
     }
   });
 
