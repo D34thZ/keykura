@@ -9,13 +9,16 @@ const sizes = {
   tv4k: { width: 3840, height: 2160, deviceScaleFactor: 1 },
 };
 
+// PW_BASE_URL points the tests at an already running server (e.g. `npm run cf:preview` on :8787).
+const externalBase = process.env.PW_BASE_URL;
+
 export default defineConfig({
   testDir: "tests",
   timeout: 30_000,
   retries: process.env.CI ? 1 : 0,
   reporter: process.env.CI ? [["github"], ["html", { open: "never" }]] : "list",
   use: {
-    baseURL: "http://localhost:3100",
+    baseURL: externalBase ?? "http://localhost:3100",
     // Local override, e.g. PW_CHROME=/usr/bin/google-chrome
     launchOptions: process.env.PW_CHROME ? { executablePath: process.env.PW_CHROME } : {},
   },
@@ -28,7 +31,9 @@ export default defineConfig({
       hasTouch: "hasTouch" in s ? s.hasTouch : false,
     },
   })),
-  webServer: {
+  webServer: externalBase
+    ? undefined
+    : {
     command: "npm run start -- -p 3100",
     url: "http://localhost:3100",
     reuseExistingServer: !process.env.CI,
