@@ -4,20 +4,24 @@ import { useRouter, usePathname, useSearchParams } from "next/navigation";
 import { useMemo, useState } from "react";
 import { PC_GAMES, filterPc, parsePcSort, parsePcThai, type PcSort, type PcThai } from "@/lib/pc";
 import { PcCard } from "./PcCard";
+import { fill } from "@/i18n/format";
+import type { Locale } from "@/i18n/config";
+import type { Dictionary, Plain } from "@/i18n";
 import s from "../games/games.module.css";
 
-const THAI: [PcThai, string][] = [
-  ["all", "ทั้งหมด"],
-  ["interface", "ภาษาไทย"],
-  ["audio", "เสียงไทย"],
-];
-const SORTS: [PcSort, string][] = [
-  ["popular", "ขายดี"],
-  ["az", "ชื่อ A–Z"],
-  ["price", "ราคาต่ำสุด"],
-];
+type Props = { lang: Locale; l: Dictionary["list"]; t: Plain<Dictionary["pc"]> };
 
-export function PcBrowser() {
+export function PcBrowser({ lang, l, t }: Props) {
+  const THAI: [PcThai, string][] = [
+    ["all", t.thai.all],
+    ["interface", t.thai.interface],
+    ["audio", t.thai.audio],
+  ];
+  const SORTS: [PcSort, string][] = [
+    ["popular", t.sorts.popular],
+    ["az", t.sorts.az],
+    ["price", t.sorts.price],
+  ];
   const router = useRouter();
   const pathname = usePathname();
   const params = useSearchParams();
@@ -59,19 +63,19 @@ export function PcBrowser() {
             <circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" strokeWidth="2" />
             <path d="M20 20l-4-4" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
           </svg>
-          <label htmlFor="pc-q" className="sr-only">ค้นหาเกม</label>
+          <label htmlFor="pc-q" className="sr-only">{l.searchLabel}</label>
           <input
             id="pc-q"
             type="search"
             value={text}
-            placeholder="พิมพ์ชื่อเกม เช่น Cyberpunk"
+            placeholder={t.placeholder}
             autoComplete="off"
             onChange={(e) => { setText(e.target.value); go({ q: e.target.value }, "replace"); }}
           />
         </form>
         <div className={s.groups}>
           <fieldset className={s.group}>
-            <legend>ภาษาไทย</legend>
+            <legend>{t.thaiLegend}</legend>
             {THAI.map(([v, label]) => (
               <button key={v} type="button" className={s.chip} aria-pressed={thai === v} onClick={() => go({ thai: v }, "push")}>
                 {label}
@@ -79,13 +83,13 @@ export function PcBrowser() {
             ))}
           </fieldset>
           <fieldset className={s.group}>
-            <legend>ราคา</legend>
+            <legend>{t.priceLegend}</legend>
             <button type="button" className={s.chip} aria-pressed={sale} onClick={() => go({ sale: !sale }, "push")}>
-              ลดราคาอยู่
+              {t.onSale}
             </button>
           </fieldset>
           <fieldset className={s.group}>
-            <legend>เรียงตาม</legend>
+            <legend>{l.sortBy}</legend>
             {SORTS.map(([v, label]) => (
               <button key={v} type="button" className={s.chip} aria-pressed={sort === v} onClick={() => go({ sort: v }, "push")}>
                 {label}
@@ -95,18 +99,18 @@ export function PcBrowser() {
         </div>
       </div>
 
-      <p className={s.count} aria-live="polite" role="status">พบ {results.length} เกม</p>
+      <p className={s.count} aria-live="polite" role="status">{fill(l.count, { n: results.length })}</p>
 
       {results.length ? (
         <ul className={s.grid}>
-          {results.map((g, i) => <PcCard key={g.slug} game={g} index={i} />)}
+          {results.map((g, i) => <PcCard key={g.slug} game={g} index={i} lang={lang} t={t} />)}
         </ul>
       ) : (
         <div className={s.empty}>
-          <h3>ไม่เจอเกมที่ตรงกับที่ค้นหา</h3>
-          <p>ลองสะกดให้สั้นลง หรือล้างตัวกรองเพื่อดูเกมทั้งหมดอีกครั้ง</p>
+          <h3>{l.emptyTitle}</h3>
+          <p>{l.emptyDesc}</p>
           <button type="button" className="btn btn-primary" onClick={() => { setText(""); router.push(pathname, { scroll: false }); }}>
-            ล้างตัวกรอง
+            {l.clear}
           </button>
         </div>
       )}

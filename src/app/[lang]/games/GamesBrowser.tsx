@@ -4,19 +4,23 @@ import { useRouter, usePathname, useSearchParams } from "next/navigation";
 import { useMemo, useState } from "react";
 import { GAMES, filterGames, parseFormat, parseSort, type FormatFilter, type SortKey } from "@/lib/games";
 import { GameCard } from "./GameCard";
+import { fill } from "@/i18n/format";
+import type { Locale } from "@/i18n/config";
+import type { Dictionary, Plain } from "@/i18n";
 import s from "./games.module.css";
 
-const FORMATS: [FormatFilter, string][] = [
-  ["all", "ทั้งหมด"],
-  ["cartridge", "มีแบบตลับ"],
-  ["digital", "ดาวน์โหลดอย่างเดียว"],
-];
-const SORTS: [SortKey, string][] = [
-  ["latest", "วันวางจำหน่ายล่าสุด"],
-  ["title", "ชื่อ A–Z"],
-];
+type Props = { lang: Locale; l: Dictionary["list"]; t: Plain<Dictionary["games"]> };
 
-export function GamesBrowser() {
+export function GamesBrowser({ lang, l, t }: Props) {
+  const FORMATS: [FormatFilter, string][] = [
+    ["all", t.formats.all],
+    ["cartridge", t.formats.cartridge],
+    ["digital", t.formats.digital],
+  ];
+  const SORTS: [SortKey, string][] = [
+    ["latest", t.sorts.latest],
+    ["title", t.sorts.title],
+  ];
   const router = useRouter();
   const pathname = usePathname();
   const params = useSearchParams();
@@ -56,19 +60,19 @@ export function GamesBrowser() {
             <circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" strokeWidth="2" />
             <path d="M20 20l-4-4" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
           </svg>
-          <label htmlFor="games-q" className="sr-only">ค้นหาเกม</label>
+          <label htmlFor="games-q" className="sr-only">{l.searchLabel}</label>
           <input
             id="games-q"
             type="search"
             value={text}
-            placeholder="พิมพ์ชื่อเกม เช่น Mario Kart World"
+            placeholder={t.placeholder}
             autoComplete="off"
             onChange={(e) => { setText(e.target.value); go({ q: e.target.value }, "replace"); }}
           />
         </form>
         <div className={s.groups}>
           <fieldset className={s.group}>
-            <legend>รูปแบบ</legend>
+            <legend>{t.formatLegend}</legend>
             {FORMATS.map(([v, label]) => (
               <button key={v} type="button" className={s.chip} aria-pressed={format === v} onClick={() => go({ format: v }, "push")}>
                 {label}
@@ -76,7 +80,7 @@ export function GamesBrowser() {
             ))}
           </fieldset>
           <fieldset className={s.group}>
-            <legend>เรียงตาม</legend>
+            <legend>{l.sortBy}</legend>
             {SORTS.map(([v, label]) => (
               <button key={v} type="button" className={s.chip} aria-pressed={sort === v} onClick={() => go({ sort: v }, "push")}>
                 {label}
@@ -86,18 +90,18 @@ export function GamesBrowser() {
         </div>
       </div>
 
-      <p className={s.count} aria-live="polite" role="status">พบ {results.length} เกม</p>
+      <p className={s.count} aria-live="polite" role="status">{fill(l.count, { n: results.length })}</p>
 
       {results.length ? (
         <ul className={s.grid}>
-          {results.map((g, i) => <GameCard key={g.slug} game={g} index={i} />)}
+          {results.map((g, i) => <GameCard key={g.slug} game={g} index={i} lang={lang} l={l} />)}
         </ul>
       ) : (
         <div className={s.empty}>
-          <h3>ไม่เจอเกมที่ตรงกับที่ค้นหา</h3>
-          <p>ลองสะกดให้สั้นลง หรือล้างตัวกรองเพื่อดูเกมทั้งหมดอีกครั้ง</p>
+          <h3>{l.emptyTitle}</h3>
+          <p>{l.emptyDesc}</p>
           <button type="button" className="btn btn-primary" onClick={() => { setText(""); router.push(pathname, { scroll: false }); }}>
-            ล้างตัวกรอง
+            {l.clear}
           </button>
         </div>
       )}

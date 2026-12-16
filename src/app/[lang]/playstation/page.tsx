@@ -1,46 +1,45 @@
 import type { Metadata } from "next";
-import { UntranslatedNote } from "@/components/UntranslatedNote";
-import { langOf } from "@/i18n";
 import { Suspense } from "react";
-import { formatThaiDate } from "@/lib/games";
+import { alternatesFor, fill, formatDate, getDictionary, langOf, plain, type Locale } from "@/i18n";
 import { PS5_GAMES, PS5_LIST_URL, filterPs5 } from "@/lib/ps5";
 import { Ps5Browser } from "./Ps5Browser";
 import { Ps5Card } from "./Ps5Card";
 import s from "../games/games.module.css";
 
-export const metadata: Metadata = {
-  title: "เกม PS5 ในไทย",
-  description: "ค้นหาเกม PS5 จาก PlayStation Thailand ดูว่าเกมไหนมีภาษาไทย พร้อมผู้จัดจำหน่ายและวันวางจำหน่าย",
-  alternates: { canonical: "/playstation" },
-};
+export async function generateMetadata({ params }: PageProps<"/[lang]/playstation">): Promise<Metadata> {
+  const lang = await langOf(params);
+  const t = getDictionary(lang).ps5;
+  return { title: t.title, description: t.description, alternates: alternatesFor(lang, "/playstation") };
+}
 
-function StaticList() {
+function StaticList({ lang }: { lang: Locale }) {
+  const dict = getDictionary(lang);
   const all = filterPs5(PS5_GAMES, "", "all", "latest");
   return (
     <>
-      <p className={s.count}>พบ {all.length} เกม</p>
+      <p className={s.count}>{fill(dict.list.count, { n: all.length })}</p>
       <ul className={s.grid}>
-        {all.map((g, i) => <Ps5Card key={g.slug} game={g} index={i} />)}
+        {all.map((g, i) => <Ps5Card key={g.slug} game={g} index={i} lang={lang} l={dict.list} t={plain(dict.ps5)} />)}
       </ul>
     </>
   );
 }
 
-function Content() {
+function Content({ lang }: { lang: Locale }) {
+  const dict = getDictionary(lang);
+  const t = dict.ps5;
   const checkedAt = PS5_GAMES.map((g) => g.checkedAt).sort().at(-1) ?? "";
   return (
     <section className={`container ${s.page}`} data-platform="playstation">
-      <span className="eyebrow">PlayStation 5</span>
-      <h1 style={{ fontSize: "clamp(1.9rem, 1.3rem + 2.4vw, 3.2rem)", marginTop: "0.3em" }}>เกม PS5 ในไทย</h1>
-      <p className={s.lead}>
-        รวม {PS5_GAMES.length} เกมบน PlayStation Thailand ค้นหาและกรองดูว่าเกมไหนมีภาษาไทย (ข้อความหรือเสียง)
-      </p>
+      <span className="eyebrow">{t.eyebrow}</span>
+      <h1 style={{ fontSize: "clamp(1.9rem, 1.3rem + 2.4vw, 3.2rem)", marginTop: "0.3em" }}>{t.h1}</h1>
+      <p className={s.lead}>{t.lead(PS5_GAMES.length)}</p>
       <p className={s.source}>
-        ข้อมูลจาก <a href={PS5_LIST_URL} target="_blank" rel="noopener">PlayStation Thailand</a> · ตรวจล่าสุด{" "}
-        <time dateTime={checkedAt}>{formatThaiDate(checkedAt)}</time>
+        {t.dataFrom} <a href={PS5_LIST_URL} target="_blank" rel="noopener">PlayStation Thailand</a> · {t.checked}{" "}
+        <time dateTime={checkedAt}>{formatDate(lang, checkedAt)}</time>
       </p>
-      <Suspense fallback={<StaticList />}>
-        <Ps5Browser />
+      <Suspense fallback={<StaticList lang={lang} />}>
+        <Ps5Browser lang={lang} l={dict.list} t={plain(t)} />
       </Suspense>
     </section>
   );
@@ -48,10 +47,5 @@ function Content() {
 
 export default async function Page({ params }: PageProps<"/[lang]/playstation">) {
   const lang = await langOf(params);
-  return (
-    <>
-      <UntranslatedNote lang={lang} />
-      <Content />
-    </>
-  );
+  return <Content lang={lang} />;
 }

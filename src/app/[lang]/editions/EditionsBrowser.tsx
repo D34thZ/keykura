@@ -4,16 +4,20 @@ import { useRouter, usePathname, useSearchParams } from "next/navigation";
 import { useMemo, useState } from "react";
 import { EDITIONS, filterEditions, parsePrice, type PriceFilter } from "@/lib/editions";
 import { EditionCard } from "./EditionCard";
+import { fill } from "@/i18n/format";
+import type { Locale } from "@/i18n/config";
+import type { Dictionary, Plain } from "@/i18n";
 import s from "../games/games.module.css";
 
-const FILTERS: [PriceFilter, string][] = [
-  ["all", "ทั้งหมด"],
-  ["free", "อัปเกรดฟรี"],
-  ["paid", "เสียเงิน"],
-  ["box", "มีกล่องในไทย"],
-];
+type Props = { lang: Locale; l: Dictionary["list"]; t: Plain<Dictionary["editionsPage"]> };
 
-export function EditionsBrowser() {
+export function EditionsBrowser({ lang, l, t }: Props) {
+  const FILTERS: [PriceFilter, string][] = [
+    ["all", t.filters.all],
+    ["free", t.filters.free],
+    ["paid", t.filters.paid],
+    ["box", t.filters.box],
+  ];
   const router = useRouter();
   const pathname = usePathname();
   const params = useSearchParams();
@@ -49,19 +53,19 @@ export function EditionsBrowser() {
             <circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" strokeWidth="2" />
             <path d="M20 20l-4-4" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
           </svg>
-          <label htmlFor="editions-q" className="sr-only">ค้นหาเกม</label>
+          <label htmlFor="editions-q" className="sr-only">{l.searchLabel}</label>
           <input
             id="editions-q"
             type="search"
             value={text}
-            placeholder="พิมพ์ชื่อเกม เช่น Super Mario Bros. Wonder"
+            placeholder={t.placeholder}
             autoComplete="off"
             onChange={(e) => { setText(e.target.value); go({ q: e.target.value }, "replace"); }}
           />
         </form>
         <div className={s.groups}>
           <fieldset className={s.group}>
-            <legend>ราคาอัปเกรด</legend>
+            <legend>{t.priceLegend}</legend>
             {FILTERS.map(([v, label]) => (
               <button key={v} type="button" className={s.chip} aria-pressed={price === v} onClick={() => go({ price: v }, "push")}>
                 {label}
@@ -71,18 +75,18 @@ export function EditionsBrowser() {
         </div>
       </div>
 
-      <p className={s.count} aria-live="polite" role="status">พบ {results.length} เกม</p>
+      <p className={s.count} aria-live="polite" role="status">{fill(l.count, { n: results.length })}</p>
 
       {results.length ? (
         <ul className={s.grid}>
-          {results.map((e, i) => <EditionCard key={e.slug} edition={e} index={i} />)}
+          {results.map((e, i) => <EditionCard key={e.slug} edition={e} index={i} lang={lang} l={l} t={t} />)}
         </ul>
       ) : (
         <div className={s.empty}>
-          <h3>ไม่เจอเกมที่ตรงกับที่ค้นหา</h3>
-          <p>ลองสะกดให้สั้นลง หรือล้างตัวกรองเพื่อดูเกมทั้งหมดอีกครั้ง</p>
+          <h3>{l.emptyTitle}</h3>
+          <p>{l.emptyDesc}</p>
           <button type="button" className="btn btn-primary" onClick={() => { setText(""); router.push(pathname, { scroll: false }); }}>
-            ล้างตัวกรอง
+            {l.clear}
           </button>
         </div>
       )}

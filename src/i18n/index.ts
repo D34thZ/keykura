@@ -4,9 +4,16 @@ import { th } from "./dictionaries/th";
 import { en } from "./dictionaries/en";
 import { hasLocale, localeHref, type Locale } from "./config";
 
-export type { Dictionary } from "./dictionaries/th";
+import type { Dictionary as Dict } from "./dictionaries/th";
+export type Dictionary = Dict;
+
+/** A dictionary section without its function members, i.e. safe to pass from a server page to a client component. */
+export type Plain<T> = { [K in keyof T as T[K] extends (...a: never[]) => unknown ? never : K]: T[K] };
+export function plain<T extends object>(section: T): Plain<T> {
+  return Object.fromEntries(Object.entries(section).filter(([, v]) => typeof v !== "function")) as Plain<T>;
+}
 export { LOCALES, DEFAULT_LOCALE, hasLocale, localeHref, stripLocale, type Locale } from "./config";
-export { formatDate } from "./format";
+export { formatDate, fill } from "./format";
 
 const dictionaries = { th, en } as const;
 

@@ -4,20 +4,24 @@ import { useRouter, usePathname, useSearchParams } from "next/navigation";
 import { useMemo, useState } from "react";
 import { PS5_GAMES, filterPs5, parsePs5Sort, parseThai, type Ps5Sort, type ThaiFilter } from "@/lib/ps5";
 import { Ps5Card } from "./Ps5Card";
+import { fill } from "@/i18n/format";
+import type { Locale } from "@/i18n/config";
+import type { Dictionary, Plain } from "@/i18n";
 import s from "../games/games.module.css";
 
-const THAI: [ThaiFilter, string][] = [
-  ["all", "ทั้งหมด"],
-  ["any", "มีภาษาไทย"],
-  ["text", "ข้อความไทย"],
-  ["voice", "เสียงไทย"],
-];
-const SORTS: [Ps5Sort, string][] = [
-  ["latest", "วันวางจำหน่ายล่าสุด"],
-  ["az", "ชื่อ A–Z"],
-];
+type Props = { lang: Locale; l: Dictionary["list"]; t: Plain<Dictionary["ps5"]> };
 
-export function Ps5Browser() {
+export function Ps5Browser({ lang, l, t }: Props) {
+  const THAI: [ThaiFilter, string][] = [
+    ["all", t.thai.all],
+    ["any", t.thai.any],
+    ["text", t.thai.text],
+    ["voice", t.thai.voice],
+  ];
+  const SORTS: [Ps5Sort, string][] = [
+    ["latest", t.sorts.latest],
+    ["az", t.sorts.az],
+  ];
   const router = useRouter();
   const pathname = usePathname();
   const params = useSearchParams();
@@ -56,19 +60,19 @@ export function Ps5Browser() {
             <circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" strokeWidth="2" />
             <path d="M20 20l-4-4" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
           </svg>
-          <label htmlFor="ps5-q" className="sr-only">ค้นหาเกม</label>
+          <label htmlFor="ps5-q" className="sr-only">{l.searchLabel}</label>
           <input
             id="ps5-q"
             type="search"
             value={text}
-            placeholder="พิมพ์ชื่อเกม เช่น God of War"
+            placeholder={t.placeholder}
             autoComplete="off"
             onChange={(e) => { setText(e.target.value); go({ q: e.target.value }, "replace"); }}
           />
         </form>
         <div className={s.groups}>
           <fieldset className={s.group}>
-            <legend>ภาษาไทย</legend>
+            <legend>{t.thaiLegend}</legend>
             {THAI.map(([v, label]) => (
               <button key={v} type="button" className={s.chip} aria-pressed={thai === v} onClick={() => go({ thai: v }, "push")}>
                 {label}
@@ -76,7 +80,7 @@ export function Ps5Browser() {
             ))}
           </fieldset>
           <fieldset className={s.group}>
-            <legend>เรียงตาม</legend>
+            <legend>{l.sortBy}</legend>
             {SORTS.map(([v, label]) => (
               <button key={v} type="button" className={s.chip} aria-pressed={sort === v} onClick={() => go({ sort: v }, "push")}>
                 {label}
@@ -86,18 +90,18 @@ export function Ps5Browser() {
         </div>
       </div>
 
-      <p className={s.count} aria-live="polite" role="status">พบ {results.length} เกม</p>
+      <p className={s.count} aria-live="polite" role="status">{fill(l.count, { n: results.length })}</p>
 
       {results.length ? (
         <ul className={s.grid}>
-          {results.map((g, i) => <Ps5Card key={g.slug} game={g} index={i} />)}
+          {results.map((g, i) => <Ps5Card key={g.slug} game={g} index={i} lang={lang} l={l} t={t} />)}
         </ul>
       ) : (
         <div className={s.empty}>
-          <h3>ไม่เจอเกมที่ตรงกับที่ค้นหา</h3>
-          <p>ลองสะกดให้สั้นลง หรือล้างตัวกรองเพื่อดูเกมทั้งหมดอีกครั้ง</p>
+          <h3>{l.emptyTitle}</h3>
+          <p>{l.emptyDesc}</p>
           <button type="button" className="btn btn-primary" onClick={() => { setText(""); router.push(pathname, { scroll: false }); }}>
-            ล้างตัวกรอง
+            {l.clear}
           </button>
         </div>
       )}

@@ -28,17 +28,18 @@ export function parsePs5Sort(v: string | null): Ps5Sort {
   return v === "az" ? "az" : "latest";
 }
 
-export type ThaiBadge = { label: string; tone: "ok" | "none" | "unknown" };
+export type ThaiBadgeKey = "text" | "voice" | "version" | "none" | "unknown";
+export type ThaiBadge = { key: ThaiBadgeKey; tone: "ok" | "none" | "unknown" };
 
-/** Thai-language badges for a card, following the rules in the PS5 spec (issue #20). */
+/** Thai-language badges for a card, following the rules in the PS5 spec (issue #20). The label comes from the dictionary (ps5.badges[key]). */
 export function thaiBadges(g: Ps5Game): ThaiBadge[] {
   const out: ThaiBadge[] = [];
-  if (g.thai.text === true) out.push({ label: "ข้อความไทย", tone: "ok" });
-  if (g.thai.voice === true) out.push({ label: "เสียงไทย", tone: "ok" });
+  if (g.thai.text === true) out.push({ key: "text", tone: "ok" });
+  if (g.thai.voice === true) out.push({ key: "voice", tone: "ok" });
   if (out.length) return out;
-  if (g.thaiVersion) return [{ label: "มีฉบับภาษาไทย", tone: "ok" }];
-  if (g.thai.text === false) return [{ label: "ไม่มีภาษาไทย", tone: "none" }];
-  return [{ label: "ภาษาไทย: ยังไม่ยืนยัน", tone: "unknown" }];
+  if (g.thaiVersion) return [{ key: "version", tone: "ok" }];
+  if (g.thai.text === false) return [{ key: "none", tone: "none" }];
+  return [{ key: "unknown", tone: "unknown" }];
 }
 
 export function platformLabel(g: Ps5Game): string {
