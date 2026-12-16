@@ -57,3 +57,12 @@
   .burger, .sheet { display: none !important; }
   .searchText { display: inline; }
 }
+
+.langSwitch {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-width: 2.75rem; height: 2.75rem; padding: 0 0.75rem;
+  border-radius: var(--radius-pill); border: 1.5px solid var(--line);
+  font-size: 0.9rem; font-weight: 700; color: var(--ink);
+  transition: background-color 200ms, border-color 200ms;
+}
+.langSwitch:hover { background: var(--bg-soft); border-color: var(--ink-2); }

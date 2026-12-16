@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import { UntranslatedNote } from "@/components/UntranslatedNote";
+import { langOf } from "@/i18n";
 import { Suspense } from "react";
 import { formatThaiDate } from "@/lib/games";
 import { PC_CHECKED_AT, PC_PRICE_CHECKED_AT, PC_GAMES, STEAM_URL, filterPc } from "@/lib/pc";
@@ -24,7 +26,7 @@ function StaticList() {
   );
 }
 
-export default function Page() {
+function Content() {
   const date = <time dateTime={PC_CHECKED_AT}>{formatThaiDate(PC_CHECKED_AT)}</time>;
   const priceDay = <time dateTime={PC_PRICE_CHECKED_AT}>{formatThaiDate(PC_PRICE_CHECKED_AT)}</time>;
   return (
@@ -42,5 +44,15 @@ export default function Page() {
         <PcBrowser />
       </Suspense>
     </section>
+  );
+}
+
+export default async function Page({ params }: PageProps<"/[lang]/pc">) {
+  const lang = await langOf(params);
+  return (
+    <>
+      <UntranslatedNote lang={lang} />
+      <Content />
+    </>
   );
 }

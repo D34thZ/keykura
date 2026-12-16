@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import { UntranslatedNote } from "@/components/UntranslatedNote";
+import { langOf } from "@/i18n";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { CATALOG, type CatalogEntry, gameHref, getEntry, samePublisher } from "@/lib/catalog";
@@ -29,7 +31,7 @@ function displayTitle(e: NintendoEntry) {
   return e.kind === "game" ? e.title : e.edition.title;
 }
 
-export async function generateMetadata({ params }: PageProps<"/games/[slug]">): Promise<Metadata> {
+export async function generateMetadata({ params }: PageProps<"/[lang]/games/[slug]">): Promise<Metadata> {
   const { slug } = await params;
   const e = getEntry(slug);
   if (!e) return {};
@@ -74,8 +76,7 @@ export async function generateMetadata({ params }: PageProps<"/games/[slug]">): 
   };
 }
 
-export default async function Page({ params }: PageProps<"/games/[slug]">) {
-  const { slug } = await params;
+async function Content({ slug }: { slug: string }) {
   const e = getEntry(slug);
   if (!e) notFound();
 
@@ -226,5 +227,16 @@ export default async function Page({ params }: PageProps<"/games/[slug]">) {
         </div>
       )}
     </section>
+  );
+}
+
+export default async function Page({ params }: PageProps<"/[lang]/games/[slug]">) {
+  const lang = await langOf(params);
+  const { slug } = await params;
+  return (
+    <>
+      <UntranslatedNote lang={lang} />
+      <Content slug={slug} />
+    </>
   );
 }

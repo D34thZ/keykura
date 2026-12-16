@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import { UntranslatedNote } from "@/components/UntranslatedNote";
+import { langOf } from "@/i18n";
 import { Suspense } from "react";
 import { EDITIONS, PRICE_SOURCE_URL, filterEditions } from "@/lib/editions";
 import { formatThaiDate } from "@/lib/games";
@@ -24,7 +26,7 @@ function StaticList() {
   );
 }
 
-export default function Page() {
+function Content() {
   const thChecked = EDITIONS[0].checkedAt;
   const thUrl = EDITIONS[0].sourceUrl;
   const priceChecked = prices[0]?.checkedAt ?? thChecked;
@@ -54,5 +56,15 @@ export default function Page() {
         เกมที่ไม่มีราคาแสดงว่า “ยังไม่ยืนยัน”
       </p>
     </section>
+  );
+}
+
+export default async function Page({ params }: PageProps<"/[lang]/editions">) {
+  const lang = await langOf(params);
+  return (
+    <>
+      <UntranslatedNote lang={lang} />
+      <Content />
+    </>
   );
 }
