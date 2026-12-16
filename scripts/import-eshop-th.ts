@@ -13,19 +13,12 @@ import { chromium, type Page } from "@playwright/test";
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
+import {
+  DELAY_MS, DETAIL, PRICE_API, UA, fetchPrices, getJson, groupCards, lineupCards, normalizeTitle, sleep, toPrice,
+  type Price, type PriceStatus, type Priced,
+} from "./lib/eshop-th.ts";
 
-type Price =
-  | { kind: "free" }
-  | {
-      kind: "paid";
-      amount: number;
-      currency: "THB";
-      regular: number | null;
-      discountPercent: number | null;
-      saleEndsAt: string | null;
-    };
-type Status = "ok" | "not-found" | "ambiguous" | "no-price" | "not-thb";
-type Priced = { price: Price | null; status: Status; note: string | null };
+type Status = PriceStatus | "ambiguous";
 type Rec = {
   editionSlug: string;
   titleNsuid: string | null;
@@ -43,73 +36,12 @@ type Rec = {
 };
 type Edition = { slug: string; title: string };
 type CatalogueItem = { nsuid: string; title: string; sform?: string };
-type ApiPrice = {
-  title_id: number;
-  sales_status: string;
-  regular_price?: { currency: string; raw_value: string };
-  discount_price?: { currency: string; raw_value: string; end_datetime?: string };
-};
-
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const EDITIONS_FILE = join(ROOT, "src", "data", "nintendo-th", "switch2-editions.json");
 const OUT_FILE = join(ROOT, "src", "data", "eshop-th", "upgrade-packs.json");
-const LINEUP = "https://www.nintendo.com/th/games/switch2/lineup/index.html?category=edition";
-const DETAIL = "https://www.nintendo.com/th/games/detail.html?id=";
 const SEARCH = "https://search.nintendo.jp/nintendo_soft_th/search.json";
-const PRICE_API = "https://api.ec.nintendo.com/v1/price?country=TH&lang=th&ids=";
 const EC = "https://ec.nintendo.com/TH/th";
-const UA = "Keykura-importer/1.0 (+https://github.com/D34thZ/keykura)";
-const DELAY_MS = 1600; // >= 1.5 s between requests to the same kind of page
-
-const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 class GeoBlocked extends Error {}
-
-/** Drops the edition / upgrade-pack wording, ™®, accents, case and punctuation so two names can be compared. */
-export function normalizeTitle(title: string): string {
-  return title
-    .replace(/[™®©]/g, "")
-    .replace(/[\s–—-]*nintendo switch\s*2\s*edition.*$/i, "")
-    .replace(/[\s–—-]*upgrade\s*pack.*$/i, "")
-    .normalize("NFD")
-    .replace(/[̀-ͯ]/g, "")
-    .toLowerCase()
-    .replace(/&/g, " and ")
-    .replace(/[^a-z0-9ก-๙]+/g, " ")
-    .trim();
-}
-
-async function getJson<T>(url: string): Promise<T> {
-  const res = await fetch(url, { headers: { "user-agent": UA, accept: "application/json" } });
-  if (!res.ok) throw new Error(`HTTP ${res.status} for ${url}`);
-  return (await res.json()) as T;
-}
-
-/** Method 1: Edition title -> title nsuid(s) from the lineup page cards. */
-async function lineupIds(page: Page): Promise<Map<string, string[]>> {
-  await page.goto(LINEUP, { waitUntil: "domcontentloaded", timeout: 60_000 });
-  await page.waitForSelector("li.software-schedule-card", { timeout: 30_000 });
-  let last = -1;
-  for (let i = 0; i < 20; i++) {
-    const n = await page.locator("li.software-schedule-card").count();
-    if (n === last) break;
-    last = n;
-    await page.waitForTimeout(1000);
-  }
-  const cards = await page.locator("li.software-schedule-card").evaluateAll((els) =>
-    els.map((e) => ({
-      href: e.querySelector("a")?.getAttribute("href") ?? "",
-      title: (e.querySelector(".software-schedule-card-ttl__label")?.textContent ?? "").replace(/\s+/g, " ").trim(),
-    })),
-  );
-  const map = new Map<string, string[]>();
-  for (const c of cards) {
-    const id = c.href.match(/id=(\d{14})/)?.[1];
-    if (!id || !c.title) continue;
-    const key = normalizeTitle(c.title);
-    map.set(key, [...new Set([...(map.get(key) ?? []), id])]);
-  }
-  return map;
-}
 
 /** Method 2: every upgrade pack the Thai catalogue lists, grouped by normalised game name. */
 async function packIndex(): Promise<Map<string, CatalogueItem[]>> {
@@ -128,47 +60,6 @@ async function packIndex(): Promise<Map<string, CatalogueItem[]>> {
     if (pageNo * 100 >= d.result.total) break;
   }
   return map;
-}
-
-function toPrice(p: ApiPrice | undefined): Priced & { found: boolean } {
-  if (!p || p.sales_status === "not_found") return { found: false, price: null, status: "not-found", note: "ราคา API ไม่พบ id นี้ในไทย" };
-  const reg = p.regular_price;
-  if (!reg) return { found: true, price: null, status: "no-price", note: `สถานะ ${p.sales_status} ไม่มีราคา` };
-  const disc = p.discount_price;
-  if (reg.currency !== "THB" || (disc && disc.currency !== "THB")) {
-    return { found: true, price: null, status: "not-thb", note: `สกุลเงิน ${reg.currency}` };
-  }
-  const regular = Number(reg.raw_value);
-  const current = disc ? Number(disc.raw_value) : regular;
-  if (!Number.isFinite(regular) || !Number.isFinite(current)) {
-    return { found: true, price: null, status: "no-price", note: "ค่าราคาอ่านไม่ได้" };
-  }
-  if (current === 0 && !disc) return { found: true, price: { kind: "free" }, status: "ok", note: null };
-  const isSale = !!disc && current < regular;
-  return {
-    found: true,
-    status: "ok",
-    note: null,
-    price: {
-      kind: "paid",
-      amount: current,
-      currency: "THB",
-      regular: isSale ? regular : null,
-      discountPercent: isSale ? Math.round(((regular - current) / regular) * 100) : null,
-      saleEndsAt: isSale ? (disc?.end_datetime ?? null) : null,
-    },
-  };
-}
-
-async function fetchPrices(ids: string[]): Promise<Map<string, ApiPrice>> {
-  const out = new Map<string, ApiPrice>();
-  const uniq = [...new Set(ids)];
-  for (let i = 0; i < uniq.length; i += 50) {
-    await sleep(500);
-    const d = await getJson<{ prices: ApiPrice[] }>(PRICE_API + uniq.slice(i, i + 50).join(","));
-    for (const p of d.prices) out.set(String(p.title_id), p);
-  }
-  return out;
 }
 
 /** Fallback (only reachable from Thailand): title page on the store links to /aocs/<nsuid>. */
@@ -199,7 +90,7 @@ async function main() {
   try {
     const ctx = await browser.newContext({ userAgent: UA, locale: "th-TH" });
     const page = await ctx.newPage();
-    titleIds = await lineupIds(page);
+    titleIds = groupCards(await lineupCards(page, "edition"), normalizeTitle);
     if (useEc) ecPage = page;
     const packs = await packIndex();
     console.log(`lineup: ${titleIds.size} editions with a title id; catalogue: ${packs.size} upgrade-pack names`);
@@ -248,7 +139,7 @@ async function main() {
     }
     if (ecBlocked) console.warn(`NOTE: ${ecBlocked}`);
 
-    const prices = await fetchPrices(recs.flatMap((r) => [r.upgradeNsuid, r.titleNsuid]).filter((x): x is string => !!x));
+    const { prices } = await fetchPrices(recs.flatMap((r) => [r.upgradeNsuid, r.titleNsuid]).filter((x): x is string => !!x));
     for (const r of recs) {
       if (r.titleNsuid) {
         const g = toPrice(prices.get(r.titleNsuid));
