@@ -15,6 +15,7 @@
     "import:steam-th": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/import-steam-th.ts",
     "snapshot:steam-prices": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/snapshot-steam-prices.ts",
     "import:upgrade-prices": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/import-upgrade-prices.ts",
+    "import:eshop-th": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/import-eshop-th.ts",
     "build:static": "STATIC_EXPORT=1 next build"
   },
   "dependencies": {
