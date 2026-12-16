@@ -99,6 +99,28 @@ export function groupCards(cards: LineupCard[], normalize: (t: string) => string
   return map;
 }
 
+export const SEARCH = "https://search.nintendo.jp/nintendo_soft_th/search.json";
+export type CatalogueGame = { nsuid: string; title: string; ssitu: string | null; url: string | null };
+
+/**
+ * Switch 2 base games (not DLC / bundle / upgrade pack / physical-card duplicate) whose catalogue title
+ * normalises exactly to the given title. Catalogue fields: hard "05_BEE" = Switch 2, sctg "dl_soft" = a game
+ * (DLC/bundles are "aoc"/"bundle"), id === nsuid (the "<nsuid>-2" rows are card duplicates).
+ */
+export async function catalogueGames(title: string): Promise<CatalogueGame[]> {
+  const d = await getJson<{ result: { items: { id: string; nsuid: string | null; title: string; hard?: string; sctg?: string | null; sform?: string; ssitu?: string | null; url?: string | null }[] } }>(
+    `${SEARCH}?q=${encodeURIComponent(title)}&limit=100`,
+  );
+  const want = normalizeName(title);
+  const out = new Map<string, CatalogueGame>();
+  for (const it of d.result.items) {
+    if (!it.nsuid || it.id !== it.nsuid || it.hard !== "05_BEE" || it.sctg !== "dl_soft") continue;
+    if (/upgrade\s*pack|\bdemo\b|trial|bundle/i.test(it.title) || normalizeName(it.title) !== want) continue;
+    out.set(it.nsuid, { nsuid: it.nsuid, title: it.title.trim(), ssitu: it.ssitu ?? null, url: it.url ?? null });
+  }
+  return [...out.values()];
+}
+
 export function toPrice(p: ApiPrice | undefined): Priced & { found: boolean } {
   if (!p || p.sales_status === "not_found") return { found: false, price: null, status: "not-found", note: "ราคา API ไม่พบ id นี้ในไทย" };
   const reg = p.regular_price;
