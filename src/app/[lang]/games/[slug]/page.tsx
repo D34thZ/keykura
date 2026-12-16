@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { alternatesFor, fill, formatDate, getDictionary, langOf, localeHref, plain, type Locale } from "@/i18n";
+import { SITE_URL } from "@/lib/site";
+import { alternatesFor, openGraphFor, fill, formatDate, getDictionary, langOf, localeHref, plain, type Locale } from "@/i18n";
 import { CATALOG, type CatalogEntry, gameHref, getEntry, samePublisher } from "@/lib/catalog";
 import { ESHOP_TH_URL, PRICE_SOURCE_URL, formatUsd } from "@/lib/editions";
 import { UpgradePrice } from "../../editions/UpgradePrice";
@@ -14,7 +15,6 @@ import { platformLabel, thaiBadges } from "@/lib/ps5";
 import s from "../games.module.css";
 
 type NintendoEntry = Exclude<CatalogEntry, { kind: "ps5" | "pc" }>;
-const SITE = "https://keykura.com";
 
 export function generateStaticParams() {
   return CATALOG.map((e) => ({ slug: e.slug }));
@@ -38,7 +38,6 @@ export async function generateMetadata({ params }: PageProps<"/[lang]/games/[slu
   const dict = getDictionary(lang);
   const path = `/games/${e.slug}`;
   const alternates = alternatesFor(lang, path);
-  const url = localeHref(lang, path);
   if (e.kind === "ps5") {
     const g = e.ps5;
     const t = dict.ps5;
@@ -47,7 +46,7 @@ export async function generateMetadata({ params }: PageProps<"/[lang]/games/[slu
       title: { absolute: t.metaTitle(g.title, platformLabel(g)) },
       description: t.metaDesc({ title: g.title, publisher: g.publisher, date: formatDate(lang, g.releaseDate), platform: platformLabel(g), thai }),
       alternates,
-      openGraph: { url, title: t.ogTitle(g.title, platformLabel(g)) },
+      openGraph: openGraphFor(lang, path, t.ogTitle(g.title, platformLabel(g))),
     };
   }
   if (e.kind === "pc") {
@@ -59,7 +58,7 @@ export async function generateMetadata({ params }: PageProps<"/[lang]/games/[slu
       title: { absolute: t.metaTitle(g.title) },
       description: t.metaDesc({ title: g.title, publisher: e.publisher, thai, price }),
       alternates,
-      openGraph: { url, title: t.ogTitle(g.title) },
+      openGraph: openGraphFor(lang, path, t.ogTitle(g.title)),
     };
   }
   const d = dict.detail;
@@ -76,7 +75,7 @@ export async function generateMetadata({ params }: PageProps<"/[lang]/games/[slu
     title: { absolute: d.metaTitle(name) },
     description: parts.join(" · "),
     alternates,
-    openGraph: { url, title: d.metaOgTitle(name) },
+    openGraph: openGraphFor(lang, path, d.metaOgTitle(name)),
   };
 }
 
@@ -138,7 +137,7 @@ async function Content({ slug, lang }: { slug: string; lang: Locale }) {
     gamePlatform: d.platformGame,
     datePublished: date,
     inLanguage: lang,
-    url: `${SITE}${localeHref(lang, gameHref(e.slug))}`,
+    url: `${SITE_URL}${localeHref(lang, gameHref(e.slug))}`,
   };
   // publisher must be an Organization object for schema.org
   if (game?.thPrice) {

@@ -7,18 +7,22 @@ import { PLATFORMS, SOCIAL } from "@/data/site";
 import { EDITIONS, EDITIONS_COUNT, FORMATS, SOURCES, SPOTLIGHT, STATS } from "@/data/home";
 import { gameHref, slugForTitle } from "@/lib/catalog";
 import { formatBaht } from "@/lib/money";
-import { alternatesFor, formatDate, getDictionary, langOf, localeHref, type Locale } from "@/i18n";
+import { SITE_URL, absoluteUrl } from "@/lib/site";
+import { alternatesFor, openGraphFor, formatDate, getDictionary, langOf, localeHref, type Locale } from "@/i18n";
 import s from "./home.module.css";
 
 export async function generateMetadata({ params }: PageProps<"/[lang]">): Promise<Metadata> {
   const lang = await langOf(params);
-  return { alternates: alternatesFor(lang, "/") };
+  return { alternates: alternatesFor(lang, "/"), openGraph: openGraphFor(lang, "/", getDictionary(lang).meta.siteTitle) };
 }
 
 export default async function Home({ params }: PageProps<"/[lang]">) {
   const lang = await langOf(params);
   return <HomeContent lang={lang} />;
 }
+
+// SOCIAL.facebook may still be the bare facebook.com placeholder: then it is not our page, so no sameAs
+const hasFacebookPage = !/^https:\/\/www\.facebook\.com\/?$/.test(SOCIAL.facebook);
 
 function HomeContent({ lang }: { lang: Locale }) {
   const t = getDictionary(lang);
@@ -30,8 +34,31 @@ function HomeContent({ lang }: { lang: Locale }) {
     { label: h.chips.latest, href: href("/games?sort=latest") },
     { label: h.chips.editions, href: href("/editions") },
   ];
+  const ld = JSON.stringify([
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      name: "Keykura",
+      url: absoluteUrl(localeHref(lang, "/")),
+      inLanguage: t.meta.htmlLang,
+      potentialAction: {
+        "@type": "SearchAction",
+        target: `${absoluteUrl(localeHref(lang, "/games"))}?q={search_term_string}`,
+        "query-input": "required name=search_term_string",
+      },
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      name: "Keykura",
+      url: SITE_URL,
+      logo: `${SITE_URL}/brand/keykura-mark.svg`,
+      sameAs: hasFacebookPage ? [SOCIAL.facebook] : [],
+    },
+  ]).replace(/</g, "\\u003c");
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: ld }} />
       {/* 1. HERO */}
       <section className={s.hero}>
         <GameBackdrop />

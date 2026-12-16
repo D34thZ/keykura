@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { Suspense } from "react";
 import { ListFallback } from "@/components/ListFallback";
-import { alternatesFor, fill, formatDate, getDictionary, langOf, plain, type Locale } from "@/i18n";
+import { alternatesFor, openGraphFor, fill, formatDate, getDictionary, langOf, plain, type Locale } from "@/i18n";
 import { EDITIONS, ESHOP_TH_URL, TH_PRICE_CHECKED_AT, filterEditions, priceCounts } from "@/lib/editions";
 import { EditionCard } from "./EditionCard";
 import { EditionsBrowser } from "./EditionsBrowser";
@@ -10,7 +10,7 @@ import s from "../games/games.module.css";
 export async function generateMetadata({ params }: PageProps<"/[lang]/editions">): Promise<Metadata> {
   const lang = await langOf(params);
   const t = getDictionary(lang).editionsPage;
-  return { title: t.title, description: t.description, alternates: alternatesFor(lang, "/editions") };
+  return { title: t.title, description: t.description, alternates: alternatesFor(lang, "/editions"), openGraph: openGraphFor(lang, "/editions") };
 }
 
 function StaticList({ lang }: { lang: Locale }) {

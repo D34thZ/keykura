@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { Suspense } from "react";
 import { ListFallback } from "@/components/ListFallback";
-import { alternatesFor, fill, formatDate, getDictionary, langOf, plain, type Locale } from "@/i18n";
+import { alternatesFor, openGraphFor, fill, formatDate, getDictionary, langOf, plain, type Locale } from "@/i18n";
 import { PS5_GAMES, PS5_LIST_URL, filterPs5 } from "@/lib/ps5";
 import { Ps5Browser } from "./Ps5Browser";
 import { Ps5Card } from "./Ps5Card";
@@ -10,7 +10,7 @@ import s from "../games/games.module.css";
 export async function generateMetadata({ params }: PageProps<"/[lang]/playstation">): Promise<Metadata> {
   const lang = await langOf(params);
   const t = getDictionary(lang).ps5;
-  return { title: t.title, description: t.description, alternates: alternatesFor(lang, "/playstation") };
+  return { title: t.title, description: t.description, alternates: alternatesFor(lang, "/playstation"), openGraph: openGraphFor(lang, "/playstation") };
 }
 
 function StaticList({ lang }: { lang: Locale }) {
