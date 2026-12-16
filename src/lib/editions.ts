@@ -20,10 +20,15 @@ export type ThStatus = "ok" | "not-found";
 type ThRecord = {
   editionSlug: string;
   price: (ThPrice & { currency?: string }) | null;
+  upgradeNsuid?: string | null;
+  titleNsuid?: string | null;
+  /** Price of the Switch 2 Edition game itself (download version). */
+  gamePrice?: { price: (ThPrice & { currency?: string }) | null; status?: string } | null;
   status: string;
   sourceUrl: string | null;
   pageUrl: string | null;
   checkedAt: string;
+  priceCheckedAt?: string;
 };
 export type Edition = {
   slug: string;
@@ -43,6 +48,10 @@ export type Edition = {
   thSourceUrl: string | null; // price API
   thPageUrl: string | null; // Nintendo TH game page
   thCheckedAt: string | null;
+  /** Price of the Switch 2 Edition game itself (eShop download version, THB); null = not confirmed. */
+  gamePrice: ThPrice | null;
+  upgradeNsuid: string | null;
+  titleNsuid: string | null;
 };
 export type PriceFilter = "all" | "free" | "paid" | "box";
 export type EditionSort = "title" | "price";
@@ -70,6 +79,21 @@ function thFields(r: ThRecord | undefined): Pick<Edition, "thPrice" | "thStatus"
   return { thPrice, thStatus: "ok", thSourceUrl: r.sourceUrl, thPageUrl: r.pageUrl, thCheckedAt: r.checkedAt };
 }
 
+function toThb(p: (ThPrice & { currency?: string }) | null | undefined): ThPrice | null {
+  if (!p) return null;
+  if (p.kind === "free") return { kind: "free" };
+  if ((p.currency ?? "THB") !== "THB") return null;
+  return { kind: "paid", amount: p.amount, regular: p.regular ?? null, discountPercent: p.discountPercent ?? null, saleEndsAt: p.saleEndsAt ?? null };
+}
+
+function gameFields(r: ThRecord | undefined): Pick<Edition, "gamePrice" | "upgradeNsuid" | "titleNsuid"> {
+  return {
+    gamePrice: r?.gamePrice?.status === "ok" || (r?.gamePrice && r.gamePrice.status === undefined) ? toThb(r.gamePrice.price) : null,
+    upgradeNsuid: r?.upgradeNsuid ?? null,
+    titleNsuid: r?.titleNsuid ?? null,
+  };
+}
+
 const thRecords = new Map((thRaw as unknown as ThRecord[]).map((r) => [r.editionSlug, r]));
 const prices = new Map((pricesRaw as PriceRecord[]).map((p) => [p.editionSlug, p]));
 
@@ -86,6 +110,7 @@ export const EDITIONS: Edition[] = (editionsRaw as { slug: string; title: string
     checkedAt: e.checkedAt,
     price: prices.get(e.slug) ?? null,
     ...thFields(thRecords.get(e.slug)),
+    ...gameFields(thRecords.get(e.slug)),
   }))
   .sort((a, b) => a.title.localeCompare(b.title, "en", { sensitivity: "base" }));
 

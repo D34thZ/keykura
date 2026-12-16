@@ -26,6 +26,7 @@ Note: `/games` and `/games/[slug]` are done as the JSON version (Nintendo TH dat
 
 ## Phase 4 – Growth
 - [ ] Thai eShop price history (prices table) + "ลดราคาอยู่" badge
+- [x] Switch 2 game prices in THB (eShop TH) + daily price history
 - [x] Open PS5 and PC (`platforms.is_active = true`)
 - [ ] Admin page for verifying boxes (Supabase Auth, `admins` table)
 

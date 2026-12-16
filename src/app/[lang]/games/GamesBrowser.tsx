@@ -20,6 +20,7 @@ export function GamesBrowser({ lang, l, t }: Props) {
   const SORTS: [SortKey, string][] = [
     ["latest", t.sorts.latest],
     ["title", t.sorts.title],
+    ["price", t.sorts.price],
   ];
   const router = useRouter();
   const pathname = usePathname();
@@ -27,6 +28,7 @@ export function GamesBrowser({ lang, l, t }: Props) {
   const q = params.get("q") ?? "";
   const format = parseFormat(params.get("format"));
   const sort = parseSort(params.get("sort"));
+  const sale = params.get("sale") === "1";
 
   // keep the typed text locally so the caret never jumps; re-sync when the URL changes (back button, clear)
   const [text, setText] = useState(q);
@@ -36,9 +38,9 @@ export function GamesBrowser({ lang, l, t }: Props) {
     setText(q);
   }
 
-  const results = useMemo(() => filterGames(GAMES, q, format, sort), [q, format, sort]);
+  const results = useMemo(() => filterGames(GAMES, q, format, sort, sale), [q, format, sort, sale]);
 
-  function go(next: { q?: string; format?: FormatFilter; sort?: SortKey }, mode: "push" | "replace") {
+  function go(next: { q?: string; format?: FormatFilter; sort?: SortKey; sale?: boolean }, mode: "push" | "replace") {
     const p = new URLSearchParams();
     const nq = (next.q ?? q).trim();
     const nf = next.format ?? format;
@@ -46,6 +48,7 @@ export function GamesBrowser({ lang, l, t }: Props) {
     if (nq) p.set("q", nq);
     if (nf !== "all") p.set("format", nf);
     if (ns !== "latest") p.set("sort", ns);
+    if (next.sale ?? sale) p.set("sale", "1");
     const qs = p.toString();
     const url = qs ? `${pathname}?${qs}` : pathname;
     if (mode === "push") router.push(url, { scroll: false });
@@ -78,6 +81,12 @@ export function GamesBrowser({ lang, l, t }: Props) {
                 {label}
               </button>
             ))}
+          </fieldset>
+          <fieldset className={s.group}>
+            <legend>{t.saleLegend}</legend>
+            <button type="button" className={s.chip} aria-pressed={sale} onClick={() => go({ sale: !sale }, "push")}>
+              {t.saleOnly}
+            </button>
           </fieldset>
           <fieldset className={s.group}>
             <legend>{l.sortBy}</legend>

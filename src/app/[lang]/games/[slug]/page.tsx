@@ -8,6 +8,8 @@ import { UpgradePrice } from "../../editions/UpgradePrice";
 import { Ps5Detail } from "./Ps5Detail";
 import { PcDetail } from "./PcDetail";
 import { formatBaht } from "@/lib/pc";
+import { ThPrice } from "@/components/ThPrice";
+import { eshopPriceStats } from "@/lib/eshop-history";
 import { platformLabel, thaiBadges } from "@/lib/ps5";
 import s from "../games.module.css";
 
@@ -78,6 +80,23 @@ export async function generateMetadata({ params }: PageProps<"/[lang]/games/[slu
   };
 }
 
+function HistoryNotes({ stats, lang, d }: { stats: ReturnType<typeof eshopPriceStats>; lang: Locale; d: ReturnType<typeof getDictionary>["detail"] }) {
+  return (
+    <>
+      {stats.lowest && (
+        <p className={s.note}>
+          {d.lowest}: {formatBaht(stats.lowest.price)} (<time dateTime={stats.lowest.date}>{formatDate(lang, stats.lowest.date)}</time>)
+        </p>
+      )}
+      {stats.since && (
+        <p className={s.note}>
+          {stats.lowest ? d.trackingSince : d.priceTrackingSince} <time dateTime={stats.since}>{formatDate(lang, stats.since)}</time>
+        </p>
+      )}
+    </>
+  );
+}
+
 async function Content({ slug, lang }: { slug: string; lang: Locale }) {
   const e = getEntry(slug);
   if (!e) notFound();
@@ -104,7 +123,14 @@ async function Content({ slug, lang }: { slug: string; lang: Locale }) {
   const srcChecked = e.kind === "game" ? e.game.checkedAt : e.edition.checkedAt;
   const more = samePublisher(e).filter((m): m is NintendoEntry => m.kind !== "ps5" && m.kind !== "pc");
 
-  const jsonLd: Record<string, string> = {
+  const game = e.kind === "game" ? e.game : null;
+  const listT = plain(l);
+  const stats = game ? eshopPriceStats(game.thNsuid) : null;
+  const gameStats = edition ? eshopPriceStats(edition.titleNsuid) : null;
+  const upgradeStats = edition ? eshopPriceStats(edition.upgradeNsuid) : null;
+  const hasAnyPrice = game ? !!game.thPrice : !!(edition?.thPrice || edition?.gamePrice);
+
+  const jsonLd: Record<string, unknown> = {
     "@context": "https://schema.org",
     "@type": "VideoGame",
     name: e.title,
@@ -115,6 +141,19 @@ async function Content({ slug, lang }: { slug: string; lang: Locale }) {
     url: `${SITE}${localeHref(lang, gameHref(e.slug))}`,
   };
   // publisher must be an Organization object for schema.org
+  if (game?.thPrice) {
+    const availability =
+      game.thSalesStatus === "sales_termination" ? "https://schema.org/Discontinued"
+      : game.thSalesStatus === "pre_order" ? "https://schema.org/PreOrder"
+      : "https://schema.org/InStock";
+    jsonLd.offers = {
+      "@type": "Offer",
+      price: game.thPrice.kind === "free" ? 0 : game.thPrice.amount,
+      priceCurrency: "THB",
+      availability,
+      url: game.thPageUrl ?? game.sourceUrl,
+    };
+  }
   const ld = JSON.stringify({ ...jsonLd, publisher: { "@type": "Organization", name: e.publisher } }).replace(/</g, "\\u003c");
 
   return (
@@ -165,6 +204,26 @@ async function Content({ slug, lang }: { slug: string; lang: Locale }) {
           </ul>
         </div>
 
+        {game && (
+          <div className={s.panel}>
+            <h2>{d.eshopPriceHeading}</h2>
+            <ThPrice price={game.thPrice} lang={lang} t={listT} showUntil />
+            {game.thPrice && game.thPriceDate ? (
+              <>
+                <p className={s.note}>
+                  {d.upgradeThAsOf} <time dateTime={game.thPriceDate}>{formatDate(lang, game.thPriceDate)}</time>
+                  {" · "}<a href={game.thPageUrl ?? game.thSourceUrl ?? ESHOP_TH_URL} target="_blank" rel="noopener">{d.upgradeThSource}</a>
+                  {" · "}{d.priceMayChange}
+                </p>
+                <p className={s.note}>{d.eshopPriceDigitalNote}</p>
+                <HistoryNotes stats={stats!} lang={lang} d={d} />
+              </>
+            ) : (
+              <p className={s.note}>{d.unconfirmed}</p>
+            )}
+          </div>
+        )}
+
         {isEdition && edition && (
           <div className={s.panel}>
             <h2>{d.upgradeHeading}</h2>
@@ -174,6 +233,15 @@ async function Content({ slug, lang }: { slug: string; lang: Locale }) {
                 {d.upgradeThAsOf} <time dateTime={edition.thCheckedAt}>{formatDate(lang, edition.thCheckedAt)}</time>
                 {" · "}<a href={edition.thSourceUrl ?? edition.thPageUrl ?? ESHOP_TH_URL} target="_blank" rel="noopener">{d.upgradeThSource}</a>
               </p>
+            )}
+            <HistoryNotes stats={upgradeStats!} lang={lang} d={d} />
+            {edition.gamePrice && (
+              <div style={{ marginTop: "16px" }}>
+                <h3 className={s.note} style={{ fontWeight: 600 }}>{d.gamePriceEdition}</h3>
+                <ThPrice price={edition.gamePrice} lang={lang} t={listT} showUntil />
+                <p className={s.note}>{d.eshopPriceDigitalNote}</p>
+                <HistoryNotes stats={gameStats!} lang={lang} d={d} />
+              </div>
             )}
             {price?.freeWith && (
               <p className={s.note}>{fill(dict.editionsPage.freeFor, { what: price.freeWith })} · {d.upgradeFreeWithNote}</p>
@@ -190,7 +258,7 @@ async function Content({ slug, lang }: { slug: string; lang: Locale }) {
         <div className={s.panel}>
           <h2>{d.noDataHeading}</h2>
           <ul className={s.unknown}>
-            {[d.thaiSupport, d.priceTh, d.genre].map((k) => (
+            {[d.thaiSupport, ...(hasAnyPrice ? [] : [d.priceTh]), d.genre].map((k) => (
               <li key={k}><span>{k}</span><span className="badge">{d.unconfirmed}</span></li>
             ))}
           </ul>
@@ -203,6 +271,12 @@ async function Content({ slug, lang }: { slug: string; lang: Locale }) {
               <a href={srcUrl} target="_blank" rel="noopener">{isEdition ? d.ntSourceEdition : d.ntSource}</a> · {d.lastChecked}{" "}
               <time dateTime={srcChecked}>{formatDate(lang, srcChecked)}</time>
             </li>
+            {game?.thPrice && game.thPriceDate && (
+              <li>
+                <a href={game.thPageUrl ?? ESHOP_TH_URL} target="_blank" rel="noopener">{d.eshopSource}</a> · {d.lastChecked}{" "}
+                <time dateTime={game.thPriceDate}>{formatDate(lang, game.thPriceDate)}</time>
+              </li>
+            )}
             {edition?.thCheckedAt && (
               <li>
                 <a href={edition.thPageUrl ?? ESHOP_TH_URL} target="_blank" rel="noopener">{d.thSource}</a> · {d.lastChecked}{" "}
