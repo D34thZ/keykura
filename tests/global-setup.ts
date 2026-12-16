@@ -2,7 +2,7 @@ import type { FullConfig } from "@playwright/test";
 
 /**
  * Warm-up for a freshly started `next start`: the first requests to a route that depends on the proxy rewrite
- * (unknown game slug -> /{lang}/not-found) were seen answering 200 on a cold server (CI, phone project).
+ * (unknown game slug -> rewrite to the global 404 page) were seen answering 200 on a cold server (CI, phone project).
  * Hit those routes until they answer with their real status, so tests start against a warm server and a
  * server that never answers 404 fails here with a clear message instead of as a random test flake.
  */
