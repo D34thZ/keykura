@@ -56,4 +56,6 @@ jobs:
         run: npm run cf:deploy 2>&1 | tee deploy.log
       - name: Summary
         if: steps.secrets.outputs.ok == 'true'
-        run: grep -Eo "https://[a-z0-9.-]+\.workers\.dev" deploy.log | head -1 | sed 's/^/Deployed: /' >> "$GITHUB_STEP_SUMMARY" || true
+        run: |
+          url=$(grep -Eo "https://[a-z0-9.-]+\.workers\.dev" deploy.log | head -1 || true)
+          echo "Deployed to ${url:-(see log)}" >> "$GITHUB_STEP_SUMMARY"
