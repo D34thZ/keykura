@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
 import { ComingSoon } from "@/components/ComingSoon";
-import { alternatesFor, getDictionary, langOf } from "@/i18n";
+import { alternatesFor, openGraphFor, getDictionary, langOf } from "@/i18n";
 
 export async function generateMetadata({ params }: PageProps<"/[lang]/guides/game-key-card">): Promise<Metadata> {
   const lang = await langOf(params);
-  return { title: getDictionary(lang).guide.metaTitle, alternates: alternatesFor(lang, "/guides/game-key-card") };
+  const t = getDictionary(lang).guide;
+  return { title: t.metaTitle, description: t.desc, alternates: alternatesFor(lang, "/guides/game-key-card"), openGraph: openGraphFor(lang, "/guides/game-key-card") };
 }
 
 export default async function Page({ params }: PageProps<"/[lang]/guides/game-key-card">) {

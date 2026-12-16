@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Suspense } from "react";
-import { alternatesFor, fill, formatDate, getDictionary, langOf, plain, type Locale } from "@/i18n";
+import { ListFallback } from "@/components/ListFallback";
+import { alternatesFor, openGraphFor, fill, formatDate, getDictionary, langOf, plain, type Locale } from "@/i18n";
 import { PC_CHECKED_AT, PC_PRICE_CHECKED_AT, PC_GAMES, STEAM_URL, filterPc } from "@/lib/pc";
 import { PcBrowser } from "./PcBrowser";
 import { PcCard } from "./PcCard";
@@ -9,7 +10,7 @@ import s from "../games/games.module.css";
 export async function generateMetadata({ params }: PageProps<"/[lang]/pc">): Promise<Metadata> {
   const lang = await langOf(params);
   const t = getDictionary(lang).pc;
-  return { title: t.title, description: t.description, alternates: alternatesFor(lang, "/pc") };
+  return { title: t.title, description: t.description, alternates: alternatesFor(lang, "/pc"), openGraph: openGraphFor(lang, "/pc") };
 }
 
 function StaticList({ lang }: { lang: Locale }) {
@@ -39,7 +40,7 @@ function Content({ lang }: { lang: Locale }) {
         {t.dataFrom} <a href={STEAM_URL} target="_blank" rel="noopener">Steam</a> · {t.checked} {date}
       </p>
       <p className={s.source}>{t.priceAsOf} {priceDay} · {t.priceNote}</p>
-      <Suspense fallback={<StaticList lang={lang} />}>
+      <Suspense fallback={<ListFallback loading={dict.list.loading}><StaticList lang={lang} /></ListFallback>}>
         <PcBrowser lang={lang} l={dict.list} t={plain(t)} />
       </Suspense>
     </section>

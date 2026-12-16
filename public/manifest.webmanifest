@@ -1,0 +1,14 @@
+{
+  "name": "Keykura (คีย์คุระ)",
+  "short_name": "Keykura",
+  "description": "คลังข้อมูลเกมภาษาไทย: ตลับ Game-Key Card โค้ดในกล่อง ภาษาไทย และราคาบาท",
+  "lang": "th",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#E3262F",
+  "icons": [
+    { "src": "/brand/keykura-mark.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

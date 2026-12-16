@@ -1,5 +1,6 @@
-import { PC_CHECKED_AT } from "@/lib/pc";
-import { PS5_GAMES } from "@/lib/ps5";
+import { PC_CHECKED_AT, PC_GAMES } from "@/lib/pc";
+import { GAMES, hasCartridge } from "@/lib/games";
+import { PS5_GAMES, psPrice, PS_STORE_CHECKED_AT, PS_STORE_URL, SONY_STORE_CHECKED_AT, SONY_STORE_URL } from "@/lib/ps5";
 import { EDITIONS as ALL_EDITIONS, TH_PRICE_CHECKED_AT, ESHOP_TH_URL } from "@/lib/editions";
 
 // Home page content. Every figure here has a source in `SOURCES`.
@@ -7,42 +8,78 @@ import { EDITIONS as ALL_EDITIONS, TH_PRICE_CHECKED_AT, ESHOP_TH_URL } from "@/l
 
 export const SOURCES = {
   ntLineup: {
+    name: "Nintendo Thailand",
     label: "Nintendo Thailand – รายชื่อเกม Nintendo Switch 2",
     url: "https://www.nintendo.com/th/games/switch2/lineup/index.html?category=soft",
     checked: "2026-12-14",
   },
   ntEditions: {
+    name: "Nintendo Thailand",
     label: "Nintendo Thailand – Nintendo Switch 2 Edition",
     url: "https://www.nintendo.com/th/games/switch2/lineup/index.html?category=edition",
     checked: "2026-12-14",
   },
   eshopTh: {
+    name: "Nintendo eShop",
     label: "Nintendo eShop ไทย – ราคาแพ็กอัปเกรด",
     url: ESHOP_TH_URL,
     checked: TH_PRICE_CHECKED_AT,
   },
   upgradePrices: {
+    name: "Nintendo Everything",
     label: "Nintendo Everything – ราคาอ้างอิงสหรัฐฯ (Upgrade Pack)",
     url: "https://nintendoeverything.com/list-of-all-prices-for-nintendo-switch-2-upgrade-packs/",
     checked: "2026-12-14",
   },
   playstation: {
+    name: "PlayStation Thailand",
     label: "PlayStation Thailand – เกม PS5",
     url: "https://www.playstation.com/th-th/ps5/games/",
     checked: PS5_GAMES.map((g) => g.checkedAt).sort().at(-1)!.slice(0, 10),
   },
+  psStore: {
+    name: "PlayStation Store",
+    label: "PlayStation Store ไทย – ราคาเกม PS5",
+    url: PS_STORE_URL,
+    checked: PS_STORE_CHECKED_AT,
+  },
+  sonyStore: {
+    name: "Sony Store",
+    label: "Sony Store ไทย – ราคาแผ่น",
+    url: SONY_STORE_URL,
+    checked: SONY_STORE_CHECKED_AT,
+  },
   steam: {
+    name: "Steam",
     label: "Steam – ร้านค้าไทย (ภาษา ราคา รีวิว)",
     url: "https://store.steampowered.com/",
     checked: PC_CHECKED_AT.slice(0, 10),
   },
 } as const;
 
-export const STATS = [
-  { value: 369, label: "เกม Switch 2 ในไทย", source: "ntLineup" },
-  { value: 71, label: "เกมที่มีแบบตลับ", source: "ntLineup" },
-  { value: 106, label: "เกมที่มี Switch 2 Edition", source: "ntEditions" },
-] as const;
+export type SourceKey = keyof typeof SOURCES;
+
+const paidThb = (p: { kind: string } | null | undefined) => p?.kind === "paid";
+
+/** Entries (Nintendo games + Switch 2 Editions, PS5 games, PC games) that carry a confirmed THB price from an official store. */
+export function countThbPrices() {
+  const nintendo = GAMES.filter((g) => paidThb(g.thPrice)).length;
+  const editions = ALL_EDITIONS.filter((e) => paidThb(e.thPrice) || paidThb(e.gamePrice)).length;
+  const ps = PS5_GAMES.filter((g) => paidThb(psPrice(g.slug)?.main?.price)).length;
+  const pc = PC_GAMES.filter((g) => g.price && !g.price.free && g.price.currency === "THB").length;
+  return nintendo + editions + ps + pc;
+}
+
+/** Home-page numbers, counted from the data files at build time (never typed by hand). `sources` = keys of SOURCES. */
+export const STATS: { id: "switch2" | "cartridge" | "editions" | "ps5" | "pc" | "thb"; value: number; sources: readonly SourceKey[] }[] = [
+  { id: "switch2", value: GAMES.length, sources: ["ntLineup"] },
+  { id: "cartridge", value: GAMES.filter(hasCartridge).length, sources: ["ntLineup"] },
+  { id: "editions", value: ALL_EDITIONS.length, sources: ["ntEditions"] },
+  { id: "ps5", value: PS5_GAMES.length, sources: ["playstation"] },
+  { id: "pc", value: PC_GAMES.length, sources: ["steam"] },
+  { id: "thb", value: countThbPrices(), sources: ["eshopTh", "psStore", "steam"] },
+];
+export const EDITIONS_COUNT = ALL_EDITIONS.length;
 
 export type Format = "full-cartridge" | "game-key-card" | "code-in-box" | "digital";
 

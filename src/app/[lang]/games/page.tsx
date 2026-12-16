@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Suspense } from "react";
-import { alternatesFor, fill, formatDate, getDictionary, langOf, plain, type Locale } from "@/i18n";
+import { ListFallback } from "@/components/ListFallback";
+import { alternatesFor, openGraphFor, fill, formatDate, getDictionary, langOf, plain, type Locale } from "@/i18n";
 import { GAMES, filterGames } from "@/lib/games";
 import { GameCard } from "./GameCard";
 import { GamesBrowser } from "./GamesBrowser";
@@ -9,7 +10,7 @@ import s from "./games.module.css";
 export async function generateMetadata({ params }: PageProps<"/[lang]/games">): Promise<Metadata> {
   const lang = await langOf(params);
   const t = getDictionary(lang).games;
-  return { title: t.title, description: t.description, alternates: alternatesFor(lang, "/games") };
+  return { title: t.title, description: t.description, alternates: alternatesFor(lang, "/games"), openGraph: openGraphFor(lang, "/games") };
 }
 
 // Shown in the static HTML (and until the client hydrates): the full, unfiltered list.
@@ -39,7 +40,7 @@ function Content({ lang }: { lang: Locale }) {
         {t.dataFrom} <a href={sourceUrl} target="_blank" rel="noopener">Nintendo Thailand</a> · {t.checked}{" "}
         <time dateTime={checkedAt}>{formatDate(lang, checkedAt)}</time>
       </p>
-      <Suspense fallback={<StaticList lang={lang} />}>
+      <Suspense fallback={<ListFallback loading={dict.list.loading}><StaticList lang={lang} /></ListFallback>}>
         <GamesBrowser lang={lang} l={dict.list} t={plain(t)} />
       </Suspense>
     </section>

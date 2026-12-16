@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Suspense } from "react";
-import { alternatesFor, fill, formatDate, getDictionary, langOf, plain, type Locale } from "@/i18n";
+import { ListFallback } from "@/components/ListFallback";
+import { alternatesFor, openGraphFor, fill, formatDate, getDictionary, langOf, plain, type Locale } from "@/i18n";
 import { EDITIONS, ESHOP_TH_URL, TH_PRICE_CHECKED_AT, filterEditions, priceCounts } from "@/lib/editions";
 import { EditionCard } from "./EditionCard";
 import { EditionsBrowser } from "./EditionsBrowser";
@@ -9,7 +10,7 @@ import s from "../games/games.module.css";
 export async function generateMetadata({ params }: PageProps<"/[lang]/editions">): Promise<Metadata> {
   const lang = await langOf(params);
   const t = getDictionary(lang).editionsPage;
-  return { title: t.title, description: t.description, alternates: alternatesFor(lang, "/editions") };
+  return { title: t.title, description: t.description, alternates: alternatesFor(lang, "/editions"), openGraph: openGraphFor(lang, "/editions") };
 }
 
 function StaticList({ lang }: { lang: Locale }) {
@@ -47,7 +48,7 @@ function Content({ lang }: { lang: Locale }) {
         <h2 style={{ fontSize: "1.1rem" }}>{t.howTitle}</h2>
         <p style={{ margin: "6px 0 0" }}>{t.how}</p>
       </div>
-      <Suspense fallback={<StaticList lang={lang} />}>
+      <Suspense fallback={<ListFallback loading={dict.list.loading}><StaticList lang={lang} /></ListFallback>}>
         <EditionsBrowser lang={lang} l={dict.list} t={plain(t)} />
       </Suspense>
       <p className={s.source} style={{ marginTop: "24px" }}>{t.priceNote}</p>

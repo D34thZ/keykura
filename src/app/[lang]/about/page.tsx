@@ -1,13 +1,14 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import { SOURCES } from "@/data/home";
 import { SOCIAL } from "@/data/site";
-import { alternatesFor, formatDate, getDictionary, langOf, type Locale } from "@/i18n";
+import { alternatesFor, openGraphFor, formatDate, getDictionary, langOf, type Locale } from "@/i18n";
 import s from "./about.module.css";
 
 export async function generateMetadata({ params }: PageProps<"/[lang]/about">): Promise<Metadata> {
   const lang = await langOf(params);
   const t = getDictionary(lang).about;
-  return { title: t.title, description: t.description, alternates: alternatesFor(lang, "/about") };
+  return { title: t.title, description: t.description, alternates: alternatesFor(lang, "/about"), openGraph: openGraphFor(lang, "/about") };
 }
 
 // SOCIAL.facebook is still the bare facebook.com placeholder until the page username is set
@@ -34,7 +35,7 @@ function AboutContent({ lang }: { lang: Locale }) {
           <h1 id="what" style={{ fontSize: "clamp(1.9rem, 1.3rem + 2.4vw, 3.2rem)", marginTop: "0.3em" }}>{a.h1}</h1>
           <p>{a.intro}</p>
         </div>
-        <img className={s.kagi} src="/brand/kagi.webp" alt={a.kagiAlt} width={412} height={1024} decoding="async" />
+        <Image className={s.kagi} src="/brand/kagi.webp" alt={a.kagiAlt} width={412} height={1024} />
       </section>
 
       <section className={s.sec} aria-labelledby="verify">

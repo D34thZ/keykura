@@ -28,6 +28,7 @@ Note: `/games` and `/games/[slug]` are done as the JSON version (Nintendo TH dat
 - [ ] Thai eShop price history (prices table) + "ลดราคาอยู่" badge
 - [x] Switch 2 game prices in THB (eShop TH) + daily price history
 - [x] Open PS5 and PC (`platforms.is_active = true`)
+- [x] PS5 prices in THB (PS Store TH) + Sony Store disc prices + daily history (`npm run snapshot:psstore-prices`)
 - [ ] Admin page for verifying boxes (Supabase Auth, `admins` table)
 
 ## Phase 5 – Vision (see `docs/VISION.md`, needs the owner's go-ahead per item)
@@ -35,6 +36,7 @@ Note: `/games` and `/games/[slug]` are done as the JSON version (Nintendo TH dat
 - [x] Steam/PC data: Thai support + THB prices, PC black theme
 - [x] Replace USD upgrade prices with THB from Thai stores (with sources); never convert currency and call it a Thai price (Nintendo eShop TH via `src/data/eshop-th/upgrade-packs.json`; USD kept only as a small "US reference price" on game pages)
 - [ ] Price history graphs by month + filters (year/month/day); sale-season patterns from real history
+- [ ] SEO before the keykura.com launch (#52): `NEXT_PUBLIC_SITE_URL` + `SITE_ENV=production`, sitemap (TH + /en, hreflang), robots, noindex on previews, JSON-LD, manifest done; per-page OG images (`opengraph-image`) still open (needs a TTF/WOFF Anuphan for ImageResponse)
 - [x] TH/EN language switch
   - Round 1: `app/[lang]` + `src/proxy.ts` (Thai keeps bare URLs via rewrite, English at `/en/...`, no Accept-Language redirect), type-safe dictionaries in `src/i18n/`, header switch button, header/footer/home/about/404/ComingSoon translated, hreflang + canonical, `tests/i18n.spec.ts`.
   - Round 2: `/games`, `/games/[slug]` (Switch 2, Switch 2 Edition, PS5, PC), `/editions`, `/playstation`, `/pc`, `/guides/game-key-card` translated (metadata, hreflang/canonical, JSON-LD `inLanguage`, links via `localeHref`); `UntranslatedNote` removed; unknown slugs still get their real 404 from `src/proxy.ts` (`dynamicParams` is unsupported with Cache Components, and a page-level `notFound()` answered 200 on the first cold request, so the Next 16 docs' Proxy check stays).

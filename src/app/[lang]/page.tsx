@@ -4,21 +4,25 @@ import { GameBackdrop } from "@/components/GameBackdrop";
 import { CountUp } from "@/components/CountUp";
 import { RailControls } from "@/components/RailControls";
 import { PLATFORMS, SOCIAL } from "@/data/site";
-import { EDITIONS, FORMATS, SOURCES, SPOTLIGHT, STATS } from "@/data/home";
+import { EDITIONS, EDITIONS_COUNT, FORMATS, SOURCES, SPOTLIGHT, STATS } from "@/data/home";
 import { gameHref, slugForTitle } from "@/lib/catalog";
 import { formatBaht } from "@/lib/money";
-import { alternatesFor, formatDate, getDictionary, langOf, localeHref, type Locale } from "@/i18n";
+import { SITE_URL, absoluteUrl } from "@/lib/site";
+import { alternatesFor, openGraphFor, formatDate, getDictionary, langOf, localeHref, type Locale } from "@/i18n";
 import s from "./home.module.css";
 
 export async function generateMetadata({ params }: PageProps<"/[lang]">): Promise<Metadata> {
   const lang = await langOf(params);
-  return { alternates: alternatesFor(lang, "/") };
+  return { alternates: alternatesFor(lang, "/"), openGraph: openGraphFor(lang, "/", getDictionary(lang).meta.siteTitle) };
 }
 
 export default async function Home({ params }: PageProps<"/[lang]">) {
   const lang = await langOf(params);
   return <HomeContent lang={lang} />;
 }
+
+// SOCIAL.facebook may still be the bare facebook.com placeholder: then it is not our page, so no sameAs
+const hasFacebookPage = !/^https:\/\/www\.facebook\.com\/?$/.test(SOCIAL.facebook);
 
 function HomeContent({ lang }: { lang: Locale }) {
   const t = getDictionary(lang);
@@ -30,8 +34,31 @@ function HomeContent({ lang }: { lang: Locale }) {
     { label: h.chips.latest, href: href("/games?sort=latest") },
     { label: h.chips.editions, href: href("/editions") },
   ];
+  const ld = JSON.stringify([
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      name: "Keykura",
+      url: absoluteUrl(localeHref(lang, "/")),
+      inLanguage: t.meta.htmlLang,
+      potentialAction: {
+        "@type": "SearchAction",
+        target: `${absoluteUrl(localeHref(lang, "/games"))}?q={search_term_string}`,
+        "query-input": "required name=search_term_string",
+      },
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      name: "Keykura",
+      url: SITE_URL,
+      logo: `${SITE_URL}/brand/keykura-mark.svg`,
+      sameAs: hasFacebookPage ? [SOCIAL.facebook] : [],
+    },
+  ]).replace(/</g, "\\u003c");
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: ld }} />
       {/* 1. HERO */}
       <section className={s.hero}>
         <GameBackdrop />
@@ -64,16 +91,23 @@ function HomeContent({ lang }: { lang: Locale }) {
       {/* 2. STATS */}
       <section className={s.stats} aria-label={h.stats.aria}>
         <div className={`container ${s.statsGrid}`}>
-          {STATS.map((st, i) => (
-            <div key={st.label} className={`reveal ${s.stat}`} style={{ ["--i" as string]: i }}>
-              <strong><CountUp to={st.value} /></strong>
-              <span>{h.stats.labels[i]}</span>
-            </div>
-          ))}
+          {STATS.map((st, i) => {
+            const date = st.sources.map((k) => SOURCES[k].checked).sort().at(-1)!;
+            return (
+              <div key={st.id} className={`reveal ${s.stat}`} style={{ ["--i" as string]: i }} data-stat={st.id}>
+                <strong><CountUp to={st.value} /></strong>
+                <span>{h.stats.labels[st.id]}</span>
+                <small>
+                  {h.stats.from}{" "}
+                  {st.sources.map((k, n) => (
+                    <span key={k}>{n > 0 && ", "}<a href={SOURCES[k].url} target="_blank" rel="noopener">{SOURCES[k].name}</a></span>
+                  ))}
+                  {" · "}{formatDate(lang, date)}
+                </small>
+              </div>
+            );
+          })}
         </div>
-        <p className={`container ${s.statsNote}`}>
-          {h.stats.from} <a href={SOURCES.ntLineup.url} target="_blank" rel="noopener">Nintendo Thailand</a> {h.stats.checked} {formatDate(lang, SOURCES.ntLineup.checked)}
-        </p>
       </section>
 
       {/* 3. FORMAT GUIDE */}
@@ -142,7 +176,7 @@ function HomeContent({ lang }: { lang: Locale }) {
           <div className="section-head reveal">
             <span className="eyebrow">Switch 2 Edition</span>
             <h2>{h.editions.title}</h2>
-            <p>{h.editions.desc(STATS[2].value)}</p>
+            <p>{h.editions.desc(EDITIONS_COUNT)}</p>
           </div>
           <div className={s.editionGrid}>
             <div className={`reveal ${s.editionCard} ${s.editionFree}`}>
@@ -165,7 +199,7 @@ function HomeContent({ lang }: { lang: Locale }) {
             </div>
           </div>
           <div className="reveal" style={{ marginTop: 28 }}>
-            <Link href={href("/editions")} className="btn btn-ghost">{h.editions.seeAll(STATS[2].value)}</Link>
+            <Link href={href("/editions")} className="btn btn-ghost">{h.editions.seeAll(EDITIONS_COUNT)}</Link>
           </div>
         </div>
       </section>

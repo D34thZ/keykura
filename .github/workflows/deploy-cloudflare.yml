@@ -1,0 +1,61 @@
+# Deploys the site to Cloudflare Workers (OpenNext) on every push to main.
+# Needs repo secrets CLOUDFLARE_API_TOKEN + CLOUDFLARE_ACCOUNT_ID (set by the owner – never in code or chat).
+# Until those exist the job only reports that it skipped. Vercel keeps running in parallel until the switch-over.
+name: Deploy (Cloudflare)
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: deploy-cloudflare
+  cancel-in-progress: false
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      # Not the real domain yet -> robots noindex (see src/app/robots.ts). Set to "production" when keykura.com points here.
+      SITE_ENV: ${{ vars.SITE_ENV || 'preview' }}
+      NEXT_PUBLIC_SITE_URL: ${{ vars.NEXT_PUBLIC_SITE_URL || 'https://keykura.com' }}
+    steps:
+      - name: Check secrets
+        id: secrets
+        run: |
+          if [ -z "$CLOUDFLARE_API_TOKEN" ] || [ -z "$CLOUDFLARE_ACCOUNT_ID" ]; then
+            echo "Cloudflare secrets are not set yet – skipping deploy." >> "$GITHUB_STEP_SUMMARY"
+            echo "ok=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "ok=true" >> "$GITHUB_OUTPUT"
+          fi
+      - uses: actions/checkout@v4
+        if: steps.secrets.outputs.ok == 'true'
+      - uses: actions/setup-node@v4
+        if: steps.secrets.outputs.ok == 'true'
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+        if: steps.secrets.outputs.ok == 'true'
+      - name: Make sure the R2 cache bucket exists
+        if: steps.secrets.outputs.ok == 'true'
+        run: |
+          if npx wrangler r2 bucket list 2>/dev/null | grep -q "keykura-cache"; then
+            echo "R2 bucket keykura-cache exists"
+          else
+            npx wrangler r2 bucket create keykura-cache
+          fi
+      - name: Build for Cloudflare
+        if: steps.secrets.outputs.ok == 'true'
+        run: npm run cf:build
+      - name: Deploy
+        if: steps.secrets.outputs.ok == 'true'
+        run: npm run cf:deploy 2>&1 | tee deploy.log
+      - name: Summary
+        if: steps.secrets.outputs.ok == 'true'
+        run: |
+          url=$(grep -Eo "https://[a-z0-9.-]+\.workers\.dev" deploy.log | head -1 || true)
+          echo "Deployed to ${url:-(see log)}" >> "$GITHUB_STEP_SUMMARY"

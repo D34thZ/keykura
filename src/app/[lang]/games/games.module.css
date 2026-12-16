@@ -27,6 +27,7 @@
 .chip:hover { border-color: var(--accent); color: var(--accent-ink); }
 .chip[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: #fff; font-weight: 600; }
 .chip[aria-pressed="true"]::before { content: "✓"; margin-right: 0.4em; }
+.skeleton { min-height: 40vh; border-radius: var(--radius-l); background: var(--bg-soft); }
 .count { font-weight: 600; margin-bottom: 18px; }
 
 .grid {
