@@ -70,4 +70,49 @@ test.describe("SEO", () => {
       seen.add(key);
     }
   });
+
+  // One sample per platform kind (Switch 2 game, Edition, PS5, PC), in both languages.
+  const samples = (["game", "edition", "ps5", "pc"] as const).map((k) => CATALOG.find((e) => e.kind === k)!.slug);
+  for (const slug of samples) {
+    for (const prefix of ["", "/en"]) {
+      test(`${prefix}/games/${slug}: og:image + twitter:image are 1200x630 PNGs that load`, async ({ page, request }) => {
+        await page.goto(`${prefix}/games/${slug}`);
+        for (const sel of ['meta[property="og:image"]', 'meta[name="twitter:image"]']) {
+          const url = new URL((await page.locator(sel).getAttribute("content"))!);
+          expect(url.origin).toBe("https://keykura.com"); // absolute, from the single site URL
+          expect(url.pathname).not.toMatch(/^\/th(\/|$)/); // Thai image URLs carry no /th
+          const res = await request.get(url.pathname); // served by this test server, not the public domain
+          expect(res.status(), sel).toBe(200);
+          expect(res.headers()["content-type"]).toContain("image/png");
+          const png = await res.body();
+          expect(png.readUInt32BE(16)).toBe(1200); // IHDR width
+          expect(png.readUInt32BE(20)).toBe(630); // IHDR height
+        }
+      });
+    }
+  }
+
+  test("section pages have their own og:image", async ({ page, request }) => {
+    for (const p of ["/", "/games", "/editions", "/playstation", "/pc", "/about", "/en/games"]) {
+      await page.goto(p);
+      const url = new URL((await page.locator('meta[property="og:image"]').getAttribute("content"))!);
+      expect((await request.get(url.pathname)).status(), p).toBe(200);
+    }
+  });
+
+  test("Organization.logo is a PNG that loads; manifest has PNG icons", async ({ page, request }) => {
+    await page.goto("/");
+    const ld = JSON.parse((await page.locator('script[type="application/ld+json"]').first().textContent()) ?? "[]");
+    const org = ld.find((x: { "@type": string }) => x["@type"] === "Organization");
+    expect(org.logo).toMatch(/\.png$/);
+    const res = await request.get(new URL(org.logo).pathname);
+    expect(res.status()).toBe(200);
+    expect(res.headers()["content-type"]).toContain("image/png");
+    const icons = (await (await request.get("/manifest.webmanifest")).json()).icons as { src: string; sizes: string }[];
+    for (const size of ["192x192", "512x512"]) {
+      const icon = icons.find((i) => i.sizes === size && i.src.endsWith(".png"));
+      expect(icon, size).toBeTruthy();
+      expect((await request.get(icon!.src)).status()).toBe(200);
+    }
+  });
 });
