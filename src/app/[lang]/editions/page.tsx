@@ -1,8 +1,7 @@
 import type { Metadata } from "next";
 import { Suspense } from "react";
 import { alternatesFor, fill, formatDate, getDictionary, langOf, plain, type Locale } from "@/i18n";
-import { EDITIONS, PRICE_SOURCE_URL, filterEditions } from "@/lib/editions";
-import prices from "@/data/upgrade-prices.json";
+import { EDITIONS, ESHOP_TH_URL, TH_PRICE_CHECKED_AT, filterEditions, priceCounts } from "@/lib/editions";
 import { EditionCard } from "./EditionCard";
 import { EditionsBrowser } from "./EditionsBrowser";
 import s from "../games/games.module.css";
@@ -31,7 +30,7 @@ function Content({ lang }: { lang: Locale }) {
   const t = dict.editionsPage;
   const thChecked = EDITIONS[0].checkedAt;
   const thUrl = EDITIONS[0].sourceUrl;
-  const priceChecked = prices[0]?.checkedAt ?? thChecked;
+  const counts = priceCounts(EDITIONS);
   return (
     <section className={`container ${s.page}`}>
       <span className="eyebrow">{t.eyebrow}</span>
@@ -40,9 +39,10 @@ function Content({ lang }: { lang: Locale }) {
       <p className={s.source}>
         {t.listFrom} <a href={thUrl} target="_blank" rel="noopener">Nintendo Thailand</a> · {t.checked}{" "}
         <time dateTime={thChecked}>{formatDate(lang, thChecked)}</time>
-        {" · "}{t.priceFrom} <a href={PRICE_SOURCE_URL} target="_blank" rel="noopener">Nintendo Everything</a> · {t.checked}{" "}
-        <time dateTime={priceChecked}>{formatDate(lang, priceChecked)}</time>
+        {" · "}{t.priceFrom} <a href={ESHOP_TH_URL} target="_blank" rel="noopener">Nintendo eShop {lang === "th" ? "ไทย" : "Thailand"}</a> · {t.checked}{" "}
+        <time dateTime={TH_PRICE_CHECKED_AT}>{formatDate(lang, TH_PRICE_CHECKED_AT)}</time>
       </p>
+      <p className={s.source} data-testid="price-summary">{fill(t.summary, counts)}</p>
       <div className={s.empty} style={{ textAlign: "left", padding: "20px 24px", marginTop: "20px" }}>
         <h2 style={{ fontSize: "1.1rem" }}>{t.howTitle}</h2>
         <p style={{ margin: "6px 0 0" }}>{t.how}</p>

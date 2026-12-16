@@ -2,7 +2,7 @@
 
 import { useRouter, usePathname, useSearchParams } from "next/navigation";
 import { useMemo, useState } from "react";
-import { EDITIONS, filterEditions, parsePrice, type PriceFilter } from "@/lib/editions";
+import { EDITIONS, filterEditions, parsePrice, parseSort, type EditionSort, type PriceFilter } from "@/lib/editions";
 import { EditionCard } from "./EditionCard";
 import { fill } from "@/i18n/format";
 import type { Locale } from "@/i18n/config";
@@ -18,11 +18,16 @@ export function EditionsBrowser({ lang, l, t }: Props) {
     ["paid", t.filters.paid],
     ["box", t.filters.box],
   ];
+  const SORTS: [EditionSort, string][] = [
+    ["title", t.sorts.title],
+    ["price", t.sorts.price],
+  ];
   const router = useRouter();
   const pathname = usePathname();
   const params = useSearchParams();
   const q = params.get("q") ?? "";
   const price = parsePrice(params.get("price"));
+  const sort = parseSort(params.get("sort"));
 
   const [text, setText] = useState(q);
   const [seenQ, setSeenQ] = useState(q);
@@ -31,14 +36,16 @@ export function EditionsBrowser({ lang, l, t }: Props) {
     setText(q);
   }
 
-  const results = useMemo(() => filterEditions(EDITIONS, q, price), [q, price]);
+  const results = useMemo(() => filterEditions(EDITIONS, q, price, sort), [q, price, sort]);
 
-  function go(next: { q?: string; price?: PriceFilter }, mode: "push" | "replace") {
+  function go(next: { q?: string; price?: PriceFilter; sort?: EditionSort }, mode: "push" | "replace") {
     const p = new URLSearchParams();
     const nq = (next.q ?? q).trim();
     const np = next.price ?? price;
     if (nq) p.set("q", nq);
     if (np !== "all") p.set("price", np);
+    const ns = next.sort ?? sort;
+    if (ns !== "title") p.set("sort", ns);
     const qs = p.toString();
     const url = qs ? `${pathname}?${qs}` : pathname;
     if (mode === "push") router.push(url, { scroll: false });
@@ -68,6 +75,14 @@ export function EditionsBrowser({ lang, l, t }: Props) {
             <legend>{t.priceLegend}</legend>
             {FILTERS.map(([v, label]) => (
               <button key={v} type="button" className={s.chip} aria-pressed={price === v} onClick={() => go({ price: v }, "push")}>
+                {label}
+              </button>
+            ))}
+          </fieldset>
+          <fieldset className={s.group}>
+            <legend>{t.sortLegend}</legend>
+            {SORTS.map(([v, label]) => (
+              <button key={v} type="button" className={s.chip} aria-pressed={sort === v} onClick={() => go({ sort: v }, "push")}>
                 {label}
               </button>
             ))}

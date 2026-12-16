@@ -102,7 +102,8 @@ test.describe("i18n (TH default, EN under /en)", () => {
   });
 
   test.describe("round 2: games, detail pages, editions, PS5, PC", () => {
-    const THAI = /[\u0E00-\u0E7F]/;
+    // \u0E3F is the baht sign ฿ – it is a currency symbol, not Thai text, and appears in English prices too
+    const THAI = /[\u0E00-\u0E3E\u0E40-\u0E7F]/;
 
     test("/en/games?format=cartridge: English heading, filters and cards", async ({ page }) => {
       await page.goto("/en/games?format=cartridge");
@@ -159,11 +160,11 @@ test.describe("i18n (TH default, EN under /en)", () => {
       await expect(page.getByText("PC discs in Thailand")).toBeVisible();
     });
 
-    test("/en/editions has no untranslated bar and explains USD prices", async ({ page }) => {
+    test("/en/editions has no untranslated bar and explains baht prices", async ({ page }) => {
       await page.goto("/en/editions");
       await expect(page.getByRole("note")).toHaveCount(0);
       await expect(page.getByRole("heading", { level: 1 })).toHaveText("Switch 2 Edition games");
-      await expect(page.getByText(/US eShop prices in US dollars \(USD\)/)).toBeVisible();
+      await expect(page.getByText(/Prices are in Thai baht from the Thai Nintendo eShop/)).toBeVisible();
       await expect(page.getByRole("button", { name: "Free upgrade" })).toBeVisible();
     });
 

@@ -32,7 +32,7 @@ Note: `/games` and `/games/[slug]` are done as the JSON version (Nintendo TH dat
 ## Phase 5 – Vision (see `docs/VISION.md`, needs the owner's go-ahead per item)
 - [x] PS5 pages on the site (data in `src/data/playstation-th/`, PR #17) with PlayStation blue theme + "มีภาษาไทย" filter
 - [x] Steam/PC data: Thai support + THB prices, PC black theme
-- [ ] Replace USD upgrade prices with THB from Thai stores (with sources); never convert currency and call it a Thai price
+- [x] Replace USD upgrade prices with THB from Thai stores (with sources); never convert currency and call it a Thai price (Nintendo eShop TH via `src/data/eshop-th/upgrade-packs.json`; USD kept only as a small "US reference price" on game pages)
 - [ ] Price history graphs by month + filters (year/month/day); sale-season patterns from real history
 - [x] TH/EN language switch
   - Round 1: `app/[lang]` + `src/proxy.ts` (Thai keeps bare URLs via rewrite, English at `/en/...`, no Accept-Language redirect), type-safe dictionaries in `src/i18n/`, header switch button, header/footer/home/about/404/ComingSoon translated, hreflang + canonical, `tests/i18n.spec.ts`.

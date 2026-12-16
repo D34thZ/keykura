@@ -28,6 +28,27 @@ test.describe("/games/[slug]", () => {
     await expect(page.getByText("ฟรี", { exact: false }).first()).toBeVisible();
   });
 
+  test("Tamagotchi Plaza upgrade shows the Thai eShop price in baht", async ({ page }) => {
+    await page.goto("/games/tamagotchi-plaza-nintendo-switch-2-edition");
+    await expect(page.getByText("฿239").first()).toBeVisible();
+    await expect(page.getByText(/ราคา Nintendo eShop ไทย ณ/)).toBeVisible();
+    await expect(page.getByRole("link", { name: "Nintendo eShop ไทย (ราคาจาก Nintendo)" })).toBeVisible();
+  });
+
+  test("Rune Factory Edition shows the sale badge, regular price and end date", async ({ page }) => {
+    await page.goto("/games/rune-factory-guardians-of-azuma-nintendo-switch-2-edition");
+    await expect(page.getByText("-50%")).toBeVisible();
+    await expect(page.locator("s", { hasText: "฿200" })).toBeVisible();
+    await expect(page.getByText(/ถึง 5 ม\.ค\. 2027/)).toBeVisible();
+  });
+
+  test("an edition without a Thai price says not confirmed (TH + EN)", async ({ page }) => {
+    await page.goto("/games/planet-of-lana-ii-nintendo-switch-2-edition");
+    await expect(page.getByText("ยังไม่ยืนยัน").first()).toBeVisible();
+    await page.goto("/en/games/planet-of-lana-ii-nintendo-switch-2-edition");
+    await expect(page.getByText("Not confirmed").first()).toBeVisible();
+  });
+
   test("clicking a card on /games opens its page", async ({ page }) => {
     await page.goto("/games");
     await page.getByRole("searchbox", { name: "ค้นหาเกม" }).fill("mario kart");
