@@ -10,7 +10,7 @@ import s from "./games.module.css";
 export async function generateMetadata({ params }: PageProps<"/[lang]/games">): Promise<Metadata> {
   const lang = await langOf(params);
   const t = getDictionary(lang).games;
-  return { title: t.title, description: t.description, alternates: alternatesFor(lang, "/games"), openGraph: openGraphFor(lang, "/games") };
+  return { title: t.title, description: t.description, alternates: alternatesFor(lang, "/games"), openGraph: openGraphFor(lang, "/games", undefined, "/og-games/opengraph-image") };
 }
 
 // Shown in the static HTML (and until the client hydrates): the full, unfiltered list.

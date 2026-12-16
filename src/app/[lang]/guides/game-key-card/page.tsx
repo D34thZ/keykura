@@ -5,7 +5,7 @@ import { alternatesFor, openGraphFor, getDictionary, langOf } from "@/i18n";
 export async function generateMetadata({ params }: PageProps<"/[lang]/guides/game-key-card">): Promise<Metadata> {
   const lang = await langOf(params);
   const t = getDictionary(lang).guide;
-  return { title: t.metaTitle, description: t.desc, alternates: alternatesFor(lang, "/guides/game-key-card"), openGraph: openGraphFor(lang, "/guides/game-key-card") };
+  return { title: t.metaTitle, description: t.desc, alternates: alternatesFor(lang, "/guides/game-key-card"), openGraph: openGraphFor(lang, "/guides/game-key-card", undefined, "/opengraph-image") };
 }
 
 export default async function Page({ params }: PageProps<"/[lang]/guides/game-key-card">) {
