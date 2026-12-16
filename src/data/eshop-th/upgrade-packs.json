@@ -1,0 +1,3191 @@
+[
+  {
+    "editionSlug": "rune-factory-guardians-of-azuma-nintendo-switch-2-edition",
+    "titleNsuid": "70010000108818",
+    "upgradeNsuid": "70050000063608",
+    "productName": "Rune Factory: Guardians of Azuma – Nintendo Switch™ 2 Edition Upgrade Pack",
+    "idMethod": "catalogue-search",
+    "price": {
+      "kind": "paid",
+      "amount": 100,
+      "currency": "THB",
+      "regular": 200,
+      "discountPercent": 50,
+      "saleEndsAt": "2027-01-05T16:59:59Z"
+    },
+    "freeWithNso": null,
+    "gamePrice": {
+      "price": {
+        "kind": "paid",
+        "amount": 840,
+        "currency": "THB",
+        "regular": 1680,
+        "discountPercent": 50,
+        "saleEndsAt": "2027-01-05T16:59:59Z"
+      },
+      "status": "ok",
+      "note": null
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://api.ec.nintendo.com/v1/price?country=TH&lang=th&ids=70050000063608",
+    "pageUrl": "https://www.nintendo.com/th/games/detail.html?id=70010000108818",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "editionSlug": "tamagotchi-plaza-nintendo-switch-2-edition",
+    "titleNsuid": "70010000108327",
+    "upgradeNsuid": "70050000063329",
+    "productName": "Tamagotchi Plaza - Nintendo Switch™ 2 Edition Upgrade Pack",
+    "idMethod": "catalogue-search",
+    "price": {
+      "kind": "paid",
+      "amount": 239,
+      "currency": "THB",
+      "regular": null,
+      "discountPercent": null,
+      "saleEndsAt": null
+    },
+    "freeWithNso": null,
+    "gamePrice": {
+      "price": {
+        "kind": "paid",
+        "amount": 1190,
+        "currency": "THB",
+        "regular": 1490,
+        "discountPercent": 20,
+        "saleEndsAt": "2027-01-03T16:59:59Z"
+      },
+      "status": "ok",
+      "note": null
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://api.ec.nintendo.com/v1/price?country=TH&lang=th&ids=70050000063329",
+    "pageUrl": "https://www.nintendo.com/th/games/detail.html?id=70010000108327",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "editionSlug": "the-legend-of-zelda-breath-of-the-wild-nintendo-switch-2-edition",
+    "titleNsuid": null,
+    "upgradeNsuid": "70050000063978",
+    "productName": "The Legend of Zelda: Breath of the Wild – Nintendo Switch 2 Edition upgrade pack",
+    "idMethod": "catalogue-search",
+    "price": {
+      "kind": "paid",
+      "amount": 240,
+      "currency": "THB",
+      "regular": null,
+      "discountPercent": null,
+      "saleEndsAt": null
+    },
+    "freeWithNso": null,
+    "gamePrice": null,
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://api.ec.nintendo.com/v1/price?country=TH&lang=th&ids=70050000063978",
+    "pageUrl": null,
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "editionSlug": "the-legend-of-zelda-tears-of-the-kingdom-nintendo-switch-2-edition",
+    "titleNsuid": null,
+    "upgradeNsuid": "70050000063663",
+    "productName": "The Legend of Zelda: Tears of the Kingdom – Nintendo Switch 2 Edition upgrade pack",
+    "idMethod": "catalogue-search",
+    "price": {
+      "kind": "paid",
+      "amount": 240,
+      "currency": "THB",
+      "regular": null,
+      "discountPercent": null,
+      "saleEndsAt": null
+    },
+    "freeWithNso": null,
+    "gamePrice": null,
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://api.ec.nintendo.com/v1/price?country=TH&lang=th&ids=70050000063663",
+    "pageUrl": null,
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "editionSlug": "super-mario-party-jamboree-nintendo-switch-2-edition-jamboree-tv",
+    "titleNsuid": null,
+    "upgradeNsuid": "70050000063332",
+    "productName": "Super Mario Party Jamboree – Nintendo Switch 2 Edition + Jamboree TV upgrade pack",
+    "idMethod": "catalogue-search",
+    "price": {
+      "kind": "paid",
+      "amount": 460,
+      "currency": "THB",
+      "regular": null,
+      "discountPercent": null,
+      "saleEndsAt": null
+    },
+    "freeWithNso": null,
+    "gamePrice": null,
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://api.ec.nintendo.com/v1/price?country=TH&lang=th&ids=70050000063332",
+    "pageUrl": null,
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "editionSlug": "kirby-and-the-forgotten-land-nintendo-switch-2-edition-star-crossed-world",
+    "titleNsuid": null,
+    "upgradeNsuid": "70050000063955",
+    "productName": "Kirby and the Forgotten Land – Nintendo Switch 2 Edition + Star-Crossed World upgrade pack",
+    "idMethod": "catalogue-search",
+    "price": {
+      "kind": "paid",
+      "amount": 460,
+      "currency": "THB",
+      "regular": null,
+      "discountPercent": null,
+      "saleEndsAt": null
+    },
+    "freeWithNso": null,
+    "gamePrice": null,
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://api.ec.nintendo.com/v1/price?country=TH&lang=th&ids=70050000063955",
+    "pageUrl": null,
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "editionSlug": "story-of-seasons-grand-bazaar-nintendo-switch-2-edition",
+    "titleNsuid": "70010000108819",
+    "upgradeNsuid": "70050000063557",
+    "productName": "STORY OF SEASONS: Grand Bazaar – Nintendo Switch™ 2 Edition Upgrade Pack",
+    "idMethod": "catalogue-search",
+    "price": {
+      "kind": "paid",
+      "amount": 120,
+      "currency": "THB",
+      "regular": 200,
+      "discountPercent": 40,
+      "saleEndsAt": "2027-01-05T16:59:59Z"
+    },
+    "freeWithNso": null,
+    "gamePrice": {
+      "price": {
+        "kind": "paid",
+        "amount": 888,
+        "currency": "THB",
+        "regular": 1480,
+        "discountPercent": 40,
+        "saleEndsAt": "2027-01-05T16:59:59Z"
+      },
+      "status": "ok",
+      "note": null
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://api.ec.nintendo.com/v1/price?country=TH&lang=th&ids=70050000063557",
+    "pageUrl": "https://www.nintendo.com/th/games/detail.html?id=70010000108819",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "editionSlug": "pokemon-legends-z-a-nintendo-switch-2-edition",
+    "titleNsuid": null,
+    "upgradeNsuid": "70050000064311",
+    "productName": "Pokémon Legends: Z-A – Nintendo Switch 2 Edition upgrade pack",
+    "idMethod": "catalogue-search",
+    "price": {
+      "kind": "paid",
+      "amount": 240,
+      "currency": "THB",
+      "regular": null,
+      "discountPercent": null,
+      "saleEndsAt": null
+    },
+    "freeWithNso": null,
+    "gamePrice": null,
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://api.ec.nintendo.com/v1/price?country=TH&lang=th&ids=70050000064311",
+    "pageUrl": null,
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "editionSlug": "hollow-knight-silksong-nintendo-switch-2-edition",
+    "titleNsuid": "70010000108752",
+    "upgradeNsuid": "70050000063511",
+    "productName": "Hollow Knight: Silksong – Nintendo Switch 2 Edition Upgrade Pack",
+    "idMethod": "catalogue-search",
+    "price": {
+      "kind": "free"
+    },
+    "freeWithNso": null,
+    "gamePrice": {
+      "price": {
+        "kind": "paid",
+        "amount": 400,
+        "currency": "THB",
+        "regular": null,
+        "discountPercent": null,
+        "saleEndsAt": null
+      },
+      "status": "ok",
+      "note": null
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://api.ec.nintendo.com/v1/price?country=TH&lang=th&ids=70050000063511",
+    "pageUrl": "https://www.nintendo.com/th/games/detail.html?id=70010000108752",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "editionSlug": "no-mans-sky-nintendo-switch-2-edition",
+    "titleNsuid": "70010000110201",
+    "upgradeNsuid": "70050000064576",
+    "productName": "No Man's Sky Nintendo Switch 2 Edition upgrade pack",
+    "idMethod": "catalogue-search",
+    "price": {
+      "kind": "free"
+    },
+    "freeWithNso": null,
+    "gamePrice": {
+      "price": {
+        "kind": "paid",
+        "amount": 1100,
+        "currency": "THB",
+        "regular": null,
+        "discountPercent": null,
+        "saleEndsAt": null
+      },
+      "status": "ok",
+      "note": null
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://api.ec.nintendo.com/v1/price?country=TH&lang=th&ids=70050000064576",
+    "pageUrl": "https://www.nintendo.com/th/games/detail.html?id=70010000110201",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "editionSlug": "romancing-saga-2-revenge-of-the-seven-nintendo-switch-2-edition",
+    "titleNsuid": "70010000109354",
+    "upgradeNsuid": "70050000063975",
+    "productName": "Romancing SaGa 2: Revenge of the Seven – Nintendo Switch 2 Edition upgrade pack",
+    "idMethod": "catalogue-search",
+    "price": {
+      "kind": "paid",
+      "amount": 250,
+      "currency": "THB",
+      "regular": null,
+      "discountPercent": null,
+      "saleEndsAt": null
+    },
+    "freeWithNso": null,
+    "gamePrice": {
+      "price": {
+        "kind": "paid",
+        "amount": 1691,
+        "currency": "THB",
+        "regular": null,
+        "discountPercent": null,
+        "saleEndsAt": null
+      },
+      "status": "ok",
+      "note": null
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://api.ec.nintendo.com/v1/price?country=TH&lang=th&ids=70050000063975",
+    "pageUrl": "https://www.nintendo.com/th/games/detail.html?id=70010000109354",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "editionSlug": "shadow-labyrinth-nintendo-switch-2-edition",
+    "titleNsuid": "70010000108416",
+    "upgradeNsuid": "70050000063391",
+    "productName": "Shadow Labyrinth Nintendo Switch™ 2 Edition Upgrade Pack",
+    "idMethod": "catalogue-search",
+    "price": {
+      "kind": "free"
+    },
+    "freeWithNso": null,
+    "gamePrice": {
+      "price": {
+        "kind": "paid",
+        "amount": 990,
+        "currency": "THB",
+        "regular": null,
+        "discountPercent": null,
+        "saleEndsAt": null
+      },
+      "status": "ok",
+      "note": null
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://api.ec.nintendo.com/v1/price?country=TH&lang=th&ids=70050000063391",
+    "pageUrl": "https://www.nintendo.com/th/games/detail.html?id=70010000108416",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "editionSlug": "red-dead-redemption-nintendo-switch-2-edition",
+    "titleNsuid": "70010000113111",
+    "upgradeNsuid": "70050000066414",
+    "productName": "Red Dead Redemption: Nintendo Switch 2 Edition Upgrade Pack",
+    "idMethod": "catalogue-search",
+    "price": {
+      "kind": "free"
+    },
+    "freeWithNso": null,
+    "gamePrice": {
+      "price": {
+        "kind": "paid",
+        "amount": 639,
+        "currency": "THB",
+        "regular": 1599,
+        "discountPercent": 60,
+        "saleEndsAt": "2027-01-03T16:59:59Z"
+      },
+      "status": "ok",
+      "note": null
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://api.ec.nintendo.com/v1/price?country=TH&lang=th&ids=70050000066414",
+    "pageUrl": "https://www.nintendo.com/th/games/detail.html?id=70010000113111",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "editionSlug": "metroid-prime-4-beyond-nintendo-switch-2-edition",
+    "titleNsuid": null,
+    "upgradeNsuid": "70050000063660",
+    "productName": "Metroid Prime 4: Beyond – Nintendo Switch 2 Edition upgrade pack",
+    "idMethod": "catalogue-search",
+    "price": {
+      "kind": "paid",
+      "amount": 240,
+      "currency": "THB",
+      "regular": null,
+      "discountPercent": null,
+      "saleEndsAt": null
+    },
+    "freeWithNso": null,
+    "gamePrice": null,
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://api.ec.nintendo.com/v1/price?country=TH&lang=th&ids=70050000063660",
+    "pageUrl": null,
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "editionSlug": "simogo-legacy-collection-nintendo-switch-2-edition",
+    "titleNsuid": "70010000112354",
+    "upgradeNsuid": "70050000065747",
+    "productName": "Simogo Legacy Collection - Nintendo Switch 2 Edition Upgrade Pack",
+    "idMethod": "catalogue-search",
+    "price": {
+      "kind": "free"
+    },
+    "freeWithNso": null,
+    "gamePrice": {
+      "price": {
+        "kind": "paid",
+        "amount": 490,
+        "currency": "THB",
+        "regular": null,
+        "discountPercent": null,
+        "saleEndsAt": null
+      },
+      "status": "ok",
+      "note": null
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://api.ec.nintendo.com/v1/price?country=TH&lang=th&ids=70050000065747",
+    "pageUrl": "https://www.nintendo.com/th/games/detail.html?id=70010000112354",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "editionSlug": "sonic-racing-crossworlds-nintendo-switch-2-edition",
+    "titleNsuid": "70010000113160",
+    "upgradeNsuid": "70050000066503",
+    "productName": "Sonic Racing: CrossWorlds - Nintendo Switch™ 2 Edition Upgrade Pack",
+    "idMethod": "catalogue-search",
+    "price": {
+      "kind": "paid",
+      "amount": 25,
+      "currency": "THB",
+      "regular": null,
+      "discountPercent": null,
+      "saleEndsAt": null
+    },
+    "freeWithNso": null,
+    "gamePrice": {
+      "price": {
+        "kind": "paid",
+        "amount": 990,
+        "currency": "THB",
+        "regular": null,
+        "discountPercent": null,
+        "saleEndsAt": null
+      },
+      "status": "ok",
+      "note": null
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://api.ec.nintendo.com/v1/price?country=TH&lang=th&ids=70050000066503",
+    "pageUrl": "https://www.nintendo.com/th/games/detail.html?id=70010000113160",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "editionSlug": "a-train-all-aboard-tourism-nintendo-switch-2-edition",
+    "titleNsuid": "70010000111558",
+    "upgradeNsuid": "70050000066431",
+    "productName": "A-Train: All Aboard! Tourism Nintendo Switch 2 Edition upgrade pack",
+    "idMethod": "catalogue-search",
+    "price": {
+      "kind": "paid",
+      "amount": 218,
+      "currency": "THB",
+      "regular": null,
+      "discountPercent": null,
+      "saleEndsAt": null
+    },
+    "freeWithNso": null,
+    "gamePrice": {
+      "price": {
+        "kind": "paid",
+        "amount": 2128,
+        "currency": "THB",
+        "regular": null,
+        "discountPercent": null,
+        "saleEndsAt": null
+      },
+      "status": "ok",
+      "note": null
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://api.ec.nintendo.com/v1/price?country=TH&lang=th&ids=70050000066431",
+    "pageUrl": "https://www.nintendo.com/th/games/detail.html?id=70010000111558",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "editionSlug": "cast-n-chill-nintendo-switch-2-edition",
+    "titleNsuid": "70010000112308",
+    "upgradeNsuid": "70050000065655",
+    "productName": "Cast n Chill - Nintendo Switch 2 Edition Upgrade Pack",
+    "idMethod": "catalogue-search",
+    "price": {
+      "kind": "free"
+    },
+    "freeWithNso": null,
+    "gamePrice": {
+      "price": {
+        "kind": "paid",
+        "amount": 315,
+        "currency": "THB",
+        "regular": null,
+        "discountPercent": null,
+        "saleEndsAt": null
+      },
+      "status": "ok",
+      "note": null
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://api.ec.nintendo.com/v1/price?country=TH&lang=th&ids=70050000065655",
+    "pageUrl": "https://www.nintendo.com/th/games/detail.html?id=70010000112308",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "editionSlug": "pritto-prisoner-nintendo-switch-2-edition",
+    "titleNsuid": "70010000115350",
+    "upgradeNsuid": "70050000067315",
+    "productName": "PRITTO PRISONER - Nintendo Switch 2 Edition upgrade pack",
+    "idMethod": "catalogue-search",
+    "price": {
+      "kind": "paid",
+      "amount": 25,
+      "currency": "THB",
+      "regular": null,
+      "discountPercent": null,
+      "saleEndsAt": null
+    },
+    "freeWithNso": null,
+    "gamePrice": {
+      "price": {
+        "kind": "paid",
+        "amount": 245,
+        "currency": "THB",
+        "regular": null,
+        "discountPercent": null,
+        "saleEndsAt": null
+      },
+      "status": "ok",
+      "note": null
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://api.ec.nintendo.com/v1/price?country=TH&lang=th&ids=70050000067315",
+    "pageUrl": "https://www.nintendo.com/th/games/detail.html?id=70010000115350",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "editionSlug": "animal-crossing-new-horizons-nintendo-switch-2-edition",
+    "titleNsuid": "70010000110444",
+    "upgradeNsuid": "70050000065783",
+    "productName": "Animal Crossing: New Horizons – Nintendo Switch 2 Edition Upgrade Pack",
+    "idMethod": "catalogue-search",
+    "price": {
+      "kind": "paid",
+      "amount": 130,
+      "currency": "THB",
+      "regular": null,
+      "discountPercent": null,
+      "saleEndsAt": null
+    },
+    "freeWithNso": null,
+    "gamePrice": {
+      "price": {
+        "kind": "paid",
+        "amount": 1920,
+        "currency": "THB",
+        "regular": null,
+        "discountPercent": null,
+        "saleEndsAt": null
+      },
+      "status": "ok",
+      "note": null
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://api.ec.nintendo.com/v1/price?country=TH&lang=th&ids=70050000065783",
+    "pageUrl": "https://www.nintendo.com/th/games/detail.html?id=70010000110444",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "editionSlug": "final-fantasy-tactics-the-ivalice-chronicles-nintendo-switch-2-edition",
+    "titleNsuid": "70010000116875",
+    "upgradeNsuid": "70050000068473",
+    "productName": "FINAL FANTASY TACTICS - The Ivalice Chronicles Nintendo Switch™ 2 Edition Upgrade Pack",
+    "idMethod": "catalogue-search",
+    "price": {
+      "kind": "free"
+    },
+    "freeWithNso": null,
+    "gamePrice": {
+      "price": {
+        "kind": "paid",
+        "amount": 1691,
+        "currency": "THB",
+        "regular": null,
+        "discountPercent": null,
+        "saleEndsAt": null
+      },
+      "status": "ok",
+      "note": null
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://api.ec.nintendo.com/v1/price?country=TH&lang=th&ids=70050000068473",
+    "pageUrl": "https://www.nintendo.com/th/games/detail.html?id=70010000116875",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "editionSlug": "the-rumble-fish-2-nintendo-switch-2-edition",
+    "titleNsuid": "70010000113418",
+    "upgradeNsuid": "70050000066705",
+    "productName": "The Rumble Fish 2 - Nintendo Switch 2 Edition Upgrade Pack",
+    "idMethod": "catalogue-search",
+    "price": {
+      "kind": "paid",
+      "amount": 46,
+      "currency": "THB",
+      "regular": 104,
+      "discountPercent": 56,
+      "saleEndsAt": "2027-01-03T15:59:59Z"
+    },
+    "freeWithNso": null,
+    "gamePrice": {
+      "price": {
+        "kind": "paid",
+        "amount": 233,
+        "currency": "THB",
+        "regular": 518,
+        "discountPercent": 55,
+        "saleEndsAt": "2027-01-03T15:59:59Z"
+      },
+      "status": "ok",
+      "note": null
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://api.ec.nintendo.com/v1/price?country=TH&lang=th&ids=70050000066705",
+    "pageUrl": "https://www.nintendo.com/th/games/detail.html?id=70010000113418",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "editionSlug": "dispatch-nintendo-switch-2-edition",
+    "titleNsuid": "70010000111511",
+    "upgradeNsuid": "70050000065049",
+    "productName": "Dispatch Nintendo Switch 2 Edition Upgrade Pack",
+    "idMethod": "catalogue-search",
+    "price": {
+      "kind": "free"
+    },
+    "freeWithNso": null,
+    "gamePrice": {
+      "price": {
+        "kind": "paid",
+        "amount": 412,
+        "currency": "THB",
+        "regular": 550,
+        "discountPercent": 25,
+        "saleEndsAt": "2027-01-01T15:59:59Z"
+      },
+      "status": "ok",
+      "note": null
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://api.ec.nintendo.com/v1/price?country=TH&lang=th&ids=70050000065049",
+    "pageUrl": "https://www.nintendo.com/th/games/detail.html?id=70010000111511",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "editionSlug": "4pgp-nintendo-switch-2-edition",
+    "titleNsuid": "70010000114629",
+    "upgradeNsuid": "70050000067120",
+    "productName": "4PGP - Nintendo Switch 2 Edition Upgrade Pack",
+    "idMethod": "catalogue-search",
+    "price": {
+      "kind": "paid",
+      "amount": 46,
+      "currency": "THB",
+      "regular": 103,
+      "discountPercent": 55,
+      "saleEndsAt": "2027-01-03T15:59:59Z"
+    },
+    "freeWithNso": null,
+    "gamePrice": {
+      "price": {
+        "kind": "paid",
+        "amount": 229,
+        "currency": "THB",
+        "regular": 510,
+        "discountPercent": 55,
+        "saleEndsAt": "2027-01-03T15:59:59Z"
+      },
+      "status": "ok",
+      "note": null
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://api.ec.nintendo.com/v1/price?country=TH&lang=th&ids=70050000067120",
+    "pageUrl": "https://www.nintendo.com/th/games/detail.html?id=70010000114629",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "editionSlug": "hollow-knight-nintendo-switch-2-edition",
+    "titleNsuid": "70010000117091",
+    "upgradeNsuid": "70050000069066",
+    "productName": "Hollow Knight – Nintendo Switch 2 Edition upgrade pack",
+    "idMethod": "catalogue-search",
+    "price": {
+      "kind": "free"
+    },
+    "freeWithNso": null,
+    "gamePrice": {
+      "price": {
+        "kind": "paid",
+        "amount": 300,
+        "currency": "THB",
+        "regular": null,
+        "discountPercent": null,
+        "saleEndsAt": null
+      },
+      "status": "ok",
+      "note": null
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://api.ec.nintendo.com/v1/price?country=TH&lang=th&ids=70050000069066",
+    "pageUrl": "https://www.nintendo.com/th/games/detail.html?id=70010000117091",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "editionSlug": "super-bomberman-collection-nintendo-switch-2-edition",
+    "titleNsuid": "70010000113454",
+    "upgradeNsuid": "70050000067313",
+    "productName": "SUPER BOMBERMAN COLLECTION - Nintendo Switch 2 Edition Upgrade Pack",
+    "idMethod": "catalogue-search",
+    "price": {
+      "kind": "paid",
+      "amount": 158,
+      "currency": "THB",
+      "regular": null,
+      "discountPercent": null,
+      "saleEndsAt": null
+    },
+    "freeWithNso": null,
+    "gamePrice": {
+      "price": {
+        "kind": "paid",
+        "amount": 738,
+        "currency": "THB",
+        "regular": null,
+        "discountPercent": null,
+        "saleEndsAt": null
+      },
+      "status": "ok",
+      "note": null
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://api.ec.nintendo.com/v1/price?country=TH&lang=th&ids=70050000067313",
+    "pageUrl": "https://www.nintendo.com/th/games/detail.html?id=70010000113454",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "editionSlug": "braid-anniversary-nintendo-switch-2-edition",
+    "titleNsuid": "70010000117069",
+    "upgradeNsuid": "70050000068757",
+    "productName": "Braid, Anniversary – Nintendo Switch 2 Edition Upgrade Pack",
+    "idMethod": "catalogue-search",
+    "price": {
+      "kind": "paid",
+      "amount": 92,
+      "currency": "THB",
+      "regular": null,
+      "discountPercent": null,
+      "saleEndsAt": null
+    },
+    "freeWithNso": null,
+    "gamePrice": {
+      "price": {
+        "kind": "paid",
+        "amount": 625,
+        "currency": "THB",
+        "regular": null,
+        "discountPercent": null,
+        "saleEndsAt": null
+      },
+      "status": "ok",
+      "note": null
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://api.ec.nintendo.com/v1/price?country=TH&lang=th&ids=70050000068757",
+    "pageUrl": "https://www.nintendo.com/th/games/detail.html?id=70010000117069",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "editionSlug": "xenoblade-chronicles-x-definitive-edition-nintendo-switch-2-edition",
+    "titleNsuid": "70010000116673",
+    "upgradeNsuid": "70050000070584",
+    "productName": "Xenoblade Chronicles X: Definitive Edition – Nintendo Switch 2 Edition Upgrade Pack",
+    "idMethod": "catalogue-search",
+    "price": {
+      "kind": "paid",
+      "amount": 130,
+      "currency": "THB",
+      "regular": null,
+      "discountPercent": null,
+      "saleEndsAt": null
+    },
+    "freeWithNso": null,
+    "gamePrice": {
+      "price": {
+        "kind": "paid",
+        "amount": 1920,
+        "currency": "THB",
+        "regular": null,
+        "discountPercent": null,
+        "saleEndsAt": null
+      },
+      "status": "ok",
+      "note": null
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://api.ec.nintendo.com/v1/price?country=TH&lang=th&ids=70050000070584",
+    "pageUrl": "https://www.nintendo.com/th/games/detail.html?id=70010000116673",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "editionSlug": "the-foxs-way-home-nintendo-switch-2-edition",
+    "titleNsuid": "70010000119358",
+    "upgradeNsuid": "70050000070019",
+    "productName": "The Fox's Way Home – Nintendo Switch 2 Edition Upgrade Pack",
+    "idMethod": "catalogue-search",
+    "price": {
+      "kind": "paid",
+      "amount": 80,
+      "currency": "THB",
+      "regular": null,
+      "discountPercent": null,
+      "saleEndsAt": null
+    },
+    "freeWithNso": null,
+    "gamePrice": {
+      "price": {
+        "kind": "paid",
+        "amount": 410,
+        "currency": "THB",
+        "regular": null,
+        "discountPercent": null,
+        "saleEndsAt": null
+      },
+      "status": "ok",
+      "note": null
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://api.ec.nintendo.com/v1/price?country=TH&lang=th&ids=70050000070019",
+    "pageUrl": "https://www.nintendo.com/th/games/detail.html?id=70010000119358",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "editionSlug": "planet-of-lana-ii-nintendo-switch-2-edition",
+    "titleNsuid": "70010000120637",
+    "upgradeNsuid": null,
+    "productName": null,
+    "idMethod": null,
+    "price": null,
+    "freeWithNso": null,
+    "gamePrice": {
+      "price": {
+        "kind": "paid",
+        "amount": 699,
+        "currency": "THB",
+        "regular": null,
+        "discountPercent": null,
+        "saleEndsAt": null
+      },
+      "status": "ok",
+      "note": null
+    },
+    "status": "not-found",
+    "note": "ไม่พบแพ็กอัปเกรดชื่อตรงกันในแคตตาล็อกไทย",
+    "sourceUrl": null,
+    "pageUrl": "https://www.nintendo.com/th/games/detail.html?id=70010000120637",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "editionSlug": "bang-bang-bandits-nintendo-switch-2-edition",
+    "titleNsuid": "70010000115156",
+    "upgradeNsuid": "70050000070185",
+    "productName": "BANG! BANG! BANDITS Nintendo Switch 2 Edition Upgrade Pack",
+    "idMethod": "catalogue-search",
+    "price": {
+      "kind": "paid",
+      "amount": 100,
+      "currency": "THB",
+      "regular": null,
+      "discountPercent": null,
+      "saleEndsAt": null
+    },
+    "freeWithNso": null,
+    "gamePrice": {
+      "price": {
+        "kind": "paid",
+        "amount": 1290,
+        "currency": "THB",
+        "regular": null,
+        "discountPercent": null,
+        "saleEndsAt": null
+      },
+      "status": "ok",
+      "note": null
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://api.ec.nintendo.com/v1/price?country=TH&lang=th&ids=70050000070185",
+    "pageUrl": "https://www.nintendo.com/th/games/detail.html?id=70010000115156",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "editionSlug": "ball-x-pit-nintendo-switch-2-edition",
+    "titleNsuid": "70010000113690",
+    "upgradeNsuid": "70050000071036",
+    "productName": "BALL x PIT – Nintendo Switch 2 Edition Upgrade Pack",
+    "idMethod": "catalogue-search",
+    "price": {
+      "kind": "free"
+    },
+    "freeWithNso": null,
+    "gamePrice": {
+      "price": {
+        "kind": "paid",
+        "amount": 315,
+        "currency": "THB",
+        "regular": null,
+        "discountPercent": null,
+        "saleEndsAt": null
+      },
+      "status": "ok",
+      "note": null
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://api.ec.nintendo.com/v1/price?country=TH&lang=th&ids=70050000071036",
+    "pageUrl": "https://www.nintendo.com/th/games/detail.html?id=70010000113690",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "editionSlug": "super-mario-bros-wonder-nintendo-switch-2-edition-meetup-in-bellabel-park",
+    "titleNsuid": null,
+    "upgradeNsuid": "70050000069306",
+    "productName": "Super Mario Bros. Wonder – Nintendo Switch 2 Edition + Meetup in Bellabel Park Upgrade Pack",
+    "idMethod": "catalogue-search",
+    "price": {
+      "kind": "paid",
+      "amount": 460,
+      "currency": "THB",
+      "regular": null,
+      "discountPercent": null,
+      "saleEndsAt": null
+    },
+    "freeWithNso": null,
+    "gamePrice": null,
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://api.ec.nintendo.com/v1/price?country=TH&lang=th&ids=70050000069306",
+    "pageUrl": null,
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "editionSlug": "demon-castle-story-nintendo-switch-2-edition",
+    "titleNsuid": "70010000120965",
+    "upgradeNsuid": "70050000071299",
+    "productName": "Demon Castle Story – Nintendo Switch 2 Edition Upgrade pack",
+    "idMethod": "catalogue-search",
+    "price": {
+      "kind": "paid",
+      "amount": 130,
+      "currency": "THB",
+      "regular": null,
+      "discountPercent": null,
+      "saleEndsAt": null
+    },
+    "freeWithNso": null,
+    "gamePrice": {
+      "price": {
+        "kind": "paid",
+        "amount": 500,
+        "currency": "THB",
+        "regular": null,
+        "discountPercent": null,
+        "saleEndsAt": null
+      },
+      "status": "ok",
+      "note": null
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://api.ec.nintendo.com/v1/price?country=TH&lang=th&ids=70050000071299",
+    "pageUrl": "https://www.nintendo.com/th/games/detail.html?id=70010000120965",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "editionSlug": "dinkum-nintendo-switch-2-edition",
+    "titleNsuid": "70010000117436",
+    "upgradeNsuid": "70050000071751",
+    "productName": "Dinkum Nintendo Switch 2 Edition Upgrade Pack",
+    "idMethod": "catalogue-search",
+    "price": {
+      "kind": "free"
+    },
+    "freeWithNso": null,
+    "gamePrice": {
+      "price": {
+        "kind": "paid",
+        "amount": 600,
+        "currency": "THB",
+        "regular": null,
+        "discountPercent": null,
+        "saleEndsAt": null
+      },
+      "status": "ok",
+      "note": null
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://api.ec.nintendo.com/v1/price?country=TH&lang=th&ids=70050000071751",
+    "pageUrl": "https://www.nintendo.com/th/games/detail.html?id=70010000117436",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "editionSlug": "fruit-mountain-party-nintendo-switch-2-edition",
+    "titleNsuid": "70010000121558",
+    "upgradeNsuid": "70050000071375",
+    "productName": "Fruit Mountain Party – Nintendo Switch 2 Edition Upgrade Pack",
+    "idMethod": "catalogue-search",
+    "price": {
+      "kind": "paid",
+      "amount": 55,
+      "currency": "THB",
+      "regular": null,
+      "discountPercent": null,
+      "saleEndsAt": null
+    },
+    "freeWithNso": null,
+    "gamePrice": {
+      "price": {
+        "kind": "paid",
+        "amount": 330,
+        "currency": "THB",
+        "regular": null,
+        "discountPercent": null,
+        "saleEndsAt": null
+      },
+      "status": "ok",
+      "note": null
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://api.ec.nintendo.com/v1/price?country=TH&lang=th&ids=70050000071375",
+    "pageUrl": "https://www.nintendo.com/th/games/detail.html?id=70010000121558",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "editionSlug": "kingdoms-return-time-eating-fruit-and-the-ancient-monster-nintendo-switch-2-edition",
+    "titleNsuid": "70010000123421",
+    "upgradeNsuid": "70050000072699",
+    "productName": "Kingdom's Return: Time-Eating Fruit and the Ancient Monster Nintendo Switch 2 Edition upgrade pack",
+    "idMethod": "catalogue-search",
+    "price": {
+      "kind": "free"
+    },
+    "freeWithNso": null,
+    "gamePrice": {
+      "price": {
+        "kind": "paid",
+        "amount": 315,
+        "currency": "THB",
+        "regular": null,
+        "discountPercent": null,
+        "saleEndsAt": null
+      },
+      "status": "ok",
+      "note": null
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://api.ec.nintendo.com/v1/price?country=TH&lang=th&ids=70050000072699",
+    "pageUrl": "https://www.nintendo.com/th/games/detail.html?id=70010000123421",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "editionSlug": "lorelei-and-the-laser-eyes-nintendo-switch-2-edition",
+    "titleNsuid": "70010000124248",
+    "upgradeNsuid": "70050000072657",
+    "productName": "Lorelei and the Laser Eyes - Nintendo Switch 2 Edition Upgrade Pack",
+    "idMethod": "catalogue-search",
+    "price": {
+      "kind": "free"
+    },
+    "freeWithNso": null,
+    "gamePrice": {
+      "price": {
+        "kind": "paid",
+        "amount": 274,
+        "currency": "THB",
+        "regular": 549,
+        "discountPercent": 50,
+        "saleEndsAt": "2027-01-04T15:59:59Z"
+      },
+      "status": "ok",
+      "note": null
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://api.ec.nintendo.com/v1/price?country=TH&lang=th&ids=70050000072657",
+    "pageUrl": "https://www.nintendo.com/th/games/detail.html?id=70010000124248",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "editionSlug": "sayonara-wild-hearts-nintendo-switch-2-edition",
+    "titleNsuid": "70010000123164",
+    "upgradeNsuid": "70050000072652",
+    "productName": "Sayonara Wild Hearts - Nintendo Switch 2 Edition Upgrade Pack",
+    "idMethod": "catalogue-search",
+    "price": {
+      "kind": "free"
+    },
+    "freeWithNso": null,
+    "gamePrice": {
+      "price": {
+        "kind": "paid",
+        "amount": 142,
+        "currency": "THB",
+        "regular": 285,
+        "discountPercent": 50,
+        "saleEndsAt": "2027-01-04T15:59:59Z"
+      },
+      "status": "ok",
+      "note": null
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://api.ec.nintendo.com/v1/price?country=TH&lang=th&ids=70050000072652",
+    "pageUrl": "https://www.nintendo.com/th/games/detail.html?id=70010000123164",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "editionSlug": "hades-ii-nintendo-switch-2-edition",
+    "titleNsuid": "70010000109163",
+    "upgradeNsuid": "70050000073181",
+    "productName": "Hades II – Nintendo Switch™ 2 Edition Upgrade Pack",
+    "idMethod": "catalogue-search",
+    "price": {
+      "kind": "free"
+    },
+    "freeWithNso": null,
+    "gamePrice": {
+      "price": {
+        "kind": "paid",
+        "amount": 599,
+        "currency": "THB",
+        "regular": null,
+        "discountPercent": null,
+        "saleEndsAt": null
+      },
+      "status": "ok",
+      "note": null
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://api.ec.nintendo.com/v1/price?country=TH&lang=th&ids=70050000073181",
+    "pageUrl": "https://www.nintendo.com/th/games/detail.html?id=70010000109163",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "editionSlug": "skyship-quest-story-nintendo-switch-2-edition",
+    "titleNsuid": "70010000125692",
+    "upgradeNsuid": "70050000072941",
+    "productName": "Skyship Quest Story – Nintendo Switch 2 Edition Upgrade pack",
+    "idMethod": "catalogue-search",
+    "price": {
+      "kind": "paid",
+      "amount": 130,
+      "currency": "THB",
+      "regular": null,
+      "discountPercent": null,
+      "saleEndsAt": null
+    },
+    "freeWithNso": null,
+    "gamePrice": {
+      "price": {
+        "kind": "paid",
+        "amount": 500,
+        "currency": "THB",
+        "regular": null,
+        "discountPercent": null,
+        "saleEndsAt": null
+      },
+      "status": "ok",
+      "note": null
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://api.ec.nintendo.com/v1/price?country=TH&lang=th&ids=70050000072941",
+    "pageUrl": "https://www.nintendo.com/th/games/detail.html?id=70010000125692",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "editionSlug": "dream-town-island-nintendo-switch-2-edition",
+    "titleNsuid": "70010000126226",
+    "upgradeNsuid": "70050000073544",
+    "productName": "Dream Town Island – Nintendo Switch 2 Edition upgrade pack",
+    "idMethod": "catalogue-search",
+    "price": {
+      "kind": "paid",
+      "amount": 130,
+      "currency": "THB",
+      "regular": null,
+      "discountPercent": null,
+      "saleEndsAt": null
+    },
+    "freeWithNso": null,
+    "gamePrice": {
+      "price": {
+        "kind": "paid",
+        "amount": 500,
+        "currency": "THB",
+        "regular": null,
+        "discountPercent": null,
+        "saleEndsAt": null
+      },
+      "status": "ok",
+      "note": null
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://api.ec.nintendo.com/v1/price?country=TH&lang=th&ids=70050000073544",
+    "pageUrl": "https://www.nintendo.com/th/games/detail.html?id=70010000126226",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "editionSlug": "touhou-yukkuri-mountain-nintendo-switch-2-edition",
+    "titleNsuid": "70010000126105",
+    "upgradeNsuid": "70050000073433",
+    "productName": "Touhou Yukkuri Mountain – Nintendo Switch 2 Edition Upgrade Pack",
+    "idMethod": "catalogue-search",
+    "price": {
+      "kind": "paid",
+      "amount": 30,
+      "currency": "THB",
+      "regular": null,
+      "discountPercent": null,
+      "saleEndsAt": null
+    },
+    "freeWithNso": null,
+    "gamePrice": {
+      "price": {
+        "kind": "paid",
+        "amount": 325,
+        "currency": "THB",
+        "regular": null,
+        "discountPercent": null,
+        "saleEndsAt": null
+      },
+      "status": "ok",
+      "note": null
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://api.ec.nintendo.com/v1/price?country=TH&lang=th&ids=70050000073433",
+    "pageUrl": "https://www.nintendo.com/th/games/detail.html?id=70010000126105",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "editionSlug": "mina-the-hollower-nintendo-switch-2-edition",
+    "titleNsuid": "70010000127976",
+    "upgradeNsuid": "70050000074225",
+    "productName": "Mina the Hollower - Nintendo Switch 2 Edition upgrade pack",
+    "idMethod": "catalogue-search",
+    "price": {
+      "kind": "free"
+    },
+    "freeWithNso": null,
+    "gamePrice": {
+      "price": {
+        "kind": "paid",
+        "amount": 369,
+        "currency": "THB",
+        "regular": null,
+        "discountPercent": null,
+        "saleEndsAt": null
+      },
+      "status": "ok",
+      "note": null
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://api.ec.nintendo.com/v1/price?country=TH&lang=th&ids=70050000074225",
+    "pageUrl": "https://www.nintendo.com/th/games/detail.html?id=70010000127976",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "editionSlug": "rollercoaster-tycoon-classic-nintendo-switch-2-edition",
+    "titleNsuid": "70010000127478",
+    "upgradeNsuid": "70050000073920",
+    "productName": "RollerCoaster Tycoon Classic Nintendo Switch 2 Edition Upgrade Pack",
+    "idMethod": "catalogue-search",
+    "price": {
+      "kind": "paid",
+      "amount": 90,
+      "currency": "THB",
+      "regular": null,
+      "discountPercent": null,
+      "saleEndsAt": null
+    },
+    "freeWithNso": null,
+    "gamePrice": {
+      "price": {
+        "kind": "paid",
+        "amount": 549,
+        "currency": "THB",
+        "regular": null,
+        "discountPercent": null,
+        "saleEndsAt": null
+      },
+      "status": "ok",
+      "note": null
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://api.ec.nintendo.com/v1/price?country=TH&lang=th&ids=70050000073920",
+    "pageUrl": "https://www.nintendo.com/th/games/detail.html?id=70010000127478",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "editionSlug": "isekai-villain-nintendo-switch-2-edition",
+    "titleNsuid": "70010000128241",
+    "upgradeNsuid": "70050000074253",
+    "productName": "Isekai Villain - Nintendo Switch 2 Edition upgrade pack",
+    "idMethod": "catalogue-search",
+    "price": {
+      "kind": "paid",
+      "amount": 25,
+      "currency": "THB",
+      "regular": null,
+      "discountPercent": null,
+      "saleEndsAt": null
+    },
+    "freeWithNso": null,
+    "gamePrice": {
+      "price": {
+        "kind": "paid",
+        "amount": 692,
+        "currency": "THB",
+        "regular": null,
+        "discountPercent": null,
+        "saleEndsAt": null
+      },
+      "status": "ok",
+      "note": null
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://api.ec.nintendo.com/v1/price?country=TH&lang=th&ids=70050000074253",
+    "pageUrl": "https://www.nintendo.com/th/games/detail.html?id=70010000128241",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "editionSlug": "atelier-yumia-the-alchemist-of-memories-and-the-envisioned-land-nintendo-switch-2-edition",
+    "titleNsuid": "70010000122669",
+    "upgradeNsuid": "70050000073403",
+    "productName": "Atelier Yumia: The Alchemist of Memories & the Envisioned Land – Nintendo Switch 2 Edition Upgrade Pack",
+    "idMethod": "catalogue-search",
+    "price": {
+      "kind": "paid",
+      "amount": 393,
+      "currency": "THB",
+      "regular": null,
+      "discountPercent": null,
+      "saleEndsAt": null
+    },
+    "freeWithNso": null,
+    "gamePrice": {
+      "price": {
+        "kind": "paid",
+        "amount": 2751,
+        "currency": "THB",
+        "regular": null,
+        "discountPercent": null,
+        "saleEndsAt": null
+      },
+      "status": "ok",
+      "note": null
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://api.ec.nintendo.com/v1/price?country=TH&lang=th&ids=70050000073403",
+    "pageUrl": "https://www.nintendo.com/th/games/detail.html?id=70010000122669",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "editionSlug": "xenoblade-chronicles-definitive-edition-nintendo-switch-2-edition",
+    "titleNsuid": null,
+    "upgradeNsuid": "70050000075395",
+    "productName": "Xenoblade Chronicles: Definitive Edition – Nintendo Switch 2 Edition  Upgrade Pack",
+    "idMethod": "catalogue-search",
+    "price": {
+      "kind": "paid",
+      "amount": 240,
+      "currency": "THB",
+      "regular": null,
+      "discountPercent": null,
+      "saleEndsAt": null
+    },
+    "freeWithNso": null,
+    "gamePrice": null,
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://api.ec.nintendo.com/v1/price?country=TH&lang=th&ids=70050000075395",
+    "pageUrl": null,
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "editionSlug": "beyblade-x-evobattle-nintendo-switch-2-edition",
+    "titleNsuid": "70010000115162",
+    "upgradeNsuid": "70050000074955",
+    "productName": "BEYBLADE X EVOBATTLE Nintendo Switch 2 Edition Upgrade Pack",
+    "idMethod": "catalogue-search",
+    "price": {
+      "kind": "paid",
+      "amount": 315,
+      "currency": "THB",
+      "regular": null,
+      "discountPercent": null,
+      "saleEndsAt": null
+    },
+    "freeWithNso": null,
+    "gamePrice": {
+      "price": {
+        "kind": "paid",
+        "amount": 1899,
+        "currency": "THB",
+        "regular": null,
+        "discountPercent": null,
+        "saleEndsAt": null
+      },
+      "status": "ok",
+      "note": null
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://api.ec.nintendo.com/v1/price?country=TH&lang=th&ids=70050000074955",
+    "pageUrl": "https://www.nintendo.com/th/games/detail.html?id=70010000115162",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "editionSlug": "dark-auction-nintendo-switch-2-edition",
+    "titleNsuid": "70010000122319",
+    "upgradeNsuid": "70050000072683",
+    "productName": "Dark Auction - Nintendo Switch 2 Edition upgrade pack",
+    "idMethod": "catalogue-search",
+    "price": {
+      "kind": "paid",
+      "amount": 25,
+      "currency": "THB",
+      "regular": null,
+      "discountPercent": null,
+      "saleEndsAt": null
+    },
+    "freeWithNso": null,
+    "gamePrice": {
+      "price": {
+        "kind": "paid",
+        "amount": 769,
+        "currency": "THB",
+        "regular": null,
+        "discountPercent": null,
+        "saleEndsAt": null
+      },
+      "status": "ok",
+      "note": null
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://api.ec.nintendo.com/v1/price?country=TH&lang=th&ids=70050000072683",
+    "pageUrl": "https://www.nintendo.com/th/games/detail.html?id=70010000122319",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "editionSlug": "dave-the-diver-nintendo-switch-2-edition",
+    "titleNsuid": "70010000116292",
+    "upgradeNsuid": "70050000071232",
+    "productName": "DAVE THE DIVER Nintendo Switch 2 Edition Upgrade pack",
+    "idMethod": "catalogue-search",
+    "price": {
+      "kind": "free"
+    },
+    "freeWithNso": null,
+    "gamePrice": {
+      "price": {
+        "kind": "paid",
+        "amount": 400,
+        "currency": "THB",
+        "regular": null,
+        "discountPercent": null,
+        "saleEndsAt": null
+      },
+      "status": "ok",
+      "note": null
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://api.ec.nintendo.com/v1/price?country=TH&lang=th&ids=70050000071232",
+    "pageUrl": "https://www.nintendo.com/th/games/detail.html?id=70010000116292",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "editionSlug": "unrailed-2-back-on-track-nintendo-switch-2-edition",
+    "titleNsuid": "70010000126714",
+    "upgradeNsuid": "70050000073486",
+    "productName": "Unrailed 2: Back on Track Nintendo Switch 2 Edition Upgrade Pack",
+    "idMethod": "catalogue-search",
+    "price": {
+      "kind": "free"
+    },
+    "freeWithNso": null,
+    "gamePrice": {
+      "price": {
+        "kind": "paid",
+        "amount": 400,
+        "currency": "THB",
+        "regular": null,
+        "discountPercent": null,
+        "saleEndsAt": null
+      },
+      "status": "ok",
+      "note": null
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://api.ec.nintendo.com/v1/price?country=TH&lang=th&ids=70050000073486",
+    "pageUrl": "https://www.nintendo.com/th/games/detail.html?id=70010000126714",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "editionSlug": "game-dev-story-nintendo-switch-2-edition",
+    "titleNsuid": "70010000129236",
+    "upgradeNsuid": "70050000074897",
+    "productName": "Game Dev Story – Nintendo Switch 2 Edition Upgrade pack",
+    "idMethod": "catalogue-search",
+    "price": {
+      "kind": "paid",
+      "amount": 130,
+      "currency": "THB",
+      "regular": null,
+      "discountPercent": null,
+      "saleEndsAt": null
+    },
+    "freeWithNso": null,
+    "gamePrice": {
+      "price": {
+        "kind": "paid",
+        "amount": 500,
+        "currency": "THB",
+        "regular": null,
+        "discountPercent": null,
+        "saleEndsAt": null
+      },
+      "status": "ok",
+      "note": null
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://api.ec.nintendo.com/v1/price?country=TH&lang=th&ids=70050000074897",
+    "pageUrl": "https://www.nintendo.com/th/games/detail.html?id=70010000129236",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "editionSlug": "gunvolt-chronicles-luminous-avenger-ix-1-2-dual-collection-nintendo-switch-2-edition",
+    "titleNsuid": "70010000126232",
+    "upgradeNsuid": "70050000075626",
+    "productName": "Gunvolt Chronicles: Luminous Avenger iX 1+2 Dual Collection Nintendo Switch™ 2 Edition upgrade pack",
+    "idMethod": "catalogue-search",
+    "price": {
+      "kind": "paid",
+      "amount": 120,
+      "currency": "THB",
+      "regular": null,
+      "discountPercent": null,
+      "saleEndsAt": null
+    },
+    "freeWithNso": null,
+    "gamePrice": {
+      "price": {
+        "kind": "paid",
+        "amount": 1020,
+        "currency": "THB",
+        "regular": null,
+        "discountPercent": null,
+        "saleEndsAt": null
+      },
+      "status": "ok",
+      "note": null
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://api.ec.nintendo.com/v1/price?country=TH&lang=th&ids=70050000075626",
+    "pageUrl": "https://www.nintendo.com/th/games/detail.html?id=70010000126232",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "editionSlug": "moonlight-peaks-nintendo-switch-2-edition",
+    "titleNsuid": "70010000127770",
+    "upgradeNsuid": "70050000074850",
+    "productName": "Moonlight Peaks - Nintendo Switch 2 Edition Upgrade Pack",
+    "idMethod": "catalogue-search",
+    "price": {
+      "kind": "paid",
+      "amount": 160,
+      "currency": "THB",
+      "regular": null,
+      "discountPercent": null,
+      "saleEndsAt": null
+    },
+    "freeWithNso": null,
+    "gamePrice": {
+      "price": {
+        "kind": "paid",
+        "amount": 1350,
+        "currency": "THB",
+        "regular": null,
+        "discountPercent": null,
+        "saleEndsAt": null
+      },
+      "status": "ok",
+      "note": null
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://api.ec.nintendo.com/v1/price?country=TH&lang=th&ids=70050000074850",
+    "pageUrl": "https://www.nintendo.com/th/games/detail.html?id=70010000127770",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "editionSlug": "culdcept-begins-nintendo-switch-2-edition",
+    "titleNsuid": "70010000117575",
+    "upgradeNsuid": "70050000068869",
+    "productName": "Culdcept BEGINS Nintendo Switch 2 Edition upgrade pack",
+    "idMethod": "catalogue-search",
+    "price": {
+      "kind": "paid",
+      "amount": 250,
+      "currency": "THB",
+      "regular": null,
+      "discountPercent": null,
+      "saleEndsAt": null
+    },
+    "freeWithNso": null,
+    "gamePrice": {
+      "price": {
+        "kind": "paid",
+        "amount": 1600,
+        "currency": "THB",
+        "regular": null,
+        "discountPercent": null,
+        "saleEndsAt": null
+      },
+      "status": "ok",
+      "note": null
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://api.ec.nintendo.com/v1/price?country=TH&lang=th&ids=70050000068869",
+    "pageUrl": "https://www.nintendo.com/th/games/detail.html?id=70010000117575",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "editionSlug": "fitness-boxing-3-your-personal-trainer-nintendo-switch-2-edition",
+    "titleNsuid": "70010000127807",
+    "upgradeNsuid": "70050000075167",
+    "productName": "Fitness Boxing 3: Your Personal Trainer – Nintendo Switch 2 Edition Upgrade Pack",
+    "idMethod": "catalogue-search",
+    "price": {
+      "kind": "paid",
+      "amount": 240,
+      "currency": "THB",
+      "regular": null,
+      "discountPercent": null,
+      "saleEndsAt": null
+    },
+    "freeWithNso": null,
+    "gamePrice": {
+      "price": {
+        "kind": "paid",
+        "amount": 1730,
+        "currency": "THB",
+        "regular": null,
+        "discountPercent": null,
+        "saleEndsAt": null
+      },
+      "status": "ok",
+      "note": null
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://api.ec.nintendo.com/v1/price?country=TH&lang=th&ids=70050000075167",
+    "pageUrl": "https://www.nintendo.com/th/games/detail.html?id=70010000127807",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "editionSlug": "go-go-town-nintendo-switch-2-edition",
+    "titleNsuid": "70010000128081",
+    "upgradeNsuid": "70050000074416",
+    "productName": "Go-Go Town! – Nintendo Switch 2 Edition upgrade pack",
+    "idMethod": "catalogue-search",
+    "price": {
+      "kind": "paid",
+      "amount": 90,
+      "currency": "THB",
+      "regular": null,
+      "discountPercent": null,
+      "saleEndsAt": null
+    },
+    "freeWithNso": null,
+    "gamePrice": {
+      "price": {
+        "kind": "paid",
+        "amount": 680,
+        "currency": "THB",
+        "regular": null,
+        "discountPercent": null,
+        "saleEndsAt": null
+      },
+      "status": "ok",
+      "note": null
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://api.ec.nintendo.com/v1/price?country=TH&lang=th&ids=70050000074416",
+    "pageUrl": "https://www.nintendo.com/th/games/detail.html?id=70010000128081",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "editionSlug": "outlaws-handful-of-missions-remaster-nintendo-switch-2-edition",
+    "titleNsuid": "70010000132052",
+    "upgradeNsuid": "70050000076443",
+    "productName": "Outlaws + Handful of Missions: Remaster - Nintendo Switch 2 Edition Upgrade Pack",
+    "idMethod": "catalogue-search",
+    "price": {
+      "kind": "free"
+    },
+    "freeWithNso": null,
+    "gamePrice": {
+      "price": {
+        "kind": "paid",
+        "amount": 975,
+        "currency": "THB",
+        "regular": null,
+        "discountPercent": null,
+        "saleEndsAt": null
+      },
+      "status": "ok",
+      "note": null
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://api.ec.nintendo.com/v1/price?country=TH&lang=th&ids=70050000076443",
+    "pageUrl": "https://www.nintendo.com/th/games/detail.html?id=70010000132052",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "editionSlug": "dungeon-village-2-nintendo-switch-2-edition",
+    "titleNsuid": "70010000129222",
+    "upgradeNsuid": "70050000074903",
+    "productName": "Dungeon Village 2 – Nintendo Switch 2 Edition Upgrade pack",
+    "idMethod": "catalogue-search",
+    "price": {
+      "kind": "paid",
+      "amount": 130,
+      "currency": "THB",
+      "regular": null,
+      "discountPercent": null,
+      "saleEndsAt": null
+    },
+    "freeWithNso": null,
+    "gamePrice": {
+      "price": {
+        "kind": "paid",
+        "amount": 500,
+        "currency": "THB",
+        "regular": null,
+        "discountPercent": null,
+        "saleEndsAt": null
+      },
+      "status": "ok",
+      "note": null
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://api.ec.nintendo.com/v1/price?country=TH&lang=th&ids=70050000074903",
+    "pageUrl": "https://www.nintendo.com/th/games/detail.html?id=70010000129222",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "editionSlug": "memory-of-memorie-a-chill-story-nintendo-switch-2-edition",
+    "titleNsuid": "70010000131293",
+    "upgradeNsuid": "70050000076256",
+    "productName": "Memory of Memorie : A Chill Story – Nintendo Switch 2 Edition Upgrade Pack",
+    "idMethod": "catalogue-search",
+    "price": {
+      "kind": "paid",
+      "amount": 36,
+      "currency": "THB",
+      "regular": null,
+      "discountPercent": null,
+      "saleEndsAt": null
+    },
+    "freeWithNso": null,
+    "gamePrice": {
+      "price": {
+        "kind": "paid",
+        "amount": 275,
+        "currency": "THB",
+        "regular": null,
+        "discountPercent": null,
+        "saleEndsAt": null
+      },
+      "status": "ok",
+      "note": null
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://api.ec.nintendo.com/v1/price?country=TH&lang=th&ids=70050000076256",
+    "pageUrl": "https://www.nintendo.com/th/games/detail.html?id=70010000131293",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "editionSlug": "soma-nintendo-switch-2-edition",
+    "titleNsuid": "70010000132116",
+    "upgradeNsuid": "70050000076554",
+    "productName": "SOMA - Nintendo Switch™ 2 Edition upgrade pack",
+    "idMethod": "catalogue-search",
+    "price": {
+      "kind": "free"
+    },
+    "freeWithNso": null,
+    "gamePrice": {
+      "price": {
+        "kind": "paid",
+        "amount": 549,
+        "currency": "THB",
+        "regular": null,
+        "discountPercent": null,
+        "saleEndsAt": null
+      },
+      "status": "ok",
+      "note": null
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://api.ec.nintendo.com/v1/price?country=TH&lang=th&ids=70050000076554",
+    "pageUrl": "https://www.nintendo.com/th/games/detail.html?id=70010000132116",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "editionSlug": "the-prince-of-tennis-doki-doki-survival-eternal-passion-tie-break-game-nintendo-switch-2-edition",
+    "titleNsuid": "70010000124130",
+    "upgradeNsuid": "70050000071871",
+    "productName": "The Prince of Tennis Doki Doki Survival ~eternal passion! Tie break ♡ game~ Nintendo Switch 2 Edition Upgrade Pack",
+    "idMethod": "catalogue-search",
+    "price": {
+      "kind": "paid",
+      "amount": 110,
+      "currency": "THB",
+      "regular": null,
+      "discountPercent": null,
+      "saleEndsAt": null
+    },
+    "freeWithNso": null,
+    "gamePrice": {
+      "price": {
+        "kind": "paid",
+        "amount": 1810,
+        "currency": "THB",
+        "regular": null,
+        "discountPercent": null,
+        "saleEndsAt": null
+      },
+      "status": "ok",
+      "note": null
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://api.ec.nintendo.com/v1/price?country=TH&lang=th&ids=70050000071871",
+    "pageUrl": "https://www.nintendo.com/th/games/detail.html?id=70010000124130",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "editionSlug": "the-prince-of-tennis-sweet-school-festival-40-and-more-nintendo-switch-2-edition",
+    "titleNsuid": "70010000121188",
+    "upgradeNsuid": "70050000070646",
+    "productName": "The Prince of Tennis Sweet School Festival ~♡-40 and more...~ Nintendo Switch 2 Edition Upgrade Pack",
+    "idMethod": "catalogue-search",
+    "price": {
+      "kind": "paid",
+      "amount": 110,
+      "currency": "THB",
+      "regular": null,
+      "discountPercent": null,
+      "saleEndsAt": null
+    },
+    "freeWithNso": null,
+    "gamePrice": {
+      "price": {
+        "kind": "paid",
+        "amount": 1810,
+        "currency": "THB",
+        "regular": null,
+        "discountPercent": null,
+        "saleEndsAt": null
+      },
+      "status": "ok",
+      "note": null
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://api.ec.nintendo.com/v1/price?country=TH&lang=th&ids=70050000070646",
+    "pageUrl": "https://www.nintendo.com/th/games/detail.html?id=70010000121188",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "editionSlug": "xenoblade-chronicles-2-nintendo-switch-2-edition",
+    "titleNsuid": null,
+    "upgradeNsuid": "70050000075415",
+    "productName": "Xenoblade Chronicles 2 – Nintendo Switch 2 Edition Upgrade Pack",
+    "idMethod": "catalogue-search",
+    "price": {
+      "kind": "paid",
+      "amount": 240,
+      "currency": "THB",
+      "regular": null,
+      "discountPercent": null,
+      "saleEndsAt": null
+    },
+    "freeWithNso": null,
+    "gamePrice": null,
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://api.ec.nintendo.com/v1/price?country=TH&lang=th&ids=70050000075415",
+    "pageUrl": null,
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "editionSlug": "overcooked-2-nintendo-switch-2-edition",
+    "titleNsuid": "70010000134190",
+    "upgradeNsuid": "70050000077731",
+    "productName": "Overcooked! 2 - Nintendo Switch™ 2 Edition Upgrade Pack",
+    "idMethod": "catalogue-search",
+    "price": {
+      "kind": "paid",
+      "amount": 166,
+      "currency": "THB",
+      "regular": 222,
+      "discountPercent": 25,
+      "saleEndsAt": "2026-12-17T16:59:59Z"
+    },
+    "freeWithNso": null,
+    "gamePrice": {
+      "price": {
+        "kind": "paid",
+        "amount": 498,
+        "currency": "THB",
+        "regular": 665,
+        "discountPercent": 25,
+        "saleEndsAt": "2026-12-17T16:59:59Z"
+      },
+      "status": "ok",
+      "note": null
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://api.ec.nintendo.com/v1/price?country=TH&lang=th&ids=70050000077731",
+    "pageUrl": "https://www.nintendo.com/th/games/detail.html?id=70010000134190",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "editionSlug": "jumbo-airport-story-nintendo-switch-2-edition",
+    "titleNsuid": "70010000133622",
+    "upgradeNsuid": "70050000077558",
+    "productName": "Jumbo Airport Story – Nintendo Switch 2 Edition Upgrade pack",
+    "idMethod": "catalogue-search",
+    "price": {
+      "kind": "paid",
+      "amount": 130,
+      "currency": "THB",
+      "regular": null,
+      "discountPercent": null,
+      "saleEndsAt": null
+    },
+    "freeWithNso": null,
+    "gamePrice": {
+      "price": {
+        "kind": "paid",
+        "amount": 250,
+        "currency": "THB",
+        "regular": 500,
+        "discountPercent": 50,
+        "saleEndsAt": "2027-01-05T16:59:59Z"
+      },
+      "status": "ok",
+      "note": null
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://api.ec.nintendo.com/v1/price?country=TH&lang=th&ids=70050000077558",
+    "pageUrl": "https://www.nintendo.com/th/games/detail.html?id=70010000133622",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "editionSlug": "blazblue-entropy-effect-x-nintendo-switch-2-edition",
+    "titleNsuid": "70010000129009",
+    "upgradeNsuid": "70050000075507",
+    "productName": "BlazBlue Entropy Effect X – Nintendo Switch 2 Edition Upgrade Pack",
+    "idMethod": "catalogue-search",
+    "price": {
+      "kind": "paid",
+      "amount": 65,
+      "currency": "THB",
+      "regular": null,
+      "discountPercent": null,
+      "saleEndsAt": null
+    },
+    "freeWithNso": null,
+    "gamePrice": {
+      "price": {
+        "kind": "paid",
+        "amount": 855,
+        "currency": "THB",
+        "regular": null,
+        "discountPercent": null,
+        "saleEndsAt": null
+      },
+      "status": "ok",
+      "note": null
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://api.ec.nintendo.com/v1/price?country=TH&lang=th&ids=70050000075507",
+    "pageUrl": "https://www.nintendo.com/th/games/detail.html?id=70010000129009",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "editionSlug": "blood-dungeon-nintendo-switch-2-edition",
+    "titleNsuid": "70010000135731",
+    "upgradeNsuid": "70050000079235",
+    "productName": "Blood Dungeon - Nintendo Switch 2 Edition Upgrade Pack",
+    "idMethod": "catalogue-search",
+    "price": {
+      "kind": "free"
+    },
+    "freeWithNso": null,
+    "gamePrice": {
+      "price": {
+        "kind": "paid",
+        "amount": 349,
+        "currency": "THB",
+        "regular": null,
+        "discountPercent": null,
+        "saleEndsAt": null
+      },
+      "status": "ok",
+      "note": null
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://api.ec.nintendo.com/v1/price?country=TH&lang=th&ids=70050000079235",
+    "pageUrl": "https://www.nintendo.com/th/games/detail.html?id=70010000135731",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "editionSlug": "disney-speedstorm-nintendo-switch-2-edition",
+    "titleNsuid": "70010000132461",
+    "upgradeNsuid": "70050000076552",
+    "productName": "Disney Speedstorm – Nintendo Switch 2 Edition upgrade pack",
+    "idMethod": "catalogue-search",
+    "price": {
+      "kind": "free"
+    },
+    "freeWithNso": null,
+    "gamePrice": {
+      "price": {
+        "kind": "free"
+      },
+      "status": "ok",
+      "note": null
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://api.ec.nintendo.com/v1/price?country=TH&lang=th&ids=70050000076552",
+    "pageUrl": "https://www.nintendo.com/th/games/detail.html?id=70010000132461",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "editionSlug": "lous-lagoon-nintendo-switch-2-edition",
+    "titleNsuid": "70010000131223",
+    "upgradeNsuid": "70050000076207",
+    "productName": "Lou's Lagoon – Nintendo Switch 2 Edition Upgrade Pack",
+    "idMethod": "catalogue-search",
+    "price": {
+      "kind": "free"
+    },
+    "freeWithNso": null,
+    "gamePrice": {
+      "price": {
+        "kind": "paid",
+        "amount": 529,
+        "currency": "THB",
+        "regular": null,
+        "discountPercent": null,
+        "saleEndsAt": null
+      },
+      "status": "ok",
+      "note": null
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://api.ec.nintendo.com/v1/price?country=TH&lang=th&ids=70050000076207",
+    "pageUrl": "https://www.nintendo.com/th/games/detail.html?id=70010000131223",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "editionSlug": "pipistrello-and-the-cursed-yoyo-nintendo-switch-2-edition",
+    "titleNsuid": "70010000131284",
+    "upgradeNsuid": "70050000079239",
+    "productName": "Pipistrello and the Cursed Yoyo - Nintendo Switch 2 Edition Upgrade Pack",
+    "idMethod": "catalogue-search",
+    "price": {
+      "kind": "free"
+    },
+    "freeWithNso": null,
+    "gamePrice": {
+      "price": {
+        "kind": "paid",
+        "amount": 637,
+        "currency": "THB",
+        "regular": null,
+        "discountPercent": null,
+        "saleEndsAt": null
+      },
+      "status": "ok",
+      "note": null
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://api.ec.nintendo.com/v1/price?country=TH&lang=th&ids=70050000079239",
+    "pageUrl": "https://www.nintendo.com/th/games/detail.html?id=70010000131284",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "editionSlug": "sora-no-kiseki-the-1st-nintendo-switch-2-edition",
+    "titleNsuid": "70010000127660",
+    "upgradeNsuid": "70050000073927",
+    "productName": "Sora no Kiseki the 1st Nintendo Switch 2 Edition upgrade pack",
+    "idMethod": "catalogue-search",
+    "price": {
+      "kind": "paid",
+      "amount": 36,
+      "currency": "THB",
+      "regular": null,
+      "discountPercent": null,
+      "saleEndsAt": null
+    },
+    "freeWithNso": null,
+    "gamePrice": {
+      "price": {
+        "kind": "paid",
+        "amount": 2226,
+        "currency": "THB",
+        "regular": null,
+        "discountPercent": null,
+        "saleEndsAt": null
+      },
+      "status": "ok",
+      "note": null
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://api.ec.nintendo.com/v1/price?country=TH&lang=th&ids=70050000073927",
+    "pageUrl": "https://www.nintendo.com/th/games/detail.html?id=70010000127660",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "editionSlug": "the-ramen-sensei-nintendo-switch-2-edition",
+    "titleNsuid": "70010000134383",
+    "upgradeNsuid": "70050000078488",
+    "productName": "The Ramen Sensei – Nintendo Switch 2 Edition Upgrade pack",
+    "idMethod": "catalogue-search",
+    "price": {
+      "kind": "paid",
+      "amount": 130,
+      "currency": "THB",
+      "regular": null,
+      "discountPercent": null,
+      "saleEndsAt": null
+    },
+    "freeWithNso": null,
+    "gamePrice": {
+      "price": {
+        "kind": "paid",
+        "amount": 500,
+        "currency": "THB",
+        "regular": null,
+        "discountPercent": null,
+        "saleEndsAt": null
+      },
+      "status": "ok",
+      "note": null
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://api.ec.nintendo.com/v1/price?country=TH&lang=th&ids=70050000078488",
+    "pageUrl": "https://www.nintendo.com/th/games/detail.html?id=70010000134383",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "editionSlug": "asdivine-knot-nintendo-switch-2-edition",
+    "titleNsuid": "70010000135133",
+    "upgradeNsuid": "70050000079490",
+    "productName": "Asdivine Knot - Nintendo Switch 2 Edition upgrade pack",
+    "idMethod": "catalogue-search",
+    "price": {
+      "kind": "paid",
+      "amount": 25,
+      "currency": "THB",
+      "regular": null,
+      "discountPercent": null,
+      "saleEndsAt": null
+    },
+    "freeWithNso": null,
+    "gamePrice": {
+      "price": {
+        "kind": "paid",
+        "amount": 692,
+        "currency": "THB",
+        "regular": null,
+        "discountPercent": null,
+        "saleEndsAt": null
+      },
+      "status": "ok",
+      "note": null
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://api.ec.nintendo.com/v1/price?country=TH&lang=th&ids=70050000079490",
+    "pageUrl": "https://www.nintendo.com/th/games/detail.html?id=70010000135133",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "editionSlug": "another-eden-begins-nintendo-switch-2-edition",
+    "titleNsuid": "70010000128641",
+    "upgradeNsuid": "70050000075602",
+    "productName": "Another Eden Begins - Nintendo Switch 2 Edition Upgrade Pack",
+    "idMethod": "catalogue-search",
+    "price": {
+      "kind": "paid",
+      "amount": 70,
+      "currency": "THB",
+      "regular": null,
+      "discountPercent": null,
+      "saleEndsAt": null
+    },
+    "freeWithNso": null,
+    "gamePrice": {
+      "price": {
+        "kind": "paid",
+        "amount": 554,
+        "currency": "THB",
+        "regular": 739,
+        "discountPercent": 25,
+        "saleEndsAt": "2027-01-04T17:59:59Z"
+      },
+      "status": "ok",
+      "note": null
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://api.ec.nintendo.com/v1/price?country=TH&lang=th&ids=70050000075602",
+    "pageUrl": "https://www.nintendo.com/th/games/detail.html?id=70010000128641",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "editionSlug": "hololive-treasure-mountain-megapack-nintendo-switch-2-edition",
+    "titleNsuid": "70010000134389",
+    "upgradeNsuid": "70050000079195",
+    "productName": "hololive Treasure Mountain MegaPack – Nintendo Switch 2 Edition Upgrade Pack",
+    "idMethod": "catalogue-search",
+    "price": {
+      "kind": "paid",
+      "amount": 80,
+      "currency": "THB",
+      "regular": null,
+      "discountPercent": null,
+      "saleEndsAt": null
+    },
+    "freeWithNso": null,
+    "gamePrice": {
+      "price": {
+        "kind": "paid",
+        "amount": 579,
+        "currency": "THB",
+        "regular": null,
+        "discountPercent": null,
+        "saleEndsAt": null
+      },
+      "status": "ok",
+      "note": null
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://api.ec.nintendo.com/v1/price?country=TH&lang=th&ids=70050000079195",
+    "pageUrl": "https://www.nintendo.com/th/games/detail.html?id=70010000134389",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "editionSlug": "moomintroll-winters-warmth-nintendo-switch-2-edition",
+    "titleNsuid": "70010000137934",
+    "upgradeNsuid": "70050000081334",
+    "productName": "Moomintroll: Winter's Warmth – Nintendo Switch™ 2 Edition Upgrade Pack",
+    "idMethod": "catalogue-search",
+    "price": {
+      "kind": "free"
+    },
+    "freeWithNso": null,
+    "gamePrice": {
+      "price": {
+        "kind": "paid",
+        "amount": 400,
+        "currency": "THB",
+        "regular": null,
+        "discountPercent": null,
+        "saleEndsAt": null
+      },
+      "status": "ok",
+      "note": null
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://api.ec.nintendo.com/v1/price?country=TH&lang=th&ids=70050000081334",
+    "pageUrl": "https://www.nintendo.com/th/games/detail.html?id=70010000137934",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "editionSlug": "spirit-valor-nintendo-switch-2-edition",
+    "titleNsuid": "70010000136343",
+    "upgradeNsuid": "70050000080787",
+    "productName": "Spirit Valor - Nintendo Switch 2 Edition upgrade pack",
+    "idMethod": "catalogue-search",
+    "price": {
+      "kind": "paid",
+      "amount": 25,
+      "currency": "THB",
+      "regular": null,
+      "discountPercent": null,
+      "saleEndsAt": null
+    },
+    "freeWithNso": null,
+    "gamePrice": {
+      "price": {
+        "kind": "paid",
+        "amount": 692,
+        "currency": "THB",
+        "regular": null,
+        "discountPercent": null,
+        "saleEndsAt": null
+      },
+      "status": "ok",
+      "note": null
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://api.ec.nintendo.com/v1/price?country=TH&lang=th&ids=70050000080787",
+    "pageUrl": "https://www.nintendo.com/th/games/detail.html?id=70010000136343",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "editionSlug": "twofold-nintendo-switch-2-edition",
+    "titleNsuid": "70010000137768",
+    "upgradeNsuid": "70050000081258",
+    "productName": "Twofold – Nintendo Switch 2 Edition Upgrade Pack",
+    "idMethod": "catalogue-search",
+    "price": {
+      "kind": "free"
+    },
+    "freeWithNso": null,
+    "gamePrice": {
+      "price": {
+        "kind": "paid",
+        "amount": 369,
+        "currency": "THB",
+        "regular": null,
+        "discountPercent": null,
+        "saleEndsAt": null
+      },
+      "status": "ok",
+      "note": null
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://api.ec.nintendo.com/v1/price?country=TH&lang=th&ids=70050000081258",
+    "pageUrl": "https://www.nintendo.com/th/games/detail.html?id=70010000137768",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "editionSlug": "woodo-nintendo-switch-2-edition",
+    "titleNsuid": "70010000136355",
+    "upgradeNsuid": "70050000080225",
+    "productName": "Woodo - Nintendo Switch 2 Edition Upgrade Pack",
+    "idMethod": "catalogue-search",
+    "price": {
+      "kind": "free"
+    },
+    "freeWithNso": null,
+    "gamePrice": {
+      "price": {
+        "kind": "paid",
+        "amount": 676,
+        "currency": "THB",
+        "regular": null,
+        "discountPercent": null,
+        "saleEndsAt": null
+      },
+      "status": "ok",
+      "note": null
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://api.ec.nintendo.com/v1/price?country=TH&lang=th&ids=70050000080225",
+    "pageUrl": "https://www.nintendo.com/th/games/detail.html?id=70010000136355",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "editionSlug": "party-party-time-3-nintendo-switch-2-edition",
+    "titleNsuid": "70010000136776",
+    "upgradeNsuid": "70050000080872",
+    "productName": "Party Party Time 3 Nintendo Switch 2 Edition upgrade pack",
+    "idMethod": "catalogue-search",
+    "price": {
+      "kind": "paid",
+      "amount": 32,
+      "currency": "THB",
+      "regular": null,
+      "discountPercent": null,
+      "saleEndsAt": null
+    },
+    "freeWithNso": null,
+    "gamePrice": {
+      "price": {
+        "kind": "paid",
+        "amount": 140,
+        "currency": "THB",
+        "regular": null,
+        "discountPercent": null,
+        "saleEndsAt": null
+      },
+      "status": "ok",
+      "note": null
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://api.ec.nintendo.com/v1/price?country=TH&lang=th&ids=70050000080872",
+    "pageUrl": "https://www.nintendo.com/th/games/detail.html?id=70010000136776",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "editionSlug": "viractal-will-you-trust-your-party-nintendo-switch-2-edition",
+    "titleNsuid": "70010000134374",
+    "upgradeNsuid": "70050000079822",
+    "productName": "Viractal: Will You Trust Your Party? Nintendo Switch 2 Edition upgrade pack",
+    "idMethod": "catalogue-search",
+    "price": {
+      "kind": "paid",
+      "amount": 362,
+      "currency": "THB",
+      "regular": null,
+      "discountPercent": null,
+      "saleEndsAt": null
+    },
+    "freeWithNso": null,
+    "gamePrice": {
+      "price": {
+        "kind": "paid",
+        "amount": 1187,
+        "currency": "THB",
+        "regular": null,
+        "discountPercent": null,
+        "saleEndsAt": null
+      },
+      "status": "ok",
+      "note": null
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://api.ec.nintendo.com/v1/price?country=TH&lang=th&ids=70050000079822",
+    "pageUrl": "https://www.nintendo.com/th/games/detail.html?id=70010000134374",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "editionSlug": "alphadia-i-and-ii-nintendo-switch-2-edition",
+    "titleNsuid": "70010000137749",
+    "upgradeNsuid": "70050000081702",
+    "productName": "Alphadia I & II - Nintendo Switch 2 Edition upgrade pack",
+    "idMethod": "catalogue-search",
+    "price": {
+      "kind": "paid",
+      "amount": 25,
+      "currency": "THB",
+      "regular": null,
+      "discountPercent": null,
+      "saleEndsAt": null
+    },
+    "freeWithNso": null,
+    "gamePrice": {
+      "price": {
+        "kind": "paid",
+        "amount": 768,
+        "currency": "THB",
+        "regular": null,
+        "discountPercent": null,
+        "saleEndsAt": null
+      },
+      "status": "ok",
+      "note": null
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://api.ec.nintendo.com/v1/price?country=TH&lang=th&ids=70050000081702",
+    "pageUrl": "https://www.nintendo.com/th/games/detail.html?id=70010000137749",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "editionSlug": "fountains-nintendo-switch-2-edition",
+    "titleNsuid": "70010000138484",
+    "upgradeNsuid": "70050000081458",
+    "productName": "FOUNTAINS - Nintendo Switch 2 Edition Upgrade Pack",
+    "idMethod": "catalogue-search",
+    "price": {
+      "kind": "free"
+    },
+    "freeWithNso": null,
+    "gamePrice": {
+      "price": {
+        "kind": "paid",
+        "amount": 240,
+        "currency": "THB",
+        "regular": 300,
+        "discountPercent": 20,
+        "saleEndsAt": "2026-12-27T15:59:59Z"
+      },
+      "status": "ok",
+      "note": null
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://api.ec.nintendo.com/v1/price?country=TH&lang=th&ids=70050000081458",
+    "pageUrl": "https://www.nintendo.com/th/games/detail.html?id=70010000138484",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "editionSlug": "burger-bistro-story-nintendo-switch-2-edition",
+    "titleNsuid": "70010000139113",
+    "upgradeNsuid": "70050000081757",
+    "productName": "Burger Bistro Story – Nintendo Switch 2 Edition Upgrade pack",
+    "idMethod": "catalogue-search",
+    "price": {
+      "kind": "paid",
+      "amount": 130,
+      "currency": "THB",
+      "regular": null,
+      "discountPercent": null,
+      "saleEndsAt": null
+    },
+    "freeWithNso": null,
+    "gamePrice": {
+      "price": {
+        "kind": "paid",
+        "amount": 500,
+        "currency": "THB",
+        "regular": null,
+        "discountPercent": null,
+        "saleEndsAt": null
+      },
+      "status": "ok",
+      "note": null
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://api.ec.nintendo.com/v1/price?country=TH&lang=th&ids=70050000081757",
+    "pageUrl": "https://www.nintendo.com/th/games/detail.html?id=70010000139113",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "editionSlug": "harvest-moon-echoes-of-teradea-nintendo-switch-2-edition",
+    "titleNsuid": "70010000134288",
+    "upgradeNsuid": "70050000078278",
+    "productName": "Harvest Moon®: Echoes of Teradea - Nintendo Switch™ 2 Edition Upgrade Pack",
+    "idMethod": "catalogue-search",
+    "price": {
+      "kind": "paid",
+      "amount": 600,
+      "currency": "THB",
+      "regular": null,
+      "discountPercent": null,
+      "saleEndsAt": null
+    },
+    "freeWithNso": null,
+    "gamePrice": {
+      "price": {
+        "kind": "paid",
+        "amount": 2241,
+        "currency": "THB",
+        "regular": 2490,
+        "discountPercent": 10,
+        "saleEndsAt": "2026-12-16T15:59:59Z"
+      },
+      "status": "ok",
+      "note": null
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://api.ec.nintendo.com/v1/price?country=TH&lang=th&ids=70050000078278",
+    "pageUrl": "https://www.nintendo.com/th/games/detail.html?id=70010000134288",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "editionSlug": "asphalt-legends-nintendo-switch-2-edition",
+    "titleNsuid": "70010000119303",
+    "upgradeNsuid": "70050000069983",
+    "productName": "Asphalt Legends – Nintendo Switch 2 Edition upgrade pack",
+    "idMethod": "catalogue-search",
+    "price": {
+      "kind": "free"
+    },
+    "freeWithNso": null,
+    "gamePrice": {
+      "price": {
+        "kind": "free"
+      },
+      "status": "ok",
+      "note": null
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://api.ec.nintendo.com/v1/price?country=TH&lang=th&ids=70050000069983",
+    "pageUrl": "https://www.nintendo.com/th/games/detail.html?id=70010000119303",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "editionSlug": "azure-striker-gunvolt-trilogy-enhanced-nintendo-switch-2-edition",
+    "titleNsuid": "70010000141031",
+    "upgradeNsuid": "70050000082496",
+    "productName": "Azure Striker Gunvolt Trilogy Enhanced Nintendo Switch™ 2 Edition Upgrade Pack",
+    "idMethod": "catalogue-search",
+    "price": {
+      "kind": "paid",
+      "amount": 215,
+      "currency": "THB",
+      "regular": null,
+      "discountPercent": null,
+      "saleEndsAt": null
+    },
+    "freeWithNso": null,
+    "gamePrice": {
+      "price": {
+        "kind": "paid",
+        "amount": 934,
+        "currency": "THB",
+        "regular": null,
+        "discountPercent": null,
+        "saleEndsAt": null
+      },
+      "status": "ok",
+      "note": null
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://api.ec.nintendo.com/v1/price?country=TH&lang=th&ids=70050000082496",
+    "pageUrl": "https://www.nintendo.com/th/games/detail.html?id=70010000141031",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "editionSlug": "fantasy-life-i-the-girl-who-steals-time-nintendo-switch-2-edition",
+    "titleNsuid": "70010000128652",
+    "upgradeNsuid": "70050000074427",
+    "productName": "FANTASY LIFE i: The Girl Who Steals Time Nintendo Switch™ 2 Edition Upgrade Pack",
+    "idMethod": "catalogue-search",
+    "price": {
+      "kind": "paid",
+      "amount": 79,
+      "currency": "THB",
+      "regular": null,
+      "discountPercent": null,
+      "saleEndsAt": null
+    },
+    "freeWithNso": null,
+    "gamePrice": {
+      "price": {
+        "kind": "paid",
+        "amount": 2101,
+        "currency": "THB",
+        "regular": null,
+        "discountPercent": null,
+        "saleEndsAt": null
+      },
+      "status": "ok",
+      "note": null
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://api.ec.nintendo.com/v1/price?country=TH&lang=th&ids=70050000074427",
+    "pageUrl": "https://www.nintendo.com/th/games/detail.html?id=70010000128652",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "editionSlug": "inazuma-eleven-victory-road-nintendo-switch-2-edition",
+    "titleNsuid": "70010000111996",
+    "upgradeNsuid": "70050000074371",
+    "productName": "INAZUMA ELEVEN: Victory Road Nintendo Switch™ 2 Edition Upgrade Pack",
+    "idMethod": "catalogue-search",
+    "price": {
+      "kind": "paid",
+      "amount": 79,
+      "currency": "THB",
+      "regular": null,
+      "discountPercent": null,
+      "saleEndsAt": null
+    },
+    "freeWithNso": null,
+    "gamePrice": {
+      "price": {
+        "kind": "paid",
+        "amount": 2422,
+        "currency": "THB",
+        "regular": null,
+        "discountPercent": null,
+        "saleEndsAt": null
+      },
+      "status": "ok",
+      "note": null
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://api.ec.nintendo.com/v1/price?country=TH&lang=th&ids=70050000074371",
+    "pageUrl": "https://www.nintendo.com/th/games/detail.html?id=70010000111996",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "editionSlug": "cult-of-the-lamb-nintendo-switch-2-edition",
+    "titleNsuid": "70010000140838",
+    "upgradeNsuid": "70050000082593",
+    "productName": "Cult of the Lamb – Nintendo Switch 2 Edition Upgrade Pack",
+    "idMethod": "catalogue-search",
+    "price": {
+      "kind": "free"
+    },
+    "freeWithNso": null,
+    "gamePrice": {
+      "price": {
+        "kind": "paid",
+        "amount": 495,
+        "currency": "THB",
+        "regular": null,
+        "discountPercent": null,
+        "saleEndsAt": null
+      },
+      "status": "ok",
+      "note": null
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://api.ec.nintendo.com/v1/price?country=TH&lang=th&ids=70050000082593",
+    "pageUrl": "https://www.nintendo.com/th/games/detail.html?id=70010000140838",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "editionSlug": "demon-slayer-kimetsu-no-yaiba-the-hinokami-chronicles-2-nintendo-switch-2-edition",
+    "titleNsuid": "70010000134436",
+    "upgradeNsuid": null,
+    "productName": null,
+    "idMethod": null,
+    "price": null,
+    "freeWithNso": null,
+    "gamePrice": {
+      "price": {
+        "kind": "paid",
+        "amount": 1190,
+        "currency": "THB",
+        "regular": null,
+        "discountPercent": null,
+        "saleEndsAt": null
+      },
+      "status": "ok",
+      "note": null
+    },
+    "status": "not-found",
+    "note": "ไม่พบแพ็กอัปเกรดชื่อตรงกันในแคตตาล็อกไทย",
+    "sourceUrl": null,
+    "pageUrl": "https://www.nintendo.com/th/games/detail.html?id=70010000134436",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "editionSlug": "shelterra-the-skyworld-nintendo-switch-2-edition",
+    "titleNsuid": "70010000140856",
+    "upgradeNsuid": "70050000083405",
+    "productName": "Shelterra the Skyworld - Nintendo Switch 2 Edition upgrade pack",
+    "idMethod": "catalogue-search",
+    "price": {
+      "kind": "paid",
+      "amount": 25,
+      "currency": "THB",
+      "regular": null,
+      "discountPercent": null,
+      "saleEndsAt": null
+    },
+    "freeWithNso": null,
+    "gamePrice": {
+      "price": {
+        "kind": "paid",
+        "amount": 692,
+        "currency": "THB",
+        "regular": null,
+        "discountPercent": null,
+        "saleEndsAt": null
+      },
+      "status": "ok",
+      "note": null
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://api.ec.nintendo.com/v1/price?country=TH&lang=th&ids=70050000083405",
+    "pageUrl": "https://www.nintendo.com/th/games/detail.html?id=70010000140856",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "editionSlug": "just-dance-nintendo-switch-2-edition",
+    "titleNsuid": "70010000133578",
+    "upgradeNsuid": "70050000078496",
+    "productName": "Just Dance - Nintendo Switch™ 2 Edition Upgrade Pack",
+    "idMethod": "catalogue-search",
+    "price": {
+      "kind": "free"
+    },
+    "freeWithNso": null,
+    "gamePrice": {
+      "price": {
+        "kind": "free"
+      },
+      "status": "ok",
+      "note": null
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://api.ec.nintendo.com/v1/price?country=TH&lang=th&ids=70050000078496",
+    "pageUrl": "https://www.nintendo.com/th/games/detail.html?id=70010000133578",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "editionSlug": "pikmin-4-nintendo-switch-2-edition-dandori-academy",
+    "titleNsuid": null,
+    "upgradeNsuid": "70050000080508",
+    "productName": "Pikmin 4 – Nintendo Switch 2 Edition + Dandori Academy Upgrade Pack",
+    "idMethod": "catalogue-search",
+    "price": {
+      "kind": "paid",
+      "amount": 240,
+      "currency": "THB",
+      "regular": null,
+      "discountPercent": null,
+      "saleEndsAt": null
+    },
+    "freeWithNso": null,
+    "gamePrice": null,
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://api.ec.nintendo.com/v1/price?country=TH&lang=th&ids=70050000080508",
+    "pageUrl": null,
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "editionSlug": "station-manager-nintendo-switch-2-edition",
+    "titleNsuid": "70010000142434",
+    "upgradeNsuid": "70050000084149",
+    "productName": "Station Manager – Nintendo Switch 2 Edition Upgrade pack",
+    "idMethod": "catalogue-search",
+    "price": {
+      "kind": "paid",
+      "amount": 130,
+      "currency": "THB",
+      "regular": null,
+      "discountPercent": null,
+      "saleEndsAt": null
+    },
+    "freeWithNso": null,
+    "gamePrice": {
+      "price": {
+        "kind": "paid",
+        "amount": 500,
+        "currency": "THB",
+        "regular": null,
+        "discountPercent": null,
+        "saleEndsAt": null
+      },
+      "status": "ok",
+      "note": null
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://api.ec.nintendo.com/v1/price?country=TH&lang=th&ids=70050000084149",
+    "pageUrl": "https://www.nintendo.com/th/games/detail.html?id=70010000142434",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "editionSlug": "alphadia-iii-nintendo-switch-2-edition",
+    "titleNsuid": "70010000137839",
+    "upgradeNsuid": "70050000084428",
+    "productName": "Alphadia III - Nintendo Switch 2 Edition upgrade pack",
+    "idMethod": "catalogue-search",
+    "price": {
+      "kind": "paid",
+      "amount": 25,
+      "currency": "THB",
+      "regular": null,
+      "discountPercent": null,
+      "saleEndsAt": null
+    },
+    "freeWithNso": null,
+    "gamePrice": {
+      "price": {
+        "kind": "paid",
+        "amount": 692,
+        "currency": "THB",
+        "regular": null,
+        "discountPercent": null,
+        "saleEndsAt": null
+      },
+      "status": "ok",
+      "note": null
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://api.ec.nintendo.com/v1/price?country=TH&lang=th&ids=70050000084428",
+    "pageUrl": "https://www.nintendo.com/th/games/detail.html?id=70010000137839",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "editionSlug": "astral-ascent-nintendo-switch-2-edition",
+    "titleNsuid": "70010000139841",
+    "upgradeNsuid": "70050000082216",
+    "productName": "Astral Ascent - Nintendo Switch 2 Edition Upgrade Pack",
+    "idMethod": "catalogue-search",
+    "price": {
+      "kind": "free"
+    },
+    "freeWithNso": null,
+    "gamePrice": {
+      "price": {
+        "kind": "paid",
+        "amount": 845,
+        "currency": "THB",
+        "regular": null,
+        "discountPercent": null,
+        "saleEndsAt": null
+      },
+      "status": "ok",
+      "note": null
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://api.ec.nintendo.com/v1/price?country=TH&lang=th&ids=70050000082216",
+    "pageUrl": "https://www.nintendo.com/th/games/detail.html?id=70010000139841",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "editionSlug": "reverie-in-the-moonlight-nintendo-switch-2-edition",
+    "titleNsuid": "70010000126961",
+    "upgradeNsuid": "70050000082197",
+    "productName": "Reverie in the Moonlight – Nintendo Switch 2 Edition Upgrade Pack",
+    "idMethod": "catalogue-search",
+    "price": {
+      "kind": "paid",
+      "amount": 25,
+      "currency": "THB",
+      "regular": null,
+      "discountPercent": null,
+      "saleEndsAt": null
+    },
+    "freeWithNso": null,
+    "gamePrice": {
+      "price": {
+        "kind": "paid",
+        "amount": 324,
+        "currency": "THB",
+        "regular": null,
+        "discountPercent": null,
+        "saleEndsAt": null
+      },
+      "status": "ok",
+      "note": null
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://api.ec.nintendo.com/v1/price?country=TH&lang=th&ids=70050000082197",
+    "pageUrl": "https://www.nintendo.com/th/games/detail.html?id=70010000126961",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "editionSlug": "dragon-spira-nintendo-switch-2-edition",
+    "titleNsuid": "70010000143472",
+    "upgradeNsuid": "70050000085450",
+    "productName": "Dragon Spira - Nintendo Switch 2 Edition upgrade pack",
+    "idMethod": "catalogue-search",
+    "price": {
+      "kind": "paid",
+      "amount": 25,
+      "currency": "THB",
+      "regular": null,
+      "discountPercent": null,
+      "saleEndsAt": null
+    },
+    "freeWithNso": null,
+    "gamePrice": {
+      "price": {
+        "kind": "paid",
+        "amount": 692,
+        "currency": "THB",
+        "regular": null,
+        "discountPercent": null,
+        "saleEndsAt": null
+      },
+      "status": "ok",
+      "note": null
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://api.ec.nintendo.com/v1/price?country=TH&lang=th&ids=70050000085450",
+    "pageUrl": "https://www.nintendo.com/th/games/detail.html?id=70010000143472",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "editionSlug": "akuma-rise-nintendo-switch-2-edition",
+    "titleNsuid": "70010000144454",
+    "upgradeNsuid": "70050000085951",
+    "productName": "Akuma Rise - Nintendo Switch 2 Edition upgrade pack",
+    "idMethod": "catalogue-search",
+    "price": {
+      "kind": "paid",
+      "amount": 25,
+      "currency": "THB",
+      "regular": null,
+      "discountPercent": null,
+      "saleEndsAt": null
+    },
+    "freeWithNso": null,
+    "gamePrice": {
+      "price": {
+        "kind": "paid",
+        "amount": 519,
+        "currency": "THB",
+        "regular": 692,
+        "discountPercent": 25,
+        "saleEndsAt": "2026-12-16T16:59:59Z"
+      },
+      "status": "ok",
+      "note": null
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://api.ec.nintendo.com/v1/price?country=TH&lang=th&ids=70050000085951",
+    "pageUrl": "https://www.nintendo.com/th/games/detail.html?id=70010000144454",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "editionSlug": "xenoblade-chronicles-3-nintendo-switch-2-edition",
+    "titleNsuid": "70010000122706",
+    "upgradeNsuid": "70050000075424",
+    "productName": "Xenoblade Chronicles 3 – Nintendo Switch 2 Edition Upgrade Pack",
+    "idMethod": "catalogue-search",
+    "price": {
+      "kind": "paid",
+      "amount": 240,
+      "currency": "THB",
+      "regular": null,
+      "discountPercent": null,
+      "saleEndsAt": null
+    },
+    "freeWithNso": null,
+    "gamePrice": {
+      "price": {
+        "kind": "paid",
+        "amount": 2030,
+        "currency": "THB",
+        "regular": null,
+        "discountPercent": null,
+        "saleEndsAt": null
+      },
+      "status": "ok",
+      "note": null
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://api.ec.nintendo.com/v1/price?country=TH&lang=th&ids=70050000075424",
+    "pageUrl": "https://www.nintendo.com/th/games/detail.html?id=70010000122706",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "editionSlug": "minami-lane-nintendo-switch-2-edition",
+    "titleNsuid": "70010000138284",
+    "upgradeNsuid": "70050000083780",
+    "productName": "Minami Lane Nintendo Switch 2 Edition Upgrade Pack",
+    "idMethod": "catalogue-search",
+    "price": {
+      "kind": "free"
+    },
+    "freeWithNso": null,
+    "gamePrice": {
+      "price": {
+        "kind": "paid",
+        "amount": 115,
+        "currency": "THB",
+        "regular": null,
+        "discountPercent": null,
+        "saleEndsAt": null
+      },
+      "status": "ok",
+      "note": null
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://api.ec.nintendo.com/v1/price?country=TH&lang=th&ids=70050000083780",
+    "pageUrl": "https://www.nintendo.com/th/games/detail.html?id=70010000138284",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "editionSlug": "alphadia-f-nintendo-switch-2-edition",
+    "titleNsuid": "70010000142147",
+    "upgradeNsuid": "70050000085866",
+    "productName": "Alphadia F - Nintendo Switch 2 Edition upgrade pack",
+    "idMethod": "catalogue-search",
+    "price": {
+      "kind": "paid",
+      "amount": 25,
+      "currency": "THB",
+      "regular": null,
+      "discountPercent": null,
+      "saleEndsAt": null
+    },
+    "freeWithNso": null,
+    "gamePrice": {
+      "price": {
+        "kind": "paid",
+        "amount": 622,
+        "currency": "THB",
+        "regular": 692,
+        "discountPercent": 10,
+        "saleEndsAt": "2026-12-24T16:59:59Z"
+      },
+      "status": "ok",
+      "note": null
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://api.ec.nintendo.com/v1/price?country=TH&lang=th&ids=70050000085866",
+    "pageUrl": "https://www.nintendo.com/th/games/detail.html?id=70010000142147",
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "editionSlug": "terranigma-nintendo-switch-2-edition",
+    "titleNsuid": "70010000140419",
+    "upgradeNsuid": "70050000085466",
+    "productName": "Terranigma Nintendo Switch 2 Edition Upgrade Pack",
+    "idMethod": "catalogue-search",
+    "price": {
+      "kind": "free"
+    },
+    "freeWithNso": null,
+    "gamePrice": {
+      "price": {
+        "kind": "paid",
+        "amount": 954,
+        "currency": "THB",
+        "regular": null,
+        "discountPercent": null,
+        "saleEndsAt": null
+      },
+      "status": "ok",
+      "note": null
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://api.ec.nintendo.com/v1/price?country=TH&lang=th&ids=70050000085466",
+    "pageUrl": "https://www.nintendo.com/th/games/detail.html?id=70010000140419",
+    "checkedAt": "2026-12-16"
+  }
+]
