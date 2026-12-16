@@ -6,6 +6,6 @@ const isStatic = process.env.STATIC_EXPORT === "1";
 
 const nextConfig: NextConfig = isStatic
   ? { output: "export", trailingSlash: true, images: { unoptimized: true } }
-  : { cacheComponents: true, partialPrefetching: true };
+  : { cacheComponents: true, partialPrefetching: true, experimental: { globalNotFound: true } };
 
 export default nextConfig;
