@@ -3,7 +3,8 @@
 import { useCallback, useEffect, useRef, useState, type KeyboardEvent, type ReactNode } from "react";
 import s from "./RailControls.module.css";
 
-/** Horizontal rail with prev/next buttons and Left/Right arrow-key support. Cards are passed in as children. */
+/** Buttons use aria-disabled (not `disabled`) so a focused button keeps focus when the rail reaches an end (keyboard / TV remote).
+ * Horizontal rail with prev/next buttons and Left/Right arrow-key support. Cards are passed in as children. */
 export function RailControls({ label, className, children }: { label: string; className: string; children: ReactNode }) {
   const rail = useRef<HTMLDivElement>(null);
   const [atStart, setAtStart] = useState(true);
@@ -48,10 +49,10 @@ export function RailControls({ label, className, children }: { label: string; cl
   return (
     <>
       <div className={`container ${s.controls}`}>
-        <button type="button" className={s.btn} onClick={() => scrollByCard(-1)} disabled={atStart} aria-label="ก่อนหน้า" data-rail="prev">
+        <button type="button" className={s.btn} onClick={() => { if (!atStart) scrollByCard(-1); }} aria-disabled={atStart} aria-label="ก่อนหน้า" data-rail="prev">
           <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" /></svg>
         </button>
-        <button type="button" className={s.btn} onClick={() => scrollByCard(1)} disabled={atEnd} aria-label="ถัดไป" data-rail="next">
+        <button type="button" className={s.btn} onClick={() => { if (!atEnd) scrollByCard(1); }} aria-disabled={atEnd} aria-label="ถัดไป" data-rail="next">
           <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" /></svg>
         </button>
       </div>

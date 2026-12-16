@@ -35,7 +35,7 @@ export const th = {
     tagline: "คลังข้อมูลเกมภาษาไทย รู้ก่อนซื้อทุกเกม",
     linksAria: "ลิงก์ท้ายเว็บ",
     disclaimer:
-      "Keykura เป็นเว็บไซต์ของแฟนเกม ไม่ได้เกี่ยวข้องกับ Nintendo, Sony หรือผู้พัฒนาเกมใดๆ ชื่อเกมและเครื่องหมายการค้าทั้งหมดเป็นของเจ้าของแต่ละราย ข้อมูลทุกชิ้นระบุแหล่งอ้างอิงและวันที่ตรวจสอบ",
+      "Keykura เป็นเว็บไซต์ของแฟนเกม ไม่ได้เกี่ยวข้องกับ Nintendo, Sony, Valve (Steam), Microsoft (Xbox) หรือผู้พัฒนาเกมใดๆ ชื่อเกมและเครื่องหมายการค้าทั้งหมดเป็นของเจ้าของแต่ละราย ข้อมูลทุกชิ้นระบุแหล่งอ้างอิงและวันที่ตรวจสอบ",
   },
   notFound: {
     eyebrow: "404",
@@ -74,7 +74,7 @@ export const th = {
     },
     stats: {
       aria: "ตัวเลขในฐานข้อมูล",
-      labels: ["เกม Switch 2 ในไทย", "เกมที่มีแบบตลับ", "เกมที่มี Switch 2 Edition"],
+      labels: { switch2: "เกม Switch 2 ในไทย", cartridge: "เกมที่มีแบบตลับ (รอยืนยันชนิด)", editions: "เกมที่มี Switch 2 Edition", ps5: "เกม PS5 ในไทย", pc: "เกม PC บน Steam", thb: "รายการที่มีราคาบาทจากร้านทางการ" },
       from: "ข้อมูลจาก",
       checked: "ตรวจล่าสุด",
     },
@@ -177,6 +177,7 @@ export const th = {
   },
   list: {
     searchLabel: "ค้นหาเกม",
+    loading: "กำลังโหลดรายการ…",
     count: "พบ {n} เกม",
     emptyTitle: "ไม่เจอเกมที่ตรงกับที่ค้นหา",
     emptyDesc: "ลองสะกดให้สั้นลง หรือล้างตัวกรองเพื่อดูเกมทั้งหมดอีกครั้ง",
@@ -232,6 +233,7 @@ export const th = {
     discountAria: "ลด {percent}%",
     regularPrice: "ราคาเดิม {price}",
     placeholder: "พิมพ์ชื่อเกม เช่น Super Mario Bros. Wonder",
+    boxLegend: "กล่องเกม",
     priceLegend: "ราคาอัปเกรด",
     filters: { all: "ทั้งหมด", free: "อัปเกรดฟรี", paid: "เสียเงิน", box: "มีกล่องในไทย" },
     upgradeUnconfirmed: "ราคาอัปเกรด: ยังไม่ยืนยัน",

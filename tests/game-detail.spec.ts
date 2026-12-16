@@ -58,8 +58,11 @@ test.describe("/games/[slug]", () => {
   });
 
   test("unknown slug returns 404", async ({ request }) => {
-    const res = await request.get("/games/this-game-does-not-exist");
-    expect(res.status()).toBe(404);
+    for (const path of ["/games/this-game-does-not-exist", "/en/games/this-game-does-not-exist"]) {
+      const res = await request.get(path);
+      expect(res.status(), path).toBe(404);
+      expect(await res.text()).toContain("NEXT_HTTP_ERROR_FALLBACK;404");
+    }
   });
 
   test("no horizontal scroll", async ({ page }) => {

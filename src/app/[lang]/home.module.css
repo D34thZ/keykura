@@ -74,9 +74,11 @@
 
 /* ---------- STATS ---------- */
 .stats { padding-block: 40px; border-block: 1px solid var(--line); }
-.statsGrid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; text-align: center; }
+.statsGrid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px 12px; text-align: center; }
 .stat strong { display: block; font-size: clamp(2rem, 1.4rem + 3vw, 3.6rem); font-weight: 800; color: var(--red); letter-spacing: -0.02em; line-height: 1.1; }
 .stat > span { font-size: clamp(0.8rem, 0.75rem + 0.3vw, 1rem); color: var(--mute); }
+.stat > small { display: block; margin-top: 4px; font-size: 0.75rem; color: var(--mute); }
+.stat > small a { text-decoration: underline; text-underline-offset: 3px; display: inline-block; padding-block: 0.6rem; }
 .statsNote { margin-top: 20px; text-align: center; font-size: 0.8rem; color: var(--mute); }
 .statsNote a { text-decoration: underline; text-underline-offset: 3px; }
 
@@ -176,7 +178,7 @@
   .kagiImg { width: clamp(15rem, 24vw, 22rem); }
 }
 @media (max-width: 520px) {
-  .statsGrid { gap: 4px; }
+  .statsGrid { gap: 16px 4px; grid-template-columns: repeat(2, 1fr); }
   .searchBox { padding-left: 14px; }
   .searchBox button { padding: 0 1em; }
 }

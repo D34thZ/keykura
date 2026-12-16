@@ -16,7 +16,6 @@ export function EditionsBrowser({ lang, l, t }: Props) {
     ["all", t.filters.all],
     ["free", t.filters.free],
     ["paid", t.filters.paid],
-    ["box", t.filters.box],
   ];
   const SORTS: [EditionSort, string][] = [
     ["title", t.sorts.title],
@@ -26,7 +25,9 @@ export function EditionsBrowser({ lang, l, t }: Props) {
   const pathname = usePathname();
   const params = useSearchParams();
   const q = params.get("q") ?? "";
-  const price = parsePrice(params.get("price"));
+  const rawPrice = parsePrice(params.get("price"));
+  const box = params.get("box") === "1" || rawPrice === "box"; // legacy ?price=box
+  const price: PriceFilter = rawPrice === "box" ? "all" : rawPrice;
   const sort = parseSort(params.get("sort"));
 
   const [text, setText] = useState(q);
@@ -36,14 +37,15 @@ export function EditionsBrowser({ lang, l, t }: Props) {
     setText(q);
   }
 
-  const results = useMemo(() => filterEditions(EDITIONS, q, price, sort), [q, price, sort]);
+  const results = useMemo(() => filterEditions(EDITIONS, q, price, sort, box), [q, price, sort, box]);
 
-  function go(next: { q?: string; price?: PriceFilter; sort?: EditionSort }, mode: "push" | "replace") {
+  function go(next: { q?: string; price?: PriceFilter; sort?: EditionSort; box?: boolean }, mode: "push" | "replace") {
     const p = new URLSearchParams();
     const nq = (next.q ?? q).trim();
     const np = next.price ?? price;
     if (nq) p.set("q", nq);
     if (np !== "all") p.set("price", np);
+    if (next.box ?? box) p.set("box", "1");
     const ns = next.sort ?? sort;
     if (ns !== "title") p.set("sort", ns);
     const qs = p.toString();
@@ -78,6 +80,12 @@ export function EditionsBrowser({ lang, l, t }: Props) {
                 {label}
               </button>
             ))}
+          </fieldset>
+          <fieldset className={s.group}>
+            <legend>{t.boxLegend}</legend>
+            <button type="button" className={s.chip} aria-pressed={box} onClick={() => go({ box: !box }, "push")}>
+              {t.filters.box}
+            </button>
           </fieldset>
           <fieldset className={s.group}>
             <legend>{t.sortLegend}</legend>

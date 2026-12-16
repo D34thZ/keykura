@@ -149,12 +149,14 @@ export function priceCounts(list: Edition[]) {
   return { free, paid, unconfirmed };
 }
 
-export function filterEditions(list: Edition[], q: string, price: PriceFilter, sort: EditionSort = "title"): Edition[] {
+/** `box` is its own filter; the old `price=box` URL value still means box-only. */
+export function filterEditions(list: Edition[], q: string, price: PriceFilter, sort: EditionSort = "title", box = false): Edition[] {
   const needle = normalize(q);
+  const boxOnly = box || price === "box";
   const out = list.filter((e) => {
     if (price === "free" && e.thPrice?.kind !== "free") return false;
     if (price === "paid" && e.thPrice?.kind !== "paid") return false;
-    if (price === "box" && !hasBox(e)) return false;
+    if (boxOnly && !hasBox(e)) return false;
     return !needle || normalize(e.title).includes(needle);
   });
   if (sort === "price") {

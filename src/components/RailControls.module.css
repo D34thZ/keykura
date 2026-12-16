@@ -5,6 +5,6 @@
   background: #fff; color: var(--ink, #111); border: 1px solid var(--line);
   transition: transform 200ms var(--ease), background-color 200ms, color 200ms;
 }
-.btn:hover:not(:disabled), .btn:focus-visible:not(:disabled) { background: var(--red); color: #fff; border-color: var(--red); transform: scale(1.06); }
+.btn:hover:not([aria-disabled="true"]), .btn:focus-visible:not([aria-disabled="true"]) { background: var(--red); color: #fff; border-color: var(--red); transform: scale(1.06); }
 .btn:focus-visible { outline: 3px solid var(--red); outline-offset: 3px; }
-.btn:disabled { opacity: 0.4; cursor: default; }
+.btn[aria-disabled="true"] { opacity: 0.4; cursor: default; }

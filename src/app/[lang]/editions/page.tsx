@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Suspense } from "react";
+import { ListFallback } from "@/components/ListFallback";
 import { alternatesFor, fill, formatDate, getDictionary, langOf, plain, type Locale } from "@/i18n";
 import { EDITIONS, ESHOP_TH_URL, TH_PRICE_CHECKED_AT, filterEditions, priceCounts } from "@/lib/editions";
 import { EditionCard } from "./EditionCard";
@@ -47,7 +48,7 @@ function Content({ lang }: { lang: Locale }) {
         <h2 style={{ fontSize: "1.1rem" }}>{t.howTitle}</h2>
         <p style={{ margin: "6px 0 0" }}>{t.how}</p>
       </div>
-      <Suspense fallback={<StaticList lang={lang} />}>
+      <Suspense fallback={<ListFallback loading={dict.list.loading}><StaticList lang={lang} /></ListFallback>}>
         <EditionsBrowser lang={lang} l={dict.list} t={plain(t)} />
       </Suspense>
       <p className={s.source} style={{ marginTop: "24px" }}>{t.priceNote}</p>
