@@ -30,6 +30,7 @@
     "react-dom": "19.3.1"
   },
   "devDependencies": {
+    "@fontsource/anuphan": "^5.3.1",
     "@playwright/test": "^1.63.0",
     "@types/node": "^20",
     "@types/react": "^19",
