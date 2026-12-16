@@ -1,7 +1,8 @@
 {
   "source": "https://store.steampowered.com/ (cc=th)",
   "checks": [
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
   ],
   "games": {
     "400": [
