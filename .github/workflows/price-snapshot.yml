@@ -58,6 +58,7 @@ jobs:
           git push origin "$BRANCH"
           if [ -z "$(gh pr list --head "$BRANCH" --state open --json number --jq '.[].number')" ] && [ -n "$(git log --oneline origin/main..HEAD)" ]; then
             gh pr create --base main --head "$BRANCH" --title "ราคา Steam ไทย (snapshot รายวัน)" \
-              --body "PR นี้อัปเดตอัตโนมัติทุกวันจาก workflow Price snapshot (เฉพาะไฟล์ราคา). Friday ตรวจแล้ว merge"
+              --body "PR นี้อัปเดตอัตโนมัติทุกวันจาก workflow Price snapshot (เฉพาะไฟล์ราคา). Friday ตรวจแล้ว merge" \
+              || echo "::warning::Could not open the PR (repo setting blocks Actions from creating PRs). Data is safe on $BRANCH – Friday opens the PR."
           fi
           tail -n 5 "$RUNNER_TEMP/snapshot.log" >> "$GITHUB_STEP_SUMMARY"
