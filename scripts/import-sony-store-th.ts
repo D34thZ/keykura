@@ -29,14 +29,17 @@ const OUT_FILE = join(ROOT, "src", "data", "sony-store-th", "discs.json");
 const GAMES_FILE = join(ROOT, "src", "data", "playstation-th", "ps5-games.json");
 const URL_RE = /^https:\/\/store\.sony\.co\.th\/products\/[A-Za-z0-9._~%-]+\/?(?:\?[^\s#]*)?(?:#\S*)?$/;
 
-function readUrls(text: string): string[] {
-  const out = new Set<string>();
+// A line is "URL" or "URL slug" – the optional slug (from keykura.com/games/<slug>) links the disc
+// to a game by hand when the names differ (e.g. Sony TH uses a Thai title for the game).
+function readUrls(text: string): { url: string; slug: string | null }[] {
+  const out = new Map<string, string | null>();
   for (const raw of text.split(/\r?\n/)) {
     const line = raw.trim();
     if (!line || line.startsWith("#")) continue;
-    out.add(line);
+    const [url, slug] = line.split(/\s+/);
+    out.set(url, slug ?? null);
   }
-  return [...out];
+  return [...out].map(([url, slug]) => ({ url, slug }));
 }
 
 /** Name without "PlayStation®5"/"PS5" at the front, the "(ECAS-…)" model code, and ™®. */
@@ -63,7 +66,7 @@ function jsonLdProduct(html: string): LdProduct | null {
   return null;
 }
 
-async function readPage(url: string, games: { slug: string; title: string }[], checkedAt: string): Promise<Disc> {
+async function readPage(url: string, manualSlug: string | null, games: { slug: string; title: string }[], checkedAt: string): Promise<Disc> {
   const base: Disc = { url, productName: null, modelCode: null, format: "disc-unverified", price: null, soldOut: null, matchedSlug: null, status: "error", note: null, checkedAt };
   if (!URL_RE.test(url)) return { ...base, note: "ลิงก์ไม่ใช่ https://store.sony.co.th/products/..." };
   const res = await fetch(url, { headers: { "user-agent": UA, "accept-language": "en-TH,en;q=0.9" } });
@@ -82,10 +85,13 @@ async function readPage(url: string, games: { slug: string; title: string }[], c
   // Exact match on the normalised name only; two games with the same name = not clear = null.
   const want = normalizeName(cleanName(productName));
   const hits = want ? games.filter((g) => normalizeName(cleanName(g.title)) === want) : [];
-  const matchedSlug = hits.length === 1 ? hits[0].slug : null;
+  const manualOk = manualSlug !== null && games.some((g) => g.slug === manualSlug);
+  const matchedSlug = manualOk ? manualSlug : hits.length === 1 ? hits[0].slug : null;
 
   const out: Disc = { ...base, productName, modelCode, soldOut, matchedSlug, status: "ok" };
   const notes: string[] = [];
+  if (manualOk) notes.push("จับคู่เกมด้วย slug ที่ใส่เองใน urls.txt");
+  if (manualSlug !== null && !manualOk) notes.push(`slug "${manualSlug}" ไม่มีในรายชื่อเกม PS5 จึงไม่ใช้`);
   if (hits.length > 1) notes.push(`ชื่อตรงกับเกมหลายรายการ (${hits.map((h) => h.slug).join(", ")}) จึงไม่จับคู่`);
   if (!modelCode) notes.push("ไม่พบรหัสรุ่นในชื่อสินค้า");
 
@@ -110,10 +116,10 @@ async function main() {
   const games = JSON.parse(readFileSync(GAMES_FILE, "utf8")) as { slug: string; title: string }[];
   const checkedAt = bangkokDate();
   const out: Disc[] = [];
-  for (const [i, url] of urls.entries()) {
+  for (const [i, { url, slug }] of urls.entries()) {
     if (i > 0) await sleep(DELAY_MS);
     try {
-      out.push(await readPage(url, games, checkedAt));
+      out.push(await readPage(url, slug, games, checkedAt));
     } catch (e) {
       out.push({ url, productName: null, modelCode: null, format: "disc-unverified", price: null, soldOut: null, matchedSlug: null, status: "error", note: (e as Error).message, checkedAt });
     }
