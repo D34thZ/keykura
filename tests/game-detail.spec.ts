@@ -37,9 +37,9 @@ test.describe("/games/[slug]", () => {
 
   test("Rune Factory Edition shows the sale badge, regular price and end date", async ({ page }) => {
     await page.goto("/games/rune-factory-guardians-of-azuma-nintendo-switch-2-edition");
-    await expect(page.getByText("-50%")).toBeVisible();
+    await expect(page.getByText("-50%").first()).toBeVisible();
     await expect(page.locator("s", { hasText: "฿200" })).toBeVisible();
-    await expect(page.getByText(/ถึง 5 ม\.ค\. 2027/)).toBeVisible();
+    await expect(page.getByText(/ถึง 5 ม\.ค\. 2027/).first()).toBeVisible();
   });
 
   test("an edition without a Thai price says not confirmed (TH + EN)", async ({ page }) => {

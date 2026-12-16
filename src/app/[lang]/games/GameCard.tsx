@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { gameHref } from "@/lib/catalog";
 import { type Game, hasCartridge } from "@/lib/games";
+import { ThPrice } from "@/components/ThPrice";
 import { formatDate } from "@/i18n/format";
 import { localeHref, type Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n";
@@ -19,7 +20,10 @@ export function GameCard({ game, index, lang, l }: { game: Game; index: number; 
         <p>
           {l.released} <time dateTime={game.releaseDateTh}>{formatDate(lang, game.releaseDateTh)}</time>
         </p>
+        <ThPrice price={game.thPrice} lang={lang} t={l} />
         <div className={s.badges}>
+          {game.thSalesStatus === "sales_termination" && <span className="badge badge-red">{l.salesTermination}</span>}
+          {game.thSalesStatus === "pre_order" && <span className="badge badge-warn">{l.preOrder}</span>}
           {hasCartridge(game) ? (
             <span className="badge badge-warn">{l.cartridgePending}</span>
           ) : (
