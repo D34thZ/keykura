@@ -49,3 +49,67 @@ test.describe("/playstation", () => {
     expect(headerAccent).not.toBe("#0070d1");
   });
 });
+
+// --- PS5 prices in THB (PS Store TH) + Sony Store disc prices (issue #47) ---
+import games from "../src/data/psstore-th/games.json";
+
+type Rec = { slug: string; status: string; editions: { price: { kind: string; regular: number | null } | null; psPlus: string[] }[] };
+const STORE = games as unknown as Rec[];
+const main = (r: Rec) => (r.status === "ok" ? r.editions[0]?.price ?? null : null);
+
+test.describe("/playstation prices", () => {
+  test("sale=1 count matches the JSON", async ({ page }) => {
+    const n = STORE.filter((r) => { const p = main(r); return p?.kind === "paid" && p.regular != null; }).length;
+    await page.goto("/playstation?sale=1");
+    await expect(page.getByRole("status")).toHaveText(`พบ ${n} เกม`);
+  });
+
+  test("sort=price puts a free game first", async ({ page }) => {
+    await page.goto("/playstation?sort=price");
+    await expect(page.getByRole("status")).toHaveText("พบ 132 เกม");
+    await expect(page.locator("ul li").filter({ has: page.locator("h3") }).first()).toContainText("เล่นฟรี");
+  });
+
+  test("psplus=1 shows only cards with a PS Plus badge", async ({ page }) => {
+    const n = STORE.filter((r) => r.status === "ok" && r.editions[0]?.price && r.editions[0].psPlus.length).length;
+    await page.goto("/playstation?psplus=1");
+    await expect(page.getByRole("status")).toHaveText(`พบ ${n} เกม`);
+    const cards = page.locator("li:has(h3)");
+    expect(await cards.count()).toBe(n);
+    expect(await cards.filter({ hasText: "PS Plus" }).count()).toBe(n);
+  });
+
+  test("God of War Ragnarok: store price, PS Plus and Sony Store disc block", async ({ page }) => {
+    await page.goto("/games/god-of-war-ragnarok");
+    await expect(page.getByRole("heading", { name: "ราคา PlayStation Store ไทย" })).toBeVisible();
+    await expect(page.getByText("฿2,290").first()).toBeVisible();
+    await expect(page.getByText("รวมใน PS Plus Extra")).toBeVisible();
+    await expect(page.getByRole("heading", { name: "ราคาแผ่นจาก Sony Store ไทย" })).toBeVisible();
+    await expect(page.getByText("ECAS-00026E").first()).toBeVisible();
+    await expect(page.getByText("ราคาเวอร์ชันดาวน์โหลด")).toBeVisible();
+    const ld = JSON.parse((await page.locator('script[type="application/ld+json"]').textContent()) ?? "{}");
+    expect(ld.offers).toMatchObject({ priceCurrency: "THB", price: 2290 });
+  });
+
+  test("God of War Ragnarok in English", async ({ page }) => {
+    await page.goto("/en/games/god-of-war-ragnarok");
+    await expect(page.getByRole("heading", { name: "PlayStation Store Thailand price" })).toBeVisible();
+    await expect(page.getByText("Included in PS Plus Extra")).toBeVisible();
+    await expect(page.getByRole("heading", { name: "Disc price from Sony Store Thailand" })).toBeVisible();
+    await expect(page.getByText("ECAS-00026E").first()).toBeVisible();
+  });
+
+  test("Destiny 2 (ambiguous match) shows unconfirmed, no offers", async ({ page }) => {
+    await page.goto("/games/destiny-2");
+    await expect(page.getByText("ยังไม่ยืนยัน").first()).toBeVisible();
+    await expect(page.getByText("ราคา: ยังไม่ยืนยัน")).toBeVisible();
+    const ld = JSON.parse((await page.locator('script[type="application/ld+json"]').textContent()) ?? "{}");
+    expect(ld.offers).toBeUndefined();
+  });
+
+  test("/about lists the new sources", async ({ page }) => {
+    await page.goto("/about");
+    await expect(page.getByRole("link", { name: "PlayStation Store ไทย – ราคาเกม PS5" })).toBeVisible();
+    await expect(page.getByRole("link", { name: "Sony Store ไทย – ราคาแผ่น" })).toBeVisible();
+  });
+});

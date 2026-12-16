@@ -28,6 +28,7 @@ Note: `/games` and `/games/[slug]` are done as the JSON version (Nintendo TH dat
 - [ ] Thai eShop price history (prices table) + "ลดราคาอยู่" badge
 - [x] Switch 2 game prices in THB (eShop TH) + daily price history
 - [x] Open PS5 and PC (`platforms.is_active = true`)
+- [x] PS5 prices in THB (PS Store TH) + Sony Store disc prices + daily history (`npm run snapshot:psstore-prices`)
 - [ ] Admin page for verifying boxes (Supabase Auth, `admins` table)
 
 ## Phase 5 – Vision (see `docs/VISION.md`, needs the owner's go-ahead per item)
