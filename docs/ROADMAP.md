@@ -35,6 +35,8 @@ Note: `/games` and `/games/[slug]` are done as the JSON version (Nintendo TH dat
 - [ ] Replace USD upgrade prices with THB from Thai stores (with sources); never convert currency and call it a Thai price
 - [ ] Price history graphs by month + filters (year/month/day); sale-season patterns from real history
 - [ ] TH/EN language switch
+  - Round 1 done: `app/[lang]` + `src/proxy.ts` (Thai keeps bare URLs via rewrite, English at `/en/...`, no Accept-Language redirect), type-safe dictionaries in `src/i18n/`, header switch button, header/footer/home/about/404/ComingSoon translated, hreflang + canonical, `tests/i18n.spec.ts`.
+  - Round 2 todo: translate `/games`, `/games/[slug]`, `/editions`, `/playstation`, `/pc`, guides (they show a "not yet available in English" note on `/en/...` until then; remove `UntranslatedNote` per page); localise client browsers' links; `build:static` has no proxy, so it needs its own plan for `/` vs `/th`.
 - [ ] Authenticity guides per platform (PS1/PS2/Xbox first), our own photos + sources
 - [ ] Xbox news section
 - [ ] Marketplace: used discs/cartridges, consoles, accessories; affiliate links (owner approval, PDPA)

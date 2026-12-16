@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import { UntranslatedNote } from "@/components/UntranslatedNote";
+import { langOf } from "@/i18n";
 import { Suspense } from "react";
 import { GAMES, filterGames, formatThaiDate } from "@/lib/games";
 import { GameCard } from "./GameCard";
@@ -23,7 +25,7 @@ function StaticList() {
   );
 }
 
-export default function Page() {
+function Content() {
   const { sourceUrl, checkedAt } = GAMES[0];
   return (
     <section className={`container ${s.page}`}>
@@ -38,5 +40,15 @@ export default function Page() {
         <GamesBrowser />
       </Suspense>
     </section>
+  );
+}
+
+export default async function Page({ params }: PageProps<"/[lang]/games">) {
+  const lang = await langOf(params);
+  return (
+    <>
+      <UntranslatedNote lang={lang} />
+      <Content />
+    </>
   );
 }
