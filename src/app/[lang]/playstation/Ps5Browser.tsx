@@ -21,6 +21,7 @@ export function Ps5Browser({ lang, l, t }: Props) {
   const SORTS: [Ps5Sort, string][] = [
     ["latest", t.sorts.latest],
     ["az", t.sorts.az],
+    ["price", t.sorts.price],
   ];
   const router = useRouter();
   const pathname = usePathname();
@@ -28,6 +29,8 @@ export function Ps5Browser({ lang, l, t }: Props) {
   const q = params.get("q") ?? "";
   const thai = parseThai(params.get("thai"));
   const sort = parsePs5Sort(params.get("sort"));
+  const sale = params.get("sale") === "1";
+  const psplus = params.get("psplus") === "1";
 
   const [text, setText] = useState(q);
   const [seenQ, setSeenQ] = useState(q);
@@ -36,9 +39,9 @@ export function Ps5Browser({ lang, l, t }: Props) {
     setText(q);
   }
 
-  const results = useMemo(() => filterPs5(PS5_GAMES, q, thai, sort), [q, thai, sort]);
+  const results = useMemo(() => filterPs5(PS5_GAMES, q, thai, sort, { sale, psplus }), [q, thai, sort, sale, psplus]);
 
-  function go(next: { q?: string; thai?: ThaiFilter; sort?: Ps5Sort }, mode: "push" | "replace") {
+  function go(next: { q?: string; thai?: ThaiFilter; sort?: Ps5Sort; sale?: boolean; psplus?: boolean }, mode: "push" | "replace") {
     const p = new URLSearchParams();
     const nq = (next.q ?? q).trim();
     const nt = next.thai ?? thai;
@@ -46,6 +49,8 @@ export function Ps5Browser({ lang, l, t }: Props) {
     if (nq) p.set("q", nq);
     if (nt !== "all") p.set("thai", nt);
     if (ns !== "latest") p.set("sort", ns);
+    if (next.sale ?? sale) p.set("sale", "1");
+    if (next.psplus ?? psplus) p.set("psplus", "1");
     const qs = p.toString();
     const url = qs ? `${pathname}?${qs}` : pathname;
     if (mode === "push") router.push(url, { scroll: false });
@@ -78,6 +83,11 @@ export function Ps5Browser({ lang, l, t }: Props) {
                 {label}
               </button>
             ))}
+          </fieldset>
+          <fieldset className={s.group}>
+            <legend>{t.priceLegend}</legend>
+            <button type="button" className={s.chip} aria-pressed={sale} onClick={() => go({ sale: !sale }, "push")}>{t.onSale}</button>
+            <button type="button" className={s.chip} aria-pressed={psplus} onClick={() => go({ psplus: !psplus }, "push")}>{t.plusOnly}</button>
           </fieldset>
           <fieldset className={s.group}>
             <legend>{l.sortBy}</legend>

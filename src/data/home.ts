@@ -1,5 +1,5 @@
 import { PC_CHECKED_AT } from "@/lib/pc";
-import { PS5_GAMES } from "@/lib/ps5";
+import { PS5_GAMES, PS_STORE_CHECKED_AT, PS_STORE_URL, SONY_STORE_CHECKED_AT, SONY_STORE_URL } from "@/lib/ps5";
 import { EDITIONS as ALL_EDITIONS, TH_PRICE_CHECKED_AT, ESHOP_TH_URL } from "@/lib/editions";
 
 // Home page content. Every figure here has a source in `SOURCES`.
@@ -30,6 +30,16 @@ export const SOURCES = {
     label: "PlayStation Thailand – เกม PS5",
     url: "https://www.playstation.com/th-th/ps5/games/",
     checked: PS5_GAMES.map((g) => g.checkedAt).sort().at(-1)!.slice(0, 10),
+  },
+  psStore: {
+    label: "PlayStation Store ไทย – ราคาเกม PS5",
+    url: PS_STORE_URL,
+    checked: PS_STORE_CHECKED_AT,
+  },
+  sonyStore: {
+    label: "Sony Store ไทย – ราคาแผ่น",
+    url: SONY_STORE_URL,
+    checked: SONY_STORE_CHECKED_AT,
   },
   steam: {
     label: "Steam – ร้านค้าไทย (ภาษา ราคา รีวิว)",

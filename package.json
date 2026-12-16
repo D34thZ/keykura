@@ -12,6 +12,7 @@
     "check": "npm run lint && npm run typecheck && npm run build && npm run test:e2e",
     "import:nintendo-th": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/import-nintendo-th.ts",
     "import:psstore-th": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/import-psstore-th.ts",
+    "snapshot:psstore-prices": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/snapshot-psstore-prices.ts",
     "import:sony-store-th": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/import-sony-store-th.ts",
     "import:playstation-th": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/import-playstation-th.ts",
     "import:steam-th": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/import-steam-th.ts",
