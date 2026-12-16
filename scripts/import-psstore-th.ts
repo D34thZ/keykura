@@ -44,6 +44,9 @@ type Cta = {
     currencyCode?: string;
     isFree?: boolean;
     isTiedToSubscription?: boolean;
+    isExclusive?: boolean | null;
+    displayUpsellText?: string | null;
+    serviceBranding?: string[] | null;
     endTime?: string | number | null;
   } | null;
 };
@@ -149,12 +152,25 @@ function toIso(t: string | number | null | undefined): string | null {
   return Number.isNaN(d.getTime()) ? null : d.toISOString();
 }
 
-/** Outright purchase price (not "included with PS Plus"). Null = the store shows none. */
+/**
+ * A CTA that is not a real purchase for everybody: game trials / demos (they show "Free" but are not the game),
+ * subscription upsells (PS Plus, EA Play: "Included", member discounts) and anything labelled Trial/Demo.
+ */
+function isNonPurchaseCta(c: Cta): boolean {
+  const p = c.price;
+  if (/TRIAL|DEMO|UPSELL|SUBSCRIPTION/.test(c.type)) return true;
+  if (!p) return true;
+  if (p.applicability === "UPSELL" || p.isTiedToSubscription || p.isExclusive) return true;
+  if (p.serviceBranding?.some((b) => b !== "NONE")) return true;
+  if (p.displayUpsellText && /trial|demo/i.test(p.displayUpsellText)) return true;
+  return false;
+}
+
+/** Outright price for everybody (not a trial/demo, not "included with PS Plus"). Null = the store shows none. */
 function outrightPrice(ctas: Cta[]): { price: Price | null; currency: string | null } {
   for (const c of ctas) {
     const p = c.price;
-    if (!p || p.applicability === "UPSELL" || p.isTiedToSubscription) continue;
-    if (c.type.startsWith("UPSELL")) continue;
+    if (!p || isNonPurchaseCta(c)) continue;
     if (p.currencyCode && p.currencyCode !== "THB") return { price: null, currency: p.currencyCode };
     if (p.isFree) return { price: { kind: "free" }, currency: "THB" };
     if (typeof p.basePriceValue !== "number" || typeof p.discountedValue !== "number") continue;
@@ -179,7 +195,7 @@ function outrightPrice(ctas: Cta[]): { price: Price | null; currency: string | n
 function psPlusTiers(ctas: Cta[]): string[] {
   const out = new Set<string>();
   for (const c of ctas) {
-    if (!c.type.startsWith("UPSELL_PS_PLUS")) continue;
+    if (!c.type.startsWith("UPSELL_PS_PLUS") || /TRIAL/.test(c.type)) continue; // a 1.5 h trial is not "included"
     const tier = c.action?.param?.find((p) => p.name === "tierNumber")?.value;
     out.add(tier && PS_PLUS_TIERS[tier] ? PS_PLUS_TIERS[tier] : "PS Plus");
   }
@@ -199,9 +215,11 @@ function toEditions(products: GqlProduct[]): { editions: Edition[]; foreignCurre
       price,
       psPlus: psPlusTiers(ctas),
     };
-    return { e, standard: p.edition?.type === "STANDARD" };
+    const demo = ctas.some((c) => /DEMO/.test(c.type)) && !ctas.some((c) => /CART|PREORDER|PRE_ORDER/.test(c.type));
+    return { e, standard: p.edition?.type === "STANDARD", demo };
   });
-  const rank = (x: { e: Edition; standard: boolean }) => (x.e.platforms.includes("PS5") ? (x.standard ? 0 : 1) : 2);
+  const rank = (x: { e: Edition; standard: boolean; demo: boolean }) =>
+    x.demo ? 3 : x.e.platforms.includes("PS5") ? (x.standard ? 0 : 1) : 2;
   // Array.sort is stable: inside a group the store's own order stays.
   all.sort((a, b) => rank(a) - rank(b));
   return { editions: all.map((x) => x.e), foreignCurrency };
@@ -217,8 +235,24 @@ async function importGame(page: Page, g: Game, checkedAt: string): Promise<GameR
   const { concepts, products } = await idsFromGamePage(g.sourceUrl);
   let conceptId: string | null = null;
   let idMethod = "page-conceptId";
-  if (concepts.length > 1) return miss("ambiguous", `หน้า Sony มี conceptId หลายตัว: ${concepts.join(", ")}`, null, idMethod);
-  if (concepts.length === 1) conceptId = concepts[0];
+  let preFetched: GqlProduct[] | null = null;
+  let pickNote: string | null = null;
+  if (concepts.length > 1) {
+    // Pick only if exactly one concept contains a PS5 product that the game page itself links to.
+    const ps5Links = products.filter((id) => /-PPSA\d/.test(id));
+    const hits: { id: string; gql: GqlProduct[] }[] = [];
+    if (ps5Links.length) {
+      for (const id of concepts) {
+        const gql = await fetchProducts(page, id);
+        if (gql?.some((p) => ps5Links.includes(p.id) && p.platforms?.includes("PS5"))) hits.push({ id, gql });
+      }
+    }
+    if (hits.length !== 1) return miss("ambiguous", `หน้า Sony มี conceptId หลายตัว: ${concepts.join(", ")}`, null, idMethod);
+    conceptId = hits[0].id;
+    preFetched = hits[0].gql;
+    idMethod = "page-conceptId+product";
+    pickNote = `หน้า Sony มี conceptId ${concepts.join(", ")} – เลือก ${conceptId} เพราะเป็น concept เดียวที่มีสินค้า PS5 ตรงกับลิงก์สินค้าในหน้า Sony (${ps5Links.join(", ")})`;
+  } else if (concepts.length === 1) conceptId = concepts[0];
   else {
     idMethod = "store-search";
     const found = await searchConcepts(page, g.title);
@@ -231,18 +265,18 @@ async function importGame(page: Page, g: Game, checkedAt: string): Promise<GameR
   }
 
   // 2) read the editions + prices
-  const gql = await fetchProducts(page, conceptId);
+  const gql = preFetched ?? (await fetchProducts(page, conceptId));
   if (!gql || gql.length === 0) return miss("not-found", "หน้าร้านไม่มีข้อมูลสินค้าของ concept นี้", conceptId, idMethod);
   const { editions, foreignCurrency } = toEditions(gql);
   const main = editions[0];
   if (!main.platforms.includes("PS5")) return { ...base, conceptId, editions, status: "no-price", note: "ไม่มี edition ที่ลง PS5 ใน concept นี้", idMethod };
   if (!main.price) {
     const status: Status = foreignCurrency ? "not-thb" : "no-price";
-    const note = foreignCurrency ? `ราคาไม่ใช่บาท (${foreignCurrency}) จึงไม่เก็บ` : "ร้านไม่แสดงราคาซื้อขาดของ edition หลัก (อาจเป็น PS Plus อย่างเดียว/ยังไม่วางขาย)";
+    const note = foreignCurrency ? `ราคาไม่ใช่บาท (${foreignCurrency}) จึงไม่เก็บ` : "ร้านไม่แสดงราคาซื้อขาดของ edition หลัก (มีแต่ trial/demo หรือราคาสมาชิก PS Plus – ไม่เดาเป็นราคาปกติ)";
     return { ...base, conceptId, editions, status, note, idMethod };
   }
   const standardPs5 = gql.filter((p) => p.edition?.type === "STANDARD" && p.platforms?.includes("PS5")).length;
-  const note = standardPs5 > 1 ? `มี Standard ที่ลง PS5 ${standardPs5} รายการ – ใช้ตัวแรกตามลำดับของร้านเป็นราคาหลัก` : null;
+  const note = [pickNote, standardPs5 > 1 ? `มี Standard ที่ลง PS5 ${standardPs5} รายการ – ใช้ตัวแรกตามลำดับของร้านเป็นราคาหลัก` : null].filter(Boolean).join(" | ") || null;
   return { ...base, conceptId, editions, status: "ok", note, idMethod };
 }
 
