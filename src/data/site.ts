@@ -1,11 +1,11 @@
-// Site-wide navigation. Add a platform (PS5, PC, Switch 3) by flipping `ready`.
+// Site-wide navigation (labels live in the i18n dictionaries under `nav`). Add a platform (PS5, PC, Switch 3) by flipping `ready`.
 export const NAV = [
-  { href: "/games", label: "เกมทั้งหมด" },
-  { href: "/editions", label: "Switch 2 Edition" },
-  { href: "/playstation", label: "PS5" },
-  { href: "/pc", label: "PC" },
-  { href: "/guides/game-key-card", label: "เช็กกล่องเกม" },
-  { href: "/about", label: "เกี่ยวกับเรา" },
+  { href: "/games", key: "games" },
+  { href: "/editions", key: "editions" },
+  { href: "/playstation", key: "playstation" },
+  { href: "/pc", key: "pc" },
+  { href: "/guides/game-key-card", key: "guide" },
+  { href: "/about", key: "about" },
 ] as const;
 
 export const PLATFORMS = [

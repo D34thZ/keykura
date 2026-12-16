@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import { UntranslatedNote } from "@/components/UntranslatedNote";
+import { langOf } from "@/i18n";
 import { Suspense } from "react";
 import { formatThaiDate } from "@/lib/games";
 import { PS5_GAMES, PS5_LIST_URL, filterPs5 } from "@/lib/ps5";
@@ -24,7 +26,7 @@ function StaticList() {
   );
 }
 
-export default function Page() {
+function Content() {
   const checkedAt = PS5_GAMES.map((g) => g.checkedAt).sort().at(-1) ?? "";
   return (
     <section className={`container ${s.page}`} data-platform="playstation">
@@ -41,5 +43,15 @@ export default function Page() {
         <Ps5Browser />
       </Suspense>
     </section>
+  );
+}
+
+export default async function Page({ params }: PageProps<"/[lang]/playstation">) {
+  const lang = await langOf(params);
+  return (
+    <>
+      <UntranslatedNote lang={lang} />
+      <Content />
+    </>
   );
 }

@@ -1,5 +1,5 @@
 import { type PcGame, formatBaht } from "@/lib/pc";
-import s from "@/app/games/games.module.css";
+import s from "@/app/[lang]/games/games.module.css";
 
 /** Price block shared by the PC card and detail page. Never invents a price. */
 export function PcPrice({ game }: { game: PcGame }) {
