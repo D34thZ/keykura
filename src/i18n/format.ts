@@ -15,3 +15,9 @@ export function formatDate(lang: Locale, iso: string): string {
 export function fill(template: string, vars: Record<string, string | number>): string {
   return template.replace(/\{(\w+)\}/g, (_, k: string) => String(vars[k] ?? ""));
 }
+
+/** A UTC instant ("2027-01-05T16:59:59Z") -> its calendar date in Thailand (UTC+7): "2027-01-05". Thailand has no DST. */
+export function thaiDateOf(iso: string): string {
+  const ms = Date.parse(iso);
+  return Number.isNaN(ms) ? iso.slice(0, 10) : new Date(ms + 7 * 3600_000).toISOString().slice(0, 10);
+}

@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { alternatesFor, fill, formatDate, getDictionary, langOf, localeHref, type Locale } from "@/i18n";
+import { alternatesFor, fill, formatDate, getDictionary, langOf, localeHref, plain, type Locale } from "@/i18n";
 import { CATALOG, type CatalogEntry, gameHref, getEntry, samePublisher } from "@/lib/catalog";
-import { PRICE_SOURCE_URL, formatUsd } from "@/lib/editions";
+import { ESHOP_TH_URL, PRICE_SOURCE_URL, formatUsd } from "@/lib/editions";
+import { UpgradePrice } from "../../editions/UpgradePrice";
 import { Ps5Detail } from "./Ps5Detail";
 import { PcDetail } from "./PcDetail";
 import { formatBaht } from "@/lib/pc";
@@ -94,7 +95,8 @@ async function Content({ slug, lang }: { slug: string; lang: Locale }) {
   const formats = formatsOf(e);
   const date = releaseDate(e);
   const bundle = e.kind === "game" ? e.game.bundle === true : e.edition.bundle;
-  const price = e.kind === "edition" ? e.edition.price : null;
+  const edition = e.kind === "edition" ? e.edition : null;
+  const price = edition?.price ?? null;
   const platform = isEdition ? d.platformEdition : d.platformGame;
   const listHref = isEdition ? "/editions" : "/games";
   const listLabel = isEdition ? d.editionsCrumb : d.allGames;
@@ -163,16 +165,24 @@ async function Content({ slug, lang }: { slug: string; lang: Locale }) {
           </ul>
         </div>
 
-        {isEdition && (
+        {isEdition && edition && (
           <div className={s.panel}>
             <h2>{d.upgradeHeading}</h2>
-            <div className={s.badges}>
-              {!price && <span className="badge">{dict.editionsPage.upgradeUnconfirmed}</span>}
-              {price?.upgrade.kind === "free" && <span className="badge badge-ok">{dict.editionsPage.upgradeFree}</span>}
-              {price?.upgrade.kind === "paid" && <span className="badge badge-red">{fill(dict.editionsPage.upgradePaid, { usd: `${formatUsd(price.upgrade.amount)} USD` })}</span>}
-            </div>
-            {price?.freeWith && <p className={s.note}>{fill(dict.editionsPage.freeFor, { what: price.freeWith })}</p>}
-            {price?.upgrade.kind === "paid" && <p className={s.note}>{d.upgradeUsdNote}</p>}
+            <UpgradePrice price={edition.thPrice} lang={lang} t={plain(dict.editionsPage)} />
+            {edition.thPrice && edition.thCheckedAt && (
+              <p className={s.note}>
+                {d.upgradeThAsOf} <time dateTime={edition.thCheckedAt}>{formatDate(lang, edition.thCheckedAt)}</time>
+                {" · "}<a href={edition.thSourceUrl ?? edition.thPageUrl ?? ESHOP_TH_URL} target="_blank" rel="noopener">{d.upgradeThSource}</a>
+              </p>
+            )}
+            {price?.freeWith && (
+              <p className={s.note}>{fill(dict.editionsPage.freeFor, { what: price.freeWith })} · {d.upgradeFreeWithNote}</p>
+            )}
+            {price?.upgrade.kind === "paid" && (
+              <p className={s.note} style={{ fontSize: "0.85em" }}>
+                {d.upgradeUsRef}: {formatUsd(price.upgrade.amount)} USD · {d.upgradeUsRefNote}
+              </p>
+            )}
             <p style={{ marginTop: "12px" }}>{d.upgradeHow}</p>
           </div>
         )}
@@ -193,9 +203,15 @@ async function Content({ slug, lang }: { slug: string; lang: Locale }) {
               <a href={srcUrl} target="_blank" rel="noopener">{isEdition ? d.ntSourceEdition : d.ntSource}</a> · {d.lastChecked}{" "}
               <time dateTime={srcChecked}>{formatDate(lang, srcChecked)}</time>
             </li>
+            {edition?.thCheckedAt && (
+              <li>
+                <a href={edition.thPageUrl ?? ESHOP_TH_URL} target="_blank" rel="noopener">{d.thSource}</a> · {d.lastChecked}{" "}
+                <time dateTime={edition.thCheckedAt}>{formatDate(lang, edition.thCheckedAt)}</time>
+              </li>
+            )}
             {price && (
               <li>
-                <a href={price.sourceUrl || PRICE_SOURCE_URL} target="_blank" rel="noopener">Nintendo Everything – {price.sourceTitle}</a> · {d.lastChecked}{" "}
+                <a href={price.sourceUrl || PRICE_SOURCE_URL} target="_blank" rel="noopener">{d.usSource} ({price.sourceTitle})</a> · {d.lastChecked}{" "}
                 <time dateTime={price.checkedAt}>{formatDate(lang, price.checkedAt)}</time>
               </li>
             )}

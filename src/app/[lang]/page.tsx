@@ -6,6 +6,7 @@ import { RailControls } from "@/components/RailControls";
 import { PLATFORMS, SOCIAL } from "@/data/site";
 import { EDITIONS, FORMATS, SOURCES, SPOTLIGHT, STATS } from "@/data/home";
 import { gameHref, slugForTitle } from "@/lib/catalog";
+import { formatBaht } from "@/lib/money";
 import { alternatesFor, formatDate, getDictionary, langOf, localeHref, type Locale } from "@/i18n";
 import s from "./home.module.css";
 
@@ -154,12 +155,12 @@ function HomeContent({ lang }: { lang: Locale }) {
                 {EDITIONS.paid.map((p) => (
                   <li key={p.title}>
                     <span>{p.title}{p.note && <small> · {h.editions.notes[p.note] ?? p.note}</small>}</span>
-                    <b>${p.usd}</b>
+                    <b>{formatBaht(p.thb)}</b>
                   </li>
                 ))}
               </ul>
               <p className={s.fine}>
-                {h.editions.priceNote} <a href={SOURCES.upgradePrices.url} target="_blank" rel="noopener">Nintendo Everything</a>
+                {h.editions.priceNote} <a href={SOURCES.eshopTh.url} target="_blank" rel="noopener">Nintendo eShop {lang === "th" ? "ไทย" : "Thailand"}</a>
               </p>
             </div>
           </div>
