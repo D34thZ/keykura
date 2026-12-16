@@ -1,0 +1,18 @@
+[
+  {
+    "url": "https://store.sony.co.th/products/ps5-god-of-war-ragnarok-standard",
+    "productName": "PlayStation®5 God of War™ Ragnarök (ECAS-00026E)",
+    "modelCode": "ECAS-00026E",
+    "format": "disc-unverified",
+    "price": {
+      "amount": 2290,
+      "currency": "THB",
+      "note": "ราคาขายปลีกแนะนำ (Suggested Retail Price) รวม VAT ตามที่หน้าระบุ"
+    },
+    "soldOut": false,
+    "matchedSlug": "god-of-war-ragnarok",
+    "status": "ok",
+    "note": "จับคู่เกมด้วย slug ที่ใส่เองใน urls.txt",
+    "checkedAt": "2026-12-16"
+  }
+]
