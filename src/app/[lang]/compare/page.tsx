@@ -8,7 +8,7 @@ import s from "../games/games.module.css";
 export async function generateMetadata({ params }: PageProps<"/[lang]/compare">): Promise<Metadata> {
   const lang = await langOf(params);
   const t = getDictionary(lang).cross.page;
-  return { title: t.title, description: t.description, alternates: alternatesFor(lang, "/compare"), openGraph: openGraphFor(lang, "/compare", undefined, "/og-games/opengraph-image") };
+  return { title: t.title, description: t.description, alternates: alternatesFor(lang, "/compare"), openGraph: openGraphFor(lang, "/compare", undefined, "games") };
 }
 
 export default async function Page({ params }: PageProps<"/[lang]/compare">) {
