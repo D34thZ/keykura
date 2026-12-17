@@ -5,7 +5,7 @@
 // URLs: Thai /og/<name>.png (no /th), English /en/og/<name>.png. <name> = home | games | editions | playstation | pc | about | games/<slug>.
 // The card design lives in src/lib/og.tsx (unchanged); this script only bundles it with esbuild (already installed by wrangler) and runs it in Node.
 import { build } from "esbuild";
-import { mkdirSync, rmSync, writeFileSync } from "node:fs";
+import { copyFileSync, mkdirSync, readdirSync, rmSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { createRequire } from "node:module";
 import { pathToFileURL } from "node:url";
@@ -50,6 +50,10 @@ const { pageCard, gameCard, getDictionary, CATALOG } = await import(pathToFileUR
 
 // Tiny slug list for src/proxy.ts (runs on every request): lets it answer 404 for unknown games without importing the whole catalog.
 writeFileSync(join(root, "src/lib/slugs.generated.json"), JSON.stringify(CATALOG.map((e) => e.slug)));
+// Self-hosted web font files (src/app/fonts.css) so they can be preloaded at a stable URL.
+mkdirSync(join(root, "public/fonts"), { recursive: true });
+const fontDir = join(root, "node_modules/@fontsource-variable/anuphan/files");
+for (const f of readdirSync(fontDir)) if (/^anuphan-[a-z-]+-wght-normal\.woff2$/.test(f)) copyFileSync(join(fontDir, f), join(root, "public/fonts", f));
 if (process.argv.includes("--slugs-only")) process.exit(0);
 
 const outRoot = { th: join(root, "public/og"), en: join(root, "public/en/og") };
