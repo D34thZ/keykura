@@ -14,6 +14,7 @@ const externalBase = process.env.PW_BASE_URL;
 
 export default defineConfig({
   testDir: "tests",
+  testMatch: "**/*.spec.ts", // tests/unit/*.test.ts run with `node --test` (npm run test:unit)
   globalSetup: "./tests/global-setup.ts",
   timeout: 30_000,
   retries: process.env.CI ? 1 : 0,

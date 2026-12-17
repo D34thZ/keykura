@@ -12,6 +12,7 @@ import { formatBaht } from "@/lib/pc";
 import { ThPrice } from "@/components/ThPrice";
 import { eshopPriceStats } from "@/lib/eshop-history";
 import { platformLabel, thaiBadges } from "@/lib/ps5";
+import { PriceHistory } from "@/components/PriceHistoryChart";
 import { CrossPlatform } from "@/components/CrossPlatform";
 import { groupForSlug } from "@/lib/cross-platform";
 import s from "../games.module.css";
@@ -98,13 +99,15 @@ function HistoryNotes({ stats, lang, d }: { stats: ReturnType<typeof eshopPriceS
   );
 }
 
-async function Content({ slug, lang }: { slug: string; lang: Locale }) {
+type SP = PageProps<"/[lang]/games/[slug]">["searchParams"];
+
+async function Content({ slug, lang, searchParams }: { slug: string; lang: Locale; searchParams: SP }) {
   const e = getEntry(slug);
   if (!e) notFound();
 
-  if (e.kind === "ps5") return <Ps5Detail lang={lang} game={e.ps5} more={samePublisher(e)} />;
+  if (e.kind === "ps5") return <Ps5Detail lang={lang} game={e.ps5} more={samePublisher(e)} searchParams={searchParams} />;
 
-  if (e.kind === "pc") return <PcDetail lang={lang} game={e.pc} more={samePublisher(e)} />;
+  if (e.kind === "pc") return <PcDetail lang={lang} game={e.pc} more={samePublisher(e)} searchParams={searchParams} />;
 
   const dict = getDictionary(lang);
   const d = dict.detail;
@@ -218,6 +221,7 @@ async function Content({ slug, lang }: { slug: string; lang: Locale }) {
                 </p>
                 <p className={s.note}>{d.eshopPriceDigitalNote}</p>
                 <HistoryNotes stats={stats!} lang={lang} d={d} />
+                <PriceHistory lang={lang} source="eshop" id={game!.thNsuid} path={gameHref(e.slug)} anchor="price-history" searchParams={searchParams} />
               </>
             ) : (
               <p className={s.note}>{d.unconfirmed}</p>
@@ -236,12 +240,14 @@ async function Content({ slug, lang }: { slug: string; lang: Locale }) {
               </p>
             )}
             <HistoryNotes stats={upgradeStats!} lang={lang} d={d} />
+            <PriceHistory lang={lang} source="eshop" id={edition.upgradeNsuid} path={gameHref(e.slug)} anchor="price-history-upgrade" heading="headingUpgrade" searchParams={searchParams} />
             {edition.gamePrice && (
               <div style={{ marginTop: "16px" }}>
                 <h3 className={s.note} style={{ fontWeight: 600 }}>{d.gamePriceEdition}</h3>
                 <ThPrice price={edition.gamePrice} lang={lang} t={listT} showUntil />
                 <p className={s.note}>{d.eshopPriceDigitalNote}</p>
                 <HistoryNotes stats={gameStats!} lang={lang} d={d} />
+                <PriceHistory lang={lang} source="eshop" id={edition.titleNsuid} path={gameHref(e.slug)} anchor="price-history-game" heading="headingGame" searchParams={searchParams} />
               </div>
             )}
             {price?.freeWith && (
@@ -326,8 +332,8 @@ async function Content({ slug, lang }: { slug: string; lang: Locale }) {
   );
 }
 
-export default async function Page({ params }: PageProps<"/[lang]/games/[slug]">) {
+export default async function Page({ params, searchParams }: PageProps<"/[lang]/games/[slug]">) {
   const lang = await langOf(params);
   const { slug } = await params;
-  return <Content slug={slug} lang={lang} />;
+  return <Content slug={slug} lang={lang} searchParams={searchParams} />;
 }
