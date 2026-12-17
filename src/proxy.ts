@@ -21,6 +21,19 @@ export function proxy(request: NextRequest) {
   const isEn = pathname === "/en" || pathname.startsWith("/en/");
   const lang = isEn ? "en" : "th";
 
+  // /games used to be the Switch 2 list. Old links that carry its filters (format / box / sort=title / platform=switch-*)
+  // keep their results at /switch2 (query kept). The all-consoles search at /games has none of those parameters.
+  if (/^(?:\/en)?\/games\/?$/.test(pathname)) {
+    const sp = request.nextUrl.searchParams;
+    const legacy = sp.has("format") || sp.has("box") || sp.get("sort") === "title" || (sp.get("platform") ?? "").startsWith("switch-");
+    if (legacy) {
+      const url = request.nextUrl.clone();
+      url.pathname = `${isEn ? "/en" : ""}/switch2`;
+      if ((sp.get("platform") ?? "").startsWith("switch-")) url.searchParams.delete("platform");
+      return NextResponse.redirect(url, 308);
+    }
+  }
+
   // Unknown game slug: rewrite to a path no route matches, so Next answers with its global 404 page
   // (app/global-not-found.tsx): real HTTP 404 + full HTML. A notFound() inside the slug page would only
   // run after the Cache Components shell was sent (status 200) and renders an error shell instead of HTML.
