@@ -1,3 +1,4 @@
+// Also writes src/lib/slugs.generated.json.
 // Pre-renders every Open Graph card (1200×630 PNG) into public/og/ (Thai) and public/en/og/ (English) before `next build`.
 // Why: rendering them at request/build time through Next's route handlers bundles @vercel/og (satori + resvg + yoga wasm,
 // ~0.5 MB raw) into the Cloudflare Worker. As plain static files they cost the Worker nothing.
@@ -46,6 +47,10 @@ await build({
   logLevel: "warning",
 });
 const { pageCard, gameCard, getDictionary, CATALOG } = await import(pathToFileURL(outfile).href);
+
+// Tiny slug list for src/proxy.ts (runs on every request): lets it answer 404 for unknown games without importing the whole catalog.
+writeFileSync(join(root, "src/lib/slugs.generated.json"), JSON.stringify(CATALOG.map((e) => e.slug)));
+if (process.argv.includes("--slugs-only")) process.exit(0);
 
 const outRoot = { th: join(root, "public/og"), en: join(root, "public/en/og") };
 for (const dir of Object.values(outRoot)) rmSync(dir, { recursive: true, force: true });
