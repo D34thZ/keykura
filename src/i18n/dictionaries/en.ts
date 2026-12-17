@@ -207,7 +207,7 @@ export const en: Dictionary = {
     title: "All Nintendo Switch 2 games in Thailand",
     description: "Search and filter the Switch 2 games on sale in Thailand. See whether each one has a cartridge or is download-only, with release dates.",
     eyebrow: "Nintendo Switch 2",
-    h1: "All games in Thailand",
+    h1: "All Switch 2 games in Thailand",
     lead: "Search and filter Switch 2 games to see which have a cartridge and which must be downloaded",
     dataFrom: "Data from",
     checked: "Last checked",

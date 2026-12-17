@@ -69,7 +69,9 @@ test.describe("/editions", () => {
       await burger.click();
       await page.getByRole("navigation", { name: "เมนูมือถือ" }).getByRole("link", { name: "Switch 2 Edition" }).click();
     } else {
-      await page.getByRole("navigation", { name: "เมนูหลัก" }).getByRole("link", { name: "Switch 2 Edition" }).click();
+      const nav = page.getByRole("navigation", { name: "เมนูหลัก" });
+      await nav.getByRole("button", { name: "เครื่องเกม" }).click();
+      await nav.getByRole("link", { name: "Switch 2 Edition" }).click();
     }
     await expect(page).toHaveURL(/\/editions$/);
     await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
