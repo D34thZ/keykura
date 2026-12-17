@@ -41,13 +41,18 @@ export async function langOf(params: Promise<{ lang: string }>): Promise<Locale>
   return lang;
 }
 
-/** Full openGraph block (a page-level `openGraph` replaces the layout's whole object, so siteName/locale must be repeated). */
-export function openGraphFor(lang: Locale, path: string, title?: string): NonNullable<Metadata["openGraph"]> {
+/**
+ * Full openGraph block (a page-level `openGraph` replaces the layout's whole object, so siteName/locale must be repeated).
+ * The share image is named explicitly so its URL is the public one (Thai without /th); Next's automatic URL would be /th/...
+ * `imagePath` defaults to the page's own `opengraph-image` route; pass another public path where a page has none.
+ */
+export function openGraphFor(lang: Locale, path: string, title?: string, imagePath?: string): NonNullable<Metadata["openGraph"]> {
   return {
     type: "website",
     siteName: "Keykura",
     locale: dictionaries[lang].meta.ogLocale,
     url: localeHref(lang, path),
     ...(title && { title }),
+    images: [{ url: localeHref(lang, imagePath ?? `${path === "/" ? "" : path}/opengraph-image`), width: 1200, height: 630, alt: "Keykura" }],
   };
 }

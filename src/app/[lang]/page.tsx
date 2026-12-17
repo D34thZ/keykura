@@ -52,7 +52,7 @@ function HomeContent({ lang }: { lang: Locale }) {
       "@type": "Organization",
       name: "Keykura",
       url: SITE_URL,
-      logo: `${SITE_URL}/brand/keykura-mark.svg`,
+      logo: `${SITE_URL}/brand/keykura-logo-512.png`,
       sameAs: hasFacebookPage ? [SOCIAL.facebook] : [],
     },
   ]).replace(/</g, "\\u003c");
