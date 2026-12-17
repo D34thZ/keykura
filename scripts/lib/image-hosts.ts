@@ -50,3 +50,12 @@ export function parseImage(v: unknown): GameImage | null {
   const o = v as Record<string, unknown>;
   return typeof o.source === "string" && o.source in IMAGE_HOSTS ? makeImage(o.source as ImageSource, o.url, o.width, o.height) : null;
 }
+
+/** For the slim /games index, which stores only the URL: the source follows from the (allowlisted) host. */
+export function imageFromUrl(url: unknown): GameImage | null {
+  for (const source of Object.keys(IMAGE_HOSTS) as ImageSource[]) {
+    const img = makeImage(source, url);
+    if (img) return img;
+  }
+  return null;
+}

@@ -1,6 +1,7 @@
 import raw from "@/data/steam-th/pc-games.json";
 import history from "@/data/steam-th/price-history.json";
 import { normalize } from "@/lib/games";
+import { parseImage, type GameImage } from "@/lib/cover";
 
 export type PcPrice =
   | { free: true }
@@ -19,12 +20,13 @@ export type PcGame = {
   price: PcPrice | null;
   reviews: { total: number; positivePct: number; summary: string; source: string } | null;
   lists: { topSellerRankTh: number | null; thaiList: boolean };
+  image: GameImage | null; // Steam header image (allowlisted hotlink)
   sourceUrl: string;
   checkedAt: string;
   priceCheckedAt?: string;
 };
 
-export const PC_GAMES = raw as unknown as PcGame[];
+export const PC_GAMES = (raw as unknown as (Omit<PcGame, "image"> & { image?: unknown })[]).map((g): PcGame => ({ ...g, image: parseImage(g.image) }));
 /** Date shown next to prices: when the price was last fetched, else the general check date. */
 export function priceDate(g: PcGame): string {
   return g.priceCheckedAt ?? g.checkedAt;

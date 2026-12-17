@@ -1,0 +1,17 @@
+/* Cover tile: fixed aspect-ratio box (no layout shift). Only static properties here – nothing animates. */
+.cover {
+  position: relative; overflow: hidden; aspect-ratio: 16 / 9; display: grid; place-items: center;
+  background:
+    radial-gradient(circle at 30% 20%, hsl(var(--h) 80% 96%), transparent 60%),
+    linear-gradient(135deg, #fff, hsl(var(--h) 30% 94%));
+}
+.initials { font-size: 2.5rem; font-weight: 800; color: var(--accent); letter-spacing: -0.04em; opacity: 0.9; }
+.hero .initials { font-size: clamp(3rem, 8vw, 6rem); }
+/* contain, never cover: the store's image is shown whole (no content crop) on top of the tinted tile */
+.img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; }
+.credit {
+  position: absolute; right: 8px; bottom: 8px; max-width: calc(100% - 16px);
+  padding: 2px 8px; border-radius: 999px; background: rgb(255 255 255 / 0.9); color: #3a3a3a;
+  font-size: 0.72rem; line-height: 1.4; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+.hero { border-radius: var(--radius-l); max-width: 44rem; }
