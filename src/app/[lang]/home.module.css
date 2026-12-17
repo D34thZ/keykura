@@ -25,7 +25,8 @@
   font-weight: 800;
   letter-spacing: -0.03em;
   margin-top: 0.15em;
-  animation: rise 900ms 80ms var(--ease) both;
+  /* LCP element: slides up but is never transparent, so it counts as painted on the first frame instead of after a 1 s fade */
+  animation: slide 900ms var(--ease) both;
 }
 .heroRed { color: var(--red); }
 .heroSub {
@@ -35,6 +36,7 @@
   font-size: clamp(1.05rem, 0.95rem + 0.6vw, 1.4rem);
   animation: rise 900ms 160ms var(--ease) both;
 }
+@keyframes slide { from { transform: translateY(18px); } to { transform: none; } }
 @keyframes rise { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
 
 .searchBox {

@@ -1,5 +1,4 @@
 import type { Metadata, Viewport } from "next";
-import { preload } from "react-dom";
 import "../fonts.css";
 import "../globals.css";
 import { SiteHeader } from "@/components/SiteHeader";
@@ -37,10 +36,12 @@ export default async function RootLayout({ children, params }: LayoutProps<"/[la
   const lang = await langOf(params);
   const t = getDictionary(lang);
   // The two subsets every page uses; fetched in parallel with the CSS so the web font is there before first paint.
-  for (const subset of ["thai", "latin"]) preload(`/fonts/anuphan-${subset}-wght-normal.woff2`, { as: "font", type: "font/woff2", crossOrigin: "anonymous" });
   return (
     <html lang={t.meta.htmlLang}>
       <body>
+        {["thai", "latin"].map((subset) => (
+          <link key={subset} rel="preload" href={`/fonts/anuphan-${subset}-wght-normal.woff2`} as="font" type="font/woff2" crossOrigin="anonymous" />
+        ))}
         <a className="sr-only" href="#main">{t.common.skipToMain}</a>
         <SiteHeader lang={lang} t={{ header: t.header, nav: t.nav }} />
         <main id="main">{children}</main>
