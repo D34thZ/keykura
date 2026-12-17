@@ -1,7 +1,7 @@
 import { expect, test } from "@playwright/test";
 import editions from "../src/data/nintendo-th/switch2-editions.json";
 
-const FILTERED = ["/games?sale=1", "/pc?sale=1", "/playstation?psplus=1", "/editions?price=free"];
+const FILTERED = ["/switch2?sale=1", "/games?sale=1", "/pc?sale=1", "/playstation?psplus=1", "/editions?price=free"];
 
 test.describe("filtered links never flash the unfiltered list", () => {
   for (const url of FILTERED) {

@@ -121,8 +121,8 @@ async function Content({ slug, lang, searchParams }: { slug: string; lang: Local
   const edition = e.kind === "edition" ? e.edition : null;
   const price = edition?.price ?? null;
   const platform = isEdition ? d.platformEdition : d.platformGame;
-  const listHref = isEdition ? "/editions" : "/games";
-  const listLabel = isEdition ? d.editionsCrumb : d.allGames;
+  const listHref = isEdition ? "/editions" : "/switch2";
+  const listLabel = isEdition ? d.editionsCrumb : d.switch2Crumb;
   const srcUrl = e.kind === "game" ? e.game.sourceUrl : e.edition.sourceUrl;
   const srcChecked = e.kind === "game" ? e.game.checkedAt : e.edition.checkedAt;
   const more = samePublisher(e).filter((m): m is NintendoEntry => m.kind !== "ps5" && m.kind !== "pc");

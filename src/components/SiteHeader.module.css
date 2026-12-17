@@ -22,6 +22,19 @@
 }
 .link:hover { background: var(--bg-soft); color: var(--ink); }
 
+.dropdown { position: relative; }
+.dropBtn { display: inline-flex; align-items: center; gap: 6px; border: 0; background: transparent; cursor: pointer; min-height: 2.75rem; }
+.dropBtn svg { width: 0.75rem; height: 0.75rem; transition: transform 200ms var(--ease); }
+.dropBtn[aria-expanded="true"] svg { transform: rotate(180deg); }
+.panel {
+  position: absolute; top: calc(100% + 6px); left: 0; z-index: 60; min-width: 13rem;
+  margin: 0; padding: 8px; list-style: none; background: #fff;
+  border: 1px solid var(--line); border-radius: var(--radius-s); box-shadow: var(--shadow-2);
+}
+.panel[hidden] { display: none; }
+.panelLink { display: flex; align-items: center; min-height: 2.75rem; padding: 0 14px; border-radius: 10px; font-size: 0.95rem; color: var(--ink-2); }
+.panelLink:hover { background: var(--bg-soft); color: var(--ink); }
+
 .actions { margin-left: auto; display: flex; align-items: center; gap: 8px; }
 .search {
   display: inline-flex; align-items: center; gap: 8px; height: 2.5rem; padding: 0 0.75rem;

@@ -11,6 +11,8 @@ test.describe("SEO", () => {
     const locs = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
     expect(locs).toContain("https://keykura.com/games");
     expect(locs).toContain("https://keykura.com/en/games");
+    expect(locs).toContain("https://keykura.com/switch2");
+    expect(locs).toContain("https://keykura.com/en/switch2");
     expect(xml).toContain('hreflang="th"');
     expect(xml).toContain('hreflang="en"');
     expect(xml).toContain('hreflang="x-default"');
@@ -63,7 +65,7 @@ test.describe("SEO", () => {
 
   test("titles and descriptions are unique across static pages", async ({ page }) => {
     const seen = new Set<string>();
-    for (const p of ["/", "/games", "/editions", "/playstation", "/pc", "/guides/game-key-card", "/about"]) {
+    for (const p of ["/", "/games", "/switch2", "/editions", "/playstation", "/pc", "/guides/game-key-card", "/about"]) {
       await page.goto(p);
       const key = `${await page.title()}|${await page.locator('meta[name="description"]').getAttribute("content")}`;
       expect(seen.has(key), p).toBe(false);
@@ -93,7 +95,7 @@ test.describe("SEO", () => {
   }
 
   test("section pages have their own og:image", async ({ page, request }) => {
-    for (const p of ["/", "/games", "/editions", "/playstation", "/pc", "/about", "/en/games"]) {
+    for (const p of ["/", "/games", "/switch2", "/editions", "/playstation", "/pc", "/about", "/en/games", "/en/switch2"]) {
       await page.goto(p);
       const url = new URL((await page.locator('meta[property="og:image"]').getAttribute("content"))!);
       expect((await request.get(url.pathname)).status(), p).toBe(200);

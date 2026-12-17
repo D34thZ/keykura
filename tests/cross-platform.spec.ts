@@ -60,7 +60,7 @@ test.describe("cross-platform comparison", () => {
   });
 
   test("list cards show the 'also on' badge", async ({ page }) => {
-    await page.goto("/games?q=apex");
+    await page.goto("/switch2?q=apex");
     await expect(page.getByText("มีบน PS5").first()).toBeVisible();
     await page.goto("/playstation?q=palworld");
     await expect(page.getByText("มีบน PC").first()).toBeVisible();
