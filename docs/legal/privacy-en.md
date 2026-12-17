@@ -10,8 +10,8 @@ Keykura is a game-information website (cartridge / Game-Key Card formats, Thai-l
 ## 1. Data controller
 Keykura is the data controller under this policy.
 
-**Personal data contact:** Kritsada Khunon – CTO, Keykura development team
-**Email:** kk.papark@gmail.com
+**Personal data contact:** Keykura development team
+**Email:** privacy@keykura.com
 
 ## 2. Summary
 - No accounts: you don't sign up or log in.
@@ -45,7 +45,7 @@ Keykura keeps no visitor personal data itself. Hosting logs are kept for the per
 Under the PDPA you may request access/copy, correction, erasure or anonymisation, objection or restriction, data portability, and withdraw consent (where consent is used), and may complain to Thailand's Personal Data Protection Committee Office. Since Keykura holds no visitor data itself, some requests may need to go to the hosting provider.
 
 ## 8. Contact
-To use your rights in section 7 or ask about personal data, contact Kritsada Khunon (CTO, Keykura development team) at kk.papark@gmail.com
+To use your rights in section 7 or ask about personal data, contact the Keykura development team at privacy@keykura.com
 
 ## 9. When the report form / future features open
 > Note: this section is **not in effect yet**. Before we open the report form, accounts, analytics or any feature that collects personal data, we will update this policy to state what is collected, why, the legal basis, retention and recipients.
