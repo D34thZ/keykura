@@ -176,9 +176,13 @@ export const en: Dictionary = {
     fbLead: "In the meantime, you can reach us on the",
     fbLink: "Keykura Facebook page",
     fbSearch: "In the meantime, search Facebook for the page “Keykura - คลังข้อมูลเกมภาษาไทย” and send us a message.",
+    coversTitle: "Game cover images",
+    covers:
+      "Cover and product images are the copyright of their owners (the game's rights holders and publishers). We show them from the official stores (Nintendo eShop, PlayStation Store, Steam, Microsoft Store), loaded directly from that store's own servers, to inform about the game. We do not edit or keep copies, and every image carries the credit “Image: store name”. Loading an image makes your browser send a request to those stores directly.",
+    coversRemove: "Rights holders who want an image removed can tell us through the Keykura Facebook page, and we will remove it.",
     disclaimerTitle: "Disclaimer",
     disclaimer:
-      "Keykura is not affiliated with Nintendo, Sony or Valve. Game names belong to their respective copyright holders. We do not use manufacturers' logos or box art.",
+      "Keykura is not affiliated with Nintendo, Sony, Microsoft or Valve. Game names and cover images belong to their respective copyright holders. We do not use manufacturers' or platform logos.",
   },
   list: {
     searchLabel: "Search games",

@@ -94,6 +94,20 @@ function AboutContent({ lang }: { lang: Locale }) {
         )}
       </section>
 
+      <section className={s.sec} id="covers" aria-labelledby="covers-h">
+        <h2 id="covers-h">{a.coversTitle}</h2>
+        <p>{a.covers}</p>
+        <p>
+          {a.coversRemove}
+          {hasFacebookPage && (
+            <>
+              {" "}
+              <a className={s.fb} href={SOCIAL.facebook} target="_blank" rel="noopener">{a.fbLink}</a>
+            </>
+          )}
+        </p>
+      </section>
+
       <section className={s.sec} aria-labelledby="disclaimer">
         <h2 id="disclaimer">{a.disclaimerTitle}</h2>
         <p>{a.disclaimer}</p>
