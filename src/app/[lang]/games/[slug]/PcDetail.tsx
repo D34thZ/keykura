@@ -5,6 +5,7 @@ import type { CatalogEntry } from "@/lib/catalog";
 import { formatDate, getDictionary, localeHref, plain, type Locale } from "@/i18n";
 import { type PcGame, formatBaht, pcPublisher, pcThaiBadge, priceDate, priceStats } from "@/lib/pc";
 import { PcPrice, reviewText } from "@/components/PcPrice";
+import { PriceHistory } from "@/components/PriceHistoryChart";
 import { CrossPlatform } from "@/components/CrossPlatform";
 import { groupForSlug } from "@/lib/cross-platform";
 import s from "../games.module.css";
@@ -15,7 +16,7 @@ function ThaiRow({ label, value, d }: { label: string; value: boolean | null; d:
   return <li><span>{label}</span><span className={cls}>{text}</span></li>;
 }
 
-export function PcDetail({ game: g, more, lang }: { game: PcGame; more: CatalogEntry[]; lang: Locale }) {
+export function PcDetail({ game: g, more, lang, searchParams }: { game: PcGame; more: CatalogEntry[]; lang: Locale; searchParams: Promise<Record<string, string | string[] | undefined>> }) {
   const dict = getDictionary(lang);
   const d = dict.detail;
   const t = plain(dict.pc);
@@ -85,6 +86,7 @@ export function PcDetail({ game: g, more, lang }: { game: PcGame; more: CatalogE
               {stats.lowest ? d.trackingSince : d.priceTrackingSince} <time dateTime={stats.since}>{formatDate(lang, stats.since)}</time>
             </p>
           )}
+          <PriceHistory lang={lang} source="steam" id={g.appid} path={gameHref(g.slug)} anchor="price-history" searchParams={searchParams} />
         </div>
 
         <div className={s.panel}>

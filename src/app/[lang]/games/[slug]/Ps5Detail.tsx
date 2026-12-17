@@ -7,6 +7,7 @@ import { psStorePriceStats } from "@/lib/psstore-history";
 import type { CatalogEntry } from "@/lib/catalog";
 import { fill, formatDate, getDictionary, localeHref, type Locale } from "@/i18n";
 import { type Ps5Game, platformLabel, psPrice, sonyDisc, thaiBadges } from "@/lib/ps5";
+import { PriceHistory } from "@/components/PriceHistoryChart";
 import { CrossPlatform } from "@/components/CrossPlatform";
 import { groupForSlug } from "@/lib/cross-platform";
 import s from "../games.module.css";
@@ -19,7 +20,7 @@ function ThaiRow({ label, value, d }: { label: string; value: boolean | null; d:
   );
 }
 
-export function Ps5Detail({ game: g, more, lang }: { game: Ps5Game; more: CatalogEntry[]; lang: Locale }) {
+export function Ps5Detail({ game: g, more, lang, searchParams }: { game: Ps5Game; more: CatalogEntry[]; lang: Locale; searchParams: Promise<Record<string, string | string[] | undefined>> }) {
   const dict = getDictionary(lang);
   const d = dict.detail;
   const p = dict.ps5;
@@ -143,6 +144,7 @@ export function Ps5Detail({ game: g, more, lang }: { game: Ps5Game; more: Catalo
                   {stats.lowest ? d.trackingSince : d.priceTrackingSince} <time dateTime={stats.since}>{formatDate(lang, stats.since)}</time>
                 </p>
               )}
+              <PriceHistory lang={lang} source="psstore" id={main?.productId} path={gameHref(g.slug)} anchor="price-history" searchParams={searchParams} />
               {price!.storeUrl && (
                 <p className={s.note}><a className={s.link} href={price!.storeUrl} target="_blank" rel="noopener">{d.psSource}</a></p>
               )}
