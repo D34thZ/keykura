@@ -67,14 +67,14 @@ test.describe("/playstation prices", () => {
   test("sort=price puts a free game first", async ({ page }) => {
     await page.goto("/playstation?sort=price");
     await expect(page.getByRole("status")).toHaveText("พบ 132 เกม");
-    await expect(page.locator("ul li").filter({ has: page.locator("h3") }).first()).toContainText("เล่นฟรี");
+    await expect(page.locator("ul li").filter({ has: page.locator("h2") }).first()).toContainText("เล่นฟรี");
   });
 
   test("psplus=1 shows only cards with a PS Plus badge", async ({ page }) => {
     const n = STORE.filter((r) => r.status === "ok" && r.editions[0]?.price && r.editions[0].psPlus.length).length;
     await page.goto("/playstation?psplus=1");
     await expect(page.getByRole("status")).toHaveText(`พบ ${n} เกม`);
-    const cards = page.locator("li:has(h3)");
+    const cards = page.locator("li:has(h2)");
     expect(await cards.count()).toBe(n);
     expect(await cards.filter({ hasText: "PS Plus" }).count()).toBe(n);
   });

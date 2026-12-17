@@ -107,7 +107,7 @@ export function PcBrowser({ lang, l, t, cross }: Props) {
         </ul>
       ) : (
         <div className={s.empty}>
-          <h3>{l.emptyTitle}</h3>
+          <h2>{l.emptyTitle}</h2>
           <p>{l.emptyDesc}</p>
           <button type="button" className="btn btn-primary" onClick={() => { setText(""); router.push(pathname, { scroll: false }); }}>
             {l.clear}

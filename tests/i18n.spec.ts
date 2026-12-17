@@ -199,7 +199,8 @@ test.describe("i18n (TH default, EN under /en)", () => {
         await page.goto(p);
         // product names / original data (card titles, h1 of PS5 items, product-name notes) are source data and are not checked
         const texts = await page
-          .locator("main h2, main legend, main label, main .badge, main button, main summary, main .eyebrow, main nav[aria-label] a, main p[role='status']")
+          // card titles (main ul li h2) are game names from the data source, not UI text
+          .locator("main h2:not(main ul li h2), main legend, main label, main .badge, main button, main summary, main .eyebrow, main nav[aria-label] a, main p[role='status']")
           .allInnerTexts();
         const bad = texts.filter((t) => THAI.test(t));
         expect(bad, p).toEqual([]);
