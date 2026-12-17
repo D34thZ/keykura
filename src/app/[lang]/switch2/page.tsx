@@ -7,12 +7,12 @@ import { GAMES, filterGames } from "@/lib/games";
 import { GameCard } from "./GameCard";
 import { GamesBrowser } from "./GamesBrowser";
 import { crossLabelMap } from "@/lib/cross-platform";
-import s from "./games.module.css";
+import s from "../games/games.module.css";
 
-export async function generateMetadata({ params }: PageProps<"/[lang]/games">): Promise<Metadata> {
+export async function generateMetadata({ params }: PageProps<"/[lang]/switch2">): Promise<Metadata> {
   const lang = await langOf(params);
   const t = getDictionary(lang).games;
-  return { title: t.title, description: t.description, alternates: alternatesFor(lang, "/games"), openGraph: openGraphFor(lang, "/games") };
+  return { title: t.title, description: t.description, alternates: alternatesFor(lang, "/switch2"), openGraph: openGraphFor(lang, "/switch2") };
 }
 
 // Shown in the static HTML (and until the client hydrates): the full, unfiltered list.
@@ -35,7 +35,7 @@ function Content({ lang }: { lang: Locale }) {
   const t = dict.games;
   const { sourceUrl, checkedAt } = GAMES[0];
   return (
-    <section className={`container ${s.page}`}>
+    <section className={`container ${s.page}`} data-platform="nintendo">
       <span className="eyebrow">{t.eyebrow}</span>
       <h1 style={{ fontSize: "clamp(1.9rem, 1.3rem + 2.4vw, 3.2rem)", marginTop: "0.3em" }}>{t.h1}</h1>
       <p className={s.lead}>{t.lead}</p>
@@ -51,7 +51,7 @@ function Content({ lang }: { lang: Locale }) {
   );
 }
 
-export default async function Page({ params }: PageProps<"/[lang]/games">) {
+export default async function Page({ params }: PageProps<"/[lang]/switch2">) {
   const lang = await langOf(params);
   return <Content lang={lang} />;
 }
