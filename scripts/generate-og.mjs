@@ -2,7 +2,7 @@
 // Pre-renders every Open Graph card (1200×630 PNG) into public/og/ (Thai) and public/en/og/ (English) before `next build`.
 // Why: rendering them at request/build time through Next's route handlers bundles @vercel/og (satori + resvg + yoga wasm,
 // ~0.5 MB raw) into the Cloudflare Worker. As plain static files they cost the Worker nothing.
-// URLs: Thai /og/<name>.png (no /th), English /en/og/<name>.png. <name> = home | games | editions | playstation | pc | about | games/<slug>.
+// URLs: Thai /og/<name>.png (no /th), English /en/og/<name>.png. <name> = home | switch2 | games | editions | playstation | pc | about | games/<slug>.
 // The card design lives in src/lib/og.tsx (unchanged); this script only bundles it with esbuild (already installed by wrangler) and runs it in Node.
 import { build } from "esbuild";
 import { copyFileSync, mkdirSync, readdirSync, rmSync, writeFileSync } from "node:fs";
@@ -70,7 +70,8 @@ for (const lang of ["th", "en"]) {
   const t = getDictionary(lang);
   const pages = {
     home: pageCard(t.meta.siteTitle),
-    games: pageCard(t.games.title),
+    switch2: pageCard(t.games.title),
+    games: pageCard(t.allGames.title),
     editions: pageCard(t.editionsPage.title),
     playstation: pageCard(t.ps5.title, "PlayStation 5", "blue"),
     pc: pageCard(t.pc.title, "PC · Steam", "black"),

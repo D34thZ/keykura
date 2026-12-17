@@ -71,6 +71,7 @@ p { margin: 0; }
 
 /* Platform themes – only inside a wrapper carrying data-platform; header/footer/logo stay red.
    Text colours (--accent-ink) are >= 4.5:1 on white; --accent is used for fills with white text. */
+[data-platform="nintendo"] { --accent: var(--red); --accent-ink: var(--red-ink); --accent-soft: var(--red-soft); --accent-ring: rgb(227 38 47 / 0.12); }
 [data-platform="playstation"] { --accent: #0070d1; --accent-ink: #00539c; --accent-soft: #e6f1fb; --accent-ring: rgb(0 112 209 / 0.16); }
 [data-platform="pc"] { --accent: #111111; --accent-ink: #111111; --accent-soft: #efeff1; --accent-ring: rgb(17 17 17 / 0.14); }
 [data-platform="xbox"] { --accent: #107c10; --accent-ink: #0b5f0b; --accent-soft: #e8f4e8; --accent-ring: rgb(16 124 16 / 0.16); }

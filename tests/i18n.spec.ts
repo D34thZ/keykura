@@ -94,7 +94,7 @@ test.describe("i18n (TH default, EN under /en)", () => {
   });
 
   test("no horizontal scroll on /en pages", async ({ page }) => {
-    for (const p of ["/en", "/en/about", "/en/pc", "/en/games", "/en/editions", "/en/playstation"]) {
+    for (const p of ["/en", "/en/about", "/en/pc", "/en/games", "/en/switch2", "/en/editions", "/en/playstation"]) {
       await page.goto(p);
       const overflow = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
       expect(overflow, p).toBeLessThanOrEqual(0);
@@ -105,9 +105,9 @@ test.describe("i18n (TH default, EN under /en)", () => {
     // \u0E3F is the baht sign ฿ – it is a currency symbol, not Thai text, and appears in English prices too
     const THAI = /[\u0E00-\u0E3E\u0E40-\u0E7F]/;
 
-    test("/en/games?format=cartridge: English heading, filters and cards", async ({ page }) => {
-      await page.goto("/en/games?format=cartridge");
-      await expect(page.getByRole("heading", { level: 1 })).toHaveText("All games in Thailand");
+    test("/en/switch2?format=cartridge: English heading, filters and cards", async ({ page }) => {
+      await page.goto("/en/switch2?format=cartridge");
+      await expect(page.getByRole("heading", { level: 1 })).toHaveText("All Switch 2 games in Thailand");
       await expect(page.getByRole("button", { name: "Has a cartridge" })).toHaveAttribute("aria-pressed", "true");
       await expect(page.getByRole("button", { name: "Download only" })).toBeVisible();
       await expect(page.getByRole("searchbox", { name: "Search games" })).toBeVisible();
@@ -123,7 +123,7 @@ test.describe("i18n (TH default, EN under /en)", () => {
       await expect(page.getByText("Not confirmed").first()).toBeVisible();
       await expect(page.getByRole("link", { name: "Found a mistake?" })).toHaveAttribute("href", "/en/about#report");
       await expect(page.getByRole("link", { name: "PS5 games" })).toHaveAttribute("href", "/en/playstation");
-      await expect(page.getByRole("link", { name: "Home", exact: true })).toHaveAttribute("href", "/en");
+      await expect(page.getByRole("navigation", { name: "breadcrumb" }).getByRole("link", { name: "Home", exact: true })).toHaveAttribute("href", "/en");
       const ld = JSON.parse((await page.locator('script[type="application/ld+json"]').textContent()) ?? "{}");
       expect(ld.inLanguage).toBe("en");
       await expect(page).toHaveTitle(/Thai support and details on PS4 \+ PS5 \| Keykura$/);
@@ -187,7 +187,7 @@ test.describe("i18n (TH default, EN under /en)", () => {
 
     test("no Thai letters in headings, labels, badges, buttons and chips on /en pages", async ({ page }) => {
       const pages = [
-        "/en/games", "/en/editions", "/en/playstation", "/en/pc", "/en/guides/game-key-card",
+        "/en/games", "/en/switch2", "/en/xbox", "/en/editions", "/en/playstation", "/en/pc", "/en/guides/game-key-card",
         "/en/games/mario-kart-world", "/en/games/god-of-war-ragnarok",
       ];
       // a Switch 2 Edition page and a PC page

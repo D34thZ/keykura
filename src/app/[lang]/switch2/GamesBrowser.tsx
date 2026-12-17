@@ -7,7 +7,7 @@ import { GameCard } from "./GameCard";
 import { fill } from "@/i18n/format";
 import type { Locale } from "@/i18n/config";
 import type { Dictionary, Plain } from "@/i18n";
-import s from "./games.module.css";
+import s from "../games/games.module.css";
 
 type Props = { lang: Locale; l: Dictionary["list"]; t: Plain<Dictionary["games"]>; cross: Record<string, string> };
 
