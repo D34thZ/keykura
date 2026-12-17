@@ -40,14 +40,6 @@ jobs:
           cache: npm
       - run: npm ci
         if: steps.secrets.outputs.ok == 'true'
-      - name: Make sure the R2 cache bucket exists
-        if: steps.secrets.outputs.ok == 'true'
-        run: |
-          if npx wrangler r2 bucket list 2>/dev/null | grep -q "keykura-cache"; then
-            echo "R2 bucket keykura-cache exists"
-          else
-            npx wrangler r2 bucket create keykura-cache
-          fi
       - name: Build for Cloudflare
         if: steps.secrets.outputs.ok == 'true'
         run: npm run cf:build
