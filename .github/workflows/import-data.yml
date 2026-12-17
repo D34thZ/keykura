@@ -17,6 +17,7 @@ on:
           - import:eshop-th-games
           - import:psstore-th
           - import:sony-store-th
+          - import:msstore-th
       ref:
         description: "Branch that has the importer script"
         required: false
