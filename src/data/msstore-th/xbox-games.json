@@ -1,0 +1,3469 @@
+[
+  {
+    "slug": "schedule-i-game-preview",
+    "productId": "9NJ383M4K6ZL",
+    "title": "Schedule I (Game Preview)",
+    "publisher": "TVGS",
+    "developer": "TVGS",
+    "releaseDate": "2026-12-10",
+    "platforms": [
+      "PC",
+      "Xbox Series X|S",
+      "Handheld"
+    ],
+    "thai": {
+      "interface": false,
+      "audio": false,
+      "subtitles": false,
+      "languagesRaw": "เยอรมัน, อังกฤษ (สหรัฐอเมริกา), สเปน (สเปน), ฝรั่งเศส, อิตาลี, ญี่ปุ่น, โปรตุเกส (บราซิล), จีน (ประยุกต์)"
+    },
+    "price": {
+      "kind": "paid",
+      "amount": 699,
+      "regular": null,
+      "discountPercent": null,
+      "saleEndsAt": null
+    },
+    "gamePass": [
+      "PC Game Pass"
+    ],
+    "rating": {
+      "stars": null,
+      "count": null
+    },
+    "firstParty": false,
+    "lists": {
+      "topPaidRank": 1,
+      "mostPlayedRank": 16,
+      "onDealsList": false
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://www.xbox.com/th-TH/games/store/schedule-i-game-preview/9nj383m4k6zl",
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "slug": "bioshock-legacy-collection",
+    "productId": "C2HCDG7L1469",
+    "title": "BioShock: Legacy Collection",
+    "publisher": "2K",
+    "developer": "Blind Squirrel Games",
+    "releaseDate": "2016-09-13",
+    "platforms": [
+      "Xbox One",
+      "Xbox Series X|S",
+      "PC"
+    ],
+    "thai": {
+      "interface": null,
+      "audio": null,
+      "subtitles": null,
+      "languagesRaw": null
+    },
+    "price": {
+      "kind": "paid",
+      "amount": 165,
+      "regular": 1100,
+      "discountPercent": 85,
+      "saleEndsAt": "2026-12-17T09:59:59Z"
+    },
+    "gamePass": [
+      "PC Game Pass"
+    ],
+    "rating": {
+      "stars": null,
+      "count": null
+    },
+    "firstParty": false,
+    "lists": {
+      "topPaidRank": 3,
+      "mostPlayedRank": null,
+      "onDealsList": true
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://www.xbox.com/th-TH/games/store/bioshock-legacy-collection/c2hcdg7l1469",
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "slug": "peak-xbox",
+    "productId": "9NMKF7LPVX44",
+    "title": "PEAK",
+    "publisher": "Evil Landfall?",
+    "developer": null,
+    "releaseDate": "2026-10-22",
+    "platforms": [
+      "Xbox Series X|S",
+      "PC",
+      "Handheld"
+    ],
+    "thai": {
+      "interface": null,
+      "audio": null,
+      "subtitles": null,
+      "languagesRaw": null
+    },
+    "price": {
+      "kind": "paid",
+      "amount": 199,
+      "regular": null,
+      "discountPercent": null,
+      "saleEndsAt": null
+    },
+    "gamePass": [],
+    "rating": {
+      "stars": null,
+      "count": null
+    },
+    "firstParty": false,
+    "lists": {
+      "topPaidRank": 2,
+      "mostPlayedRank": null,
+      "onDealsList": false
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://www.xbox.com/th-TH/games/store/peak/9nmkf7lpvx44",
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "slug": "efootball-xbox",
+    "productId": "9NT1ZBBV6WH6",
+    "title": "eFootball™",
+    "publisher": "Konami Digital Entertainment",
+    "developer": "Konami Digital Entertainment Co., Ltd.",
+    "releaseDate": "2021-09-30",
+    "platforms": [
+      "PC",
+      "Xbox One",
+      "Xbox Series X|S",
+      "Handheld"
+    ],
+    "thai": {
+      "interface": true,
+      "audio": false,
+      "subtitles": false,
+      "languagesRaw": "อาหรับ, เยอรมัน, อังกฤษ (สหรัฐอเมริกา), อังกฤษ (สหราชอาณาจักร), สเปน (สเปน), สเปน (เม็กซิโก), ฝรั่งเศส, อิตาลี, ญี่ปุ่น, เกาหลี, โปรตุเกส (โปรตุเกส), โปรตุเกส (บราซิล), รัสเซีย, จีน (ประยุกต์), ไทย, จีน (ดั้งเดิม), ตุรกี"
+    },
+    "price": {
+      "kind": "free"
+    },
+    "gamePass": [],
+    "rating": {
+      "stars": 4.2,
+      "count": 300
+    },
+    "firstParty": false,
+    "lists": {
+      "topPaidRank": null,
+      "mostPlayedRank": 2,
+      "onDealsList": false
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://www.xbox.com/th-TH/games/store/efootball/9nt1zbbv6wh6",
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "slug": "minecraft",
+    "productId": "9MVXMVT8ZKWC",
+    "title": "Minecraft",
+    "publisher": "Microsoft Studios",
+    "developer": "Mojang/Microsoft Studios",
+    "releaseDate": "2017-09-20",
+    "platforms": [
+      "Xbox One",
+      "Xbox Series X|S"
+    ],
+    "thai": {
+      "interface": false,
+      "audio": false,
+      "subtitles": false,
+      "languagesRaw": "เช็ก, เดนมาร์ก, ดัตช์, เยอรมัน, กรีก, อังกฤษ (สหรัฐอเมริกา), อังกฤษ (สหราชอาณาจักร), สเปน (สเปน), สเปน (เม็กซิโก), ฟินแลนด์, ฝรั่งเศส, ฮังการี, อิตาลี, ญี่ปุ่น, เกาหลี, นอร์เวย์, โปแลนด์, โปรตุเกส (โปรตุเกส), โปรตุเกส (บราซิล), รัสเซีย, จีน (ประยุกต์), สโลวัก, สวีเดน, จีน (ดั้งเดิม), ตุรกี"
+    },
+    "price": {
+      "kind": "paid",
+      "amount": 539.25,
+      "regular": 719,
+      "discountPercent": 25,
+      "saleEndsAt": "2027-01-07T09:59:59Z"
+    },
+    "gamePass": [],
+    "rating": {
+      "stars": null,
+      "count": null
+    },
+    "firstParty": true,
+    "lists": {
+      "topPaidRank": 5,
+      "mostPlayedRank": 4,
+      "onDealsList": true
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://www.xbox.com/th-TH/games/store/minecraft/9mvxmvt8zkwc",
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "slug": "forza-horizon-6-xbox",
+    "productId": "9NR1R1XWLCNB",
+    "title": "Forza Horizon 6",
+    "publisher": "Xbox Game Studios",
+    "developer": "Playground Games",
+    "releaseDate": null,
+    "platforms": [
+      "Xbox Series X|S",
+      "PC",
+      "Handheld"
+    ],
+    "thai": {
+      "interface": null,
+      "audio": null,
+      "subtitles": null,
+      "languagesRaw": null
+    },
+    "price": null,
+    "gamePass": [
+      "PC Game Pass"
+    ],
+    "rating": {
+      "stars": 4.3,
+      "count": 26
+    },
+    "firstParty": true,
+    "lists": {
+      "topPaidRank": null,
+      "mostPlayedRank": 3,
+      "onDealsList": false
+    },
+    "status": "ok",
+    "note": "หน้าไม่แสดงราคาซื้อ",
+    "sourceUrl": "https://www.xbox.com/th-TH/games/store/forza-horizon-6/9nr1r1xwlcnb",
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "slug": "forza-horizon-6-standard-edition",
+    "productId": "9N431PX143P8",
+    "title": "Forza Horizon 6 Standard Edition",
+    "publisher": "Xbox Game Studios",
+    "developer": "Playground Games",
+    "releaseDate": "2026-05-20",
+    "platforms": [
+      "Xbox Series X|S",
+      "PC"
+    ],
+    "thai": {
+      "interface": null,
+      "audio": null,
+      "subtitles": null,
+      "languagesRaw": null
+    },
+    "price": {
+      "kind": "paid",
+      "amount": 1499.25,
+      "regular": 1999,
+      "discountPercent": 25,
+      "saleEndsAt": "2027-01-07T09:59:59Z"
+    },
+    "gamePass": [
+      "PC Game Pass"
+    ],
+    "rating": {
+      "stars": 4.1,
+      "count": 33
+    },
+    "firstParty": true,
+    "lists": {
+      "topPaidRank": 8,
+      "mostPlayedRank": null,
+      "onDealsList": true
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://www.xbox.com/th-TH/games/store/forza-horizon-6-standard-edition/9n431px143p8",
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "slug": "marvels-guardians-of-the-galaxy",
+    "productId": "9PGLL77C201J",
+    "title": "Marvel's Guardians of the Galaxy",
+    "publisher": "Eidos Interactive Corporation",
+    "developer": "Eidos-Montréal",
+    "releaseDate": "2021-10-25",
+    "platforms": [
+      "Xbox One",
+      "Xbox Series X|S",
+      "PC"
+    ],
+    "thai": {
+      "interface": false,
+      "audio": false,
+      "subtitles": false,
+      "languagesRaw": "อาหรับ, เยอรมัน, อังกฤษ (สหรัฐอเมริกา), สเปน (เม็กซิโก), ฝรั่งเศส, อิตาลี, ญี่ปุ่น, เกาหลี, โปแลนด์, โปรตุเกส (บราซิล), รัสเซีย, จีน (ประยุกต์), จีน (ดั้งเดิม)"
+    },
+    "price": {
+      "kind": "paid",
+      "amount": 298.5,
+      "regular": 1990,
+      "discountPercent": 85,
+      "saleEndsAt": "2026-12-17T09:59:59Z"
+    },
+    "gamePass": [],
+    "rating": {
+      "stars": 4.6,
+      "count": 20
+    },
+    "firstParty": false,
+    "lists": {
+      "topPaidRank": 9,
+      "mostPlayedRank": null,
+      "onDealsList": true
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://www.xbox.com/th-TH/games/store/marvels-guardians-of-the-galaxy/9pgll77c201j",
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "slug": "path-of-exile-2",
+    "productId": "9ND8N4RW5GHX",
+    "title": "Path of Exile 2",
+    "publisher": "Grinding Gear Games",
+    "developer": "Grinding Gear Games",
+    "releaseDate": "2026-12-11",
+    "platforms": [
+      "Xbox Series X|S"
+    ],
+    "thai": {
+      "interface": null,
+      "audio": null,
+      "subtitles": null,
+      "languagesRaw": null
+    },
+    "price": {
+      "kind": "free"
+    },
+    "gamePass": [],
+    "rating": {
+      "stars": null,
+      "count": null
+    },
+    "firstParty": false,
+    "lists": {
+      "topPaidRank": null,
+      "mostPlayedRank": 5,
+      "onDealsList": false
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://www.xbox.com/th-TH/games/store/path-of-exile-2/9nd8n4rw5ghx",
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "slug": "phasmophobia-game-preview",
+    "productId": "9N6D60SBZN05",
+    "title": "Phasmophobia (Game Preview)",
+    "publisher": "Kinetic Games",
+    "developer": "Kinetic Games",
+    "releaseDate": "9998-12-30",
+    "platforms": [
+      "Xbox Series X|S",
+      "PC",
+      "Handheld"
+    ],
+    "thai": {
+      "interface": false,
+      "audio": false,
+      "subtitles": false,
+      "languagesRaw": "เยอรมัน, อังกฤษ (สหรัฐอเมริกา), อังกฤษ (สหราชอาณาจักร), สเปน (สเปน), ฝรั่งเศส, อิตาลี, ญี่ปุ่น, โปรตุเกส (บราซิล)"
+    },
+    "price": {
+      "kind": "paid",
+      "amount": 279.3,
+      "regular": 399,
+      "discountPercent": 30,
+      "saleEndsAt": "2026-12-29T09:59:59Z"
+    },
+    "gamePass": [],
+    "rating": {
+      "stars": null,
+      "count": null
+    },
+    "firstParty": false,
+    "lists": {
+      "topPaidRank": 10,
+      "mostPlayedRank": null,
+      "onDealsList": true
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://www.xbox.com/th-TH/games/store/phasmophobia-game-preview/9n6d60sbzn05",
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "slug": "nba-2k27-vice-city-edition",
+    "productId": "9PDNR3HH2T17",
+    "title": "NBA 2K27 Vice City Edition",
+    "publisher": "2K",
+    "developer": "Visual Concepts",
+    "releaseDate": "2026-11-27",
+    "platforms": [
+      "Xbox Series X|S",
+      "PC"
+    ],
+    "thai": {
+      "interface": null,
+      "audio": null,
+      "subtitles": null,
+      "languagesRaw": null
+    },
+    "price": {
+      "kind": "paid",
+      "amount": 2060,
+      "regular": null,
+      "discountPercent": null,
+      "saleEndsAt": null
+    },
+    "gamePass": [],
+    "rating": {
+      "stars": null,
+      "count": null
+    },
+    "firstParty": false,
+    "lists": {
+      "topPaidRank": 6,
+      "mostPlayedRank": null,
+      "onDealsList": false
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://www.xbox.com/th-TH/games/store/nba-2k27-vice-city-edition/9pdnr3hh2t17",
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "slug": "forza-horizon-5",
+    "productId": "9NNX1VVR3KNQ",
+    "title": "Forza Horizon 5",
+    "publisher": "Xbox Game Studios",
+    "developer": "Playground Games",
+    "releaseDate": null,
+    "platforms": [
+      "Xbox One",
+      "Xbox Series X|S",
+      "PC",
+      "Handheld"
+    ],
+    "thai": {
+      "interface": null,
+      "audio": null,
+      "subtitles": null,
+      "languagesRaw": null
+    },
+    "price": null,
+    "gamePass": [
+      "PC Game Pass"
+    ],
+    "rating": {
+      "stars": 4.4,
+      "count": 300
+    },
+    "firstParty": true,
+    "lists": {
+      "topPaidRank": null,
+      "mostPlayedRank": 6,
+      "onDealsList": false
+    },
+    "status": "ok",
+    "note": "หน้าไม่แสดงราคาซื้อ",
+    "sourceUrl": "https://www.xbox.com/th-TH/games/store/forza-horizon-5/9nnx1vvr3knq",
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "slug": "hela-of-mice-magic",
+    "productId": "9NMBDPRKK1XF",
+    "title": "Hela: of Mice & Magic",
+    "publisher": "Knights Peak",
+    "developer": "Windup",
+    "releaseDate": "2026-12-01",
+    "platforms": [
+      "Xbox Series X|S",
+      "PC",
+      "Handheld"
+    ],
+    "thai": {
+      "interface": false,
+      "audio": false,
+      "subtitles": false,
+      "languagesRaw": "เยอรมัน, อังกฤษ (สหรัฐอเมริกา), สเปน (สเปน), ฝรั่งเศส, อิตาลี, ญี่ปุ่น, เกาหลี, โปรตุเกส (บราซิล), รัสเซีย, จีน (ประยุกต์)"
+    },
+    "price": {
+      "kind": "paid",
+      "amount": 619.65,
+      "regular": 729,
+      "discountPercent": 15,
+      "saleEndsAt": "2026-12-17T09:59:59Z"
+    },
+    "gamePass": [
+      "PC Game Pass"
+    ],
+    "rating": {
+      "stars": null,
+      "count": null
+    },
+    "firstParty": false,
+    "lists": {
+      "topPaidRank": 11,
+      "mostPlayedRank": 17,
+      "onDealsList": true
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://www.xbox.com/th-TH/games/store/hela-of-mice-magic/9nmbdprkk1xf",
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "slug": "star-wars-galactic-racer-xbox",
+    "productId": "9MXDPXSRVML5",
+    "title": "STAR WARS: Galactic Racer™",
+    "publisher": "Secret Mode",
+    "developer": "Fuse Games",
+    "releaseDate": "2026-10-06",
+    "platforms": [
+      "Xbox Series X|S"
+    ],
+    "thai": {
+      "interface": false,
+      "audio": false,
+      "subtitles": false,
+      "languagesRaw": "อาหรับ, เยอรมัน, อังกฤษ (สหรัฐอเมริกา), อังกฤษ (สหราชอาณาจักร), สเปน (สเปน), สเปน (เม็กซิโก), ฝรั่งเศส, อิตาลี, ญี่ปุ่น, เกาหลี, โปแลนด์, โปรตุเกส (บราซิล), จีน (ประยุกต์), จีน (ดั้งเดิม), ตุรกี"
+    },
+    "price": {
+      "kind": "paid",
+      "amount": 2022,
+      "regular": null,
+      "discountPercent": null,
+      "saleEndsAt": null
+    },
+    "gamePass": [],
+    "rating": {
+      "stars": null,
+      "count": null
+    },
+    "firstParty": false,
+    "lists": {
+      "topPaidRank": 7,
+      "mostPlayedRank": null,
+      "onDealsList": false
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://www.xbox.com/th-TH/games/store/star-wars-galactic-racer/9mxdpxsrvml5",
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "slug": "gears-of-war-e-day",
+    "productId": "9N4PT8HGCDHQ",
+    "title": "Gears of War: E-Day",
+    "publisher": "Xbox Game Studios",
+    "developer": "The Coalition",
+    "releaseDate": "2026-10-06",
+    "platforms": [
+      "PC",
+      "Xbox Series X|S",
+      "Handheld"
+    ],
+    "thai": {
+      "interface": false,
+      "audio": false,
+      "subtitles": false,
+      "languagesRaw": "อาหรับ, เช็ก, ดัตช์, เยอรมัน, อังกฤษ (สหรัฐอเมริกา), สเปน (สเปน), สเปน (เม็กซิโก), ฟินแลนด์, ฝรั่งเศส, ฮังการี, อิตาลี, ญี่ปุ่น, เกาหลี, นอร์เวย์, โปแลนด์, โปรตุเกส (โปรตุเกส), โปรตุเกส (บราซิล), รัสเซีย, จีน (ประยุกต์), สวีเดน, จีน (ดั้งเดิม), ตุรกี"
+    },
+    "price": {
+      "kind": "paid",
+      "amount": 1399.3,
+      "regular": 1999,
+      "discountPercent": 30,
+      "saleEndsAt": "2026-12-17T09:59:59Z"
+    },
+    "gamePass": [
+      "PC Game Pass"
+    ],
+    "rating": {
+      "stars": 3.5,
+      "count": 8
+    },
+    "firstParty": true,
+    "lists": {
+      "topPaidRank": 24,
+      "mostPlayedRank": 7,
+      "onDealsList": true
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://www.xbox.com/th-TH/games/store/gears-of-war-e-day/9n4pt8hgcdhq",
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "slug": "forza-horizon-5-standard-edition",
+    "productId": "9NKX70BBCDRN",
+    "title": "Forza Horizon 5 Standard Edition",
+    "publisher": "Xbox Game Studios",
+    "developer": "Playground Games",
+    "releaseDate": "2021-11-08",
+    "platforms": [
+      "PC",
+      "Xbox One",
+      "Xbox Series X|S"
+    ],
+    "thai": {
+      "interface": null,
+      "audio": null,
+      "subtitles": null,
+      "languagesRaw": null
+    },
+    "price": {
+      "kind": "paid",
+      "amount": 839.6,
+      "regular": 2099,
+      "discountPercent": 60,
+      "saleEndsAt": "2027-01-07T09:59:59Z"
+    },
+    "gamePass": [
+      "PC Game Pass"
+    ],
+    "rating": {
+      "stars": 4.4,
+      "count": 343
+    },
+    "firstParty": true,
+    "lists": {
+      "topPaidRank": 12,
+      "mostPlayedRank": null,
+      "onDealsList": true
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://www.xbox.com/th-TH/games/store/forza-horizon-5-standard-edition/9nkx70bbcdrn",
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "slug": "hogwarts-legacy-xbox",
+    "productId": "9MT5NJ5W7B8Z",
+    "title": "Hogwarts Legacy",
+    "publisher": "Warner Bros. Games",
+    "developer": "Avalanche Software",
+    "releaseDate": "2025-09-29",
+    "platforms": [
+      "Xbox Series X|S",
+      "PC",
+      "Handheld"
+    ],
+    "thai": {
+      "interface": false,
+      "audio": false,
+      "subtitles": false,
+      "languagesRaw": "อาหรับ, ดัตช์, เยอรมัน, อังกฤษ (สหรัฐอเมริกา), สเปน (สเปน), สเปน (เม็กซิโก), ฝรั่งเศส, อิตาลี, ญี่ปุ่น, เกาหลี, โปแลนด์, โปรตุเกส (บราซิล), รัสเซีย, จีน (ประยุกต์), จีน (ดั้งเดิม)"
+    },
+    "price": {
+      "kind": "paid",
+      "amount": 2459,
+      "regular": null,
+      "discountPercent": null,
+      "saleEndsAt": null
+    },
+    "gamePass": [
+      "PC Game Pass"
+    ],
+    "rating": {
+      "stars": 3.7,
+      "count": 3
+    },
+    "firstParty": false,
+    "lists": {
+      "topPaidRank": null,
+      "mostPlayedRank": 8,
+      "onDealsList": false
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://www.xbox.com/th-TH/games/store/hogwarts-legacy/9mt5nj5w7b8z",
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "slug": "totally-reliable-delivery-service",
+    "productId": "9NZG72SH3H4W",
+    "title": "Totally Reliable Delivery Service",
+    "publisher": "Infogrames, Atari",
+    "developer": "We’re Five Games",
+    "releaseDate": "2020-04-01",
+    "platforms": [
+      "Xbox One",
+      "Xbox Series X|S",
+      "PC",
+      "Handheld"
+    ],
+    "thai": {
+      "interface": false,
+      "audio": false,
+      "subtitles": false,
+      "languagesRaw": "เยอรมัน, อังกฤษ (สหรัฐอเมริกา), สเปน (สเปน), ฝรั่งเศส, ญี่ปุ่น, เกาหลี, โปรตุเกส (โปรตุเกส), รัสเซีย, จีน (ประยุกต์)"
+    },
+    "price": {
+      "kind": "paid",
+      "amount": 51.9,
+      "regular": 519,
+      "discountPercent": 90,
+      "saleEndsAt": "2026-12-18T09:59:59Z"
+    },
+    "gamePass": [],
+    "rating": {
+      "stars": 3,
+      "count": 1
+    },
+    "firstParty": false,
+    "lists": {
+      "topPaidRank": 13,
+      "mostPlayedRank": null,
+      "onDealsList": true
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://www.xbox.com/th-TH/games/store/totally-reliable-delivery-service/9nzg72sh3h4w",
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "slug": "metro-last-light-redux",
+    "productId": "9NM5W1TDNQZ3",
+    "title": "METRO Last Light Redux",
+    "publisher": "Deep Silver",
+    "developer": "4A Games",
+    "releaseDate": "2019-12-12",
+    "platforms": [
+      "PC",
+      "Xbox Series X|S",
+      "Handheld"
+    ],
+    "thai": {
+      "interface": false,
+      "audio": false,
+      "subtitles": false,
+      "languagesRaw": "เช็ก, ดัตช์, เยอรมัน, อังกฤษ (สหรัฐอเมริกา), สเปน (สเปน), ฝรั่งเศส, อิตาลี, โปแลนด์, รัสเซีย"
+    },
+    "price": {
+      "kind": "paid",
+      "amount": 36.9,
+      "regular": 369,
+      "discountPercent": 90,
+      "saleEndsAt": "2026-12-17T09:59:59Z"
+    },
+    "gamePass": [],
+    "rating": {
+      "stars": 3,
+      "count": 1
+    },
+    "firstParty": false,
+    "lists": {
+      "topPaidRank": 14,
+      "mostPlayedRank": null,
+      "onDealsList": true
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://www.xbox.com/th-TH/games/store/metro-last-light-redux/9nm5w1tdnqz3",
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "slug": "arc-raiders-xbox",
+    "productId": "9NDF1F263RZ4",
+    "title": "ARC Raiders",
+    "publisher": "Embark Studios",
+    "developer": "Embark Studios",
+    "releaseDate": "2025-10-30",
+    "platforms": [
+      "PC",
+      "Xbox Series X|S",
+      "Handheld"
+    ],
+    "thai": {
+      "interface": null,
+      "audio": null,
+      "subtitles": null,
+      "languagesRaw": null
+    },
+    "price": {
+      "kind": "paid",
+      "amount": 524.5,
+      "regular": 1049,
+      "discountPercent": 50,
+      "saleEndsAt": "2027-01-07T09:59:59Z"
+    },
+    "gamePass": [
+      "PC Game Pass"
+    ],
+    "rating": {
+      "stars": 5,
+      "count": 3
+    },
+    "firstParty": false,
+    "lists": {
+      "topPaidRank": null,
+      "mostPlayedRank": 10,
+      "onDealsList": false
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://www.xbox.com/th-TH/games/store/arc-raiders/9ndf1f263rz4",
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "slug": "hogwarts-legacy-digital-deluxe-edition",
+    "productId": "9MW10GX140N1",
+    "title": "Hogwarts Legacy: Digital Deluxe Edition",
+    "publisher": "Warner Bros. Games",
+    "developer": "Avalanche Software",
+    "releaseDate": "2023-02-06",
+    "platforms": [
+      "Xbox One",
+      "Xbox Series X|S",
+      "PC"
+    ],
+    "thai": {
+      "interface": null,
+      "audio": null,
+      "subtitles": null,
+      "languagesRaw": null
+    },
+    "price": {
+      "kind": "paid",
+      "amount": 279.9,
+      "regular": 2799,
+      "discountPercent": 90,
+      "saleEndsAt": "2026-12-17T09:59:59Z"
+    },
+    "gamePass": [],
+    "rating": {
+      "stars": 3.7,
+      "count": 3
+    },
+    "firstParty": false,
+    "lists": {
+      "topPaidRank": 16,
+      "mostPlayedRank": null,
+      "onDealsList": true
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://www.xbox.com/th-TH/games/store/hogwarts-legacy-digital-deluxe-edition/9mw10gx140n1",
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "slug": "marvel-rivals-xbox",
+    "productId": "9N8PMW7QMD3D",
+    "title": "Marvel Rivals",
+    "publisher": "NetEase Games",
+    "developer": "NetEase Games",
+    "releaseDate": "2024-12-06",
+    "platforms": [
+      "Xbox Series X|S"
+    ],
+    "thai": {
+      "interface": false,
+      "audio": false,
+      "subtitles": false,
+      "languagesRaw": "เยอรมัน, อังกฤษ (สหรัฐอเมริกา), อังกฤษ (สหราชอาณาจักร), สเปน (สเปน), ฝรั่งเศส, อิตาลี, ญี่ปุ่น, เกาหลี, โปรตุเกส (โปรตุเกส), จีน (ประยุกต์), จีน (ดั้งเดิม)"
+    },
+    "price": {
+      "kind": "free"
+    },
+    "gamePass": [],
+    "rating": {
+      "stars": null,
+      "count": null
+    },
+    "firstParty": false,
+    "lists": {
+      "topPaidRank": null,
+      "mostPlayedRank": 11,
+      "onDealsList": false
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://www.xbox.com/th-TH/games/store/marvel-rivals/9n8pmw7qmd3d",
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "slug": "among-us",
+    "productId": "9NG07QJNK38J",
+    "title": "Among Us",
+    "publisher": "Innersloth",
+    "developer": "Innersloth",
+    "releaseDate": "2021-12-14",
+    "platforms": [
+      "PC",
+      "Xbox One",
+      "Xbox Series X|S",
+      "Handheld"
+    ],
+    "thai": {
+      "interface": false,
+      "audio": false,
+      "subtitles": false,
+      "languagesRaw": "ดัตช์, เยอรมัน, อังกฤษ (สหรัฐอเมริกา), อังกฤษ (สหราชอาณาจักร), สเปน (สเปน), สเปน (เม็กซิโก), ฝรั่งเศส, อิตาลี, ญี่ปุ่น, เกาหลี, โปรตุเกส (โปรตุเกส), โปรตุเกส (บราซิล), รัสเซีย, จีน (ประยุกต์), จีน (ดั้งเดิม)"
+    },
+    "price": {
+      "kind": "paid",
+      "amount": 104.4,
+      "regular": 174,
+      "discountPercent": 40,
+      "saleEndsAt": "2027-01-07T09:59:59Z"
+    },
+    "gamePass": [
+      "PC Game Pass"
+    ],
+    "rating": {
+      "stars": 3.6,
+      "count": 45
+    },
+    "firstParty": false,
+    "lists": {
+      "topPaidRank": 18,
+      "mostPlayedRank": null,
+      "onDealsList": true
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://www.xbox.com/th-TH/games/store/among-us/9ng07qjnk38j",
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "slug": "final-fantasy-vii-rebirth-xbox",
+    "productId": "9NP9F7WWKRP1",
+    "title": "FINAL FANTASY VII REBIRTH",
+    "publisher": "SQUARE ENIX",
+    "developer": "SQUARE ENIX CO., LTD.",
+    "releaseDate": "2026-06-02",
+    "platforms": [
+      "Xbox Series X|S",
+      "PC",
+      "Handheld"
+    ],
+    "thai": {
+      "interface": false,
+      "audio": false,
+      "subtitles": false,
+      "languagesRaw": "เยอรมัน, อังกฤษ (สหรัฐอเมริกา), สเปน (สเปน), สเปน (เม็กซิโก), ฝรั่งเศส, อิตาลี, ญี่ปุ่น, เกาหลี, โปรตุเกส (บราซิล), จีน (ประยุกต์), จีน (ดั้งเดิม)"
+    },
+    "price": {
+      "kind": "paid",
+      "amount": 253.65,
+      "regular": 1691,
+      "discountPercent": 85,
+      "saleEndsAt": "2026-12-17T09:59:59Z"
+    },
+    "gamePass": [],
+    "rating": {
+      "stars": 5,
+      "count": 1
+    },
+    "firstParty": false,
+    "lists": {
+      "topPaidRank": 19,
+      "mostPlayedRank": 31,
+      "onDealsList": true
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://www.xbox.com/th-TH/games/store/final-fantasy-vii-rebirth/9np9f7wwkrp1",
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "slug": "hollow-knight-silksong-xbox",
+    "productId": "9N116V0599HB",
+    "title": "Hollow Knight: Silksong",
+    "publisher": "Team Cherry",
+    "developer": "Team Cherry",
+    "releaseDate": "2025-09-04",
+    "platforms": [
+      "PC",
+      "Xbox One",
+      "Xbox Series X|S",
+      "Handheld"
+    ],
+    "thai": {
+      "interface": false,
+      "audio": false,
+      "subtitles": false,
+      "languagesRaw": "เยอรมัน, อังกฤษ (สหรัฐอเมริกา), อังกฤษ (สหราชอาณาจักร), สเปน (สเปน), ฝรั่งเศส, อิตาลี, ญี่ปุ่น, เกาหลี, โปรตุเกส (บราซิล), รัสเซีย, จีน (ประยุกต์)"
+    },
+    "price": {
+      "kind": "paid",
+      "amount": 400,
+      "regular": null,
+      "discountPercent": null,
+      "saleEndsAt": null
+    },
+    "gamePass": [
+      "PC Game Pass"
+    ],
+    "rating": {
+      "stars": 3.3,
+      "count": 30
+    },
+    "firstParty": false,
+    "lists": {
+      "topPaidRank": 22,
+      "mostPlayedRank": 13,
+      "onDealsList": false
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://www.xbox.com/th-TH/games/store/hollow-knight-silksong/9n116v0599hb",
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "slug": "a-game-about-digging-a-hole",
+    "productId": "9NGLST31DG26",
+    "title": "A Game About Digging A Hole™",
+    "publisher": "rokaplay",
+    "developer": "DoubleBee, Mi'pu'mi Games",
+    "releaseDate": "2025-12-09",
+    "platforms": [
+      "PC",
+      "Xbox One",
+      "Xbox Series X|S",
+      "Handheld"
+    ],
+    "thai": {
+      "interface": false,
+      "audio": false,
+      "subtitles": false,
+      "languagesRaw": "เยอรมัน, อังกฤษ (สหรัฐอเมริกา), สเปน (สเปน), ฝรั่งเศส, อิตาลี, ญี่ปุ่น, เกาหลี, โปแลนด์, โปรตุเกส (บราซิล), รัสเซีย, จีน (ประยุกต์)"
+    },
+    "price": {
+      "kind": "paid",
+      "amount": 87,
+      "regular": 174,
+      "discountPercent": 50,
+      "saleEndsAt": "2026-12-19T09:59:59Z"
+    },
+    "gamePass": [],
+    "rating": {
+      "stars": 4,
+      "count": 3
+    },
+    "firstParty": false,
+    "lists": {
+      "topPaidRank": 20,
+      "mostPlayedRank": null,
+      "onDealsList": true
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://www.xbox.com/th-TH/games/store/a-game-about-digging-a-hole/9nglst31dg26",
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "slug": "call-of-duty-modern-warfare-ii",
+    "productId": "9N872NBW5XG5",
+    "title": "Call of Duty®: Modern Warfare® II",
+    "publisher": "Activision Publishing Inc.",
+    "developer": null,
+    "releaseDate": "2025-07-21",
+    "platforms": [
+      "Xbox One",
+      "Xbox Series X|S",
+      "PC",
+      "Handheld"
+    ],
+    "thai": {
+      "interface": null,
+      "audio": null,
+      "subtitles": null,
+      "languagesRaw": null
+    },
+    "price": {
+      "kind": "free"
+    },
+    "gamePass": [
+      "PC Game Pass"
+    ],
+    "rating": {
+      "stars": 4.4,
+      "count": 13
+    },
+    "firstParty": false,
+    "lists": {
+      "topPaidRank": null,
+      "mostPlayedRank": 14,
+      "onDealsList": false
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://www.xbox.com/th-TH/games/store/call-of-duty-modern-warfare-ii/9n872nbw5xg5",
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "slug": "whos-your-daddy",
+    "productId": "9NG3C8RL2SLN",
+    "title": "Who's Your Daddy?!",
+    "publisher": "Evil Tortilla Games Incorporated",
+    "developer": "Evil Tortilla Games Incorporated",
+    "releaseDate": "2024-09-12",
+    "platforms": [
+      "Xbox One",
+      "Xbox Series X|S",
+      "PC"
+    ],
+    "thai": {
+      "interface": false,
+      "audio": false,
+      "subtitles": false,
+      "languagesRaw": "อังกฤษ (สหรัฐอเมริกา)"
+    },
+    "price": {
+      "kind": "paid",
+      "amount": 115.17,
+      "regular": 349,
+      "discountPercent": 67,
+      "saleEndsAt": "2027-01-07T09:59:59Z"
+    },
+    "gamePass": [],
+    "rating": {
+      "stars": 5,
+      "count": 1
+    },
+    "firstParty": false,
+    "lists": {
+      "topPaidRank": 23,
+      "mostPlayedRank": null,
+      "onDealsList": true
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://www.xbox.com/th-TH/games/store/whos-your-daddy/9ng3c8rl2sln",
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "slug": "a-game-about-digging-a-hole-together",
+    "productId": "9NB9DVK9HXVF",
+    "title": "A Game About Digging A Hole™ Together",
+    "publisher": "rokaplay",
+    "developer": "Mi'pu'mi Games",
+    "releaseDate": "2026-12-04",
+    "platforms": [
+      "Xbox Series X|S",
+      "PC",
+      "Handheld"
+    ],
+    "thai": {
+      "interface": false,
+      "audio": false,
+      "subtitles": false,
+      "languagesRaw": "เยอรมัน, อังกฤษ (สหรัฐอเมริกา), สเปน (สเปน), ฝรั่งเศส, อิตาลี, ญี่ปุ่น, เกาหลี, โปแลนด์, โปรตุเกส (บราซิล), รัสเซีย, จีน (ประยุกต์), จีน (ดั้งเดิม)"
+    },
+    "price": {
+      "kind": "paid",
+      "amount": 125,
+      "regular": null,
+      "discountPercent": null,
+      "saleEndsAt": null
+    },
+    "gamePass": [
+      "PC Game Pass"
+    ],
+    "rating": {
+      "stars": null,
+      "count": null
+    },
+    "firstParty": false,
+    "lists": {
+      "topPaidRank": 15,
+      "mostPlayedRank": null,
+      "onDealsList": false
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://www.xbox.com/th-TH/games/store/a-game-about-digging-a-hole-together/9nb9dvk9hxvf",
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "slug": "final-fantasy-vii-remake-intergrade-xbox",
+    "productId": "9NRQVQ7ZRM7Z",
+    "title": "FINAL FANTASY VII REMAKE INTERGRADE",
+    "publisher": "SQUARE ENIX",
+    "developer": "SQUARE ENIX CO., LTD.",
+    "releaseDate": "2026-01-21",
+    "platforms": [
+      "PC",
+      "Xbox Series X|S",
+      "Handheld"
+    ],
+    "thai": {
+      "interface": false,
+      "audio": false,
+      "subtitles": false,
+      "languagesRaw": "เยอรมัน, อังกฤษ (สหรัฐอเมริกา), สเปน (สเปน), สเปน (เม็กซิโก), ฝรั่งเศส, อิตาลี, ญี่ปุ่น, เกาหลี, โปรตุเกส (บราซิล), จีน (ประยุกต์), จีน (ดั้งเดิม)"
+    },
+    "price": {
+      "kind": "paid",
+      "amount": 278.2,
+      "regular": 1391,
+      "discountPercent": 80,
+      "saleEndsAt": "2026-12-17T09:59:59Z"
+    },
+    "gamePass": [
+      "PC Game Pass"
+    ],
+    "rating": {
+      "stars": 5,
+      "count": 2
+    },
+    "firstParty": false,
+    "lists": {
+      "topPaidRank": 48,
+      "mostPlayedRank": 15,
+      "onDealsList": true
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://www.xbox.com/th-TH/games/store/final-fantasy-vii-remake-intergrade/9nrqvq7zrm7z",
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "slug": "ark-survival-ascended",
+    "productId": "9P33VJGVPHVP",
+    "title": "ARK: Survival Ascended",
+    "publisher": "Studio Wildcard",
+    "developer": "Studio Wildcard, Grove Street Games",
+    "releaseDate": "2023-11-21",
+    "platforms": [
+      "Xbox Series X|S",
+      "PC",
+      "Handheld"
+    ],
+    "thai": {
+      "interface": false,
+      "audio": false,
+      "subtitles": false,
+      "languagesRaw": "เดนมาร์ก, ดัตช์, เยอรมัน, สเปน (สเปน), ฝรั่งเศส, อิตาลี, ญี่ปุ่น, เกาหลี, โปรตุเกส (บราซิล), รัสเซีย, จีน (ประยุกต์), จีน (ดั้งเดิม), ตุรกี"
+    },
+    "price": {
+      "kind": "paid",
+      "amount": 368.58,
+      "regular": 1474.32,
+      "discountPercent": 75,
+      "saleEndsAt": "2026-12-17T09:59:59Z"
+    },
+    "gamePass": [
+      "PC Game Pass"
+    ],
+    "rating": {
+      "stars": 2.7,
+      "count": 10
+    },
+    "firstParty": false,
+    "lists": {
+      "topPaidRank": 25,
+      "mostPlayedRank": null,
+      "onDealsList": true
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://www.xbox.com/th-TH/games/store/ark-survival-ascended/9p33vjgvphvp",
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "slug": "bunker-tidy-up",
+    "productId": "9N99D6T8ZG7G",
+    "title": "Bunker Tidy Up",
+    "publisher": "PlayWay S.A.",
+    "developer": "Tovarishch Games / Console Labs S.A.",
+    "releaseDate": "2026-11-27",
+    "platforms": [
+      "PC",
+      "Xbox One",
+      "Xbox Series X|S",
+      "Handheld"
+    ],
+    "thai": {
+      "interface": false,
+      "audio": false,
+      "subtitles": false,
+      "languagesRaw": "เยอรมัน, อังกฤษ (สหรัฐอเมริกา), สเปน (สเปน), สเปน (เม็กซิโก), ฝรั่งเศส, อิตาลี, ญี่ปุ่น, เกาหลี, โปแลนด์, โปรตุเกส (โปรตุเกส), โปรตุเกส (บราซิล), รัสเซีย, จีน (ประยุกต์), จีน (ดั้งเดิม), ตุรกี"
+    },
+    "price": {
+      "kind": "paid",
+      "amount": 174,
+      "regular": null,
+      "discountPercent": null,
+      "saleEndsAt": null
+    },
+    "gamePass": [],
+    "rating": {
+      "stars": null,
+      "count": null
+    },
+    "firstParty": false,
+    "lists": {
+      "topPaidRank": 17,
+      "mostPlayedRank": null,
+      "onDealsList": false
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://www.xbox.com/th-TH/games/store/bunker-tidy-up/9n99d6t8zg7g",
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "slug": "dragon-ball-xenoverse-2-deluxe-edition",
+    "productId": "C4VHLVCM017T",
+    "title": "DRAGON BALL XENOVERSE 2 - Deluxe Edition",
+    "publisher": "Bandai Namco Entertainment Inc.",
+    "developer": "Dimps",
+    "releaseDate": "2016-10-25",
+    "platforms": [
+      "Xbox One",
+      "Xbox Series X|S",
+      "PC"
+    ],
+    "thai": {
+      "interface": null,
+      "audio": null,
+      "subtitles": null,
+      "languagesRaw": null
+    },
+    "price": {
+      "kind": "paid",
+      "amount": 278,
+      "regular": 1390,
+      "discountPercent": 80,
+      "saleEndsAt": "2026-12-17T09:59:59Z"
+    },
+    "gamePass": [],
+    "rating": {
+      "stars": 5,
+      "count": 1
+    },
+    "firstParty": false,
+    "lists": {
+      "topPaidRank": 26,
+      "mostPlayedRank": null,
+      "onDealsList": true
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://www.xbox.com/th-TH/games/store/dragon-ball-xenoverse-2-deluxe-edition/c4vhlvcm017t",
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "slug": "bioshock-legacy-edition",
+    "productId": "BNCBCS5RJWH7",
+    "title": "BioShock: Legacy Edition",
+    "publisher": "2K",
+    "developer": "Blind Squirrel Games",
+    "releaseDate": "2016-09-13",
+    "platforms": [
+      "Xbox One",
+      "Xbox Series X|S",
+      "PC",
+      "Handheld"
+    ],
+    "thai": {
+      "interface": null,
+      "audio": null,
+      "subtitles": null,
+      "languagesRaw": null
+    },
+    "price": {
+      "kind": "paid",
+      "amount": 129.15,
+      "regular": 369,
+      "discountPercent": 65,
+      "saleEndsAt": "2027-01-07T09:59:59Z"
+    },
+    "gamePass": [
+      "PC Game Pass"
+    ],
+    "rating": {
+      "stars": null,
+      "count": null
+    },
+    "firstParty": false,
+    "lists": {
+      "topPaidRank": null,
+      "mostPlayedRank": 18,
+      "onDealsList": false
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://www.xbox.com/th-TH/games/store/bioshock-legacy-edition/bncbcs5rjwh7",
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "slug": "metro-2033-redux",
+    "productId": "9NQ387M27TMV",
+    "title": "METRO 2033 Redux",
+    "publisher": "Deep Silver",
+    "developer": "4A Games",
+    "releaseDate": "2019-11-07",
+    "platforms": [
+      "PC",
+      "Xbox Series X|S",
+      "Handheld"
+    ],
+    "thai": {
+      "interface": null,
+      "audio": null,
+      "subtitles": null,
+      "languagesRaw": null
+    },
+    "price": {
+      "kind": "paid",
+      "amount": 36.9,
+      "regular": 369,
+      "discountPercent": 90,
+      "saleEndsAt": "2026-12-17T09:59:59Z"
+    },
+    "gamePass": [],
+    "rating": {
+      "stars": 5,
+      "count": 1
+    },
+    "firstParty": false,
+    "lists": {
+      "topPaidRank": 27,
+      "mostPlayedRank": null,
+      "onDealsList": true
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://www.xbox.com/th-TH/games/store/metro-2033-redux/9nq387m27tmv",
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "slug": "007-first-light",
+    "productId": "9PN198B459VB",
+    "title": "007 First Light",
+    "publisher": "IO Interactive A/S",
+    "developer": "IO Interactive A/S",
+    "releaseDate": null,
+    "platforms": [
+      "Xbox Series X|S",
+      "PC",
+      "Handheld"
+    ],
+    "thai": {
+      "interface": false,
+      "audio": false,
+      "subtitles": false,
+      "languagesRaw": "เยอรมัน, อังกฤษ (สหราชอาณาจักร), สเปน (สเปน), สเปน (เม็กซิโก), ฝรั่งเศส, อิตาลี, ญี่ปุ่น, เกาหลี, โปแลนด์, โปรตุเกส (บราซิล), รัสเซีย, จีน (ประยุกต์), จีน (ดั้งเดิม), ตุรกี"
+    },
+    "price": null,
+    "gamePass": [],
+    "rating": {
+      "stars": null,
+      "count": null
+    },
+    "firstParty": false,
+    "lists": {
+      "topPaidRank": null,
+      "mostPlayedRank": 19,
+      "onDealsList": false
+    },
+    "status": "ok",
+    "note": "หน้าไม่แสดงราคาซื้อ",
+    "sourceUrl": "https://www.xbox.com/th-TH/games/store/007-first-light/9pn198b459vb",
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "slug": "the-exit-8",
+    "productId": "9MWLQQK52CPP",
+    "title": "The Exit 8",
+    "publisher": "PLAYISM",
+    "developer": "KOTAKE CREATE",
+    "releaseDate": "2025-01-09",
+    "platforms": [
+      "Xbox Series X|S"
+    ],
+    "thai": {
+      "interface": false,
+      "audio": false,
+      "subtitles": false,
+      "languagesRaw": "เยอรมัน, อังกฤษ (สหรัฐอเมริกา), อังกฤษ (สหราชอาณาจักร), สเปน (สเปน), ฝรั่งเศส, อิตาลี, ญี่ปุ่น, เกาหลี, โปรตุเกส (โปรตุเกส), จีน (ประยุกต์), จีน (ดั้งเดิม)"
+    },
+    "price": {
+      "kind": "paid",
+      "amount": 97.3,
+      "regular": 139,
+      "discountPercent": 30,
+      "saleEndsAt": "2026-12-17T09:59:59Z"
+    },
+    "gamePass": [],
+    "rating": {
+      "stars": null,
+      "count": null
+    },
+    "firstParty": false,
+    "lists": {
+      "topPaidRank": 28,
+      "mostPlayedRank": null,
+      "onDealsList": true
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://www.xbox.com/th-TH/games/store/the-exit-8/9mwlqqk52cpp",
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "slug": "gang-beasts",
+    "productId": "BPQZT43FWD49",
+    "title": "Gang Beasts",
+    "publisher": "Boneloaf",
+    "developer": "Boneloaf, Rocket Science",
+    "releaseDate": "2019-03-27",
+    "platforms": [
+      "Xbox One",
+      "Xbox Series X|S",
+      "PC",
+      "Handheld"
+    ],
+    "thai": {
+      "interface": false,
+      "audio": false,
+      "subtitles": false,
+      "languagesRaw": "เยอรมัน, อังกฤษ (สหรัฐอเมริกา), อังกฤษ (สหราชอาณาจักร), สเปน (สเปน), ฝรั่งเศส, อิตาลี, ญี่ปุ่น, เกาหลี, โปรตุเกส (บราซิล), จีน (ประยุกต์), จีน (ดั้งเดิม)"
+    },
+    "price": {
+      "kind": "paid",
+      "amount": 159.6,
+      "regular": 399,
+      "discountPercent": 60,
+      "saleEndsAt": "2027-01-07T09:59:59Z"
+    },
+    "gamePass": [
+      "PC Game Pass"
+    ],
+    "rating": {
+      "stars": 2.8,
+      "count": 9
+    },
+    "firstParty": false,
+    "lists": {
+      "topPaidRank": null,
+      "mostPlayedRank": 20,
+      "onDealsList": false
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://www.xbox.com/th-TH/games/store/gang-beasts/bpqzt43fwd49",
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "slug": "final-fantasy-vii-rebirth-digital-deluxe-edition",
+    "productId": "9P83GXG3SMZM",
+    "title": "FINAL FANTASY VII REBIRTH Digital Deluxe Edition",
+    "publisher": "SQUARE ENIX",
+    "developer": "SQUARE ENIX CO., LTD.",
+    "releaseDate": "2026-06-03",
+    "platforms": [
+      "Xbox One",
+      "Xbox Series X|S",
+      "PC"
+    ],
+    "thai": {
+      "interface": false,
+      "audio": false,
+      "subtitles": false,
+      "languagesRaw": "เยอรมัน, อังกฤษ (สหรัฐอเมริกา), สเปน (สเปน), สเปน (เม็กซิโก), ฝรั่งเศส, อิตาลี, ญี่ปุ่น, เกาหลี, โปรตุเกส (บราซิล), จีน (ประยุกต์), จีน (ดั้งเดิม)"
+    },
+    "price": {
+      "kind": "paid",
+      "amount": 355.65,
+      "regular": 2371,
+      "discountPercent": 85,
+      "saleEndsAt": "2026-12-17T09:59:59Z"
+    },
+    "gamePass": [],
+    "rating": {
+      "stars": 5,
+      "count": 1
+    },
+    "firstParty": false,
+    "lists": {
+      "topPaidRank": 29,
+      "mostPlayedRank": null,
+      "onDealsList": true
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://www.xbox.com/th-TH/games/store/final-fantasy-vii-rebirth-digital-deluxe-edition/9p83gxg3smzm",
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "slug": "mortal-kombat-11",
+    "productId": "BTC0L0BW6LWC",
+    "title": "Mortal Kombat 11",
+    "publisher": "Warner Bros. Games",
+    "developer": "NetherRealm Studios",
+    "releaseDate": "2019-04-23",
+    "platforms": [
+      "Xbox One",
+      "Xbox Series X|S",
+      "PC",
+      "Handheld"
+    ],
+    "thai": {
+      "interface": false,
+      "audio": false,
+      "subtitles": false,
+      "languagesRaw": "เยอรมัน, อังกฤษ (สหรัฐอเมริกา), สเปน (สเปน), สเปน (เม็กซิโก), ฝรั่งเศส, อิตาลี, โปแลนด์, โปรตุเกส (บราซิล), รัสเซีย"
+    },
+    "price": {
+      "kind": "paid",
+      "amount": 1759,
+      "regular": null,
+      "discountPercent": null,
+      "saleEndsAt": null
+    },
+    "gamePass": [],
+    "rating": {
+      "stars": 4.1,
+      "count": 14
+    },
+    "firstParty": false,
+    "lists": {
+      "topPaidRank": null,
+      "mostPlayedRank": 21,
+      "onDealsList": false
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://www.xbox.com/th-TH/games/store/mortal-kombat-11/btc0l0bw6lwc",
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "slug": "minecraft-dungeons-ii-xbox",
+    "productId": "9PM3J18QM4Q3",
+    "title": "Minecraft Dungeons II",
+    "publisher": "Xbox Game Studios",
+    "developer": "Mojang Studios / ‪Double Eleven Limited",
+    "releaseDate": "9998-12-30",
+    "platforms": [
+      "PC",
+      "Xbox Series X|S"
+    ],
+    "thai": {
+      "interface": false,
+      "audio": false,
+      "subtitles": false,
+      "languagesRaw": "ดัตช์, เยอรมัน, อังกฤษ (สหรัฐอเมริกา), อังกฤษ (สหราชอาณาจักร), สเปน (สเปน), สเปน (เม็กซิโก), ฝรั่งเศส, อิตาลี, ญี่ปุ่น, เกาหลี, โปแลนด์, โปรตุเกส (บราซิล), รัสเซีย, จีน (ประยุกต์), สวีเดน, จีน (ดั้งเดิม), ตุรกี"
+    },
+    "price": {
+      "kind": "paid",
+      "amount": 602.33,
+      "regular": 899,
+      "discountPercent": 33,
+      "saleEndsAt": "2026-12-28T07:59:59Z"
+    },
+    "gamePass": [
+      "PC Game Pass"
+    ],
+    "rating": {
+      "stars": 4,
+      "count": 3
+    },
+    "firstParty": true,
+    "lists": {
+      "topPaidRank": 30,
+      "mostPlayedRank": null,
+      "onDealsList": true
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://www.xbox.com/th-TH/games/store/minecraft-dungeons-ii/9pm3j18qm4q3",
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "slug": "call-of-duty-modern-warfare-iii",
+    "productId": "9PMFDKG5F9R7",
+    "title": "Call of Duty®: Modern Warfare® III",
+    "publisher": "Activision Publishing Inc.",
+    "developer": null,
+    "releaseDate": "2025-07-21",
+    "platforms": [
+      "Xbox One",
+      "Xbox Series X|S",
+      "PC",
+      "Handheld"
+    ],
+    "thai": {
+      "interface": null,
+      "audio": null,
+      "subtitles": null,
+      "languagesRaw": null
+    },
+    "price": {
+      "kind": "free"
+    },
+    "gamePass": [
+      "PC Game Pass"
+    ],
+    "rating": {
+      "stars": 4.4,
+      "count": 11
+    },
+    "firstParty": false,
+    "lists": {
+      "topPaidRank": null,
+      "mostPlayedRank": 22,
+      "onDealsList": false
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://www.xbox.com/th-TH/games/store/call-of-duty-modern-warfare-iii/9pmfdkg5f9r7",
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "slug": "forza-horizon-6-premium-edition",
+    "productId": "9N4XW3N02MNJ",
+    "title": "Forza Horizon 6 Premium Edition",
+    "publisher": "Xbox Game Studios",
+    "developer": "Playground Games",
+    "releaseDate": "2026-05-20",
+    "platforms": [
+      "PC",
+      "Xbox Series X|S"
+    ],
+    "thai": {
+      "interface": null,
+      "audio": null,
+      "subtitles": null,
+      "languagesRaw": null
+    },
+    "price": {
+      "kind": "paid",
+      "amount": 2625,
+      "regular": 3500,
+      "discountPercent": 25,
+      "saleEndsAt": "2027-01-07T09:59:59Z"
+    },
+    "gamePass": [],
+    "rating": {
+      "stars": 4.4,
+      "count": 27
+    },
+    "firstParty": true,
+    "lists": {
+      "topPaidRank": 32,
+      "mostPlayedRank": null,
+      "onDealsList": true
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://www.xbox.com/th-TH/games/store/forza-horizon-6-premium-edition/9n4xw3n02mnj",
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "slug": "war-thunder",
+    "productId": "BX1DTCBD1HXJ",
+    "title": "War Thunder",
+    "publisher": "Gaijin Distribution Kft",
+    "developer": "Gaijin Distribution Kft",
+    "releaseDate": "2018-10-23",
+    "platforms": [
+      "PC",
+      "Xbox One",
+      "Xbox Series X|S",
+      "Handheld"
+    ],
+    "thai": {
+      "interface": false,
+      "audio": false,
+      "subtitles": false,
+      "languagesRaw": "เยอรมัน, อังกฤษ (สหรัฐอเมริกา), สเปน (สเปน), ฝรั่งเศส, อิตาลี, เกาหลี, โปแลนด์, โปรตุเกส (โปรตุเกส), รัสเซีย, จีน (ประยุกต์), ตุรกี"
+    },
+    "price": {
+      "kind": "free"
+    },
+    "gamePass": [
+      "PC Game Pass"
+    ],
+    "rating": {
+      "stars": 4.8,
+      "count": 28
+    },
+    "firstParty": false,
+    "lists": {
+      "topPaidRank": null,
+      "mostPlayedRank": 23,
+      "onDealsList": false
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://www.xbox.com/th-TH/games/store/war-thunder/bx1dtcbd1hxj",
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "slug": "forza-horizon-5-premium-edition",
+    "productId": "9MTLKM2DJMZ2",
+    "title": "Forza Horizon 5 Premium Edition",
+    "publisher": "Xbox Game Studios",
+    "developer": "Playground Games",
+    "releaseDate": "2021-11-04",
+    "platforms": [
+      "Xbox One",
+      "Xbox Series X|S",
+      "PC"
+    ],
+    "thai": {
+      "interface": null,
+      "audio": null,
+      "subtitles": null,
+      "languagesRaw": null
+    },
+    "price": {
+      "kind": "paid",
+      "amount": 1399.6,
+      "regular": 3499,
+      "discountPercent": 60,
+      "saleEndsAt": "2027-01-07T09:59:59Z"
+    },
+    "gamePass": [],
+    "rating": {
+      "stars": 4.4,
+      "count": 328
+    },
+    "firstParty": true,
+    "lists": {
+      "topPaidRank": 33,
+      "mostPlayedRank": null,
+      "onDealsList": true
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://www.xbox.com/th-TH/games/store/forza-horizon-5-premium-edition/9mtlkm2djmz2",
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "slug": "forza-horizon-4",
+    "productId": "9PNQKHFLD2WQ",
+    "title": "Forza Horizon 4",
+    "publisher": "Microsoft Studios",
+    "developer": "Playground Games",
+    "releaseDate": null,
+    "platforms": [
+      "Xbox One",
+      "Xbox Series X|S",
+      "PC",
+      "Handheld"
+    ],
+    "thai": {
+      "interface": false,
+      "audio": false,
+      "subtitles": false,
+      "languagesRaw": "เช็ก, เยอรมัน, อังกฤษ (สหรัฐอเมริกา), อังกฤษ (สหราชอาณาจักร), สเปน (สเปน), สเปน (เม็กซิโก), ฝรั่งเศส, ฮังการี, อิตาลี, ญี่ปุ่น, เกาหลี, โปแลนด์, โปรตุเกส (บราซิล), รัสเซีย, จีน (ประยุกต์), จีน (ดั้งเดิม), ตุรกี"
+    },
+    "price": null,
+    "gamePass": [],
+    "rating": {
+      "stars": 4.5,
+      "count": 109
+    },
+    "firstParty": true,
+    "lists": {
+      "topPaidRank": null,
+      "mostPlayedRank": 24,
+      "onDealsList": false
+    },
+    "status": "ok",
+    "note": "หน้าไม่แสดงราคาซื้อ",
+    "sourceUrl": "https://www.xbox.com/th-TH/games/store/forza-horizon-4/9pnqkhfld2wq",
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "slug": "starlit-kart-racing",
+    "productId": "9PP6RNF7V71T",
+    "title": "Starlit Kart Racing",
+    "publisher": "Rockhead Studios",
+    "developer": "Rockhead Studios",
+    "releaseDate": "2022-09-01",
+    "platforms": [
+      "Xbox One",
+      "Xbox Series X|S"
+    ],
+    "thai": {
+      "interface": null,
+      "audio": null,
+      "subtitles": null,
+      "languagesRaw": null
+    },
+    "price": {
+      "kind": "free"
+    },
+    "gamePass": [],
+    "rating": {
+      "stars": null,
+      "count": null
+    },
+    "firstParty": false,
+    "lists": {
+      "topPaidRank": null,
+      "mostPlayedRank": 25,
+      "onDealsList": false
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://www.xbox.com/th-TH/games/store/starlit-kart-racing/9pp6rnf7v71t",
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "slug": "sea-of-thieves-2026-edition-xbox",
+    "productId": "9P2N57MC619K",
+    "title": "Sea of Thieves: 2026 Edition",
+    "publisher": "Microsoft Studios",
+    "developer": "Rare Ltd",
+    "releaseDate": "2017-10-04",
+    "platforms": [
+      "Xbox One",
+      "Xbox Series X|S",
+      "PC",
+      "Handheld"
+    ],
+    "thai": {
+      "interface": true,
+      "audio": false,
+      "subtitles": true,
+      "languagesRaw": "เยอรมัน, อังกฤษ (สหรัฐอเมริกา), อังกฤษ (สหราชอาณาจักร), สเปน (สเปน), สเปน (เม็กซิโก), ฝรั่งเศส, อิตาลี, ญี่ปุ่น, เกาหลี, โปแลนด์, โปรตุเกส (บราซิล), รัสเซีย, จีน (ประยุกต์), ไทย, จีน (ดั้งเดิม), ตุรกี"
+    },
+    "price": {
+      "kind": "paid",
+      "amount": 335,
+      "regular": 1340,
+      "discountPercent": 75,
+      "saleEndsAt": "2026-12-17T09:59:59Z"
+    },
+    "gamePass": [
+      "PC Game Pass"
+    ],
+    "rating": {
+      "stars": 4.3,
+      "count": 45
+    },
+    "firstParty": true,
+    "lists": {
+      "topPaidRank": 35,
+      "mostPlayedRank": null,
+      "onDealsList": true
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://www.xbox.com/th-TH/games/store/sea-of-thieves-2026-edition/9p2n57mc619k",
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "slug": "mortal-kombat-1",
+    "productId": "9N7271QN4SGB",
+    "title": "Mortal Kombat™ 1",
+    "publisher": "Warner Bros. Games",
+    "developer": "NetherRealm Studios",
+    "releaseDate": "2023-09-18",
+    "platforms": [
+      "Xbox Series X|S",
+      "PC",
+      "Handheld"
+    ],
+    "thai": {
+      "interface": false,
+      "audio": false,
+      "subtitles": false,
+      "languagesRaw": "เยอรมัน, อังกฤษ (สหรัฐอเมริกา), สเปน (สเปน), สเปน (เม็กซิโก), ฝรั่งเศส, อิตาลี, โปแลนด์, โปรตุเกส (บราซิล), รัสเซีย"
+    },
+    "price": {
+      "kind": "paid",
+      "amount": 1759,
+      "regular": null,
+      "discountPercent": null,
+      "saleEndsAt": null
+    },
+    "gamePass": [
+      "PC Game Pass"
+    ],
+    "rating": {
+      "stars": 2.5,
+      "count": 2
+    },
+    "firstParty": false,
+    "lists": {
+      "topPaidRank": null,
+      "mostPlayedRank": 26,
+      "onDealsList": false
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://www.xbox.com/th-TH/games/store/mortal-kombat-1/9n7271qn4sgb",
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "slug": "metro-2033-redux-xbox-one",
+    "productId": "BPPTRQZRJ341",
+    "title": "METRO 2033 Redux (XBOX One)",
+    "publisher": "Deep Silver",
+    "developer": "4A Games",
+    "releaseDate": "2014-08-26",
+    "platforms": [
+      "Xbox One",
+      "Xbox Series X|S"
+    ],
+    "thai": {
+      "interface": null,
+      "audio": null,
+      "subtitles": null,
+      "languagesRaw": null
+    },
+    "price": {
+      "kind": "paid",
+      "amount": 69.9,
+      "regular": 699,
+      "discountPercent": 90,
+      "saleEndsAt": "2026-12-17T09:59:59Z"
+    },
+    "gamePass": [],
+    "rating": {
+      "stars": null,
+      "count": null
+    },
+    "firstParty": false,
+    "lists": {
+      "topPaidRank": 36,
+      "mostPlayedRank": null,
+      "onDealsList": true
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://www.xbox.com/th-TH/games/store/metro-2033-redux-xbox-one/bpptrqzrj341",
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "slug": "fall-guys",
+    "productId": "9PMXH5249DG5",
+    "title": "Fall Guys",
+    "publisher": "Epic Games",
+    "developer": "Mediatonic",
+    "releaseDate": "2022-06-21",
+    "platforms": [
+      "Xbox One",
+      "Xbox Series X|S"
+    ],
+    "thai": {
+      "interface": false,
+      "audio": false,
+      "subtitles": false,
+      "languagesRaw": "เยอรมัน, อังกฤษ (สหรัฐอเมริกา), อังกฤษ (สหราชอาณาจักร), สเปน (สเปน), สเปน (เม็กซิโก), ฝรั่งเศส, อิตาลี, ญี่ปุ่น, เกาหลี, โปแลนด์, โปรตุเกส (บราซิล), รัสเซีย, จีน (ประยุกต์), จีน (ดั้งเดิม)"
+    },
+    "price": {
+      "kind": "free"
+    },
+    "gamePass": [],
+    "rating": {
+      "stars": null,
+      "count": null
+    },
+    "firstParty": false,
+    "lists": {
+      "topPaidRank": null,
+      "mostPlayedRank": 27,
+      "onDealsList": false
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://www.xbox.com/th-TH/games/store/fall-guys/9pmxh5249dg5",
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "slug": "content-warning-xbox",
+    "productId": "9MW267200N81",
+    "title": "Content Warning",
+    "publisher": "Landfall",
+    "developer": "Wilnyl, Philip, thePetHen, Skog, Zorro",
+    "releaseDate": "2026-04-01",
+    "platforms": [
+      "Xbox One",
+      "Xbox Series X|S",
+      "PC",
+      "Handheld"
+    ],
+    "thai": {
+      "interface": null,
+      "audio": null,
+      "subtitles": null,
+      "languagesRaw": null
+    },
+    "price": {
+      "kind": "paid",
+      "amount": 159.2,
+      "regular": 199,
+      "discountPercent": 20,
+      "saleEndsAt": "2027-01-07T09:59:59Z"
+    },
+    "gamePass": [],
+    "rating": {
+      "stars": null,
+      "count": null
+    },
+    "firstParty": false,
+    "lists": {
+      "topPaidRank": 38,
+      "mostPlayedRank": null,
+      "onDealsList": true
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://www.xbox.com/th-TH/games/store/content-warning/9mw267200n81",
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "slug": "microsoft-flight-simulator-2024",
+    "productId": "9P38D19T7LRV",
+    "title": "Microsoft Flight Simulator 2024",
+    "publisher": "Xbox Game Studios",
+    "developer": "Asobo Studio",
+    "releaseDate": null,
+    "platforms": [
+      "PC",
+      "Xbox Series X|S"
+    ],
+    "thai": {
+      "interface": false,
+      "audio": false,
+      "subtitles": false,
+      "languagesRaw": "ดัตช์, เยอรมัน, อังกฤษ (สหรัฐอเมริกา), สเปน (สเปน), สเปน (เม็กซิโก), ฟินแลนด์, ฝรั่งเศส, อิตาลี, ญี่ปุ่น, เกาหลี, นอร์เวย์, โปแลนด์, โปรตุเกส (โปรตุเกส), โปรตุเกส (บราซิล), รัสเซีย, จีน (ประยุกต์), สวีเดน, ตุรกี"
+    },
+    "price": null,
+    "gamePass": [
+      "PC Game Pass"
+    ],
+    "rating": {
+      "stars": 2.7,
+      "count": 11
+    },
+    "firstParty": true,
+    "lists": {
+      "topPaidRank": null,
+      "mostPlayedRank": 28,
+      "onDealsList": false
+    },
+    "status": "ok",
+    "note": "หน้าไม่แสดงราคาซื้อ",
+    "sourceUrl": "https://www.xbox.com/th-TH/games/store/microsoft-flight-simulator-2024/9p38d19t7lrv",
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "slug": "microsoft-flight-simulator-2024-standard-edition",
+    "productId": "9P2VGCTBMM52",
+    "title": "Microsoft Flight Simulator 2024 - Standard Edition",
+    "publisher": "Xbox Game Studios",
+    "developer": "Asobo Studio",
+    "releaseDate": "2024-11-19",
+    "platforms": [
+      "PC",
+      "Xbox Series X|S"
+    ],
+    "thai": {
+      "interface": false,
+      "audio": false,
+      "subtitles": false,
+      "languagesRaw": "ดัตช์, เยอรมัน, อังกฤษ (สหรัฐอเมริกา), สเปน (สเปน), สเปน (เม็กซิโก), ฟินแลนด์, ฝรั่งเศส, อิตาลี, ญี่ปุ่น, เกาหลี, นอร์เวย์, โปแลนด์, โปรตุเกส (โปรตุเกส), โปรตุเกส (บราซิล), รัสเซีย, จีน (ประยุกต์), สวีเดน, ตุรกี"
+    },
+    "price": {
+      "kind": "paid",
+      "amount": 1714.3,
+      "regular": 2449,
+      "discountPercent": 30,
+      "saleEndsAt": "2027-01-08T09:59:59Z"
+    },
+    "gamePass": [
+      "PC Game Pass"
+    ],
+    "rating": {
+      "stars": 3,
+      "count": 17
+    },
+    "firstParty": true,
+    "lists": {
+      "topPaidRank": 40,
+      "mostPlayedRank": null,
+      "onDealsList": true
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://www.xbox.com/th-TH/games/store/microsoft-flight-simulator-2024-standard-edition/9p2vgctbmm52",
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "slug": "resident-evil-2-xbox",
+    "productId": "BWMH951M3G3P",
+    "title": "RESIDENT EVIL 2",
+    "publisher": "CAPCOM CO., LTD.",
+    "developer": "CAPCOM CO., LTD.",
+    "releaseDate": "2019-01-25",
+    "platforms": [
+      "Xbox One",
+      "Xbox Series X|S",
+      "PC",
+      "Handheld"
+    ],
+    "thai": {
+      "interface": null,
+      "audio": null,
+      "subtitles": null,
+      "languagesRaw": null
+    },
+    "price": {
+      "kind": "paid",
+      "amount": 159.8,
+      "regular": 799,
+      "discountPercent": 80,
+      "saleEndsAt": "2026-12-17T09:59:59Z"
+    },
+    "gamePass": [
+      "PC Game Pass"
+    ],
+    "rating": {
+      "stars": 4.6,
+      "count": 35
+    },
+    "firstParty": false,
+    "lists": {
+      "topPaidRank": null,
+      "mostPlayedRank": 29,
+      "onDealsList": false
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://www.xbox.com/th-TH/games/store/resident-evil-2/bwmh951m3g3p",
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "slug": "valheim",
+    "productId": "9NCBL78CG9N7",
+    "title": "Valheim",
+    "publisher": "Coffee Stain Publishing",
+    "developer": "Iron Gate",
+    "releaseDate": "9998-12-30",
+    "platforms": [
+      "PC",
+      "Xbox One",
+      "Xbox Series X|S",
+      "Handheld"
+    ],
+    "thai": {
+      "interface": false,
+      "audio": false,
+      "subtitles": false,
+      "languagesRaw": "เยอรมัน, อังกฤษ (สหรัฐอเมริกา), สเปน (สเปน), ฝรั่งเศส, อิตาลี, ญี่ปุ่น, เกาหลี, โปแลนด์, โปรตุเกส (บราซิล), รัสเซีย, จีน (ประยุกต์), จีน (ดั้งเดิม), ตุรกี"
+    },
+    "price": {
+      "kind": "paid",
+      "amount": 552,
+      "regular": 690,
+      "discountPercent": 20,
+      "saleEndsAt": "2027-01-07T09:59:59Z"
+    },
+    "gamePass": [],
+    "rating": {
+      "stars": 3.6,
+      "count": 16
+    },
+    "firstParty": false,
+    "lists": {
+      "topPaidRank": 42,
+      "mostPlayedRank": null,
+      "onDealsList": true
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://www.xbox.com/th-TH/games/store/valheim/9ncbl78cg9n7",
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "slug": "where-winds-meet-xbox",
+    "productId": "9N76QGDS5GJR",
+    "title": "Where Winds Meet",
+    "publisher": "NetEase Games",
+    "developer": "Everstone Studio",
+    "releaseDate": "2026-06-07",
+    "platforms": [
+      "Xbox Series X|S",
+      "PC",
+      "Handheld"
+    ],
+    "thai": {
+      "interface": null,
+      "audio": null,
+      "subtitles": null,
+      "languagesRaw": null
+    },
+    "price": {
+      "kind": "free"
+    },
+    "gamePass": [
+      "PC Game Pass"
+    ],
+    "rating": {
+      "stars": 2.5,
+      "count": 2
+    },
+    "firstParty": false,
+    "lists": {
+      "topPaidRank": null,
+      "mostPlayedRank": 30,
+      "onDealsList": false
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://www.xbox.com/th-TH/games/store/where-winds-meet/9n76qgds5gjr",
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "slug": "halo-campaign-evolved-standard-edition",
+    "productId": "9N6J4RNFPKKL",
+    "title": "Halo: Campaign Evolved - Standard Edition",
+    "publisher": "Xbox Game Studios",
+    "developer": "Halo Studios",
+    "releaseDate": "2026-07-28",
+    "platforms": [
+      "Xbox Series X|S",
+      "PC"
+    ],
+    "thai": {
+      "interface": false,
+      "audio": false,
+      "subtitles": false,
+      "languagesRaw": "เยอรมัน, อังกฤษ (สหรัฐอเมริกา), สเปน (สเปน), สเปน (เม็กซิโก), ฝรั่งเศส, อิตาลี, ญี่ปุ่น, เกาหลี, โปแลนด์, โปรตุเกส (บราซิล), รัสเซีย, จีน (ประยุกต์), จีน (ดั้งเดิม)"
+    },
+    "price": {
+      "kind": "paid",
+      "amount": 959.4,
+      "regular": 1599,
+      "discountPercent": 40,
+      "saleEndsAt": "2026-12-17T09:59:59Z"
+    },
+    "gamePass": [
+      "PC Game Pass"
+    ],
+    "rating": {
+      "stars": 3.4,
+      "count": 5
+    },
+    "firstParty": true,
+    "lists": {
+      "topPaidRank": 43,
+      "mostPlayedRank": null,
+      "onDealsList": true
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://www.xbox.com/th-TH/games/store/halo-campaign-evolved-standard-edition/9n6j4rnfpkkl",
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "slug": "bombanana",
+    "productId": "9P80X661L0QT",
+    "title": "BOMBANANA!",
+    "publisher": "TARK",
+    "developer": "Lefto Studio, NAISU",
+    "releaseDate": "2026-11-13",
+    "platforms": [
+      "PC",
+      "Xbox One",
+      "Xbox Series X|S",
+      "Handheld"
+    ],
+    "thai": {
+      "interface": false,
+      "audio": false,
+      "subtitles": false,
+      "languagesRaw": "เยอรมัน, อังกฤษ (สหรัฐอเมริกา), สเปน (สเปน), สเปน (เม็กซิโก), ฝรั่งเศส, อิตาลี, ญี่ปุ่น, เกาหลี, โปแลนด์, โปรตุเกส (บราซิล), รัสเซีย, จีน (ประยุกต์), จีน (ดั้งเดิม), ตุรกี"
+    },
+    "price": {
+      "kind": "paid",
+      "amount": 194,
+      "regular": null,
+      "discountPercent": null,
+      "saleEndsAt": null
+    },
+    "gamePass": [],
+    "rating": {
+      "stars": null,
+      "count": null
+    },
+    "firstParty": false,
+    "lists": {
+      "topPaidRank": 31,
+      "mostPlayedRank": null,
+      "onDealsList": false
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://www.xbox.com/th-TH/games/store/bombanana/9p80x661l0qt",
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "slug": "nba-2k27-standard-edition",
+    "productId": "9NB8Z7TGS7LB",
+    "title": "NBA 2K27 Standard Edition",
+    "publisher": "2K",
+    "developer": "Visual Concepts",
+    "releaseDate": "2026-10-16",
+    "platforms": [
+      "PC",
+      "Xbox Series X|S"
+    ],
+    "thai": {
+      "interface": null,
+      "audio": null,
+      "subtitles": null,
+      "languagesRaw": null
+    },
+    "price": {
+      "kind": "paid",
+      "amount": 716,
+      "regular": 1790,
+      "discountPercent": 60,
+      "saleEndsAt": "2027-01-07T09:59:59Z"
+    },
+    "gamePass": [
+      "pass:CFQ7TTC0HX8W"
+    ],
+    "rating": {
+      "stars": null,
+      "count": null
+    },
+    "firstParty": false,
+    "lists": {
+      "topPaidRank": 44,
+      "mostPlayedRank": null,
+      "onDealsList": true
+    },
+    "status": "ok",
+    "note": "หน้ามีรหัส Game Pass แต่ไม่แสดงชื่อแผนในข้อความ – เก็บเป็นรหัสตามที่หน้าให้มา",
+    "sourceUrl": "https://www.xbox.com/th-TH/games/store/nba-2k27-standard-edition/9nb8z7tgs7lb",
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "slug": "sniper-ghost-warrior-contracts-2",
+    "productId": "9NV8BWGH15GN",
+    "title": "Sniper Ghost Warrior Contracts 2",
+    "publisher": "CI Games",
+    "developer": "CI Games",
+    "releaseDate": "2021-06-04",
+    "platforms": [
+      "Xbox One",
+      "Xbox Series X|S",
+      "PC",
+      "Handheld"
+    ],
+    "thai": {
+      "interface": false,
+      "audio": false,
+      "subtitles": false,
+      "languagesRaw": "เยอรมัน, อังกฤษ (สหราชอาณาจักร), สเปน (สเปน), ฝรั่งเศส, อิตาลี, โปแลนด์, โปรตุเกส (บราซิล), รัสเซีย, จีน (ประยุกต์), จีน (ดั้งเดิม)"
+    },
+    "price": {
+      "kind": "paid",
+      "amount": 1399,
+      "regular": null,
+      "discountPercent": null,
+      "saleEndsAt": null
+    },
+    "gamePass": [
+      "PC Game Pass"
+    ],
+    "rating": {
+      "stars": null,
+      "count": null
+    },
+    "firstParty": false,
+    "lists": {
+      "topPaidRank": null,
+      "mostPlayedRank": 32,
+      "onDealsList": false
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://www.xbox.com/th-TH/games/store/sniper-ghost-warrior-contracts-2/9nv8bwgh15gn",
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "slug": "cuphead-the-delicious-last-course",
+    "productId": "9NB0115C9WNM",
+    "title": "Cuphead & The Delicious Last Course",
+    "publisher": "Studio MDHR",
+    "developer": "Studio MDHR",
+    "releaseDate": "2022-06-30",
+    "platforms": [
+      "Xbox One",
+      "Xbox Series X|S",
+      "PC"
+    ],
+    "thai": {
+      "interface": null,
+      "audio": null,
+      "subtitles": null,
+      "languagesRaw": null
+    },
+    "price": {
+      "kind": "paid",
+      "amount": 657.3,
+      "regular": 939,
+      "discountPercent": 30,
+      "saleEndsAt": "2027-01-07T09:59:59Z"
+    },
+    "gamePass": [],
+    "rating": {
+      "stars": 5,
+      "count": 2
+    },
+    "firstParty": false,
+    "lists": {
+      "topPaidRank": 45,
+      "mostPlayedRank": null,
+      "onDealsList": true
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://www.xbox.com/th-TH/games/store/cuphead-the-delicious-last-course/9nb0115c9wnm",
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "slug": "stumble-guys",
+    "productId": "9N9L211HC9LQ",
+    "title": "Stumble Guys",
+    "publisher": "Scopely, Inc.",
+    "developer": "Scopely, Inc.",
+    "releaseDate": "2024-01-23",
+    "platforms": [
+      "Xbox One",
+      "Xbox Series X|S"
+    ],
+    "thai": {
+      "interface": true,
+      "audio": false,
+      "subtitles": false,
+      "languagesRaw": "ดัตช์, เยอรมัน, อังกฤษ (สหรัฐอเมริกา), สเปน (สเปน), ฝรั่งเศส, อิตาลี, ญี่ปุ่น, โปแลนด์, โปรตุเกส (โปรตุเกส), โปรตุเกส (บราซิล), รัสเซีย, ไทย, ตุรกี, เวียดนาม "
+    },
+    "price": {
+      "kind": "free"
+    },
+    "gamePass": [],
+    "rating": {
+      "stars": null,
+      "count": null
+    },
+    "firstParty": false,
+    "lists": {
+      "topPaidRank": null,
+      "mostPlayedRank": 33,
+      "onDealsList": false
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://www.xbox.com/th-TH/games/store/stumble-guys/9n9l211hc9lq",
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "slug": "starship-troopers-extermination-galactic-victory-edition",
+    "productId": "9NZCFNR85H9D",
+    "title": "Starship Troopers: Extermination - Galactic Victory Edition",
+    "publisher": "Knights Peak",
+    "developer": "Offworld Industries Ltd.",
+    "releaseDate": "2025-02-24",
+    "platforms": [
+      "Xbox Series X|S"
+    ],
+    "thai": {
+      "interface": false,
+      "audio": false,
+      "subtitles": false,
+      "languagesRaw": "เยอรมัน, อังกฤษ (สหรัฐอเมริกา), สเปน (สเปน), ฝรั่งเศส, อิตาลี, ญี่ปุ่น, โปรตุเกส (บราซิล), รัสเซีย, จีน (ประยุกต์)"
+    },
+    "price": {
+      "kind": "paid",
+      "amount": 489.65,
+      "regular": 1399,
+      "discountPercent": 65,
+      "saleEndsAt": "2026-12-17T09:59:59Z"
+    },
+    "gamePass": [],
+    "rating": {
+      "stars": null,
+      "count": null
+    },
+    "firstParty": false,
+    "lists": {
+      "topPaidRank": 46,
+      "mostPlayedRank": null,
+      "onDealsList": true
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://www.xbox.com/th-TH/games/store/starship-troopers-extermination-galactic-victory-edition/9nzcfnr85h9d",
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "slug": "minecraft-dungeons-ii-xbox-9p5786pjb9rp",
+    "productId": "9P5786PJB9RP",
+    "title": "Minecraft Dungeons II",
+    "publisher": "Xbox Game Studios",
+    "developer": "Mojang Studios / ‪Double Eleven Limited",
+    "releaseDate": null,
+    "platforms": [
+      "Xbox Series X|S",
+      "PC",
+      "Handheld"
+    ],
+    "thai": {
+      "interface": false,
+      "audio": false,
+      "subtitles": false,
+      "languagesRaw": "ดัตช์, เยอรมัน, อังกฤษ (สหรัฐอเมริกา), อังกฤษ (สหราชอาณาจักร), สเปน (สเปน), สเปน (เม็กซิโก), ฝรั่งเศส, อิตาลี, ญี่ปุ่น, เกาหลี, โปแลนด์, โปรตุเกส (บราซิล), รัสเซีย, จีน (ประยุกต์), สวีเดน, จีน (ดั้งเดิม), ตุรกี"
+    },
+    "price": null,
+    "gamePass": [
+      "PC Game Pass"
+    ],
+    "rating": {
+      "stars": 4,
+      "count": 3
+    },
+    "firstParty": true,
+    "lists": {
+      "topPaidRank": null,
+      "mostPlayedRank": 34,
+      "onDealsList": false
+    },
+    "status": "ok",
+    "note": "หน้าไม่แสดงราคาซื้อ",
+    "sourceUrl": "https://www.xbox.com/th-TH/games/store/minecraft-dungeons-ii/9p5786pjb9rp",
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "slug": "descenders",
+    "productId": "C37XBX7DCBZ0",
+    "title": "Descenders",
+    "publisher": "No More Robots",
+    "developer": "RageSquid",
+    "releaseDate": "2018-12-05",
+    "platforms": [
+      "Xbox One",
+      "Xbox Series X|S",
+      "PC"
+    ],
+    "thai": {
+      "interface": false,
+      "audio": false,
+      "subtitles": false,
+      "languagesRaw": "เยอรมัน, อังกฤษ (สหรัฐอเมริกา), อังกฤษ (สหราชอาณาจักร), สเปน (สเปน), ฟินแลนด์, ฝรั่งเศส, อิตาลี, ญี่ปุ่น, เกาหลี, โปรตุเกส (โปรตุเกส), รัสเซีย, จีน (ดั้งเดิม)"
+    },
+    "price": {
+      "kind": "paid",
+      "amount": 879,
+      "regular": null,
+      "discountPercent": null,
+      "saleEndsAt": null
+    },
+    "gamePass": [
+      "PC Game Pass"
+    ],
+    "rating": {
+      "stars": 3,
+      "count": 3
+    },
+    "firstParty": false,
+    "lists": {
+      "topPaidRank": null,
+      "mostPlayedRank": 35,
+      "onDealsList": false
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://www.xbox.com/th-TH/games/store/descenders/c37xbx7dcbz0",
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "slug": "ready-or-not",
+    "productId": "9NBR63PT4FZC",
+    "title": "Ready or Not",
+    "publisher": "VOID Interactive",
+    "developer": "VOID Interactive",
+    "releaseDate": "2025-07-15",
+    "platforms": [
+      "Xbox Series X|S",
+      "PC",
+      "Handheld"
+    ],
+    "thai": {
+      "interface": false,
+      "audio": false,
+      "subtitles": false,
+      "languagesRaw": "เยอรมัน, อังกฤษ (สหรัฐอเมริกา), สเปน (สเปน), ฝรั่งเศส, อิตาลี, ญี่ปุ่น, เกาหลี, โปแลนด์, โปรตุเกส (บราซิล), รัสเซีย, จีน (ประยุกต์), ตุรกี"
+    },
+    "price": {
+      "kind": "paid",
+      "amount": 489.3,
+      "regular": 699,
+      "discountPercent": 30,
+      "saleEndsAt": "2027-01-07T09:59:59Z"
+    },
+    "gamePass": [],
+    "rating": {
+      "stars": null,
+      "count": null
+    },
+    "firstParty": false,
+    "lists": {
+      "topPaidRank": 49,
+      "mostPlayedRank": null,
+      "onDealsList": true
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://www.xbox.com/th-TH/games/store/ready-or-not/9nbr63pt4fzc",
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "slug": "stardew-valley-xbox",
+    "productId": "C3D891Z6TNQM",
+    "title": "Stardew Valley",
+    "publisher": "ConcernedApe",
+    "developer": "ConcernedApe",
+    "releaseDate": "2016-12-14",
+    "platforms": [
+      "Xbox One",
+      "Xbox Series X|S"
+    ],
+    "thai": {
+      "interface": false,
+      "audio": false,
+      "subtitles": false,
+      "languagesRaw": "เยอรมัน, อังกฤษ (สหรัฐอเมริกา), สเปน (สเปน), สเปน (เม็กซิโก), ฝรั่งเศส, อิตาลี, ญี่ปุ่น, เกาหลี, โปรตุเกส (โปรตุเกส), โปรตุเกส (บราซิล), รัสเซีย, จีน (ประยุกต์), จีน (ดั้งเดิม), ตุรกี"
+    },
+    "price": {
+      "kind": "paid",
+      "amount": 519,
+      "regular": null,
+      "discountPercent": null,
+      "saleEndsAt": null
+    },
+    "gamePass": [],
+    "rating": {
+      "stars": null,
+      "count": null
+    },
+    "firstParty": false,
+    "lists": {
+      "topPaidRank": null,
+      "mostPlayedRank": 36,
+      "onDealsList": false
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://www.xbox.com/th-TH/games/store/stardew-valley/c3d891z6tnqm",
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "slug": "kingdom-come-deliverance-ii-royal-edition",
+    "productId": "9PBHX1S4DGZ4",
+    "title": "Kingdom Come: Deliverance II - Royal Edition",
+    "publisher": "Deep Silver",
+    "developer": "Warhorse Studios",
+    "releaseDate": "2025-02-04",
+    "platforms": [
+      "Xbox Series X|S",
+      "PC"
+    ],
+    "thai": {
+      "interface": false,
+      "audio": false,
+      "subtitles": false,
+      "languagesRaw": "เช็ก, เยอรมัน, อังกฤษ (สหรัฐอเมริกา), อังกฤษ (สหราชอาณาจักร), สเปน (สเปน), ฝรั่งเศส, อิตาลี, ญี่ปุ่น, เกาหลี, โปแลนด์, โปรตุเกส (บราซิล), รัสเซีย, จีน (ประยุกต์), จีน (ดั้งเดิม), ตุรกี"
+    },
+    "price": {
+      "kind": "paid",
+      "amount": 947.7,
+      "regular": 3159,
+      "discountPercent": 70,
+      "saleEndsAt": "2026-12-17T09:59:59Z"
+    },
+    "gamePass": [],
+    "rating": {
+      "stars": 3.7,
+      "count": 6
+    },
+    "firstParty": false,
+    "lists": {
+      "topPaidRank": 50,
+      "mostPlayedRank": null,
+      "onDealsList": true
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://www.xbox.com/th-TH/games/store/kingdom-come-deliverance-ii-royal-edition/9pbhx1s4dgz4",
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "slug": "subnautica-2-game-preview",
+    "productId": "9PJPCB188SVG",
+    "title": "Subnautica 2 (Game Preview)",
+    "publisher": "Unknown Worlds Entertainment, Inc. & KRAFTON, Inc.",
+    "developer": "Unknown Worlds Entertainment, Inc.",
+    "releaseDate": "2026-05-14",
+    "platforms": [
+      "PC",
+      "Xbox Series X|S",
+      "Handheld"
+    ],
+    "thai": {
+      "interface": false,
+      "audio": false,
+      "subtitles": false,
+      "languagesRaw": "เยอรมัน, อังกฤษ (สหรัฐอเมริกา), สเปน (เม็กซิโก), ฝรั่งเศส, อิตาลี, ญี่ปุ่น, เกาหลี, โปรตุเกส (บราซิล), รัสเซีย, จีน (ประยุกต์)"
+    },
+    "price": {
+      "kind": "paid",
+      "amount": 856,
+      "regular": null,
+      "discountPercent": null,
+      "saleEndsAt": null
+    },
+    "gamePass": [
+      "PC Game Pass"
+    ],
+    "rating": {
+      "stars": 2.9,
+      "count": 9
+    },
+    "firstParty": false,
+    "lists": {
+      "topPaidRank": 37,
+      "mostPlayedRank": null,
+      "onDealsList": false
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://www.xbox.com/th-TH/games/store/subnautica-2-game-preview/9pjpcb188svg",
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "slug": "call-of-duty-black-ops-6-launcher",
+    "productId": "9P22THR57FV7",
+    "title": "Call of Duty®: Black Ops 6 - Launcher",
+    "publisher": "Activision Publishing Inc.",
+    "developer": null,
+    "releaseDate": "2026-07-07",
+    "platforms": [
+      "Xbox One",
+      "Xbox Series X|S",
+      "PC",
+      "Handheld"
+    ],
+    "thai": {
+      "interface": null,
+      "audio": null,
+      "subtitles": null,
+      "languagesRaw": null
+    },
+    "price": {
+      "kind": "free"
+    },
+    "gamePass": [
+      "PC Game Pass"
+    ],
+    "rating": {
+      "stars": 5,
+      "count": 3
+    },
+    "firstParty": false,
+    "lists": {
+      "topPaidRank": null,
+      "mostPlayedRank": 37,
+      "onDealsList": false
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://www.xbox.com/th-TH/games/store/call-of-duty-black-ops-6-launcher/9p22thr57fv7",
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "slug": "halo-campaign-evolved-xbox",
+    "productId": "9N683TDT5M7R",
+    "title": "Halo: Campaign Evolved",
+    "publisher": "Xbox Game Studio",
+    "developer": "Halo Studios",
+    "releaseDate": null,
+    "platforms": [
+      "PC",
+      "Xbox Series X|S",
+      "Handheld"
+    ],
+    "thai": {
+      "interface": false,
+      "audio": false,
+      "subtitles": false,
+      "languagesRaw": "เยอรมัน, อังกฤษ (สหรัฐอเมริกา), สเปน (สเปน), ฝรั่งเศส, อิตาลี, ญี่ปุ่น, เกาหลี, โปแลนด์, โปรตุเกส (โปรตุเกส), จีน (ประยุกต์), จีน (ดั้งเดิม)"
+    },
+    "price": null,
+    "gamePass": [
+      "PC Game Pass"
+    ],
+    "rating": {
+      "stars": 3.3,
+      "count": 3
+    },
+    "firstParty": false,
+    "lists": {
+      "topPaidRank": null,
+      "mostPlayedRank": 38,
+      "onDealsList": false
+    },
+    "status": "ok",
+    "note": "หน้าไม่แสดงราคาซื้อ",
+    "sourceUrl": "https://www.xbox.com/th-TH/games/store/halo-campaign-evolved/9n683tdt5m7r",
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "slug": "pga-tour-2k25-pro-edition",
+    "productId": "9N8MPZL62QKB",
+    "title": "PGA TOUR 2K25 Pro Edition",
+    "publisher": "2K",
+    "developer": "HB Studios",
+    "releaseDate": "2026-01-06",
+    "platforms": [
+      "PC",
+      "Xbox Series X|S"
+    ],
+    "thai": {
+      "interface": null,
+      "audio": null,
+      "subtitles": null,
+      "languagesRaw": null
+    },
+    "price": {
+      "kind": "paid",
+      "amount": 1899,
+      "regular": null,
+      "discountPercent": null,
+      "saleEndsAt": null
+    },
+    "gamePass": [],
+    "rating": {
+      "stars": null,
+      "count": null
+    },
+    "firstParty": false,
+    "lists": {
+      "topPaidRank": 39,
+      "mostPlayedRank": null,
+      "onDealsList": false
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://www.xbox.com/th-TH/games/store/pga-tour-2k25-pro-edition/9n8mpzl62qkb",
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "slug": "bioshock-infinite-legacy-edition",
+    "productId": "BTC8BR7V276X",
+    "title": "BioShock Infinite: Legacy Edition",
+    "publisher": "2K",
+    "developer": "Blind Squirrel Games",
+    "releaseDate": "2016-09-13",
+    "platforms": [
+      "Xbox One",
+      "Xbox Series X|S",
+      "PC",
+      "Handheld"
+    ],
+    "thai": {
+      "interface": false,
+      "audio": false,
+      "subtitles": false,
+      "languagesRaw": "เยอรมัน, อังกฤษ (สหรัฐอเมริกา), สเปน (สเปน), ฝรั่งเศส, อิตาลี, เกาหลี, จีน (ประยุกต์), จีน (ดั้งเดิม)"
+    },
+    "price": {
+      "kind": "paid",
+      "amount": 129.15,
+      "regular": 369,
+      "discountPercent": 65,
+      "saleEndsAt": "2027-01-07T09:59:59Z"
+    },
+    "gamePass": [
+      "PC Game Pass"
+    ],
+    "rating": {
+      "stars": null,
+      "count": null
+    },
+    "firstParty": false,
+    "lists": {
+      "topPaidRank": null,
+      "mostPlayedRank": 39,
+      "onDealsList": false
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://www.xbox.com/th-TH/games/store/bioshock-infinite-legacy-edition/btc8br7v276x",
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "slug": "like-a-dragon-infinite-wealth",
+    "productId": "9P00SVGWDJCP",
+    "title": "Like a Dragon: Infinite Wealth",
+    "publisher": "SEGA",
+    "developer": "Ryu Ga Gotoku Studio",
+    "releaseDate": "2024-01-26",
+    "platforms": [
+      "Xbox One",
+      "Xbox Series X|S",
+      "PC",
+      "Handheld"
+    ],
+    "thai": {
+      "interface": false,
+      "audio": false,
+      "subtitles": false,
+      "languagesRaw": "เยอรมัน, อังกฤษ (สหรัฐอเมริกา), อังกฤษ (สหราชอาณาจักร), สเปน (สเปน), สเปน (เม็กซิโก), ฝรั่งเศส, อิตาลี, ญี่ปุ่น, เกาหลี, โปรตุเกส (บราซิล), รัสเซีย, จีน (ประยุกต์), จีน (ดั้งเดิม)"
+    },
+    "price": {
+      "kind": "paid",
+      "amount": 358,
+      "regular": 1790,
+      "discountPercent": 80,
+      "saleEndsAt": "2027-01-07T09:59:59Z"
+    },
+    "gamePass": [
+      "PC Game Pass"
+    ],
+    "rating": {
+      "stars": 3,
+      "count": 1
+    },
+    "firstParty": false,
+    "lists": {
+      "topPaidRank": null,
+      "mostPlayedRank": 40,
+      "onDealsList": false
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://www.xbox.com/th-TH/games/store/like-a-dragon-infinite-wealth/9p00svgwdjcp",
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "slug": "cuphead",
+    "productId": "9NJRX71M5X9P",
+    "title": "Cuphead",
+    "publisher": "Studio MDHR",
+    "developer": null,
+    "releaseDate": "2017-09-29",
+    "platforms": [
+      "PC",
+      "Xbox One",
+      "Xbox Series X|S",
+      "Handheld"
+    ],
+    "thai": {
+      "interface": false,
+      "audio": false,
+      "subtitles": false,
+      "languagesRaw": "เยอรมัน, อังกฤษ (สหรัฐอเมริกา), อังกฤษ (สหราชอาณาจักร), สเปน (สเปน), สเปน (เม็กซิโก), ฝรั่งเศส, อิตาลี, ญี่ปุ่น, เกาหลี, โปแลนด์, โปรตุเกส (บราซิล), รัสเซีย, จีน (ประยุกต์)"
+    },
+    "price": {
+      "kind": "paid",
+      "amount": 489.3,
+      "regular": 699,
+      "discountPercent": 30,
+      "saleEndsAt": "2027-01-07T09:59:59Z"
+    },
+    "gamePass": [],
+    "rating": {
+      "stars": 5,
+      "count": 2
+    },
+    "firstParty": false,
+    "lists": {
+      "topPaidRank": null,
+      "mostPlayedRank": 41,
+      "onDealsList": true
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://www.xbox.com/th-TH/games/store/cuphead/9njrx71m5x9p",
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "slug": "doki-doki-literature-club-plus",
+    "productId": "9MWQ4NQ5WX37",
+    "title": "Doki Doki Literature Club Plus!",
+    "publisher": "Serenity Forge",
+    "developer": "Team Salvato",
+    "releaseDate": "2021-06-30",
+    "platforms": [
+      "Xbox One",
+      "Xbox Series X|S",
+      "PC",
+      "Handheld"
+    ],
+    "thai": {
+      "interface": false,
+      "audio": false,
+      "subtitles": false,
+      "languagesRaw": "เยอรมัน, อังกฤษ (สหรัฐอเมริกา), สเปน (สเปน), สเปน (เม็กซิโก), ฝรั่งเศส, อิตาลี, ญี่ปุ่น, เกาหลี, โปรตุเกส (บราซิล), รัสเซีย, จีน (ประยุกต์), จีน (ดั้งเดิม)"
+    },
+    "price": {
+      "kind": "paid",
+      "amount": 519,
+      "regular": null,
+      "discountPercent": null,
+      "saleEndsAt": null
+    },
+    "gamePass": [
+      "PC Game Pass"
+    ],
+    "rating": {
+      "stars": 5,
+      "count": 1
+    },
+    "firstParty": false,
+    "lists": {
+      "topPaidRank": 41,
+      "mostPlayedRank": null,
+      "onDealsList": false
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://www.xbox.com/th-TH/games/store/doki-doki-literature-club-plus/9mwq4nq5wx37",
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "slug": "batman-arkham-knight",
+    "productId": "BSLX1RNXR6H7",
+    "title": "Batman™: Arkham Knight",
+    "publisher": "Warner Bros. Games",
+    "developer": "Rocksteady Studios",
+    "releaseDate": "2015-06-23",
+    "platforms": [
+      "Xbox One",
+      "Xbox Series X|S",
+      "PC",
+      "Handheld"
+    ],
+    "thai": {
+      "interface": false,
+      "audio": false,
+      "subtitles": false,
+      "languagesRaw": "เยอรมัน, อังกฤษ (สหรัฐอเมริกา), สเปน (สเปน), สเปน (เม็กซิโก), ฝรั่งเศส, อิตาลี, เกาหลี, โปแลนด์, โปรตุเกส (บราซิล), รัสเซีย"
+    },
+    "price": {
+      "kind": "paid",
+      "amount": 699,
+      "regular": null,
+      "discountPercent": null,
+      "saleEndsAt": null
+    },
+    "gamePass": [
+      "PC Game Pass"
+    ],
+    "rating": {
+      "stars": 5,
+      "count": 2
+    },
+    "firstParty": false,
+    "lists": {
+      "topPaidRank": null,
+      "mostPlayedRank": 42,
+      "onDealsList": false
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://www.xbox.com/th-TH/games/store/batman-arkham-knight/bslx1rnxr6h7",
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "slug": "rust-console-edition-x-s",
+    "productId": "9PJVJ4WF031H",
+    "title": "Rust Console Edition X|S",
+    "publisher": "Double Eleven Ltd.",
+    "developer": "Double Eleven Ltd. / Facepunch Studios Limited.",
+    "releaseDate": "2025-06-26",
+    "platforms": [
+      "Xbox Series X|S"
+    ],
+    "thai": {
+      "interface": null,
+      "audio": null,
+      "subtitles": null,
+      "languagesRaw": null
+    },
+    "price": {
+      "kind": "paid",
+      "amount": 879.5,
+      "regular": 1759,
+      "discountPercent": 50,
+      "saleEndsAt": "2027-01-07T09:59:59Z"
+    },
+    "gamePass": [],
+    "rating": {
+      "stars": null,
+      "count": null
+    },
+    "firstParty": false,
+    "lists": {
+      "topPaidRank": null,
+      "mostPlayedRank": 43,
+      "onDealsList": false
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://www.xbox.com/th-TH/games/store/rust-console-edition-x-s/9pjvj4wf031h",
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "slug": "aniimo-xbox",
+    "productId": "9PK8PHLCQDF6",
+    "title": "Aniimo",
+    "publisher": "Pawprint Studio",
+    "developer": "Pawprint Studio",
+    "releaseDate": "9998-12-30",
+    "platforms": [
+      "Xbox Series X|S",
+      "PC",
+      "Handheld"
+    ],
+    "thai": {
+      "interface": false,
+      "audio": false,
+      "subtitles": false,
+      "languagesRaw": "เยอรมัน, อังกฤษ (สหรัฐอเมริกา), สเปน (เม็กซิโก), ฝรั่งเศส, ญี่ปุ่น, เกาหลี, โปรตุเกส (โปรตุเกส), รัสเซีย, จีน (ประยุกต์), จีน (ดั้งเดิม)"
+    },
+    "price": {
+      "kind": "free"
+    },
+    "gamePass": [
+      "PC Game Pass"
+    ],
+    "rating": {
+      "stars": 5,
+      "count": 3
+    },
+    "firstParty": false,
+    "lists": {
+      "topPaidRank": null,
+      "mostPlayedRank": 45,
+      "onDealsList": false
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://www.xbox.com/th-TH/games/store/aniimo/9pk8phlcqdf6",
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "slug": "enlisted",
+    "productId": "9NHKL695M9F2",
+    "title": "Enlisted",
+    "publisher": "Gaijin Distribution Kft",
+    "developer": "Darkflow Software",
+    "releaseDate": "2021-04-08",
+    "platforms": [
+      "PC",
+      "Xbox Series X|S",
+      "Handheld"
+    ],
+    "thai": {
+      "interface": null,
+      "audio": null,
+      "subtitles": null,
+      "languagesRaw": null
+    },
+    "price": {
+      "kind": "free"
+    },
+    "gamePass": [
+      "PC Game Pass"
+    ],
+    "rating": {
+      "stars": 4.8,
+      "count": 5
+    },
+    "firstParty": false,
+    "lists": {
+      "topPaidRank": null,
+      "mostPlayedRank": 46,
+      "onDealsList": false
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://www.xbox.com/th-TH/games/store/enlisted/9nhkl695m9f2",
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "slug": "onimusha-way-of-the-sword-xbox",
+    "productId": "9PJMHTRC9WKB",
+    "title": "Onimusha: Way of the Sword",
+    "publisher": "CAPCOM CO., LTD.",
+    "developer": "CAPCOM CO., LTD.",
+    "releaseDate": "2026-09-24",
+    "platforms": [
+      "Xbox Series X|S",
+      "PC",
+      "Handheld"
+    ],
+    "thai": {
+      "interface": null,
+      "audio": null,
+      "subtitles": null,
+      "languagesRaw": null
+    },
+    "price": {
+      "kind": "paid",
+      "amount": 1890,
+      "regular": null,
+      "discountPercent": null,
+      "saleEndsAt": null
+    },
+    "gamePass": [],
+    "rating": {
+      "stars": 5,
+      "count": 1
+    },
+    "firstParty": false,
+    "lists": {
+      "topPaidRank": 47,
+      "mostPlayedRank": null,
+      "onDealsList": false
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://www.xbox.com/th-TH/games/store/onimusha-way-of-the-sword/9pjmhtrc9wkb",
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "slug": "silent-hill-f",
+    "productId": "9N5NFRQV2HQQ",
+    "title": "SILENT HILL f",
+    "publisher": "KONAMI",
+    "developer": "NeoBards Entertainment Ltd.",
+    "releaseDate": "2025-09-24",
+    "platforms": [
+      "Xbox Series X|S",
+      "PC",
+      "Handheld"
+    ],
+    "thai": {
+      "interface": false,
+      "audio": false,
+      "subtitles": false,
+      "languagesRaw": "เยอรมัน, อังกฤษ (สหรัฐอเมริกา), สเปน (สเปน), สเปน (เม็กซิโก), ฝรั่งเศส, อิตาลี, ญี่ปุ่น, เกาหลี, โปแลนด์, โปรตุเกส (บราซิล), รัสเซีย, จีน (ประยุกต์), จีน (ดั้งเดิม)"
+    },
+    "price": {
+      "kind": "paid",
+      "amount": 2459,
+      "regular": null,
+      "discountPercent": null,
+      "saleEndsAt": null
+    },
+    "gamePass": [],
+    "rating": {
+      "stars": null,
+      "count": null
+    },
+    "firstParty": false,
+    "lists": {
+      "topPaidRank": null,
+      "mostPlayedRank": 47,
+      "onDealsList": false
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://www.xbox.com/th-TH/games/store/silent-hill-f/9n5nfrqv2hqq",
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "slug": "dead-by-daylight",
+    "productId": "C0N22P73QZ60",
+    "title": "Dead by Daylight",
+    "publisher": "Behaviour Interactive Inc.",
+    "developer": "Behaviour Interactive Inc.",
+    "releaseDate": "2017-06-20",
+    "platforms": [
+      "Xbox One",
+      "Xbox Series X|S"
+    ],
+    "thai": {
+      "interface": true,
+      "audio": true,
+      "subtitles": true,
+      "languagesRaw": "เยอรมัน, อังกฤษ (สหรัฐอเมริกา), อังกฤษ (สหราชอาณาจักร), สเปน (สเปน), สเปน (เม็กซิโก), ฝรั่งเศส, อิตาลี, ญี่ปุ่น, เกาหลี, โปรตุเกส (โปรตุเกส), โปรตุเกส (บราซิล), รัสเซีย, จีน (ประยุกต์), ไทย, จีน (ดั้งเดิม), ตุรกี"
+    },
+    "price": {
+      "kind": "paid",
+      "amount": 239.6,
+      "regular": 599,
+      "discountPercent": 60,
+      "saleEndsAt": "2026-12-18T09:59:59Z"
+    },
+    "gamePass": [],
+    "rating": {
+      "stars": null,
+      "count": null
+    },
+    "firstParty": false,
+    "lists": {
+      "topPaidRank": null,
+      "mostPlayedRank": 48,
+      "onDealsList": true
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://www.xbox.com/th-TH/games/store/dead-by-daylight/c0n22p73qz60",
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "slug": "pool-blitz",
+    "productId": "9NX2FLJQ8QBN",
+    "title": "Pool Blitz",
+    "publisher": "CherryPop Games Ltd",
+    "developer": "CherryPop Games Ltd",
+    "releaseDate": "2023-10-20",
+    "platforms": [
+      "Xbox One",
+      "Xbox Series X|S",
+      "PC",
+      "Handheld"
+    ],
+    "thai": {
+      "interface": false,
+      "audio": false,
+      "subtitles": false,
+      "languagesRaw": "เยอรมัน, อังกฤษ (สหรัฐอเมริกา), อังกฤษ (สหราชอาณาจักร), สเปน (สเปน), ฝรั่งเศส, อิตาลี"
+    },
+    "price": {
+      "kind": "free"
+    },
+    "gamePass": [],
+    "rating": {
+      "stars": 4.7,
+      "count": 7
+    },
+    "firstParty": false,
+    "lists": {
+      "topPaidRank": null,
+      "mostPlayedRank": 49,
+      "onDealsList": false
+    },
+    "status": "ok",
+    "note": null,
+    "sourceUrl": "https://www.xbox.com/th-TH/games/store/pool-blitz/9nx2fljq8qbn",
+    "checkedAt": "2026-12-17"
+  }
+]
