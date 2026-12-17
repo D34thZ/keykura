@@ -3,12 +3,15 @@
 
 # Privacy Policy – Keykura
 
-**Effective date:** `[date – owner to fill in]`
+**Effective date:** the date this policy is published on the site
 
 Keykura is a game-information website (cartridge / Game-Key Card formats, Thai-language support, Thai prices). This policy describes what the site actually does today with data.
 
 ## 1. Data controller
-`[name / contact – owner to fill in]`
+Keykura is the data controller under this policy.
+
+**Personal data contact:** Kritsada Khunon – CTO, Keykura development team
+**Email:** kk.papark@gmail.com
 
 ## 2. Summary
 - No accounts: you don't sign up or log in.
@@ -28,21 +31,21 @@ Keykura is a game-information website (cartridge / Game-Key Card formats, Thai-l
 | Search terms in URL | Show search results | Legitimate interests (s.24(5)) |
 
 ## 5. Third parties
-- **Vercel** – current hosting provider.
-- **Cloudflare** – we are migrating hosting/CDN to it.
+- **Vercel** – hosting (running alongside Cloudflare during the move).
+- **Cloudflare** – hosting (Cloudflare Workers) and CDN.
 - These providers may keep logs under their own policies and may process data outside Thailand.
 - Fonts and images are served from the site itself; no scripts or fonts are loaded from third-party companies.
 
 **Outbound links:** the site links to sources such as Nintendo, PlayStation, Steam and Facebook. Once you follow a link, that site's own policy applies; Keykura does not control it.
 
 ## 6. Retention
-Keykura keeps no visitor personal data itself. Hosting logs are kept for the period set by the hosting provider `[owner to check / state if known]`.
+Keykura keeps no visitor personal data itself. Hosting logs are kept for the period set by the hosting provider (see Vercel: https://vercel.com/legal/privacy-notice and Cloudflare: https://www.cloudflare.com/privacypolicy/).
 
 ## 7. Your rights
 Under the PDPA you may request access/copy, correction, erasure or anonymisation, objection or restriction, data portability, and withdraw consent (where consent is used), and may complain to Thailand's Personal Data Protection Committee Office. Since Keykura holds no visitor data itself, some requests may need to go to the hosting provider.
 
 ## 8. Contact
-`[name / contact – owner to fill in]`
+To use your rights in section 7 or ask about personal data, contact Kritsada Khunon (CTO, Keykura development team) at kk.papark@gmail.com
 
 ## 9. When the report form / future features open
 > Note: this section is **not in effect yet**. Before we open the report form, accounts, analytics or any feature that collects personal data, we will update this policy to state what is collected, why, the legal basis, retention and recipients.
