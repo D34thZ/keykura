@@ -1,4 +1,5 @@
 import { PC_CHECKED_AT, PC_GAMES } from "@/lib/pc";
+import { XBOX_GAMES, XBOX_GROUPS, XBOX_CHECKED_AT, XBOX_STORE_URL } from "@/lib/xbox";
 import { GAMES, hasCartridge } from "@/lib/games";
 import { PS5_GAMES, psPrice, PS_STORE_CHECKED_AT, PS_STORE_URL, SONY_STORE_CHECKED_AT, SONY_STORE_URL } from "@/lib/ps5";
 import { EDITIONS as ALL_EDITIONS, TH_PRICE_CHECKED_AT, ESHOP_TH_URL } from "@/lib/editions";
@@ -55,29 +56,37 @@ export const SOURCES = {
     url: "https://store.steampowered.com/",
     checked: PC_CHECKED_AT.slice(0, 10),
   },
+  msstore: {
+    name: "Microsoft Store ไทย",
+    label: "Microsoft Store ไทย – เกม Xbox (ราคา Game Pass ภาษา รีวิว)",
+    url: XBOX_STORE_URL,
+    checked: XBOX_CHECKED_AT.slice(0, 10),
+  },
 } as const;
 
 export type SourceKey = keyof typeof SOURCES;
 
 const paidThb = (p: { kind: string } | null | undefined) => p?.kind === "paid";
 
-/** Entries (Nintendo games + Switch 2 Editions, PS5 games, PC games) that carry a confirmed THB price from an official store. */
+/** Entries (Nintendo games + Switch 2 Editions, PS5, PC and Xbox games) that carry a confirmed THB price from an official store. */
 export function countThbPrices() {
   const nintendo = GAMES.filter((g) => paidThb(g.thPrice)).length;
   const editions = ALL_EDITIONS.filter((e) => paidThb(e.thPrice) || paidThb(e.gamePrice)).length;
   const ps = PS5_GAMES.filter((g) => paidThb(psPrice(g.slug)?.main?.price)).length;
   const pc = PC_GAMES.filter((g) => g.price && !g.price.free && g.price.currency === "THB").length;
-  return nintendo + editions + ps + pc;
+  const xbox = XBOX_GAMES.filter((g) => g.price?.kind === "paid").length;
+  return nintendo + editions + ps + pc + xbox;
 }
 
 /** Home-page numbers, counted from the data files at build time (never typed by hand). `sources` = keys of SOURCES. */
-export const STATS: { id: "switch2" | "cartridge" | "editions" | "ps5" | "pc" | "thb"; value: number; sources: readonly SourceKey[] }[] = [
+export const STATS: { id: "switch2" | "cartridge" | "editions" | "ps5" | "pc" | "xbox" | "thb"; value: number; sources: readonly SourceKey[] }[] = [
   { id: "switch2", value: GAMES.length, sources: ["ntLineup"] },
   { id: "cartridge", value: GAMES.filter(hasCartridge).length, sources: ["ntLineup"] },
   { id: "editions", value: ALL_EDITIONS.length, sources: ["ntEditions"] },
   { id: "ps5", value: PS5_GAMES.length, sources: ["playstation"] },
   { id: "pc", value: PC_GAMES.length, sources: ["steam"] },
-  { id: "thb", value: countThbPrices(), sources: ["eshopTh", "psStore", "steam"] },
+  { id: "xbox", value: XBOX_GROUPS.length, sources: ["msstore"] },
+  { id: "thb", value: countThbPrices(), sources: ["eshopTh", "psStore", "steam", "msstore"] },
 ];
 export const EDITIONS_COUNT = ALL_EDITIONS.length;
 

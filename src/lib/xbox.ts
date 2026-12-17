@@ -160,3 +160,10 @@ export function xboxThaiBadge(g: XboxGame): { key: XboxThaiKey; ok: boolean } {
 export function xboxPublisher(g: XboxGame): string {
   return g.publisher ?? g.developer ?? "";
 }
+
+/** Last sale day (Asia/Bangkok, YYYY-MM-DD) from the store's UTC end time; null when the store gave none. */
+export function saleEndDay(g: XboxGame): string | null {
+  if (g.price?.kind !== "paid" || !g.price.saleEndsAt) return null;
+  const t = Date.parse(g.price.saleEndsAt);
+  return Number.isNaN(t) ? null : new Date(t + 7 * 3_600_000).toISOString().slice(0, 10);
+}

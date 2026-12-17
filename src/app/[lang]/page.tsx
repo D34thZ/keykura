@@ -215,7 +215,7 @@ function HomeContent({ lang }: { lang: Locale }) {
             {PLATFORMS.map((p, i) => (
               <Link
                 key={p.slug}
-                href={p.slug === "ps5" ? href("/playstation") : p.slug === "pc" ? href("/pc") : p.ready ? href("/switch2") : "#"}
+                href={p.slug === "ps5" ? href("/playstation") : p.slug === "pc" ? href("/pc") : p.slug === "xbox" ? href("/xbox") : p.ready ? href("/switch2") : "#"}
                 aria-disabled={!p.ready}
                 className={`reveal ${s.platform} ${p.ready ? "" : s.platformSoon}`}
                 style={{ ["--i" as string]: i }}
