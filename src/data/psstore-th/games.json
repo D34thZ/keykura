@@ -37,7 +37,13 @@
       }
     ],
     "status": "ok",
-    "note": null
+    "note": null,
+    "image": {
+      "url": "https://image.api.playstation.com/vulcan/ap/rnd/202605/1502/f835ce3f458cb67cf0a104c604711793c65aa024314bd0d8.jpg",
+      "width": null,
+      "height": null,
+      "source": "psstore"
+    }
   },
   {
     "slug": "aces-of-thunder",
@@ -77,7 +83,13 @@
       }
     ],
     "status": "ok",
-    "note": null
+    "note": null,
+    "image": {
+      "url": "https://image.api.playstation.com/vulcan/ap/rnd/202602/0307/58f4103ae4cd9a7ccbeaad8d95f2c5fad2ae60cc0f5091b8.png",
+      "width": null,
+      "height": null,
+      "source": "psstore"
+    }
   },
   {
     "slug": "alien-rogue-incursion",
@@ -117,7 +129,13 @@
       }
     ],
     "status": "ok",
-    "note": null
+    "note": null,
+    "image": {
+      "url": "https://image.api.playstation.com/vulcan/ap/rnd/202412/1905/d91b021c02847bcca59db6ae8b03f84da3813aa496e9022d.jpg",
+      "width": null,
+      "height": null,
+      "source": "psstore"
+    }
   },
   {
     "slug": "aliens-fireteam-elite-2",
@@ -157,7 +175,13 @@
       }
     ],
     "status": "ok",
-    "note": null
+    "note": null,
+    "image": {
+      "url": "https://image.api.playstation.com/vulcan/ap/rnd/202605/0519/0dc77b6566fdfe38c21f584be8bcdcd4cebb9e4ec1fa0bb6.png",
+      "width": null,
+      "height": null,
+      "source": "psstore"
+    }
   },
   {
     "slug": "ananta",
@@ -182,7 +206,8 @@
       }
     ],
     "status": "ok",
-    "note": null
+    "note": null,
+    "image": null
   },
   {
     "slug": "aniimo",
@@ -203,7 +228,8 @@
       }
     ],
     "status": "ok",
-    "note": null
+    "note": null,
+    "image": null
   },
   {
     "slug": "apex-legends-ps5",
@@ -235,7 +261,13 @@
       }
     ],
     "status": "ok",
-    "note": null
+    "note": null,
+    "image": {
+      "url": "https://image.api.playstation.com/vulcan/ap/rnd/202610/2617/e0311db23a63ebd175379a28b6fcde360f474b88fc96b047.png",
+      "width": null,
+      "height": null,
+      "source": "psstore"
+    }
   },
   {
     "slug": "arizona-sunshine-2",
@@ -290,7 +322,13 @@
       }
     ],
     "status": "ok",
-    "note": "มี Standard ที่ลง PS5 2 รายการ – ใช้ตัวแรกตามลำดับของร้านเป็นราคาหลัก"
+    "note": "มี Standard ที่ลง PS5 2 รายการ – ใช้ตัวแรกตามลำดับของร้านเป็นราคาหลัก",
+    "image": {
+      "url": "https://image.api.playstation.com/vulcan/ap/rnd/202305/2420/b145b037582c2bc1157e03724d1aae28bb640cb5ebeb966a.png",
+      "width": null,
+      "height": null,
+      "source": "psstore"
+    }
   },
   {
     "slug": "arknights-endfield",
@@ -311,7 +349,8 @@
       }
     ],
     "status": "ok",
-    "note": null
+    "note": null,
+    "image": null
   },
   {
     "slug": "assassins-creed-black-flag-resynced",
@@ -351,7 +390,13 @@
       }
     ],
     "status": "ok",
-    "note": null
+    "note": null,
+    "image": {
+      "url": "https://image.api.playstation.com/vulcan/ap/rnd/202603/1215/6cb70c1a621d4e6d437b95ebe9eaed83cd78d358c13fe3af.jpg",
+      "width": null,
+      "height": null,
+      "source": "psstore"
+    }
   },
   {
     "slug": "astro-bot",
@@ -393,7 +438,13 @@
       }
     ],
     "status": "ok",
-    "note": null
+    "note": null,
+    "image": {
+      "url": "https://image.api.playstation.com/vulcan/ap/rnd/202406/0500/0d05cb43413f28a641ac0c40fc272c70bbe194f6ade4b175.png",
+      "width": null,
+      "height": null,
+      "source": "psstore"
+    }
   },
   {
     "slug": "beamng-drive",
@@ -418,7 +469,8 @@
       }
     ],
     "status": "ok",
-    "note": null
+    "note": null,
+    "image": null
   },
   {
     "slug": "beast-of-reincarnation",
@@ -458,7 +510,13 @@
       }
     ],
     "status": "ok",
-    "note": "มี Standard ที่ลง PS5 2 รายการ – ใช้ตัวแรกตามลำดับของร้านเป็นราคาหลัก"
+    "note": "มี Standard ที่ลง PS5 2 รายการ – ใช้ตัวแรกตามลำดับของร้านเป็นราคาหลัก",
+    "image": {
+      "url": "https://image.api.playstation.com/vulcan/ap/rnd/202602/1300/d14826b1fb3d85ca04a986caeb9372a05d5431c7b20481e5.png",
+      "width": null,
+      "height": null,
+      "source": "psstore"
+    }
   },
   {
     "slug": "beat-saber",
@@ -644,7 +702,13 @@
       }
     ],
     "status": "ok",
-    "note": "มี Standard ที่ลง PS5 9 รายการ – ใช้ตัวแรกตามลำดับของร้านเป็นราคาหลัก"
+    "note": "มี Standard ที่ลง PS5 9 รายการ – ใช้ตัวแรกตามลำดับของร้านเป็นราคาหลัก",
+    "image": {
+      "url": "https://image.api.playstation.com/vulcan/ap/rnd/202402/1422/d8c4fd8ace44077dfc948a58224ae40b1e46fac3e0fda554.png",
+      "width": null,
+      "height": null,
+      "source": "psstore"
+    }
   },
   {
     "slug": "big-walk-ps5",
@@ -669,7 +733,8 @@
       }
     ],
     "status": "ok",
-    "note": null
+    "note": null,
+    "image": null
   },
   {
     "slug": "cairn",
@@ -709,7 +774,13 @@
       }
     ],
     "status": "ok",
-    "note": null
+    "note": null,
+    "image": {
+      "url": "https://image.api.playstation.com/vulcan/ap/rnd/202502/2009/b3006ad2287bf41d5933a2ae1d9733c8a69cb40318477262.png",
+      "width": null,
+      "height": null,
+      "source": "psstore"
+    }
   },
   {
     "slug": "call-of-duty-modern-warfare-4",
@@ -824,7 +895,13 @@
       }
     ],
     "status": "ok",
-    "note": "มี Standard ที่ลง PS5 2 รายการ – ใช้ตัวแรกตามลำดับของร้านเป็นราคาหลัก"
+    "note": "มี Standard ที่ลง PS5 2 รายการ – ใช้ตัวแรกตามลำดับของร้านเป็นราคาหลัก",
+    "image": {
+      "url": "https://image.api.playstation.com/vulcan/ap/rnd/202605/1419/30ccf45cc2c69a803b04bb50e2ea827050ce0d193485d9cb.png",
+      "width": null,
+      "height": null,
+      "source": "psstore"
+    }
   },
   {
     "slug": "castlevania-belmonts-curse",
@@ -873,7 +950,13 @@
       }
     ],
     "status": "ok",
-    "note": null
+    "note": null,
+    "image": {
+      "url": "https://image.api.playstation.com/vulcan/ap/rnd/202605/2108/98ee5fe75d227f36fe22574f2fab9404d4b69e4318378f39.png",
+      "width": null,
+      "height": null,
+      "source": "psstore"
+    }
   },
   {
     "slug": "code-vein-ii",
@@ -937,7 +1020,13 @@
       }
     ],
     "status": "ok",
-    "note": null
+    "note": null,
+    "image": {
+      "url": "https://image.api.playstation.com/vulcan/ap/rnd/202508/2205/6718e0058f60e0b4a6fec25324c859e060dc33a617ba5c6f.png",
+      "width": null,
+      "height": null,
+      "source": "psstore"
+    }
   },
   {
     "slug": "control-resonant",
@@ -977,7 +1066,13 @@
       }
     ],
     "status": "ok",
-    "note": null
+    "note": null,
+    "image": {
+      "url": "https://image.api.playstation.com/vulcan/ap/rnd/202605/2212/a30316cd25cb98a4942e75b4c612cdfead3cb10c008c55b9.jpg",
+      "width": null,
+      "height": null,
+      "source": "psstore"
+    }
   },
   {
     "slug": "darwins-paradox-ps5",
@@ -1011,7 +1106,13 @@
       }
     ],
     "status": "ok",
-    "note": null
+    "note": null,
+    "image": {
+      "url": "https://image.api.playstation.com/vulcan/ap/rnd/202511/0718/8dc3bb026f8c0873ac11c58a584c3ee618dbfc9db4064514.png",
+      "width": null,
+      "height": null,
+      "source": "psstore"
+    }
   },
   {
     "slug": "days-gone",
@@ -1068,7 +1169,13 @@
       }
     ],
     "status": "ok",
-    "note": null
+    "note": null,
+    "image": {
+      "url": "https://image.api.playstation.com/vulcan/ap/rnd/202502/1302/ce619ea43efc092af9e013b5dcb5c904987a7dab1a68b262.jpg",
+      "width": null,
+      "height": null,
+      "source": "psstore"
+    }
   },
   {
     "slug": "dead-or-alive-6",
@@ -1115,7 +1222,13 @@
       }
     ],
     "status": "ok",
-    "note": "มี Standard ที่ลง PS5 2 รายการ – ใช้ตัวแรกตามลำดับของร้านเป็นราคาหลัก"
+    "note": "มี Standard ที่ลง PS5 2 รายการ – ใช้ตัวแรกตามลำดับของร้านเป็นราคาหลัก",
+    "image": {
+      "url": "https://image.api.playstation.com/vulcan/ap/rnd/202601/2718/15b7aec0aa3065e9590934b366888a3a9806476c0df16923.png",
+      "width": null,
+      "height": null,
+      "source": "psstore"
+    }
   },
   {
     "slug": "death-stranding-2-on-the-beach",
@@ -1157,7 +1270,13 @@
       }
     ],
     "status": "ok",
-    "note": null
+    "note": null,
+    "image": {
+      "url": "https://image.api.playstation.com/vulcan/ap/rnd/202503/0316/dc497191f919cd416fca2d188ad6036a6068a82fff59b3f6.png",
+      "width": null,
+      "height": null,
+      "source": "psstore"
+    }
   },
   {
     "slug": "demons-souls",
@@ -1199,7 +1318,13 @@
       }
     ],
     "status": "ok",
-    "note": null
+    "note": null,
+    "image": {
+      "url": "https://image.api.playstation.com/vulcan/img/rnd/202011/1717/qHFrrJINxIfsvIyudYAyjfDq.png",
+      "width": null,
+      "height": null,
+      "source": "psstore"
+    }
   },
   {
     "slug": "denshattack-ps5",
@@ -1239,7 +1364,13 @@
       }
     ],
     "status": "ok",
-    "note": null
+    "note": null,
+    "image": {
+      "url": "https://image.api.playstation.com/vulcan/ap/rnd/202507/2810/b4fb8b8786717dd6a693782ce355a4ee9b54a9dd384e23e3.jpg",
+      "width": null,
+      "height": null,
+      "source": "psstore"
+    }
   },
   {
     "slug": "destiny-2",
@@ -1248,7 +1379,8 @@
     "conceptId": null,
     "editions": [],
     "status": "ambiguous",
-    "note": "หน้า Sony มี conceptId หลายตัว: 221852, 10073372"
+    "note": "หน้า Sony มี conceptId หลายตัว: 221852, 10073372",
+    "image": null
   },
   {
     "slug": "directive-8020",
@@ -1288,7 +1420,13 @@
       }
     ],
     "status": "ok",
-    "note": null
+    "note": null,
+    "image": {
+      "url": "https://image.api.playstation.com/vulcan/ap/rnd/202607/0819/2ca4f48b9b35d36dbbd6d7da4be0aec5dc5f04be6b9418f1.png",
+      "width": null,
+      "height": null,
+      "source": "psstore"
+    }
   },
   {
     "slug": "dune-awakening",
@@ -1343,7 +1481,13 @@
       }
     ],
     "status": "ok",
-    "note": null
+    "note": null,
+    "image": {
+      "url": "https://image.api.playstation.com/vulcan/ap/rnd/202611/2714/67e317e8b96e36d5e932ccdc99bba4a8e27773799bd1f6b8.png",
+      "width": null,
+      "height": null,
+      "source": "psstore"
+    }
   },
   {
     "slug": "ea-sports-fc-26-ps5",
@@ -1368,7 +1512,8 @@
       }
     ],
     "status": "ok",
-    "note": null
+    "note": null,
+    "image": null
   },
   {
     "slug": "ea-sports-fc",
@@ -1440,7 +1585,13 @@
       }
     ],
     "status": "ok",
-    "note": "มี Standard ที่ลง PS5 2 รายการ – ใช้ตัวแรกตามลำดับของร้านเป็นราคาหลัก"
+    "note": "มี Standard ที่ลง PS5 2 รายการ – ใช้ตัวแรกตามลำดับของร้านเป็นราคาหลัก",
+    "image": {
+      "url": "https://image.api.playstation.com/vulcan/ap/rnd/202607/2321/85b57bdbdf560c7b606f3e3600cf2a36b5c870320e2c5e71.png",
+      "width": null,
+      "height": null,
+      "source": "psstore"
+    }
   },
   {
     "slug": "ea-sports-college-football",
@@ -1510,7 +1661,13 @@
       }
     ],
     "status": "ok",
-    "note": "มี Standard ที่ลง PS5 2 รายการ – ใช้ตัวแรกตามลำดับของร้านเป็นราคาหลัก"
+    "note": "มี Standard ที่ลง PS5 2 รายการ – ใช้ตัวแรกตามลำดับของร้านเป็นราคาหลัก",
+    "image": {
+      "url": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0412/54ba26e1b21f5414178d513558c4fbd8432bf3e0b007a0e3.png",
+      "width": null,
+      "height": null,
+      "source": "psstore"
+    }
   },
   {
     "slug": "madden-nfl",
@@ -1580,7 +1737,13 @@
       }
     ],
     "status": "ok",
-    "note": "มี Standard ที่ลง PS5 2 รายการ – ใช้ตัวแรกตามลำดับของร้านเป็นราคาหลัก"
+    "note": "มี Standard ที่ลง PS5 2 รายการ – ใช้ตัวแรกตามลำดับของร้านเป็นราคาหลัก",
+    "image": {
+      "url": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0413/825ceefc552a2454301007a55fcaed1b8c1fa27604ceedc2.png",
+      "width": null,
+      "height": null,
+      "source": "psstore"
+    }
   },
   {
     "slug": "ea-sports-nhl",
@@ -1605,7 +1768,8 @@
       }
     ],
     "status": "ok",
-    "note": null
+    "note": null,
+    "image": null
   },
   {
     "slug": "ea-sports-pga-tour",
@@ -1645,7 +1809,13 @@
       }
     ],
     "status": "ok",
-    "note": null
+    "note": null,
+    "image": {
+      "url": "https://image.api.playstation.com/vulcan/ap/rnd/202310/2010/aa5c9d77c9a86cc8434ed21c7a2b8a623ca19cbce2d1e05b.png",
+      "width": null,
+      "height": null,
+      "source": "psstore"
+    }
   },
   {
     "slug": "echoes-of-aincrad",
@@ -1709,7 +1879,13 @@
       }
     ],
     "status": "ok",
-    "note": null
+    "note": null,
+    "image": {
+      "url": "https://image.api.playstation.com/vulcan/ap/rnd/202602/1809/0df19a18e24cb80427bec5f552a2b08c25b14d2373369d47.jpg",
+      "width": null,
+      "height": null,
+      "source": "psstore"
+    }
   },
   {
     "slug": "efootball",
@@ -1805,7 +1981,13 @@
       }
     ],
     "status": "ok",
-    "note": null
+    "note": null,
+    "image": {
+      "url": "https://image.api.playstation.com/vulcan/ap/rnd/202608/1804/6fd6f6560598d54d6a1c8798f895fdebf0bf72f4a4b752c5.jpg",
+      "width": null,
+      "height": null,
+      "source": "psstore"
+    }
   },
   {
     "slug": "f1",
@@ -1845,7 +2027,13 @@
       }
     ],
     "status": "ok",
-    "note": null
+    "note": null,
+    "image": {
+      "url": "https://image.api.playstation.com/vulcan/ap/rnd/202505/1521/73fc6fb9bad1b2e74180c166f0c7af9d3940e0d6a6e01525.png",
+      "width": null,
+      "height": null,
+      "source": "psstore"
+    }
   },
   {
     "slug": "fable",
@@ -1885,7 +2073,13 @@
       }
     ],
     "status": "ok",
-    "note": null
+    "note": null,
+    "image": {
+      "url": "https://image.api.playstation.com/vulcan/ap/rnd/202605/2823/d383cb81797335a6740541cd25ed71a1ae81e4b611237575.png",
+      "width": null,
+      "height": null,
+      "source": "psstore"
+    }
   },
   {
     "slug": "fall-guys-ultimate-knockout",
@@ -1906,7 +2100,8 @@
       }
     ],
     "status": "ok",
-    "note": null
+    "note": null,
+    "image": null
   },
   {
     "slug": "final-fantasy-vii-revelation",
@@ -2036,7 +2231,13 @@
       }
     ],
     "status": "ok",
-    "note": "มี Standard ที่ลง PS5 4 รายการ – ใช้ตัวแรกตามลำดับของร้านเป็นราคาหลัก"
+    "note": "มี Standard ที่ลง PS5 4 รายการ – ใช้ตัวแรกตามลำดับของร้านเป็นราคาหลัก",
+    "image": {
+      "url": "https://image.api.playstation.com/vulcan/ap/rnd/202606/0806/d6722a147cefc055bac2846bb7061e7853ebb955a9d851dd.png",
+      "width": null,
+      "height": null,
+      "source": "psstore"
+    }
   },
   {
     "slug": "fortnite",
@@ -2112,7 +2313,13 @@
       }
     ],
     "status": "ok",
-    "note": null
+    "note": null,
+    "image": {
+      "url": "https://image.api.playstation.com/vulcan/ap/rnd/202612/1600/96395d40e86e27c5d6aa79bedb931ed977f5f79d4c95844e.jpg",
+      "width": null,
+      "height": null,
+      "source": "psstore"
+    }
   },
   {
     "slug": "forza-horizon-6",
@@ -2167,7 +2374,13 @@
       }
     ],
     "status": "ok",
-    "note": "มี Standard ที่ลง PS5 2 รายการ – ใช้ตัวแรกตามลำดับของร้านเป็นราคาหลัก"
+    "note": "มี Standard ที่ลง PS5 2 รายการ – ใช้ตัวแรกตามลำดับของร้านเป็นราคาหลัก",
+    "image": {
+      "url": "https://image.api.playstation.com/vulcan/ap/rnd/202601/1616/e56b9e0f62a782c5350114b47f28ea358c40b01a14ab8408.png",
+      "width": null,
+      "height": null,
+      "source": "psstore"
+    }
   },
   {
     "slug": "genshin-impact",
@@ -2188,7 +2401,8 @@
       }
     ],
     "status": "ok",
-    "note": null
+    "note": null,
+    "image": null
   },
   {
     "slug": "ghost-of-tsushima",
@@ -2270,7 +2484,13 @@
       }
     ],
     "status": "ok",
-    "note": "มี Standard ที่ลง PS5 3 รายการ – ใช้ตัวแรกตามลำดับของร้านเป็นราคาหลัก"
+    "note": "มี Standard ที่ลง PS5 3 รายการ – ใช้ตัวแรกตามลำดับของร้านเป็นราคาหลัก",
+    "image": {
+      "url": "https://image.api.playstation.com/vulcan/ap/rnd/202106/2322/v53I7qHvpWSQsL2oLxrM46NV.png",
+      "width": null,
+      "height": null,
+      "source": "psstore"
+    }
   },
   {
     "slug": "ghostbusters-rise-of-the-ghost-lord",
@@ -2310,7 +2530,13 @@
       }
     ],
     "status": "ok",
-    "note": null
+    "note": null,
+    "image": {
+      "url": "https://image.api.playstation.com/vulcan/ap/rnd/202403/2619/2125ec2f34b60556a22d4760e86544e059c6898474235478.png",
+      "width": null,
+      "height": null,
+      "source": "psstore"
+    }
   },
   {
     "slug": "god-of-war-sons-of-sparta",
@@ -2352,7 +2578,13 @@
       }
     ],
     "status": "ok",
-    "note": null
+    "note": null,
+    "image": {
+      "url": "https://image.api.playstation.com/vulcan/ap/rnd/202602/0618/213fb06ade46c1d0d6d3ba2c54c4020b451512e0c7a0e3b5.jpg",
+      "width": null,
+      "height": null,
+      "source": "psstore"
+    }
   },
   {
     "slug": "gothic-1-remake",
@@ -2386,7 +2618,13 @@
       }
     ],
     "status": "ok",
-    "note": null
+    "note": null,
+    "image": {
+      "url": "https://image.api.playstation.com/vulcan/ap/rnd/202507/0714/248b43264c89e489f277a7a2030f6cfbf1a088f2852659c1.jpg",
+      "width": null,
+      "height": null,
+      "source": "psstore"
+    }
   },
   {
     "slug": "gran-turismo-7",
@@ -2443,7 +2681,13 @@
       }
     ],
     "status": "ok",
-    "note": null
+    "note": null,
+    "image": {
+      "url": "https://image.api.playstation.com/vulcan/ap/rnd/202511/0707/4547a7218f71a897fac15c2391ba1a7292bc453751f516c0.png",
+      "width": null,
+      "height": null,
+      "source": "psstore"
+    }
   },
   {
     "slug": "grand-theft-auto-vi",
@@ -2483,7 +2727,13 @@
       }
     ],
     "status": "ok",
-    "note": null
+    "note": null,
+    "image": {
+      "url": "https://image.api.playstation.com/vulcan/ap/rnd/202606/1818/2ebe6fa868c682fcd3d7c5bc866bc95697c02aa4c8f16dc2.jpg",
+      "width": null,
+      "height": null,
+      "source": "psstore"
+    }
   },
   {
     "slug": "gundam-rogue-orbit",
@@ -2523,7 +2773,13 @@
       }
     ],
     "status": "ok",
-    "note": null
+    "note": null,
+    "image": {
+      "url": "https://image.api.playstation.com/vulcan/ap/rnd/202608/0706/1bc3c20a8df0d47becff01702720b818c7b06c8c48ecf46e.jpg",
+      "width": null,
+      "height": null,
+      "source": "psstore"
+    }
   },
   {
     "slug": "halo-campaign-evolved",
@@ -2563,7 +2819,13 @@
       }
     ],
     "status": "ok",
-    "note": null
+    "note": null,
+    "image": {
+      "url": "https://image.api.playstation.com/vulcan/ap/rnd/202510/1321/c524e8b2ef71631a6d084eb9dcc7fcf36518693d47a87931.jpg",
+      "width": null,
+      "height": null,
+      "source": "psstore"
+    }
   },
   {
     "slug": "helldivers-2",
@@ -2605,7 +2867,13 @@
       }
     ],
     "status": "ok",
-    "note": null
+    "note": null,
+    "image": {
+      "url": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0421/4ed02c9c9f2e3c99263c73ad257acad617015ad6f9eb5a97.jpg",
+      "width": null,
+      "height": null,
+      "source": "psstore"
+    }
   },
   {
     "slug": "honkai-star-rail",
@@ -2626,7 +2894,8 @@
       }
     ],
     "status": "ok",
-    "note": null
+    "note": null,
+    "image": null
   },
   {
     "slug": "horizon-call-of-the-mountain",
@@ -2651,7 +2920,8 @@
       }
     ],
     "status": "ok",
-    "note": null
+    "note": null,
+    "image": null
   },
   {
     "slug": "horizon-zero-dawn",
@@ -2710,7 +2980,13 @@
       }
     ],
     "status": "ok",
-    "note": null
+    "note": null,
+    "image": {
+      "url": "https://image.api.playstation.com/vulcan/ap/rnd/202409/2716/2cdf80a4335a032aac4302fd1a941cac3a0e237d6a1d1fe0.jpg",
+      "width": null,
+      "height": null,
+      "source": "psstore"
+    }
   },
   {
     "slug": "hot-wheels-infinite-rush-ps5",
@@ -2765,7 +3041,13 @@
       }
     ],
     "status": "ok",
-    "note": null
+    "note": null,
+    "image": {
+      "url": "https://image.api.playstation.com/vulcan/ap/rnd/202605/2614/539a6ad3f44a56dbbccef9755be4dc2b99ec6aa5fbe904f3.jpg",
+      "width": null,
+      "height": null,
+      "source": "psstore"
+    }
   },
   {
     "slug": "infinity-nikki",
@@ -2786,7 +3068,8 @@
       }
     ],
     "status": "ok",
-    "note": null
+    "note": null,
+    "image": null
   },
   {
     "slug": "invincible-vs",
@@ -2841,7 +3124,13 @@
       }
     ],
     "status": "ok",
-    "note": "มี Standard ที่ลง PS5 2 รายการ – ใช้ตัวแรกตามลำดับของร้านเป็นราคาหลัก"
+    "note": "มี Standard ที่ลง PS5 2 รายการ – ใช้ตัวแรกตามลำดับของร้านเป็นราคาหลัก",
+    "image": {
+      "url": "https://image.api.playstation.com/vulcan/ap/rnd/202512/0223/abae93143736137f8d17917de28aa0eedbf2f098ee3402e4.jpg",
+      "width": null,
+      "height": null,
+      "source": "psstore"
+    }
   },
   {
     "slug": "kiln",
@@ -2881,7 +3170,13 @@
       }
     ],
     "status": "ok",
-    "note": null
+    "note": null,
+    "image": {
+      "url": "https://image.api.playstation.com/vulcan/ap/rnd/202611/0618/846b16b14585fda59a9238b6f9feb19e0410b0a5af74dab0.png",
+      "width": null,
+      "height": null,
+      "source": "psstore"
+    }
   },
   {
     "slug": "lego-fortnite",
@@ -2957,7 +3252,13 @@
       }
     ],
     "status": "ok",
-    "note": null
+    "note": null,
+    "image": {
+      "url": "https://image.api.playstation.com/vulcan/ap/rnd/202612/1600/96395d40e86e27c5d6aa79bedb931ed977f5f79d4c95844e.jpg",
+      "width": null,
+      "height": null,
+      "source": "psstore"
+    }
   },
   {
     "slug": "lego-horizon-adventures",
@@ -2999,7 +3300,13 @@
       }
     ],
     "status": "ok",
-    "note": null
+    "note": null,
+    "image": {
+      "url": "https://image.api.playstation.com/vulcan/ap/rnd/202409/2013/5361ab4bd45963171a27aaea71d8fc0a0a94ef441b96e08e.jpg",
+      "width": null,
+      "height": null,
+      "source": "psstore"
+    }
   },
   {
     "slug": "lost-soul-aside",
@@ -3048,7 +3355,13 @@
       }
     ],
     "status": "ok",
-    "note": null
+    "note": null,
+    "image": {
+      "url": "https://image.api.playstation.com/vulcan/ap/rnd/202412/0610/7c7a6a34d376b1e789ceb36f6c0d3bcf3fefeb48655f1cc8.jpg",
+      "width": null,
+      "height": null,
+      "source": "psstore"
+    }
   },
   {
     "slug": "marathon",
@@ -3097,7 +3410,13 @@
       }
     ],
     "status": "ok",
-    "note": null
+    "note": null,
+    "image": {
+      "url": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0221/e3cdb65830b42c48391757da4e0cab93d14d9ad1ecce3719.jpg",
+      "width": null,
+      "height": null,
+      "source": "psstore"
+    }
   },
   {
     "slug": "marvel-rivals",
@@ -3129,7 +3448,13 @@
       }
     ],
     "status": "ok",
-    "note": null
+    "note": null,
+    "image": {
+      "url": "https://image.api.playstation.com/vulcan/ap/rnd/202612/1107/793d802632449aeab3c359cce578f91c2bca38ad21471933.png",
+      "width": null,
+      "height": null,
+      "source": "psstore"
+    }
   },
   {
     "slug": "marvel-tokon-fighting-souls",
@@ -3184,7 +3509,13 @@
       }
     ],
     "status": "ok",
-    "note": null
+    "note": null,
+    "image": {
+      "url": "https://image.api.playstation.com/vulcan/ap/rnd/202606/0505/b3e89f4a358258f2bd02fa32760b1fdb2bb78f5b4ad136ac.jpg",
+      "width": null,
+      "height": null,
+      "source": "psstore"
+    }
   },
   {
     "slug": "marvels-spider-man-2",
@@ -3226,7 +3557,13 @@
       }
     ],
     "status": "ok",
-    "note": null
+    "note": null,
+    "image": {
+      "url": "https://image.api.playstation.com/vulcan/ap/rnd/202306/1219/60eca3ac155247e21850c7d075d01ebf0f3f5dbf19ccd2a1.jpg",
+      "width": null,
+      "height": null,
+      "source": "psstore"
+    }
   },
   {
     "slug": "marvels-spider-man-miles-morales",
@@ -3270,7 +3607,13 @@
       }
     ],
     "status": "ok",
-    "note": null
+    "note": null,
+    "image": {
+      "url": "https://image.api.playstation.com/vulcan/ap/rnd/202008/1020/PRfYtTZQsuj3ALrBXGL8MjAH.jpg",
+      "width": null,
+      "height": null,
+      "source": "psstore"
+    }
   },
   {
     "slug": "marvels-wolverine",
@@ -3310,7 +3653,13 @@
       }
     ],
     "status": "ok",
-    "note": null
+    "note": null,
+    "image": {
+      "url": "https://image.api.playstation.com/vulcan/ap/rnd/202605/2221/f28cc39bf768df589267931fe6e5722a03c617691d81ec87.jpg",
+      "width": null,
+      "height": null,
+      "source": "psstore"
+    }
   },
   {
     "slug": "metal-gear-solid-master-collection-vol-2",
@@ -3365,7 +3714,13 @@
       }
     ],
     "status": "ok",
-    "note": "มี Standard ที่ลง PS5 3 รายการ – ใช้ตัวแรกตามลำดับของร้านเป็นราคาหลัก"
+    "note": "มี Standard ที่ลง PS5 3 รายการ – ใช้ตัวแรกตามลำดับของร้านเป็นราคาหลัก",
+    "image": {
+      "url": "https://image.api.playstation.com/vulcan/ap/rnd/202608/0211/f5f3062ba5f58a7fa8f716ec6e92935994dbc1d09ac72b75.jpg",
+      "width": null,
+      "height": null,
+      "source": "psstore"
+    }
   },
   {
     "slug": "minecraft-dungeons-ii-ps5",
@@ -3405,7 +3760,13 @@
       }
     ],
     "status": "ok",
-    "note": null
+    "note": null,
+    "image": {
+      "url": "https://image.api.playstation.com/vulcan/ap/rnd/202606/0718/e32e82761a5b9ac214518f2b73f9c341b1835806d037a724.png",
+      "width": null,
+      "height": null,
+      "source": "psstore"
+    }
   },
   {
     "slug": "mlb-the-show",
@@ -3445,7 +3806,13 @@
       }
     ],
     "status": "ok",
-    "note": null
+    "note": null,
+    "image": {
+      "url": "https://image.api.playstation.com/vulcan/ap/rnd/202607/0816/42d8e8663d41c0258f91155a211792419da78dba073bd514.jpg",
+      "width": null,
+      "height": null,
+      "source": "psstore"
+    }
   },
   {
     "slug": "mouse-p-i-for-hire-ps5",
@@ -3470,7 +3837,8 @@
       }
     ],
     "status": "ok",
-    "note": null
+    "note": null,
+    "image": null
   },
   {
     "slug": "mouthwashing",
@@ -3510,7 +3878,13 @@
       }
     ],
     "status": "ok",
-    "note": null
+    "note": null,
+    "image": {
+      "url": "https://image.api.playstation.com/vulcan/ap/rnd/202609/2911/270ffbcebf0f7e5238ffab9855dbd5213898b0d00ced6d30.png",
+      "width": null,
+      "height": null,
+      "source": "psstore"
+    }
   },
   {
     "slug": "nba-2k",
@@ -3567,7 +3941,13 @@
       }
     ],
     "status": "ok",
-    "note": null
+    "note": null,
+    "image": {
+      "url": "https://image.api.playstation.com/vulcan/ap/rnd/202606/2913/c2a2e94cbdc954b737366fc01751f3ba7e6625fda288ebb0.png",
+      "width": null,
+      "height": null,
+      "source": "psstore"
+    }
   },
   {
     "slug": "no-mans-sky",
@@ -3592,7 +3972,8 @@
       }
     ],
     "status": "ok",
-    "note": null
+    "note": null,
+    "image": null
   },
   {
     "slug": "onimusha-way-of-the-sword-ps5",
@@ -3656,7 +4037,13 @@
       }
     ],
     "status": "ok",
-    "note": "มี Standard ที่ลง PS5 2 รายการ – ใช้ตัวแรกตามลำดับของร้านเป็นราคาหลัก"
+    "note": "มี Standard ที่ลง PS5 2 รายการ – ใช้ตัวแรกตามลำดับของร้านเป็นราคาหลัก",
+    "image": {
+      "url": "https://image.api.playstation.com/vulcan/ap/rnd/202605/1308/6f451f9fcef025e8913d863041514efb8cf24dc0b6d7ab01.png",
+      "width": null,
+      "height": null,
+      "source": "psstore"
+    }
   },
   {
     "slug": "overwatch-ps5",
@@ -3688,7 +4075,13 @@
       }
     ],
     "status": "ok",
-    "note": null
+    "note": null,
+    "image": {
+      "url": "https://image.api.playstation.com/vulcan/ap/rnd/202611/0623/6b95e2712448fd75b3f3e1bb4ed3c456a287e642d0f23ec7.png",
+      "width": null,
+      "height": null,
+      "source": "psstore"
+    }
   },
   {
     "slug": "palworld",
@@ -3713,7 +4106,8 @@
       }
     ],
     "status": "ok",
-    "note": null
+    "note": null,
+    "image": null
   },
   {
     "slug": "persona-4-revival",
@@ -3768,7 +4162,13 @@
       }
     ],
     "status": "ok",
-    "note": null
+    "note": null,
+    "image": {
+      "url": "https://image.api.playstation.com/vulcan/ap/rnd/202605/2501/3b2c02663760ac51c865cdcb93a5d012cd36f59f1c7dd811.png",
+      "width": null,
+      "height": null,
+      "source": "psstore"
+    }
   },
   {
     "slug": "pga-tour-2k",
@@ -3832,7 +4232,13 @@
       }
     ],
     "status": "ok",
-    "note": null
+    "note": null,
+    "image": {
+      "url": "https://image.api.playstation.com/vulcan/ap/rnd/202412/1901/899d5e4b3c25d3ff39ce86d0d84e1a9f582842091fb051ec.jpg",
+      "width": null,
+      "height": null,
+      "source": "psstore"
+    }
   },
   {
     "slug": "phantom-blade-zero",
@@ -3872,7 +4278,13 @@
       }
     ],
     "status": "ok",
-    "note": null
+    "note": null,
+    "image": {
+      "url": "https://image.api.playstation.com/vulcan/ap/rnd/202607/2810/403f5d09dbeced62daea7907184de098522d9a5ce1aa4647.jpg",
+      "width": null,
+      "height": null,
+      "source": "psstore"
+    }
   },
   {
     "slug": "playerunknowns-battlegrounds",
@@ -3893,7 +4305,8 @@
       }
     ],
     "status": "ok",
-    "note": null
+    "note": null,
+    "image": null
   },
   {
     "slug": "ratchet-and-clank-rift-apart",
@@ -3935,7 +4348,13 @@
       }
     ],
     "status": "ok",
-    "note": null
+    "note": null,
+    "image": {
+      "url": "https://image.api.playstation.com/vulcan/ap/rnd/202101/2921/CrGbGyUFNdkZKbg9DM2qPTE1.jpg",
+      "width": null,
+      "height": null,
+      "source": "psstore"
+    }
   },
   {
     "slug": "rayman-legends-retold",
@@ -3990,7 +4409,13 @@
       }
     ],
     "status": "ok",
-    "note": null
+    "note": null,
+    "image": {
+      "url": "https://image.api.playstation.com/vulcan/ap/rnd/202605/0508/a1848584c4116a3c173d2f03bf7abfc8bb34bfc47cbda507.jpg",
+      "width": null,
+      "height": null,
+      "source": "psstore"
+    }
   },
   {
     "slug": "reanimal",
@@ -4039,7 +4464,13 @@
       }
     ],
     "status": "ok",
-    "note": null
+    "note": null,
+    "image": {
+      "url": "https://image.api.playstation.com/vulcan/ap/rnd/202408/2010/3d02d3ec10d248f4dc6c1cc5bd9327008d1a4071270bda62.jpg",
+      "width": null,
+      "height": null,
+      "source": "psstore"
+    }
   },
   {
     "slug": "rematch",
@@ -4094,7 +4525,13 @@
       }
     ],
     "status": "ok",
-    "note": null
+    "note": null,
+    "image": {
+      "url": "https://image.api.playstation.com/vulcan/ap/rnd/202412/1301/7a08c4b9b033a73ed09d7fda4e55fd550ed0a1fbe0300d7e.jpg",
+      "width": null,
+      "height": null,
+      "source": "psstore"
+    }
   },
   {
     "slug": "resident-evil-4-remake",
@@ -4171,7 +4608,13 @@
       }
     ],
     "status": "ok",
-    "note": null
+    "note": null,
+    "image": {
+      "url": "https://image.api.playstation.com/vulcan/ap/rnd/202210/0712/cWZlv5HCWi4sGKuwVRO4c8Xg.png",
+      "width": null,
+      "height": null,
+      "source": "psstore"
+    }
   },
   {
     "slug": "resonance-a-plague-tale-legacy",
@@ -4196,7 +4639,8 @@
       }
     ],
     "status": "ok",
-    "note": null
+    "note": null,
+    "image": null
   },
   {
     "slug": "returnal",
@@ -4238,7 +4682,13 @@
       }
     ],
     "status": "ok",
-    "note": null
+    "note": null,
+    "image": {
+      "url": "https://image.api.playstation.com/vulcan/ap/rnd/202011/1621/4ItSbqJE88H019Ua3WBQKLF8.png",
+      "width": null,
+      "height": null,
+      "source": "psstore"
+    }
   },
   {
     "slug": "rise-of-the-ronin",
@@ -4289,7 +4739,13 @@
       }
     ],
     "status": "ok",
-    "note": "มี Standard ที่ลง PS5 2 รายการ – ใช้ตัวแรกตามลำดับของร้านเป็นราคาหลัก"
+    "note": "มี Standard ที่ลง PS5 2 รายการ – ใช้ตัวแรกตามลำดับของร้านเป็นราคาหลัก",
+    "image": {
+      "url": "https://image.api.playstation.com/vulcan/ap/rnd/202312/0610/12844956ef059279e3117ad3d71c0ce73faaac0073d36756.jpg",
+      "width": null,
+      "height": null,
+      "source": "psstore"
+    }
   },
   {
     "slug": "roblox",
@@ -4321,7 +4777,13 @@
       }
     ],
     "status": "ok",
-    "note": null
+    "note": null,
+    "image": {
+      "url": "https://image.api.playstation.com/vulcan/ap/rnd/202604/0801/6157a74f216f5fd380f33d326132130e6d1d7578291da74c.png",
+      "width": null,
+      "height": null,
+      "source": "psstore"
+    }
   },
   {
     "slug": "sackboy-a-big-adventure",
@@ -4381,7 +4843,13 @@
       }
     ],
     "status": "ok",
-    "note": null
+    "note": null,
+    "image": {
+      "url": "https://image.api.playstation.com/vulcan/img/rnd/202010/1614/wiqQza4TMeQXkzNLUtaty9tt.png",
+      "width": null,
+      "height": null,
+      "source": "psstore"
+    }
   },
   {
     "slug": "saros",
@@ -4421,7 +4889,13 @@
       }
     ],
     "status": "ok",
-    "note": null
+    "note": null,
+    "image": {
+      "url": "https://image.api.playstation.com/vulcan/ap/rnd/202509/2318/89c3538003fb34870e745493412408eeeed5f02b32c55d23.png",
+      "width": null,
+      "height": null,
+      "source": "psstore"
+    }
   },
   {
     "slug": "screamer",
@@ -4470,7 +4944,13 @@
       }
     ],
     "status": "ok",
-    "note": null
+    "note": null,
+    "image": {
+      "url": "https://image.api.playstation.com/vulcan/ap/rnd/202507/1715/39a28058976ecbb7c6f06e7f89c62c0c783a350dc4aa0c96.jpg",
+      "width": null,
+      "height": null,
+      "source": "psstore"
+    }
   },
   {
     "slug": "silent-hill-townfall",
@@ -4510,7 +4990,13 @@
       }
     ],
     "status": "ok",
-    "note": null
+    "note": null,
+    "image": {
+      "url": "https://image.api.playstation.com/vulcan/ap/rnd/202605/1407/879aa64e43d91a8931fd278671494ec993f0c5f93f50f2ad.jpg",
+      "width": null,
+      "height": null,
+      "source": "psstore"
+    }
   },
   {
     "slug": "skate",
@@ -4531,7 +5017,8 @@
       }
     ],
     "status": "ok",
-    "note": null
+    "note": null,
+    "image": null
   },
   {
     "slug": "smite-2",
@@ -4597,7 +5084,13 @@
       }
     ],
     "status": "ok",
-    "note": null
+    "note": null,
+    "image": {
+      "url": "https://image.api.playstation.com/vulcan/ap/rnd/202612/1519/19ac3d012da2daac3506bc25fc82f2ce142322eec6393c83.jpg",
+      "width": null,
+      "height": null,
+      "source": "psstore"
+    }
   },
   {
     "slug": "south-of-midnight",
@@ -4637,7 +5130,13 @@
       }
     ],
     "status": "ok",
-    "note": null
+    "note": null,
+    "image": {
+      "url": "https://image.api.playstation.com/vulcan/ap/rnd/202610/0517/f485dbb111da7996b595057e8a5c9d1fa9739ce38a550a72.png",
+      "width": null,
+      "height": null,
+      "source": "psstore"
+    }
   },
   {
     "slug": "spyro-a-realm-beyond",
@@ -4693,7 +5192,13 @@
       }
     ],
     "status": "ok",
-    "note": null
+    "note": null,
+    "image": {
+      "url": "https://image.api.playstation.com/vulcan/ap/rnd/202611/3020/10939e6dc29ba766a79cb73892dfd13d15c56ad965a59184.jpg",
+      "width": null,
+      "height": null,
+      "source": "psstore"
+    }
   },
   {
     "slug": "star-wars-galactic-racer",
@@ -4733,7 +5238,13 @@
       }
     ],
     "status": "ok",
-    "note": null
+    "note": null,
+    "image": {
+      "url": "https://image.api.playstation.com/vulcan/ap/rnd/202602/1713/680412378bc32623d397c6ec51f7b48548879a86adca7fa7.png",
+      "width": null,
+      "height": null,
+      "source": "psstore"
+    }
   },
   {
     "slug": "stellar-blade",
@@ -4773,7 +5284,13 @@
       }
     ],
     "status": "ok",
-    "note": null
+    "note": null,
+    "image": {
+      "url": "https://image.api.playstation.com/vulcan/ap/rnd/202401/2211/a66e399e454256181c758f156c1bdeeb7dae40e21fb92504.jpg",
+      "width": null,
+      "height": null,
+      "source": "psstore"
+    }
   },
   {
     "slug": "stranger-than-heaven",
@@ -4813,7 +5330,13 @@
       }
     ],
     "status": "ok",
-    "note": null
+    "note": null,
+    "image": {
+      "url": "https://image.api.playstation.com/vulcan/ap/rnd/202604/2303/08d7048ed50363e5032d7f78a04da3c702692cba8a1940d9.png",
+      "width": null,
+      "height": null,
+      "source": "psstore"
+    }
   },
   {
     "slug": "suri-the-seventh-note",
@@ -4853,7 +5376,13 @@
       }
     ],
     "status": "ok",
-    "note": null
+    "note": null,
+    "image": {
+      "url": "https://image.api.playstation.com/vulcan/ap/rnd/202605/1409/8bed547c06f36fdfacf4603fb1684726a625ae98de51fa7a.png",
+      "width": null,
+      "height": null,
+      "source": "psstore"
+    }
   },
   {
     "slug": "synapse",
@@ -4878,7 +5407,8 @@
       }
     ],
     "status": "ok",
-    "note": null
+    "note": null,
+    "image": null
   },
   {
     "slug": "the-adventures-of-elliot-the-millennium-tales-ps5",
@@ -4966,7 +5496,13 @@
       }
     ],
     "status": "ok",
-    "note": "มี Standard ที่ลง PS5 2 รายการ – ใช้ตัวแรกตามลำดับของร้านเป็นราคาหลัก"
+    "note": "มี Standard ที่ลง PS5 2 รายการ – ใช้ตัวแรกตามลำดับของร้านเป็นราคาหลัก",
+    "image": {
+      "url": "https://image.api.playstation.com/vulcan/ap/rnd/202601/1912/b5a499582e76829925ef74ec1b9b11b7068c93267dfb429b.jpg",
+      "width": null,
+      "height": null,
+      "source": "psstore"
+    }
   },
   {
     "slug": "the-blood-of-dawnwalker",
@@ -5006,7 +5542,13 @@
       }
     ],
     "status": "ok",
-    "note": null
+    "note": null,
+    "image": {
+      "url": "https://image.api.playstation.com/vulcan/ap/rnd/202603/3009/0de89908bb791e48c078a1de80a959855f494a842353004d.jpg",
+      "width": null,
+      "height": null,
+      "source": "psstore"
+    }
   },
   {
     "slug": "the-last-of-us-part-i",
@@ -5048,7 +5590,13 @@
       }
     ],
     "status": "ok",
-    "note": "หน้า Sony มี conceptId 10002694, 10014811 – เลือก 10002694 เพราะเป็น concept เดียวที่มีสินค้า PS5 ตรงกับลิงก์สินค้าในหน้า Sony (HP9000-PPSA07644_00-THELASTOFUSPART1, HP9000-PPSA07644_00-TLOUPART1DDE0000)"
+    "note": "หน้า Sony มี conceptId 10002694, 10014811 – เลือก 10002694 เพราะเป็น concept เดียวที่มีสินค้า PS5 ตรงกับลิงก์สินค้าในหน้า Sony (HP9000-PPSA07644_00-THELASTOFUSPART1, HP9000-PPSA07644_00-TLOUPART1DDE0000)",
+    "image": {
+      "url": "https://image.api.playstation.com/vulcan/ap/rnd/202206/0720/aZKLRcjaZ8HL03ODxYMZDfaH.png",
+      "width": null,
+      "height": null,
+      "source": "psstore"
+    }
   },
   {
     "slug": "the-last-of-us-part-ii-remastered",
@@ -5057,7 +5605,8 @@
     "conceptId": null,
     "editions": [],
     "status": "ambiguous",
-    "note": "หน้า Sony มี conceptId หลายตัว: 230079, 10014811"
+    "note": "หน้า Sony มี conceptId หลายตัว: 230079, 10014811",
+    "image": null
   },
   {
     "slug": "the-sinking-city-2",
@@ -5114,7 +5663,13 @@
       }
     ],
     "status": "ok",
-    "note": null
+    "note": null,
+    "image": {
+      "url": "https://image.api.playstation.com/vulcan/ap/rnd/202606/0514/2f2fd5d2a9460acbb37a8120d6383390478a35c88db1965a.png",
+      "width": null,
+      "height": null,
+      "source": "psstore"
+    }
   },
   {
     "slug": "tiger-blade",
@@ -5139,7 +5694,8 @@
       }
     ],
     "status": "ok",
-    "note": null
+    "note": null,
+    "image": null
   },
   {
     "slug": "toem-2-ps5",
@@ -5164,7 +5720,8 @@
       }
     ],
     "status": "ok",
-    "note": null
+    "note": null,
+    "image": null
   },
   {
     "slug": "tomb-raider-legacy-of-atlantis",
@@ -5204,7 +5761,13 @@
       }
     ],
     "status": "ok",
-    "note": null
+    "note": null,
+    "image": {
+      "url": "https://image.api.playstation.com/vulcan/ap/rnd/202605/1817/22b27bfbc1d05e94e9011d9e0983dacdaaf9670307bf9eb4.png",
+      "width": null,
+      "height": null,
+      "source": "psstore"
+    }
   },
   {
     "slug": "tony-hawks-pro-skater-3-4",
@@ -5280,7 +5843,13 @@
       }
     ],
     "status": "ok",
-    "note": "มี Standard ที่ลง PS5 2 รายการ – ใช้ตัวแรกตามลำดับของร้านเป็นราคาหลัก"
+    "note": "มี Standard ที่ลง PS5 2 รายการ – ใช้ตัวแรกตามลำดับของร้านเป็นราคาหลัก",
+    "image": {
+      "url": "https://image.api.playstation.com/vulcan/ap/rnd/202510/2815/57ed4bdaa033aa294443a5eb719500488d88d94568a24491.png",
+      "width": null,
+      "height": null,
+      "source": "psstore"
+    }
   },
   {
     "slug": "topspin-2k25",
@@ -5347,7 +5916,13 @@
       }
     ],
     "status": "ok",
-    "note": null
+    "note": null,
+    "image": {
+      "url": "https://image.api.playstation.com/vulcan/ap/rnd/202403/0619/a7fbeaa86553ec14909510feb79662d52d870590e77596c9.png",
+      "width": null,
+      "height": null,
+      "source": "psstore"
+    }
   },
   {
     "slug": "tower-of-fantasy",
@@ -5368,7 +5943,8 @@
       }
     ],
     "status": "ok",
-    "note": null
+    "note": null,
+    "image": null
   },
   {
     "slug": "ea-sports-ufc",
@@ -5408,7 +5984,13 @@
       }
     ],
     "status": "ok",
-    "note": null
+    "note": null,
+    "image": {
+      "url": "https://image.api.playstation.com/vulcan/ap/rnd/202604/2216/7cc2882c6efb6815884ef18f06e113a7871a513ccda89b32.png",
+      "width": null,
+      "height": null,
+      "source": "psstore"
+    }
   },
   {
     "slug": "uncharted-legacy-of-thieves-collection",
@@ -5472,7 +6054,13 @@
       }
     ],
     "status": "ok",
-    "note": null
+    "note": null,
+    "image": {
+      "url": "https://image.api.playstation.com/vulcan/ap/rnd/202111/2000/wZ31G6ToIH9otXTVHbg3I2Wl.png",
+      "width": null,
+      "height": null,
+      "source": "psstore"
+    }
   },
   {
     "slug": "undisputed",
@@ -5512,7 +6100,13 @@
       }
     ],
     "status": "ok",
-    "note": null
+    "note": null,
+    "image": {
+      "url": "https://image.api.playstation.com/vulcan/ap/rnd/202404/2409/b9934de21d70f1b4f3b56dff838901eb46c32941a36ec4e6.png",
+      "width": null,
+      "height": null,
+      "source": "psstore"
+    }
   },
   {
     "slug": "until-dawn",
@@ -5539,7 +6133,8 @@
       }
     ],
     "status": "ok",
-    "note": null
+    "note": null,
+    "image": null
   },
   {
     "slug": "until-dawn-2",
@@ -5579,7 +6174,13 @@
       }
     ],
     "status": "ok",
-    "note": null
+    "note": null,
+    "image": {
+      "url": "https://image.api.playstation.com/vulcan/ap/rnd/202608/2808/fd47ad0a106f488ed1e8186c41da99b5ed568380a4a9e414.jpg",
+      "width": null,
+      "height": null,
+      "source": "psstore"
+    }
   },
   {
     "slug": "valor-mortis",
@@ -5619,7 +6220,13 @@
       }
     ],
     "status": "ok",
-    "note": null
+    "note": null,
+    "image": {
+      "url": "https://image.api.playstation.com/vulcan/ap/rnd/202508/1815/4d76a918fd8a46e60aead8a57938592531a2db7d139e9b3f.jpg",
+      "width": null,
+      "height": null,
+      "source": "psstore"
+    }
   },
   {
     "slug": "warframe",
@@ -5651,7 +6258,13 @@
       }
     ],
     "status": "ok",
-    "note": null
+    "note": null,
+    "image": {
+      "url": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0916/42f7be6a72bb624b9e0e108efa724e3253a20d062056a676.png",
+      "width": null,
+      "height": null,
+      "source": "psstore"
+    }
   },
   {
     "slug": "where-winds-meet",
@@ -5672,7 +6285,8 @@
       }
     ],
     "status": "ok",
-    "note": null
+    "note": null,
+    "image": null
   },
   {
     "slug": "wo-long-2-wings-of-ember",
@@ -5712,7 +6326,13 @@
       }
     ],
     "status": "ok",
-    "note": null
+    "note": null,
+    "image": {
+      "url": "https://image.api.playstation.com/vulcan/ap/rnd/202606/0502/882b88d773b5a7c7a0efbf2e99651709b510be3e37d7fddd.png",
+      "width": null,
+      "height": null,
+      "source": "psstore"
+    }
   },
   {
     "slug": "ea-sports-wrc",
@@ -5737,7 +6357,8 @@
       }
     ],
     "status": "ok",
-    "note": null
+    "note": null,
+    "image": null
   },
   {
     "slug": "wwe-2k",
@@ -5809,7 +6430,13 @@
       }
     ],
     "status": "ok",
-    "note": null
+    "note": null,
+    "image": {
+      "url": "https://image.api.playstation.com/vulcan/ap/rnd/202601/1209/f0440827160fa1f2f757f957b32b09d8ca7bd02311f43146.png",
+      "width": null,
+      "height": null,
+      "source": "psstore"
+    }
   },
   {
     "slug": "zenless-zone-zero",
@@ -5830,7 +6457,8 @@
       }
     ],
     "status": "ok",
-    "note": null
+    "note": null,
+    "image": null
   },
   {
     "slug": "zero-parades-for-dead-spies",
@@ -5855,7 +6483,8 @@
       }
     ],
     "status": "ok",
-    "note": null
+    "note": null,
+    "image": null
   },
   {
     "slug": "god-of-war-ragnarok",
@@ -5916,7 +6545,13 @@
       }
     ],
     "status": "ok",
-    "note": null
+    "note": null,
+    "image": {
+      "url": "https://image.api.playstation.com/vulcan/ap/rnd/202503/2016/1e48e3b7d11fc2da3de62ad8a2a2d3c2882e1bb4ce6caadb.jpg",
+      "width": null,
+      "height": null,
+      "source": "psstore"
+    }
   },
   {
     "slug": "god-of-war-laufey",
@@ -5971,7 +6606,13 @@
       }
     ],
     "status": "ok",
-    "note": null
+    "note": null,
+    "image": {
+      "url": "https://image.api.playstation.com/vulcan/ap/rnd/202609/1800/23a416e877cc00fd8c6048fc5bdde65a1d7aedc1ad010612.png",
+      "width": null,
+      "height": null,
+      "source": "psstore"
+    }
   },
   {
     "slug": "horizon-forbidden-west",
@@ -6031,6 +6672,12 @@
       }
     ],
     "status": "ok",
-    "note": null
+    "note": null,
+    "image": {
+      "url": "https://image.api.playstation.com/vulcan/ap/rnd/202107/3100/ToWd80GTK5OTneUk12K1HHkF.jpg",
+      "width": null,
+      "height": null,
+      "source": "psstore"
+    }
   }
 ]
