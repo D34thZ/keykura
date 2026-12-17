@@ -16,7 +16,9 @@ import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { bangkokDate, sleep } from "./lib/eshop-th.ts";
+import type { GameImage } from "./lib/image-hosts.ts";
 import {
+  coverOf,
   adultReason, gamePassNames, isFirstParty, meetsRating, notGameReason, platformsOf, preloadedState, priceOf, ratingOf,
   slugFromUrl, thaiOf, uniqueSlug, type Card, type Price, type Status, type Summary, type Thai,
 } from "./lib/msstore-th.ts";
@@ -44,6 +46,7 @@ type Record = {
   lists: { topPaidRank: number | null; mostPlayedRank: number | null; onDealsList: boolean };
   status: Status;
   note: string | null;
+  image: GameImage | null; // poster / box art from productSummaries (store-images.s-microsoft.com only)
   sourceUrl: string;
   checkedAt: string;
 };
@@ -143,6 +146,7 @@ function buildRecord(c: Card, f: Fetched, lists: Record["lists"], slug: string, 
     lists,
     status,
     note: notes.join(" | ") || null,
+    image: coverOf(s),
     sourceUrl: f.finalUrl.split("?")[0],
     checkedAt,
   };
@@ -275,7 +279,7 @@ async function main() {
     const price = !p ? "-" : p.kind === "free" ? "ฟรี" : p.regular ? `${p.amount} (ปกติ ${p.regular}, -${p.discountPercent}%)` : `${p.amount}`;
     const t = r.thai;
     const thai = t.interface === null ? "ไม่มีตารางภาษา" : [t.interface, t.audio, t.subtitles].map((b) => (b ? "✓" : "✗")).join("/");
-    console.log([r.title, price, r.gamePass.join(",") || "-", thai, `${r.rating.stars ?? "-"}★ ${r.rating.count ?? 0}`, r.firstParty ? "ใช่" : "-", r.status, r.slug].join(" | "));
+    console.log([r.title, price, r.gamePass.join(",") || "-", thai, `${r.rating.stars ?? "-"}★ ${r.rating.count ?? 0}`, r.firstParty ? "ใช่" : "-", r.status, r.slug, r.image?.url ?? "no image"].join(" | "));
     if (r.note) console.log(`    note: ${r.note}`);
   }
   const reasons = new Map<string, number>();
