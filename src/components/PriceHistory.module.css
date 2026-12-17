@@ -2,10 +2,12 @@
 .box h3 { font-size: 1.05rem; font-weight: 700; margin-bottom: 6px; }
 .note { color: var(--mute); font-size: 0.88rem; margin-top: 6px; overflow-wrap: anywhere; }
 .figure { margin: 12px 0 0; padding: 0; }
-.figure figcaption { color: var(--mute); font-size: 0.88rem; margin-top: 8px; overflow-wrap: anywhere; }
+.figure figcaption { color: var(--mute); font-size: 0.88rem; margin-top: 8px; padding-inline: 8px; overflow-wrap: anywhere; }
 .chart { background: #fff; border-radius: var(--radius-l); padding: 8px; box-shadow: var(--shadow-1); }
 .svg { display: block; width: 100%; max-width: 46rem; height: auto; margin-inline: auto; }
-.svg text { font-family: inherit; font-size: 11px; fill: var(--ink-2); }
+.svg text { font-family: inherit; font-size: 15px; fill: var(--ink-2); }
+/* viewBox is 400 wide: 15 units ≈ 12.7px at 390px phone; on wider screens the svg scales up, so go back to 11 */
+@media (min-width: 600px) { .svg text { font-size: 11px; } }
 .grid { stroke: var(--line); stroke-width: 1; }
 .axis { stroke: var(--mute); stroke-width: 1; }
 .final { fill: none; stroke: var(--accent); stroke-width: 2.5; stroke-linejoin: round; }

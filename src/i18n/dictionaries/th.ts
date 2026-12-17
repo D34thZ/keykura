@@ -28,7 +28,7 @@ export const th = {
     openMenu: "เปิดเมนู",
     closeMenu: "ปิดเมนู",
     switchText: "EN",
-    switchAria: "Switch to English",
+    switchAria: "EN – Switch to English",
     switchLang: "en",
   },
   footer: {

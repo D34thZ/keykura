@@ -108,6 +108,7 @@
 .crossTable thead th { font-size: 0.8rem; color: var(--mute); font-weight: 600; }
 .crossTable tr[aria-current="page"] { background: var(--accent-soft); }
 .crossSmall { display: block; color: var(--mute); font-size: 0.78rem; margin-top: 2px; }
+.crossTable tr[aria-current="page"] .crossSmall { color: var(--ink-2); } /* --mute on the tinted current row is < 4.5:1 */
 .crossMini { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; }
 .crossList { list-style: none; margin: 0; padding: 0; display: grid; gap: 16px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 22rem), 1fr)); }
 .crossCard { background: #fff; border: 1px solid var(--line); border-radius: var(--radius-l); padding: 18px 20px; box-shadow: var(--shadow-1); }

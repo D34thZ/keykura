@@ -90,6 +90,8 @@ p { margin: 0; }
 .sr-only {
   position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
   overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
+  /* pin to the top-left so its static position can never extend the scrollable area (was ~245px sideways in tables) */
+  top: 0; left: 0;
 }
 
 /* ---------- Reveal on scroll (transform/opacity only = GPU friendly) ---------- */
@@ -130,7 +132,9 @@ p { margin: 0; }
   display: inline-flex; align-items: center; gap: 0.35em;
   font-size: 0.75rem; font-weight: 600; line-height: 1;
   padding: 0.45em 0.7em; border-radius: var(--radius-pill);
-  background: var(--bg-soft); color: var(--ink-2); white-space: nowrap;
+  background: var(--bg-soft); color: var(--ink-2);
+  /* long labels (e.g. "... Edition · รอยืนยันตลับ/คีย์การ์ด") must wrap, never push the page sideways */
+  white-space: normal; line-height: 1.25; max-width: 100%; min-width: 0; text-align: start;
 }
 .badge-red { background: var(--accent-soft); color: var(--accent-ink); }
 .badge-ok { background: #e7f6ee; color: #137a42; }

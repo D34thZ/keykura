@@ -29,7 +29,7 @@ export const en: Dictionary = {
     openMenu: "Open menu",
     closeMenu: "Close menu",
     switchText: "ไทย",
-    switchAria: "เปลี่ยนเป็นภาษาไทย",
+    switchAria: "ไทย – เปลี่ยนเป็นภาษาไทย",
     switchLang: "th",
   },
   footer: {
