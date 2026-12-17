@@ -1,0 +1,79 @@
+// Pre-renders every Open Graph card (1200×630 PNG) into public/og/ (Thai) and public/en/og/ (English) before `next build`.
+// Why: rendering them at request/build time through Next's route handlers bundles @vercel/og (satori + resvg + yoga wasm,
+// ~0.5 MB raw) into the Cloudflare Worker. As plain static files they cost the Worker nothing.
+// URLs: Thai /og/<name>.png (no /th), English /en/og/<name>.png. <name> = home | games | editions | playstation | pc | about | games/<slug>.
+// The card design lives in src/lib/og.tsx (unchanged); this script only bundles it with esbuild (already installed by wrangler) and runs it in Node.
+import { build } from "esbuild";
+import { mkdirSync, rmSync, writeFileSync } from "node:fs";
+import { dirname, join } from "node:path";
+import { createRequire } from "node:module";
+import { pathToFileURL } from "node:url";
+
+const require = createRequire(import.meta.url);
+
+const root = process.cwd();
+const tmp = join(root, "node_modules/.cache/keykura-og");
+mkdirSync(tmp, { recursive: true });
+const entry = join(tmp, "entry.tsx");
+writeFileSync(
+  entry,
+  `export { pageCard, gameCard } from "${join(root, "src/lib/og.tsx").replaceAll("\\", "/")}";
+export { getDictionary } from "${join(root, "src/i18n/index.ts").replaceAll("\\", "/")}";
+export { CATALOG } from "${join(root, "src/lib/catalog.ts").replaceAll("\\", "/")}";
+`,
+);
+const outfile = join(tmp, "entry.mjs");
+await build({
+  entryPoints: [entry],
+  outfile,
+  bundle: true,
+  platform: "node",
+  format: "esm",
+  tsconfig: join(root, "tsconfig.json"),
+  // Node ESM cannot resolve extension-less `next/og`, `next/navigation`, ...: point them at the real files and keep them out of the bundle.
+  plugins: [
+    {
+      name: "next-external",
+      setup(b) {
+        b.onResolve({ filter: /^next(\/|$)/ }, (args) => ({
+          path: pathToFileURL(require.resolve(args.path === "next/og" ? "next/dist/compiled/@vercel/og/index.node.js" : args.path)).href,
+          external: true,
+        }));
+      },
+    },
+  ],
+  external: ["react", "react/*", "react-dom", "react-dom/*"],
+  logLevel: "warning",
+});
+const { pageCard, gameCard, getDictionary, CATALOG } = await import(pathToFileURL(outfile).href);
+
+const outRoot = { th: join(root, "public/og"), en: join(root, "public/en/og") };
+for (const dir of Object.values(outRoot)) rmSync(dir, { recursive: true, force: true });
+
+async function save(lang, name, response) {
+  const file = join(outRoot[lang], `${name}.png`);
+  mkdirSync(dirname(file), { recursive: true });
+  writeFileSync(file, Buffer.from(await response.arrayBuffer()));
+}
+
+let count = 0;
+for (const lang of ["th", "en"]) {
+  const t = getDictionary(lang);
+  const pages = {
+    home: pageCard(t.meta.siteTitle),
+    games: pageCard(t.games.title),
+    editions: pageCard(t.editionsPage.title),
+    playstation: pageCard(t.ps5.title, "PlayStation 5", "blue"),
+    pc: pageCard(t.pc.title, "PC · Steam", "black"),
+    about: pageCard(t.about.title),
+  };
+  for (const [name, res] of Object.entries(pages)) {
+    await save(lang, name, res);
+    count++;
+  }
+  for (const e of CATALOG) {
+    await save(lang, `games/${e.slug}`, gameCard(e.slug, lang));
+    count++;
+  }
+}
+console.log(`generate-og: wrote ${count} images`);
