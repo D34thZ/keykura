@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { NAV } from "@/data/site";
 import { localeHref, type Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/dictionaries/th";
@@ -13,7 +13,32 @@ type Props = { lang: Locale; t: Pick<Dictionary, "header" | "nav"> };
 export function SiteHeader({ lang, t }: Props) {
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
+  const [menu, setMenu] = useState(false); // desktop "consoles" dropdown
+  const menuRef = useRef<HTMLDivElement>(null);
   const h = t.header;
+  const consoles = NAV.filter((n) => "group" in n);
+
+  // dropdown: Escape closes (focus back on its button), so does a click or focus moving outside
+  useEffect(() => {
+    if (!menu) return;
+    const root = menuRef.current;
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key !== "Escape") return;
+      setMenu(false);
+      root?.querySelector("button")?.focus();
+    };
+    const onOutside = (e: Event) => {
+      if (root && !root.contains(e.target as Node)) setMenu(false);
+    };
+    document.addEventListener("keydown", onKey);
+    document.addEventListener("pointerdown", onOutside);
+    document.addEventListener("focusin", onOutside);
+    return () => {
+      document.removeEventListener("keydown", onKey);
+      document.removeEventListener("pointerdown", onOutside);
+      document.removeEventListener("focusin", onOutside);
+    };
+  }, [menu]);
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 8);
@@ -39,11 +64,33 @@ export function SiteHeader({ lang, t }: Props) {
         </Link>
 
         <nav className={styles.nav} aria-label={h.navMain}>
-          {NAV.map((n) => (
-            <Link key={n.href} href={localeHref(lang, n.href)} className={styles.link}>
-              {t.nav[n.key]}
-            </Link>
-          ))}
+          {NAV.map((n) =>
+            "group" in n ? (
+              n.href === consoles[0].href && (
+                <div key="consoles" ref={menuRef} className={styles.dropdown}>
+                  <button
+                    type="button"
+                    className={`${styles.link} ${styles.dropBtn}`}
+                    aria-expanded={menu}
+                    aria-controls="consoles-menu"
+                    onClick={() => setMenu((v) => !v)}
+                  >
+                    {t.nav.consoles}
+                    <svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" /></svg>
+                  </button>
+                  <ul id="consoles-menu" className={styles.panel} hidden={!menu}>
+                    {consoles.map((c) => (
+                      <li key={c.href}>
+                        <Link href={localeHref(lang, c.href)} className={styles.panelLink} onClick={() => setMenu(false)}>{t.nav[c.key]}</Link>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              )
+            ) : (
+              <Link key={n.href} href={localeHref(lang, n.href)} className={styles.link}>{t.nav[n.key]}</Link>
+            ),
+          )}
         </nav>
 
         <div className={styles.actions}>

@@ -29,9 +29,9 @@ function HomeContent({ lang }: { lang: Locale }) {
   const h = t.home;
   const href = (p: string) => localeHref(lang, p);
   const CHIPS = [
-    { label: h.chips.cartridge, href: href("/games?format=cartridge") },
-    { label: h.chips.digital, href: href("/games?format=digital") },
-    { label: h.chips.latest, href: href("/games?sort=latest") },
+    { label: h.chips.cartridge, href: href("/switch2?format=cartridge") },
+    { label: h.chips.digital, href: href("/switch2?format=digital") },
+    { label: h.chips.latest, href: href("/switch2?sort=latest") },
     { label: h.chips.editions, href: href("/editions") },
   ];
   const ld = JSON.stringify([
@@ -215,7 +215,7 @@ function HomeContent({ lang }: { lang: Locale }) {
             {PLATFORMS.map((p, i) => (
               <Link
                 key={p.slug}
-                href={p.slug === "ps5" ? href("/playstation") : p.slug === "pc" ? href("/pc") : p.ready ? href(`/games?platform=${p.slug}`) : "#"}
+                href={p.slug === "ps5" ? href("/playstation") : p.slug === "pc" ? href("/pc") : p.slug === "xbox" ? href("/xbox") : p.ready ? href("/switch2") : "#"}
                 aria-disabled={!p.ready}
                 className={`reveal ${s.platform} ${p.ready ? "" : s.platformSoon}`}
                 style={{ ["--i" as string]: i }}

@@ -7,7 +7,7 @@ import { GameCard } from "./GameCard";
 import { fill } from "@/i18n/format";
 import type { Locale } from "@/i18n/config";
 import type { Dictionary, Plain } from "@/i18n";
-import s from "./games.module.css";
+import s from "../games/games.module.css";
 
 type Props = { lang: Locale; l: Dictionary["list"]; t: Plain<Dictionary["games"]>; cross: Record<string, string> };
 
@@ -107,7 +107,7 @@ export function GamesBrowser({ lang, l, t, cross }: Props) {
         </ul>
       ) : (
         <div className={s.empty}>
-          <h3>{l.emptyTitle}</h3>
+          <h2>{l.emptyTitle}</h2>
           <p>{l.emptyDesc}</p>
           <button type="button" className="btn btn-primary" onClick={() => { setText(""); router.push(pathname, { scroll: false }); }}>
             {l.clear}

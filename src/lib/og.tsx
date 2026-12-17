@@ -7,6 +7,7 @@ import { formatDate, getDictionary, type Locale } from "@/i18n";
 import { getEntry, type CatalogEntry } from "@/lib/catalog";
 import { formatBaht } from "@/lib/money";
 import { priceDate } from "@/lib/pc";
+import { baht as xboxBaht, priceDate as xboxPriceDate } from "@/lib/xbox";
 import { platformLabel, psPrice } from "@/lib/ps5";
 
 export const OG_SIZE = { width: 1200, height: 630 };
@@ -15,11 +16,13 @@ export const OG_TYPE = "image/png";
 const RED = "#E3262F";
 const BLUE = "#0070D1";
 const BLACK = "#111111";
+const GREEN = "#107C10"; // 5.4:1 on white
 type Theme = { accent: string; soft: string };
-const THEMES: Record<"red" | "blue" | "black", Theme> = {
+const THEMES: Record<"red" | "blue" | "black" | "green", Theme> = {
   red: { accent: RED, soft: "#FDECEC" },
   blue: { accent: BLUE, soft: "#E8F2FB" },
   black: { accent: BLACK, soft: "#EFEFEF" },
+  green: { accent: GREEN, soft: "#E8F4E8" },
 };
 
 const fontFile = (name: string) => readFileSync(join(process.cwd(), "node_modules/@fontsource/anuphan/files", name));
@@ -83,8 +86,8 @@ export function pageCard(title: string, kicker?: string, theme: keyof typeof THE
 }
 
 const COPY = {
-  th: { free: "ฟรี", upgrade: "อัปเกรด", asOf: (d: string) => `ราคา ณ ${d}`, sw2: "Nintendo Switch 2", edition: "Switch 2 Edition", pc: "PC · Steam" },
-  en: { free: "Free", upgrade: "Upgrade", asOf: (d: string) => `Price as of ${d}`, sw2: "Nintendo Switch 2", edition: "Switch 2 Edition", pc: "PC · Steam" },
+  th: { free: "ฟรี", upgrade: "อัปเกรด", asOf: (d: string) => `ราคา ณ ${d}`, sw2: "Nintendo Switch 2", edition: "Switch 2 Edition", pc: "PC · Steam", xbox: "Xbox" },
+  en: { free: "Free", upgrade: "Upgrade", asOf: (d: string) => `Price as of ${d}`, sw2: "Nintendo Switch 2", edition: "Switch 2 Edition", pc: "PC · Steam", xbox: "Xbox" },
 };
 
 type Thb = { kind: "free" } | { kind: "paid"; amount: number } | null;
@@ -106,6 +109,10 @@ function gameFacts(e: CatalogEntry, lang: Locale): { kicker: string; theme: keyo
     case "pc": {
       const p = e.pc.price;
       return { kicker: c.pc, theme: "black", price: p ? (p.free ? c.free : formatBaht(p.final)) : undefined, date: p ? priceDate(e.pc) : undefined };
+    }
+    case "xbox": {
+      const b = xboxBaht(e.xbox);
+      return { kicker: c.xbox, theme: "green", price: b === null ? undefined : b === 0 ? c.free : formatBaht(b), date: b === null ? undefined : xboxPriceDate(e.xbox) };
     }
   }
 }

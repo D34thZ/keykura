@@ -2,29 +2,28 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { Suspense } from "react";
 import { ListFallback } from "@/components/ListFallback";
-import { alternatesFor, openGraphFor, fill, formatDate, getDictionary, langOf, localeHref, plain, type Locale } from "@/i18n";
-import { GAMES, filterGames } from "@/lib/games";
-import { GameCard } from "./GameCard";
-import { GamesBrowser } from "./GamesBrowser";
-import { crossLabelMap } from "@/lib/cross-platform";
+import { alternatesFor, openGraphFor, fill, getDictionary, langOf, localeHref, plain, type Locale } from "@/i18n";
+import { ALL_GAMES } from "@/lib/all-games";
+import { PAGE_SIZE, filterAll } from "@/lib/all-games-filter";
+import { AllGameCard } from "./AllGameCard";
+import { AllGamesBrowser } from "./AllGamesBrowser";
 import s from "./games.module.css";
 
 export async function generateMetadata({ params }: PageProps<"/[lang]/games">): Promise<Metadata> {
   const lang = await langOf(params);
-  const t = getDictionary(lang).games;
-  return { title: t.title, description: t.description, alternates: alternatesFor(lang, "/games"), openGraph: openGraphFor(lang, "/games", undefined, "/og-games/opengraph-image") };
+  const t = getDictionary(lang).allGames;
+  return { title: t.title, description: t.description, alternates: alternatesFor(lang, "/games"), openGraph: openGraphFor(lang, "/games") };
 }
 
-// Shown in the static HTML (and until the client hydrates): the full, unfiltered list.
+// Static HTML (and until hydration): the first page of the unfiltered list. The rest is reachable through ?page=.
 function StaticList({ lang }: { lang: Locale }) {
-  const { list } = getDictionary(lang);
-  const cross = crossLabelMap("switch2", getDictionary(lang).cross);
-  const all = filterGames(GAMES, "", "all", "latest");
+  const dict = getDictionary(lang);
+  const all = filterAll(ALL_GAMES, { q: "", platforms: [], thai: false, sale: false, sort: "latest" });
   return (
     <>
-      <p className={s.count}>{fill(list.count, { n: all.length })}</p>
+      <p className={s.count}>{fill(dict.list.count, { n: all.length })}</p>
       <ul className={s.grid}>
-        {all.map((g, i) => <GameCard key={g.slug} game={g} index={i} lang={lang} l={list} cross={cross[g.slug]} />)}
+        {all.slice(0, PAGE_SIZE).map((g, i) => <AllGameCard key={g.s} game={g} index={i} lang={lang} l={dict.list} t={plain(dict.allGames)} />)}
       </ul>
     </>
   );
@@ -32,20 +31,20 @@ function StaticList({ lang }: { lang: Locale }) {
 
 function Content({ lang }: { lang: Locale }) {
   const dict = getDictionary(lang);
-  const t = dict.games;
-  const { sourceUrl, checkedAt } = GAMES[0];
+  const t = dict.allGames;
   return (
     <section className={`container ${s.page}`}>
       <span className="eyebrow">{t.eyebrow}</span>
       <h1 style={{ fontSize: "clamp(1.9rem, 1.3rem + 2.4vw, 3.2rem)", marginTop: "0.3em" }}>{t.h1}</h1>
       <p className={s.lead}>{t.lead}</p>
+      <p className={s.source}>{t.sourcesNote}</p>
       <p className={s.source}>
-        {t.dataFrom} <a href={sourceUrl} target="_blank" rel="noopener">Nintendo Thailand</a> · {t.checked}{" "}
-        <time dateTime={checkedAt}>{formatDate(lang, checkedAt)}</time>
+        <Link className={s.link} href={localeHref(lang, "/switch2")}>{t.switch2Link}</Link>
+        {" · "}
+        <Link className={s.link} href={localeHref(lang, "/compare")}>{dict.cross.page.seeAll}</Link>
       </p>
-      <p className={s.source}><Link className={s.link} href={localeHref(lang, "/compare")}>{dict.cross.page.seeAll}</Link></p>
       <Suspense fallback={<ListFallback loading={dict.list.loading}><StaticList lang={lang} /></ListFallback>}>
-        <GamesBrowser cross={crossLabelMap("switch2", dict.cross)} lang={lang} l={dict.list} t={plain(t)} />
+        <AllGamesBrowser games={ALL_GAMES} lang={lang} l={dict.list} t={plain(t)} />
       </Suspense>
     </section>
   );

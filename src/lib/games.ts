@@ -2,6 +2,7 @@ import raw from "@/data/nintendo-th/switch2-games.json";
 import eshopRaw from "@/data/eshop-th/games.json";
 import type { ThPrice } from "@/lib/editions";
 export { formatBaht } from "./money";
+import { normalize } from "./normalize";
 
 export type Game = {
   slug: string;
@@ -85,16 +86,7 @@ export function formatThaiDate(iso: string): string {
   return `${d} ${MONTHS[m - 1]} ${y}`;
 }
 
-/** Lowercase, drop ™ ® ©, strip Latin accents (Thai marks are left alone). */
-export function normalize(s: string): string {
-  return s
-    .normalize("NFD")
-    .replace(/[̀-ͯ]/g, "")
-    .replace(/[™®©]/g, "")
-    .toLowerCase()
-    .replace(/\s+/g, " ")
-    .trim();
-}
+export { normalize };
 
 export function parseFormat(v: string | null): FormatFilter {
   return v === "cartridge" || v === "digital" ? v : "all";

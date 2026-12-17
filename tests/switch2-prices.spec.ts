@@ -14,18 +14,18 @@ test.describe("Switch 2 game prices (eShop TH)", () => {
   test("sale=1 lists exactly the discounted games, all with -xx%", async ({ page }) => {
     const expected = recs.filter((r) => (r.price?.discountPercent ?? 0) > 0).length;
     expect(expected).toBeGreaterThan(0);
-    await page.goto("/games?sale=1");
+    await page.goto("/switch2?sale=1");
     await expect(page.getByRole("status")).toHaveText(`พบ ${expected} เกม`);
     expect(await count(page)).toBe(expected);
-    const cards = page.locator("ul li", { has: page.locator("h3") });
+    const cards = page.locator("ul li", { has: page.locator("h2") });
     await expect(cards).toHaveCount(expected);
     const texts = await cards.allTextContents();
     for (const t of texts) expect(t).toMatch(/-\d+%/);
   });
 
   test("sort=price puts free games first", async ({ page }) => {
-    await page.goto("/games?sort=price");
-    const first = page.locator("ul li", { has: page.locator("h3") }).first();
+    await page.goto("/switch2?sort=price");
+    const first = page.locator("ul li", { has: page.locator("h2") }).first();
     await expect(first).toContainText("เล่นฟรี");
   });
 

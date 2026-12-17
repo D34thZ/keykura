@@ -4,12 +4,18 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
+    "generate:og": "node scripts/generate-og.mjs",
+    "predev": "test -d public/og || npm run generate:og",
+    "prebuild": "npm run generate:og",
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
+    "pretypecheck": "node scripts/generate-og.mjs --slugs-only",
     "typecheck": "next typegen && tsc --noEmit",
     "test:e2e": "playwright test",
-    "check": "npm run lint && npm run typecheck && npm run build && npm run test:e2e",
+    "audit": "node scripts/audit.mjs",
+    "test:unit": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --test tests/unit/*.test.ts",
+    "check": "npm run lint && npm run typecheck && npm run build && npm run test:unit && npm run test:e2e",
     "import:nintendo-th": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/import-nintendo-th.ts",
     "import:psstore-th": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/import-psstore-th.ts",
     "snapshot:psstore-prices": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/snapshot-psstore-prices.ts",
@@ -17,6 +23,8 @@
     "import:playstation-th": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/import-playstation-th.ts",
     "import:steam-th": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/import-steam-th.ts",
     "snapshot:steam-prices": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/snapshot-steam-prices.ts",
+    "snapshot:msstore-prices": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/snapshot-msstore-prices.ts",
+    "import:msstore-th": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/import-msstore-th.ts",
     "import:eshop-th": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/import-eshop-th.ts",
     "import:eshop-th-games": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/import-eshop-th-games.ts",
     "snapshot:eshop-prices": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/snapshot-eshop-prices.ts",
@@ -34,6 +42,7 @@
     "react-dom": "19.3.1"
   },
   "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
     "@fontsource/anuphan": "^5.3.1",
     "@opennextjs/cloudflare": "^1.21.0",
     "@playwright/test": "^1.63.0",
@@ -42,6 +51,7 @@
     "@types/react-dom": "^19",
     "eslint": "^10",
     "eslint-config-next": "16.5.1",
+    "lighthouse": "^13.9.0",
     "typescript": "^5",
     "wrangler": "^4.173.1"
   }

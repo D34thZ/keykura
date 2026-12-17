@@ -8,15 +8,18 @@ import { ESHOP_TH_URL, PRICE_SOURCE_URL, formatUsd } from "@/lib/editions";
 import { UpgradePrice } from "../../editions/UpgradePrice";
 import { Ps5Detail } from "./Ps5Detail";
 import { PcDetail } from "./PcDetail";
+import { XboxDetail } from "./XboxDetail";
+import { baht as xboxBaht, formatBaht as xboxFormat, hasGamePass as xboxHasPass, hasThai as xboxHasThai, xboxPublisher } from "@/lib/xbox";
 import { formatBaht } from "@/lib/pc";
 import { ThPrice } from "@/components/ThPrice";
 import { eshopPriceStats } from "@/lib/eshop-history";
 import { platformLabel, thaiBadges } from "@/lib/ps5";
+import { PriceHistory } from "@/components/PriceHistoryChart";
 import { CrossPlatform } from "@/components/CrossPlatform";
 import { groupForSlug } from "@/lib/cross-platform";
 import s from "../games.module.css";
 
-type NintendoEntry = Exclude<CatalogEntry, { kind: "ps5" | "pc" }>;
+type NintendoEntry = Exclude<CatalogEntry, { kind: "ps5" | "pc" | "xbox" }>;
 
 export function generateStaticParams() {
   return CATALOG.map((e) => ({ slug: e.slug }));
@@ -63,6 +66,18 @@ export async function generateMetadata({ params }: PageProps<"/[lang]/games/[slu
       openGraph: openGraphFor(lang, path, t.ogTitle(g.title)),
     };
   }
+  if (e.kind === "xbox") {
+    const g = e.xbox;
+    const t = dict.xbox;
+    const b = xboxBaht(g);
+    const thai = xboxHasThai(g) ? t.metaThai.yes : g.thai.interface === null && g.thai.audio === null && g.thai.subtitles === null ? t.metaThai.unknown : t.metaThai.none;
+    return {
+      title: { absolute: t.metaTitle(g.title) },
+      description: t.metaDesc({ title: g.title, publisher: xboxPublisher(g) || "Microsoft Store", thai, price: b === null ? null : b === 0 ? t.free : xboxFormat(b), pass: xboxHasPass(g) }),
+      alternates,
+      openGraph: openGraphFor(lang, path, t.ogTitle(g.title)),
+    };
+  }
   const d = dict.detail;
   const name = displayTitle(e);
   const parts = [d.metaBy(name, e.publisher)];
@@ -98,13 +113,17 @@ function HistoryNotes({ stats, lang, d }: { stats: ReturnType<typeof eshopPriceS
   );
 }
 
-async function Content({ slug, lang }: { slug: string; lang: Locale }) {
+type SP = PageProps<"/[lang]/games/[slug]">["searchParams"];
+
+async function Content({ slug, lang, searchParams }: { slug: string; lang: Locale; searchParams: SP }) {
   const e = getEntry(slug);
   if (!e) notFound();
 
-  if (e.kind === "ps5") return <Ps5Detail lang={lang} game={e.ps5} more={samePublisher(e)} />;
+  if (e.kind === "ps5") return <Ps5Detail lang={lang} game={e.ps5} more={samePublisher(e)} searchParams={searchParams} />;
 
-  if (e.kind === "pc") return <PcDetail lang={lang} game={e.pc} more={samePublisher(e)} />;
+  if (e.kind === "pc") return <PcDetail lang={lang} game={e.pc} more={samePublisher(e)} searchParams={searchParams} />;
+
+  if (e.kind === "xbox") return <XboxDetail lang={lang} game={e.xbox} more={samePublisher(e)} searchParams={searchParams} />;
 
   const dict = getDictionary(lang);
   const d = dict.detail;
@@ -118,11 +137,11 @@ async function Content({ slug, lang }: { slug: string; lang: Locale }) {
   const edition = e.kind === "edition" ? e.edition : null;
   const price = edition?.price ?? null;
   const platform = isEdition ? d.platformEdition : d.platformGame;
-  const listHref = isEdition ? "/editions" : "/games";
-  const listLabel = isEdition ? d.editionsCrumb : d.allGames;
+  const listHref = isEdition ? "/editions" : "/switch2";
+  const listLabel = isEdition ? d.editionsCrumb : d.switch2Crumb;
   const srcUrl = e.kind === "game" ? e.game.sourceUrl : e.edition.sourceUrl;
   const srcChecked = e.kind === "game" ? e.game.checkedAt : e.edition.checkedAt;
-  const more = samePublisher(e).filter((m): m is NintendoEntry => m.kind !== "ps5" && m.kind !== "pc");
+  const more = samePublisher(e).filter((m): m is NintendoEntry => m.kind !== "ps5" && m.kind !== "pc" && m.kind !== "xbox");
 
   const game = e.kind === "game" ? e.game : null;
   const listT = plain(l);
@@ -218,6 +237,7 @@ async function Content({ slug, lang }: { slug: string; lang: Locale }) {
                 </p>
                 <p className={s.note}>{d.eshopPriceDigitalNote}</p>
                 <HistoryNotes stats={stats!} lang={lang} d={d} />
+                <PriceHistory lang={lang} source="eshop" id={game!.thNsuid} path={gameHref(e.slug)} anchor="price-history" searchParams={searchParams} />
               </>
             ) : (
               <p className={s.note}>{d.unconfirmed}</p>
@@ -236,12 +256,14 @@ async function Content({ slug, lang }: { slug: string; lang: Locale }) {
               </p>
             )}
             <HistoryNotes stats={upgradeStats!} lang={lang} d={d} />
+            <PriceHistory lang={lang} source="eshop" id={edition.upgradeNsuid} path={gameHref(e.slug)} anchor="price-history-upgrade" heading="headingUpgrade" searchParams={searchParams} />
             {edition.gamePrice && (
               <div style={{ marginTop: "16px" }}>
                 <h3 className={s.note} style={{ fontWeight: 600 }}>{d.gamePriceEdition}</h3>
                 <ThPrice price={edition.gamePrice} lang={lang} t={listT} showUntil />
                 <p className={s.note}>{d.eshopPriceDigitalNote}</p>
                 <HistoryNotes stats={gameStats!} lang={lang} d={d} />
+                <PriceHistory lang={lang} source="eshop" id={edition.titleNsuid} path={gameHref(e.slug)} anchor="price-history-game" heading="headingGame" searchParams={searchParams} />
               </div>
             )}
             {price?.freeWith && (
@@ -326,8 +348,8 @@ async function Content({ slug, lang }: { slug: string; lang: Locale }) {
   );
 }
 
-export default async function Page({ params }: PageProps<"/[lang]/games/[slug]">) {
+export default async function Page({ params, searchParams }: PageProps<"/[lang]/games/[slug]">) {
   const lang = await langOf(params);
   const { slug } = await params;
-  return <Content slug={slug} lang={lang} />;
+  return <Content slug={slug} lang={lang} searchParams={searchParams} />;
 }

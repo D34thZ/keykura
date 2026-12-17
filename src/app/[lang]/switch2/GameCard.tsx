@@ -5,7 +5,7 @@ import { ThPrice } from "@/components/ThPrice";
 import { formatDate } from "@/i18n/format";
 import { localeHref, type Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n";
-import s from "./games.module.css";
+import s from "../games/games.module.css";
 
 export function GameCard({ game, index, lang, l, cross }: { game: Game; index: number; lang: Locale; l: Dictionary["list"]; cross?: string }) {
   const initials = game.title.replace(/[^\p{L}\p{N} ]/gu, "").split(" ").filter(Boolean).slice(0, 2).map((w) => w[0]).join("");
@@ -15,7 +15,7 @@ export function GameCard({ game, index, lang, l, cross }: { game: Game; index: n
         <span>{initials}</span>
       </div>
       <div className={s.body}>
-        <h3><Link href={localeHref(lang, gameHref(game.slug))}>{game.title}</Link></h3>
+        <h2><Link href={localeHref(lang, gameHref(game.slug))}>{game.title}</Link></h2>
         <p>{game.publisher}</p>
         <p>
           {l.released} <time dateTime={game.releaseDateTh}>{formatDate(lang, game.releaseDateTh)}</time>

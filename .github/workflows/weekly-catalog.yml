@@ -1,0 +1,58 @@
+# Weekly catalogue refresh (owner approved 17 Dec 2026): re-runs every importer so new games and changed lists show up.
+# Never pushes to main – results go to branch `data/weekly-catalog`; Friday opens the PR and the OWNER approves data changes.
+name: Weekly catalogue
+on:
+  schedule:
+    - cron: "23 20 * * 0" # Monday 03:23 Asia/Bangkok
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: weekly-catalog
+  cancel-in-progress: false
+env:
+  BRANCH: data/weekly-catalog
+jobs:
+  catalogue:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Start from main (a new branch each week)
+        run: |
+          git config user.name "keykura-catalogue"
+          git config user.email "actions@users.noreply.github.com"
+          git checkout -B "$BRANCH" origin/main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+      - name: Run importers (each one may fail without stopping the others)
+        run: |
+          : > "$RUNNER_TEMP/catalogue.log"
+          for imp in import:nintendo-th import:eshop-th import:eshop-th-games import:upgrade-prices import:playstation-th import:psstore-th import:sony-store-th import:steam-th import:msstore-th; do
+            echo "::group::$imp"
+            if npm run "$imp" >> "$RUNNER_TEMP/catalogue.log" 2>&1; then echo "$imp ok" | tee -a "$GITHUB_STEP_SUMMARY"; else echo "$imp FAILED" | tee -a "$GITHUB_STEP_SUMMARY"; fi
+            echo "::endgroup::"
+          done
+      - name: Guard – only data files changed
+        run: |
+          for f in $(git status --porcelain | awk '{print $2}'); do
+            case "$f" in src/data/*) ;; *) echo "Unexpected change: $f"; exit 1 ;; esac
+          done
+      - name: Commit and push the branch
+        run: |
+          if [ -z "$(git status --porcelain -- src/data)" ]; then echo "No catalogue changes this week" >> "$GITHUB_STEP_SUMMARY"; exit 0; fi
+          git add src/data
+          git commit -m "data: weekly catalogue $(TZ=Asia/Bangkok date +%F)" -m "$(grep -E 'ok|FAILED|games|Total|passed|status' "$RUNNER_TEMP/catalogue.log" | tail -n 40)"
+          git push --force origin "$BRANCH"
+          git diff --stat HEAD~1 >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: catalogue-log
+          path: ${{ runner.temp }}/catalogue.log

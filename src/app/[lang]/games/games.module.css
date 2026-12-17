@@ -27,7 +27,7 @@
 .chip:hover { border-color: var(--accent); color: var(--accent-ink); }
 .chip[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: #fff; font-weight: 600; }
 .chip[aria-pressed="true"]::before { content: "✓"; margin-right: 0.4em; }
-.skeleton { min-height: 40vh; border-radius: var(--radius-l); background: var(--bg-soft); }
+.skeleton { min-height: 150vh; /* taller than the viewport so the footer starts below the fold and the late list does not count as a layout shift */ border-radius: var(--radius-l); background: var(--bg-soft); }
 .count { font-weight: 600; margin-bottom: 18px; }
 
 .grid {
@@ -47,8 +47,10 @@
 }
 .card:hover { transform: translateY(-3px); box-shadow: var(--shadow-2); }
 .card:has(a:focus-visible) { outline: 3px solid var(--accent); outline-offset: 2px; }
-.body h3 a::after { content: ""; position: absolute; inset: 0; }
-.body h3 a:focus-visible { outline: none; }
+.body h2 a::after { content: ""; position: absolute; inset: 0; }
+/* interactive bits inside a card (e.g. the Xbox "all editions" list) sit above the stretched title link */
+.body details { position: relative; z-index: 1; }
+.body h2 a:focus-visible { outline: none; }
 .cover {
   aspect-ratio: 16 / 9; display: grid; place-items: center;
   background:
@@ -57,12 +59,12 @@
 }
 .cover span { font-size: 2.5rem; font-weight: 800; color: var(--accent); letter-spacing: -0.04em; opacity: 0.9; }
 .body { padding: 16px 20px 20px; display: grid; gap: 4px; }
-.body h3 { font-size: 1.05rem; overflow-wrap: anywhere; }
+.body h2 { font-size: 1.05rem; overflow-wrap: anywhere; }
 .body p { color: var(--mute); font-size: 0.88rem; }
 .badges { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
 
 .empty { text-align: center; padding: 56px 16px; background: var(--bg-soft); border-radius: var(--radius-l); }
-.empty h3 { font-size: 1.3rem; }
+.empty h2 { font-size: 1.3rem; }
 .empty p { color: var(--mute); margin: 8px 0 20px; }
 
 /* ---------- detail page /games/[slug] ---------- */
@@ -108,6 +110,7 @@
 .crossTable thead th { font-size: 0.8rem; color: var(--mute); font-weight: 600; }
 .crossTable tr[aria-current="page"] { background: var(--accent-soft); }
 .crossSmall { display: block; color: var(--mute); font-size: 0.78rem; margin-top: 2px; }
+.crossTable tr[aria-current="page"] .crossSmall { color: var(--ink-2); } /* --mute on the tinted current row is < 4.5:1 */
 .crossMini { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; }
 .crossList { list-style: none; margin: 0; padding: 0; display: grid; gap: 16px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 22rem), 1fr)); }
 .crossCard { background: #fff; border: 1px solid var(--line); border-radius: var(--radius-l); padding: 18px 20px; box-shadow: var(--shadow-1); }

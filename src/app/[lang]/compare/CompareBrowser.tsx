@@ -11,11 +11,11 @@ export type CompareRow = {
   key: string;
   title: string;
   search: string; // normalized title
-  entries: { platform: "switch2" | "ps5" | "pc"; slug: string; baht: number | null; cheapest: boolean }[];
+  entries: { platform: "switch2" | "ps5" | "pc" | "xbox"; slug: string; baht: number | null; cheapest: boolean }[];
 };
 
 type Labels = {
-  platforms: Record<"switch2" | "ps5" | "pc", string>;
+  platforms: Record<"switch2" | "ps5" | "pc" | "xbox", string>;
   unconfirmed: string; free: string; cheapest: string;
   search: string; placeholder: string; count: string; empty: string;
 };
