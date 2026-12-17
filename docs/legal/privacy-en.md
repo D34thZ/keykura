@@ -38,6 +38,8 @@ Keykura is the data controller under this policy.
 
 **Outbound links:** the site links to sources such as Nintendo, PlayStation, Steam and Facebook. Once you follow a link, that site's own policy applies; Keykura does not control it.
 
+**Game cover images:** Game cover images are loaded directly from the official stores' servers (Nintendo eShop, PlayStation Store/Sony, Steam/Valve, Microsoft Store). When you open a page with images, your browser sends a request to those providers, which lets them see your IP address and user agent. Keykura sends them nothing else (referrer policy is no-referrer) and does not control how those providers handle data.
+
 ## 6. Retention
 Keykura keeps no visitor personal data itself. Hosting logs are kept for the period set by the hosting provider (see Vercel: https://vercel.com/legal/privacy-notice and Cloudflare: https://www.cloudflare.com/privacypolicy/).
 
