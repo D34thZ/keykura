@@ -31,7 +31,7 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/570/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-17"
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "grand-theft-auto-v-enhanced",
@@ -69,7 +69,7 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/3240220/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-17"
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "resident-evil-requiem-pc",
@@ -107,7 +107,7 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/3764200/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-17"
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "counter-strike-2",
@@ -141,7 +141,7 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/730/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-17"
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "warframe-pc",
@@ -175,7 +175,7 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/230410/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-17"
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "palworld-pc",
@@ -213,7 +213,7 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/1623730/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-17"
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "resident-evil-4",
@@ -251,7 +251,7 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/2050650/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-17"
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "project-zomboid",
@@ -274,8 +274,8 @@
       "free": false,
       "currency": "THB",
       "initial": 459,
-      "final": 459,
-      "discountPercent": 0
+      "final": 307.53,
+      "discountPercent": 33
     },
     "reviews": {
       "total": 165459,
@@ -289,7 +289,7 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/108600/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-17"
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "where-winds-meet-pc",
@@ -323,7 +323,7 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/3564740/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-17"
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "monster-hunter-world",
@@ -361,7 +361,7 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/582010/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-17"
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "once-human",
@@ -396,7 +396,7 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/2139460/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-17"
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "astroneer",
@@ -434,7 +434,7 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/361420/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-17"
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "mount-and-blade-ii-bannerlord",
@@ -472,7 +472,7 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/261550/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-17"
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "tom-clancys-rainbow-six-siege",
@@ -506,7 +506,7 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/359550/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-17"
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "rust",
@@ -544,7 +544,7 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/252490/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-17"
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "red-dead-redemption-2",
@@ -567,8 +567,8 @@
       "free": false,
       "currency": "THB",
       "initial": 1899,
-      "final": 1899,
-      "discountPercent": 0
+      "final": 474.75,
+      "discountPercent": 75
     },
     "reviews": {
       "total": 331577,
@@ -582,7 +582,7 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/1174180/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-17"
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "crimson-desert-enhanced",
@@ -605,8 +605,8 @@
       "free": false,
       "currency": "THB",
       "initial": 1990,
-      "final": 1990,
-      "discountPercent": 0
+      "final": 1592,
+      "discountPercent": 20
     },
     "reviews": {
       "total": 69045,
@@ -620,7 +620,7 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/3321460/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-17"
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "phasmophobia",
@@ -643,8 +643,8 @@
       "free": false,
       "currency": "THB",
       "initial": 399,
-      "final": 399,
-      "discountPercent": 0
+      "final": 279.3,
+      "discountPercent": 30
     },
     "reviews": {
       "total": 362108,
@@ -658,7 +658,7 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/739630/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-17"
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "assassins-creed-odyssey",
@@ -702,7 +702,7 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/812140/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-17"
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "ark-survival-evolved",
@@ -729,8 +729,8 @@
       "free": false,
       "currency": "THB",
       "initial": 315,
-      "final": 315,
-      "discountPercent": 0
+      "final": 207.9,
+      "discountPercent": 34
     },
     "reviews": {
       "total": 257352,
@@ -744,7 +744,7 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/346110/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-17"
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "r-e-p-o",
@@ -782,7 +782,7 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/3241660/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-17"
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "resident-evil-2",
@@ -820,7 +820,7 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/883710/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-17"
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "hollow-knight-silksong",
@@ -843,8 +843,8 @@
       "free": false,
       "currency": "THB",
       "initial": 400,
-      "final": 400,
-      "discountPercent": 0
+      "final": 300,
+      "discountPercent": 25
     },
     "reviews": {
       "total": 153741,
@@ -858,7 +858,7 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/1030300/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-17"
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "limbus-company",
@@ -892,7 +892,7 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/1973530/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-17"
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "dying-light",
@@ -930,7 +930,7 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/239140/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-17"
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "team-fortress-2",
@@ -964,7 +964,7 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/440/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-17"
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "black-myth-wukong",
@@ -987,8 +987,8 @@
       "free": false,
       "currency": "THB",
       "initial": 1799,
-      "final": 1799,
-      "discountPercent": 0
+      "final": 1259.3,
+      "discountPercent": 30
     },
     "reviews": {
       "total": 72117,
@@ -1002,7 +1002,7 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/2358720/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-17"
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "the-sims-4",
@@ -1036,7 +1036,7 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/1222670/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-17"
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "warhammer-40-000-space-marine-2",
@@ -1059,8 +1059,8 @@
       "free": false,
       "currency": "THB",
       "initial": 1490,
-      "final": 1490,
-      "discountPercent": 0
+      "final": 357.6,
+      "discountPercent": 76
     },
     "reviews": {
       "total": 101008,
@@ -1074,7 +1074,7 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/2183900/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-17"
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "terraria",
@@ -1097,8 +1097,8 @@
       "free": false,
       "currency": "THB",
       "initial": 220,
-      "final": 220,
-      "discountPercent": 0
+      "final": 110,
+      "discountPercent": 50
     },
     "reviews": {
       "total": 607455,
@@ -1112,7 +1112,7 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/105600/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-17"
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "arc-raiders",
@@ -1135,8 +1135,8 @@
       "free": false,
       "currency": "THB",
       "initial": 1049,
-      "final": 1049,
-      "discountPercent": 0
+      "final": 524.5,
+      "discountPercent": 50
     },
     "reviews": {
       "total": 207637,
@@ -1150,7 +1150,7 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/1808500/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-17"
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "hollow-knight",
@@ -1173,8 +1173,8 @@
       "free": false,
       "currency": "THB",
       "initial": 315,
-      "final": 315,
-      "discountPercent": 0
+      "final": 157.5,
+      "discountPercent": 50
     },
     "reviews": {
       "total": 188156,
@@ -1188,7 +1188,7 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/367520/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-17"
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "stardew-valley",
@@ -1211,8 +1211,8 @@
       "free": false,
       "currency": "THB",
       "initial": 315,
-      "final": 315,
-      "discountPercent": 0
+      "final": 189,
+      "discountPercent": 40
     },
     "reviews": {
       "total": 399276,
@@ -1226,7 +1226,7 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/413150/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-17"
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "cyberpunk-2077",
@@ -1249,8 +1249,8 @@
       "free": false,
       "currency": "THB",
       "initial": 1799,
-      "final": 1799,
-      "discountPercent": 0
+      "final": 539.7,
+      "discountPercent": 70
     },
     "reviews": {
       "total": 408783,
@@ -1264,7 +1264,7 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/1091500/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-17"
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "clair-obscur-expedition-33",
@@ -1286,9 +1286,9 @@
     "price": {
       "free": false,
       "currency": "THB",
-      "initial": 1300,
-      "final": 1040,
-      "discountPercent": 20
+      "initial": 1100,
+      "final": 770,
+      "discountPercent": 30
     },
     "reviews": {
       "total": 105043,
@@ -1302,7 +1302,7 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/1903340/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-17"
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "rimworld",
@@ -1325,8 +1325,8 @@
       "free": false,
       "currency": "THB",
       "initial": 680,
-      "final": 680,
-      "discountPercent": 0
+      "final": 544,
+      "discountPercent": 20
     },
     "reviews": {
       "total": 121375,
@@ -1340,7 +1340,7 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/294100/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-17"
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "undertale",
@@ -1378,7 +1378,7 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/391540/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-17"
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "enshrouded",
@@ -1401,8 +1401,8 @@
       "free": false,
       "currency": "THB",
       "initial": 789,
-      "final": 789,
-      "discountPercent": 0
+      "final": 631.2,
+      "discountPercent": 20
     },
     "reviews": {
       "total": 57056,
@@ -1416,7 +1416,7 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/1203620/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-17"
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "euro-truck-simulator-2",
@@ -1439,8 +1439,8 @@
       "free": false,
       "currency": "THB",
       "initial": 429.99,
-      "final": 429.99,
-      "discountPercent": 0
+      "final": 107.49,
+      "discountPercent": 75
     },
     "reviews": {
       "total": 148998,
@@ -1454,7 +1454,7 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/227300/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-17"
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "peak-pc",
@@ -1478,8 +1478,8 @@
       "free": false,
       "currency": "THB",
       "initial": 159,
-      "final": 159,
-      "discountPercent": 0
+      "final": 98.58,
+      "discountPercent": 38
     },
     "reviews": {
       "total": 152067,
@@ -1493,7 +1493,7 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/3527290/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-17"
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "dispatch",
@@ -1516,8 +1516,8 @@
       "free": false,
       "currency": "THB",
       "initial": 550,
-      "final": 550,
-      "discountPercent": 0
+      "final": 412.5,
+      "discountPercent": 25
     },
     "reviews": {
       "total": 110689,
@@ -1531,7 +1531,7 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/2592160/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-17"
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "elden-ring-nightreign",
@@ -1555,8 +1555,8 @@
       "free": false,
       "currency": "THB",
       "initial": 1190,
-      "final": 1190,
-      "discountPercent": 0
+      "final": 833,
+      "discountPercent": 30
     },
     "reviews": {
       "total": 75815,
@@ -1570,7 +1570,7 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/2622380/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-17"
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "beamng-drive-pc",
@@ -1593,8 +1593,8 @@
       "free": false,
       "currency": "THB",
       "initial": 495,
-      "final": 495,
-      "discountPercent": 0
+      "final": 396,
+      "discountPercent": 20
     },
     "reviews": {
       "total": 218144,
@@ -1608,7 +1608,7 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/284160/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-17"
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "cities-skylines",
@@ -1631,8 +1631,8 @@
       "free": false,
       "currency": "THB",
       "initial": 819,
-      "final": 819,
-      "discountPercent": 0
+      "final": 245.7,
+      "discountPercent": 70
     },
     "reviews": {
       "total": 101212,
@@ -1646,7 +1646,7 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/255710/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-17"
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "slay-the-spire-2",
@@ -1669,8 +1669,8 @@
       "free": false,
       "currency": "THB",
       "initial": 499,
-      "final": 499,
-      "discountPercent": 0
+      "final": 399.2,
+      "discountPercent": 20
     },
     "reviews": {
       "total": 86219,
@@ -1684,7 +1684,7 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/2868840/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-17"
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "7-days-to-die",
@@ -1722,7 +1722,7 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/251570/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-17"
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "raft",
@@ -1745,8 +1745,8 @@
       "free": false,
       "currency": "THB",
       "initial": 369,
-      "final": 369,
-      "discountPercent": 0
+      "final": 247.23,
+      "discountPercent": 33
     },
     "reviews": {
       "total": 131051,
@@ -1760,7 +1760,7 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/648800/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-17"
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "crusader-kings-iii",
@@ -1783,8 +1783,8 @@
       "free": false,
       "currency": "THB",
       "initial": 1359,
-      "final": 1359,
-      "discountPercent": 0
+      "final": 407.7,
+      "discountPercent": 70
     },
     "reviews": {
       "total": 53041,
@@ -1798,7 +1798,7 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/1158310/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-17"
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "star-wars-the-old-republic",
@@ -1832,7 +1832,7 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/1286830/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-17"
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "no-mans-sky-pc",
@@ -1855,8 +1855,8 @@
       "free": false,
       "currency": "THB",
       "initial": 1100,
-      "final": 1100,
-      "discountPercent": 0
+      "final": 440,
+      "discountPercent": 60
     },
     "reviews": {
       "total": 190093,
@@ -1870,7 +1870,7 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/275850/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-17"
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "schedule-i",
@@ -1893,8 +1893,8 @@
       "free": false,
       "currency": "THB",
       "initial": 400,
-      "final": 400,
-      "discountPercent": 0
+      "final": 240,
+      "discountPercent": 40
     },
     "reviews": {
       "total": 206519,
@@ -1908,7 +1908,7 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/3164500/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-17"
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "dave-the-diver",
@@ -1931,8 +1931,8 @@
       "free": false,
       "currency": "THB",
       "initial": 400,
-      "final": 400,
-      "discountPercent": 0
+      "final": 200,
+      "discountPercent": 50
     },
     "reviews": {
       "total": 52172,
@@ -1946,7 +1946,7 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/1868140/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-17"
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "teardown",
@@ -1984,7 +1984,7 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/1167630/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-17"
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "assetto-corsa",
@@ -2007,8 +2007,8 @@
       "free": false,
       "currency": "THB",
       "initial": 400,
-      "final": 400,
-      "discountPercent": 0
+      "final": 100,
+      "discountPercent": 75
     },
     "reviews": {
       "total": 61676,
@@ -2022,7 +2022,7 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/244210/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-17"
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "sea-of-thieves-2026-edition",
@@ -2045,8 +2045,8 @@
       "free": false,
       "currency": "THB",
       "initial": 790,
-      "final": 790,
-      "discountPercent": 0
+      "final": 197.5,
+      "discountPercent": 75
     },
     "reviews": {
       "total": 148481,
@@ -2060,7 +2060,7 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/1172620/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-17"
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "satisfactory",
@@ -2098,7 +2098,7 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/526870/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-17"
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "garrys-mod",
@@ -2121,8 +2121,8 @@
       "free": false,
       "currency": "THB",
       "initial": 219,
-      "final": 219,
-      "discountPercent": 0
+      "final": 109.5,
+      "discountPercent": 50
     },
     "reviews": {
       "total": 545560,
@@ -2136,7 +2136,7 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/4000/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-17"
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "subnautica-2",
@@ -2175,7 +2175,7 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/1962700/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-17"
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "the-finals",
@@ -2209,7 +2209,7 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/2073850/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-17"
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "hearts-of-iron-iv",
@@ -2232,8 +2232,8 @@
       "free": false,
       "currency": "THB",
       "initial": 1359,
-      "final": 1359,
-      "discountPercent": 0
+      "final": 407.7,
+      "discountPercent": 70
     },
     "reviews": {
       "total": 126150,
@@ -2247,7 +2247,7 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/394360/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-17"
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "aimlabs",
@@ -2281,7 +2281,7 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/714010/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-17"
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "bloons-td-6",
@@ -2304,8 +2304,8 @@
       "free": false,
       "currency": "THB",
       "initial": 229,
-      "final": 229,
-      "discountPercent": 0
+      "final": 80.15,
+      "discountPercent": 65
     },
     "reviews": {
       "total": 235305,
@@ -2319,7 +2319,7 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/960090/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-17"
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "elden-ring",
@@ -2343,8 +2343,8 @@
       "free": false,
       "currency": "THB",
       "initial": 1790,
-      "final": 1790,
-      "discountPercent": 0
+      "final": 1163.5,
+      "discountPercent": 35
     },
     "reviews": {
       "total": 440849,
@@ -2358,7 +2358,7 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/1245620/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-17"
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "factorio",
@@ -2396,7 +2396,7 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/427520/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-17"
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "insurgency-sandstorm",
@@ -2419,8 +2419,8 @@
       "free": false,
       "currency": "THB",
       "initial": 690,
-      "final": 690,
-      "discountPercent": 0
+      "final": 138,
+      "discountPercent": 80
     },
     "reviews": {
       "total": 60207,
@@ -2434,7 +2434,7 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/581320/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-17"
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "left-4-dead-2",
@@ -2457,8 +2457,8 @@
       "free": false,
       "currency": "THB",
       "initial": 189,
-      "final": 189,
-      "discountPercent": 0
+      "final": 37.8,
+      "discountPercent": 80
     },
     "reviews": {
       "total": 235978,
@@ -2472,7 +2472,7 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/550/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-17"
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "megabonk",
@@ -2510,7 +2510,7 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/3405340/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-17"
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "path-of-exile",
@@ -2544,7 +2544,7 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/238960/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-17"
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "portal",
@@ -2567,8 +2567,8 @@
       "free": false,
       "currency": "THB",
       "initial": 189,
-      "final": 189,
-      "discountPercent": 0
+      "final": 37.8,
+      "discountPercent": 80
     },
     "reviews": {
       "total": 85596,
@@ -2582,7 +2582,7 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/400/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-17"
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "slay-the-spire",
@@ -2620,6 +2620,6 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/646570/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-17"
+    "priceCheckedAt": "2026-12-18"
   }
 ]

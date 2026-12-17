@@ -40,7 +40,8 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/schedule-i-game-preview/9nj383m4k6zl",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "bioshock-legacy-collection",
@@ -62,10 +63,10 @@
     },
     "price": {
       "kind": "paid",
-      "amount": 165,
-      "regular": 1100,
-      "discountPercent": 85,
-      "saleEndsAt": "2026-12-17T09:59:59Z"
+      "amount": 1100,
+      "regular": null,
+      "discountPercent": null,
+      "saleEndsAt": null
     },
     "gamePass": [
       "PC Game Pass"
@@ -83,7 +84,8 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/bioshock-legacy-collection/c2hcdg7l1469",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "peak-xbox",
@@ -124,7 +126,8 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/peak/9nmkf7lpvx44",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "efootball-xbox",
@@ -162,7 +165,8 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/efootball/9nt1zbbv6wh6",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "minecraft",
@@ -202,7 +206,8 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/minecraft/9mvxmvt8zkwc",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "forza-horizon-6-xbox",
@@ -281,7 +286,8 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/forza-horizon-6-standard-edition/9n431px143p8",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "marvels-guardians-of-the-galaxy",
@@ -303,10 +309,10 @@
     },
     "price": {
       "kind": "paid",
-      "amount": 298.5,
-      "regular": 1990,
-      "discountPercent": 85,
-      "saleEndsAt": "2026-12-17T09:59:59Z"
+      "amount": 1990,
+      "regular": null,
+      "discountPercent": null,
+      "saleEndsAt": null
     },
     "gamePass": [],
     "rating": {
@@ -322,7 +328,8 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/marvels-guardians-of-the-galaxy/9pgll77c201j",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "path-of-exile-2",
@@ -357,7 +364,8 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/path-of-exile-2/9nd8n4rw5ghx",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "phasmophobia-game-preview",
@@ -398,7 +406,8 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/phasmophobia-game-preview/9n6d60sbzn05",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "nba-2k27-vice-city-edition",
@@ -438,7 +447,8 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/nba-2k27-vice-city-edition/9pdnr3hh2t17",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "forza-horizon-5",
@@ -498,10 +508,10 @@
     },
     "price": {
       "kind": "paid",
-      "amount": 619.65,
-      "regular": 729,
-      "discountPercent": 15,
-      "saleEndsAt": "2026-12-17T09:59:59Z"
+      "amount": 729,
+      "regular": null,
+      "discountPercent": null,
+      "saleEndsAt": null
     },
     "gamePass": [
       "PC Game Pass"
@@ -519,7 +529,8 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/hela-of-mice-magic/9nmbdprkk1xf",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "star-wars-galactic-racer-xbox",
@@ -558,7 +569,8 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/star-wars-galactic-racer/9mxdpxsrvml5",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "gears-of-war-e-day",
@@ -583,7 +595,7 @@
       "amount": 1399.3,
       "regular": 1999,
       "discountPercent": 30,
-      "saleEndsAt": "2026-12-17T09:59:59Z"
+      "saleEndsAt": "2027-01-04T14:59:59Z"
     },
     "gamePass": [
       "PC Game Pass"
@@ -601,7 +613,8 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/gears-of-war-e-day/9n4pt8hgcdhq",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "forza-horizon-5-standard-edition",
@@ -644,7 +657,8 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/forza-horizon-5-standard-edition/9nkx70bbcdrn",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "hogwarts-legacy-xbox",
@@ -687,7 +701,8 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/hogwarts-legacy/9mt5nj5w7b8z",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "totally-reliable-delivery-service",
@@ -729,7 +744,8 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/totally-reliable-delivery-service/9nzg72sh3h4w",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "metro-last-light-redux",
@@ -751,10 +767,10 @@
     },
     "price": {
       "kind": "paid",
-      "amount": 36.9,
-      "regular": 369,
-      "discountPercent": 90,
-      "saleEndsAt": "2026-12-17T09:59:59Z"
+      "amount": 369,
+      "regular": null,
+      "discountPercent": null,
+      "saleEndsAt": null
     },
     "gamePass": [],
     "rating": {
@@ -770,7 +786,8 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/metro-last-light-redux/9nm5w1tdnqz3",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "arc-raiders-xbox",
@@ -813,7 +830,8 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/arc-raiders/9ndf1f263rz4",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "hogwarts-legacy-digital-deluxe-edition",
@@ -838,7 +856,7 @@
       "amount": 279.9,
       "regular": 2799,
       "discountPercent": 90,
-      "saleEndsAt": "2026-12-17T09:59:59Z"
+      "saleEndsAt": "2027-01-07T09:59:59Z"
     },
     "gamePass": [],
     "rating": {
@@ -854,7 +872,8 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/hogwarts-legacy-digital-deluxe-edition/9mw10gx140n1",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "marvel-rivals-xbox",
@@ -889,7 +908,8 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/marvel-rivals/9n8pmw7qmd3d",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "among-us",
@@ -933,7 +953,8 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/among-us/9ng07qjnk38j",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "final-fantasy-vii-rebirth-xbox",
@@ -958,7 +979,7 @@
       "amount": 253.65,
       "regular": 1691,
       "discountPercent": 85,
-      "saleEndsAt": "2026-12-17T09:59:59Z"
+      "saleEndsAt": "2027-01-07T09:59:59Z"
     },
     "gamePass": [],
     "rating": {
@@ -974,7 +995,8 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/final-fantasy-vii-rebirth/9np9f7wwkrp1",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "hollow-knight-silksong-xbox",
@@ -1018,7 +1040,8 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/hollow-knight-silksong/9n116v0599hb",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "a-game-about-digging-a-hole",
@@ -1060,7 +1083,8 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/a-game-about-digging-a-hole/9nglst31dg26",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "call-of-duty-modern-warfare-ii",
@@ -1100,7 +1124,8 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/call-of-duty-modern-warfare-ii/9n872nbw5xg5",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "whos-your-daddy",
@@ -1141,7 +1166,8 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/whos-your-daddy/9ng3c8rl2sln",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "a-game-about-digging-a-hole-together",
@@ -1184,7 +1210,8 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/a-game-about-digging-a-hole-together/9nb9dvk9hxvf",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "final-fantasy-vii-remake-intergrade-xbox",
@@ -1209,7 +1236,7 @@
       "amount": 278.2,
       "regular": 1391,
       "discountPercent": 80,
-      "saleEndsAt": "2026-12-17T09:59:59Z"
+      "saleEndsAt": "2027-01-07T09:59:59Z"
     },
     "gamePass": [
       "PC Game Pass"
@@ -1227,7 +1254,8 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/final-fantasy-vii-remake-intergrade/9nrqvq7zrm7z",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "ark-survival-ascended",
@@ -1252,7 +1280,7 @@
       "amount": 368.58,
       "regular": 1474.32,
       "discountPercent": 75,
-      "saleEndsAt": "2026-12-17T09:59:59Z"
+      "saleEndsAt": "2027-01-07T09:59:59Z"
     },
     "gamePass": [
       "PC Game Pass"
@@ -1270,7 +1298,8 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/ark-survival-ascended/9p33vjgvphvp",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "bunker-tidy-up",
@@ -1312,7 +1341,8 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/bunker-tidy-up/9n99d6t8zg7g",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "dragon-ball-xenoverse-2-deluxe-edition",
@@ -1334,10 +1364,10 @@
     },
     "price": {
       "kind": "paid",
-      "amount": 278,
-      "regular": 1390,
-      "discountPercent": 80,
-      "saleEndsAt": "2026-12-17T09:59:59Z"
+      "amount": 1390,
+      "regular": null,
+      "discountPercent": null,
+      "saleEndsAt": null
     },
     "gamePass": [],
     "rating": {
@@ -1353,7 +1383,8 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/dragon-ball-xenoverse-2-deluxe-edition/c4vhlvcm017t",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "bioshock-legacy-edition",
@@ -1397,7 +1428,8 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/bioshock-legacy-edition/bncbcs5rjwh7",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "metro-2033-redux",
@@ -1419,10 +1451,10 @@
     },
     "price": {
       "kind": "paid",
-      "amount": 36.9,
-      "regular": 369,
-      "discountPercent": 90,
-      "saleEndsAt": "2026-12-17T09:59:59Z"
+      "amount": 369,
+      "regular": null,
+      "discountPercent": null,
+      "saleEndsAt": null
     },
     "gamePass": [],
     "rating": {
@@ -1438,7 +1470,8 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/metro-2033-redux/9nq387m27tmv",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "007-first-light",
@@ -1493,10 +1526,10 @@
     },
     "price": {
       "kind": "paid",
-      "amount": 97.3,
-      "regular": 139,
-      "discountPercent": 30,
-      "saleEndsAt": "2026-12-17T09:59:59Z"
+      "amount": 139,
+      "regular": null,
+      "discountPercent": null,
+      "saleEndsAt": null
     },
     "gamePass": [],
     "rating": {
@@ -1512,7 +1545,8 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/the-exit-8/9mwlqqk52cpp",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "gang-beasts",
@@ -1556,7 +1590,8 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/gang-beasts/bpqzt43fwd49",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "final-fantasy-vii-rebirth-digital-deluxe-edition",
@@ -1581,7 +1616,7 @@
       "amount": 355.65,
       "regular": 2371,
       "discountPercent": 85,
-      "saleEndsAt": "2026-12-17T09:59:59Z"
+      "saleEndsAt": "2027-01-07T09:59:59Z"
     },
     "gamePass": [],
     "rating": {
@@ -1597,7 +1632,8 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/final-fantasy-vii-rebirth-digital-deluxe-edition/9p83gxg3smzm",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "mortal-kombat-11",
@@ -1639,7 +1675,8 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/mortal-kombat-11/btc0l0bw6lwc",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "minecraft-dungeons-ii-xbox",
@@ -1681,7 +1718,8 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/minecraft-dungeons-ii/9pm3j18qm4q3",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "call-of-duty-modern-warfare-iii",
@@ -1721,7 +1759,8 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/call-of-duty-modern-warfare-iii/9pmfdkg5f9r7",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "forza-horizon-6-premium-edition",
@@ -1761,7 +1800,8 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/forza-horizon-6-premium-edition/9n4xw3n02mnj",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "war-thunder",
@@ -1801,7 +1841,8 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/war-thunder/bx1dtcbd1hxj",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "forza-horizon-5-premium-edition",
@@ -1842,7 +1883,8 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/forza-horizon-5-premium-edition/9mtlkm2djmz2",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "forza-horizon-4",
@@ -1914,7 +1956,8 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/starlit-kart-racing/9pp6rnf7v71t",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "sea-of-thieves-2026-edition-xbox",
@@ -1940,7 +1983,7 @@
       "amount": 335,
       "regular": 1340,
       "discountPercent": 75,
-      "saleEndsAt": "2026-12-17T09:59:59Z"
+      "saleEndsAt": "2027-01-07T09:59:59Z"
     },
     "gamePass": [
       "PC Game Pass"
@@ -1958,7 +2001,8 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/sea-of-thieves-2026-edition/9p2n57mc619k",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "mortal-kombat-1",
@@ -2001,7 +2045,8 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/mortal-kombat-1/9n7271qn4sgb",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "metro-2033-redux-xbox-one",
@@ -2022,10 +2067,10 @@
     },
     "price": {
       "kind": "paid",
-      "amount": 69.9,
-      "regular": 699,
-      "discountPercent": 90,
-      "saleEndsAt": "2026-12-17T09:59:59Z"
+      "amount": 699,
+      "regular": null,
+      "discountPercent": null,
+      "saleEndsAt": null
     },
     "gamePass": [],
     "rating": {
@@ -2041,7 +2086,8 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/metro-2033-redux-xbox-one/bpptrqzrj341",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "fall-guys",
@@ -2077,7 +2123,8 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/fall-guys/9pmxh5249dg5",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "content-warning-xbox",
@@ -2119,7 +2166,8 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/content-warning/9mw267200n81",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "microsoft-flight-simulator-2024",
@@ -2197,7 +2245,8 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/microsoft-flight-simulator-2024-standard-edition/9p2vgctbmm52",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "resident-evil-2-xbox",
@@ -2223,7 +2272,7 @@
       "amount": 159.8,
       "regular": 799,
       "discountPercent": 80,
-      "saleEndsAt": "2026-12-17T09:59:59Z"
+      "saleEndsAt": "2027-01-07T09:59:59Z"
     },
     "gamePass": [
       "PC Game Pass"
@@ -2241,7 +2290,8 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/resident-evil-2/bwmh951m3g3p",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "valheim",
@@ -2283,7 +2333,8 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/valheim/9ncbl78cg9n7",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "where-winds-meet-xbox",
@@ -2322,7 +2373,8 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/where-winds-meet/9n76qgds5gjr",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "halo-campaign-evolved-standard-edition",
@@ -2346,7 +2398,7 @@
       "amount": 959.4,
       "regular": 1599,
       "discountPercent": 40,
-      "saleEndsAt": "2026-12-17T09:59:59Z"
+      "saleEndsAt": "2027-01-07T09:59:59Z"
     },
     "gamePass": [
       "PC Game Pass"
@@ -2364,7 +2416,8 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/halo-campaign-evolved-standard-edition/9n6j4rnfpkkl",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "bombanana",
@@ -2406,7 +2459,8 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/bombanana/9p80x661l0qt",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "nba-2k27-standard-edition",
@@ -2448,7 +2502,8 @@
     "status": "ok",
     "note": "หน้ามีรหัส Game Pass แต่ไม่แสดงชื่อแผนในข้อความ – เก็บเป็นรหัสตามที่หน้าให้มา",
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/nba-2k27-standard-edition/9nb8z7tgs7lb",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "sniper-ghost-warrior-contracts-2",
@@ -2492,7 +2547,8 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/sniper-ghost-warrior-contracts-2/9nv8bwgh15gn",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "cuphead-the-delicious-last-course",
@@ -2533,7 +2589,8 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/cuphead-the-delicious-last-course/9nb0115c9wnm",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "stumble-guys",
@@ -2569,7 +2626,8 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/stumble-guys/9n9l211hc9lq",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "starship-troopers-extermination-galactic-victory-edition",
@@ -2592,7 +2650,7 @@
       "amount": 489.65,
       "regular": 1399,
       "discountPercent": 65,
-      "saleEndsAt": "2026-12-17T09:59:59Z"
+      "saleEndsAt": "2027-01-07T09:59:59Z"
     },
     "gamePass": [],
     "rating": {
@@ -2608,7 +2666,8 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/starship-troopers-extermination-galactic-victory-edition/9nzcfnr85h9d",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "minecraft-dungeons-ii-xbox-9p5786pjb9rp",
@@ -2688,7 +2747,8 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/descenders/c37xbx7dcbz0",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "ready-or-not",
@@ -2729,7 +2789,8 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/ready-or-not/9nbr63pt4fzc",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "stardew-valley-xbox",
@@ -2769,7 +2830,8 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/stardew-valley/c3d891z6tnqm",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "kingdom-come-deliverance-ii-royal-edition",
@@ -2790,10 +2852,10 @@
     },
     "price": {
       "kind": "paid",
-      "amount": 947.7,
-      "regular": 3159,
-      "discountPercent": 70,
-      "saleEndsAt": "2026-12-17T09:59:59Z"
+      "amount": 3159,
+      "regular": null,
+      "discountPercent": null,
+      "saleEndsAt": null
     },
     "gamePass": [],
     "rating": {
@@ -2809,7 +2871,8 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/kingdom-come-deliverance-ii-royal-edition/9pbhx1s4dgz4",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "subnautica-2-game-preview",
@@ -2852,7 +2915,8 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/subnautica-2-game-preview/9pjpcb188svg",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "call-of-duty-black-ops-6-launcher",
@@ -2892,7 +2956,8 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/call-of-duty-black-ops-6-launcher/9p22thr57fv7",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "halo-campaign-evolved-xbox",
@@ -2969,7 +3034,8 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/pga-tour-2k25-pro-edition/9n8mpzl62qkb",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "bioshock-infinite-legacy-edition",
@@ -3013,7 +3079,8 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/bioshock-infinite-legacy-edition/btc8br7v276x",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "like-a-dragon-infinite-wealth",
@@ -3057,7 +3124,8 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/like-a-dragon-infinite-wealth/9p00svgwdjcp",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "cuphead",
@@ -3099,7 +3167,8 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/cuphead/9njrx71m5x9p",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "doki-doki-literature-club-plus",
@@ -3143,7 +3212,8 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/doki-doki-literature-club-plus/9mwq4nq5wx37",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "batman-arkham-knight",
@@ -3187,7 +3257,8 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/batman-arkham-knight/bslx1rnxr6h7",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "rust-console-edition-x-s",
@@ -3226,7 +3297,8 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/rust-console-edition-x-s/9pjvj4wf031h",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "aniimo-xbox",
@@ -3265,7 +3337,8 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/aniimo/9pk8phlcqdf6",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "enlisted",
@@ -3304,7 +3377,8 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/enlisted/9nhkl695m9f2",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "onimusha-way-of-the-sword-xbox",
@@ -3345,7 +3419,8 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/onimusha-way-of-the-sword/9pjmhtrc9wkb",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "silent-hill-f",
@@ -3386,7 +3461,8 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/silent-hill-f/9n5nfrqv2hqq",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "dead-by-daylight",
@@ -3426,7 +3502,8 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/dead-by-daylight/c0n22p73qz60",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "pool-blitz",
@@ -3464,6 +3541,7 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/pool-blitz/9nx2fljq8qbn",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "priceCheckedAt": "2026-12-18"
   }
 ]
