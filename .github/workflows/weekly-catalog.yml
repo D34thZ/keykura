@@ -34,7 +34,7 @@ jobs:
       - name: Run importers (each one may fail without stopping the others)
         run: |
           : > "$RUNNER_TEMP/catalogue.log"
-          for imp in import:nintendo-th import:eshop-th import:eshop-th-games import:upgrade-prices import:playstation-th import:psstore-th import:sony-store-th import:steam-th import:msstore-th; do
+          for imp in import:nintendo-th import:nintendo-th-languages import:eshop-th import:eshop-th-games import:upgrade-prices import:playstation-th import:psstore-th import:sony-store-th import:steam-th import:msstore-th; do
             echo "::group::$imp"
             if npm run "$imp" >> "$RUNNER_TEMP/catalogue.log" 2>&1; then echo "$imp ok" | tee -a "$GITHUB_STEP_SUMMARY"; else echo "$imp FAILED" | tee -a "$GITHUB_STEP_SUMMARY"; fi
             echo "::endgroup::"

@@ -18,6 +18,7 @@ on:
           - import:psstore-th
           - import:sony-store-th
           - import:msstore-th
+          - import:nintendo-th-languages
       ref:
         description: "Branch that has the importer script"
         required: false
