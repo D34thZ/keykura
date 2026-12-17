@@ -5,6 +5,7 @@ import { alternatesFor, openGraphFor, fill, formatDate, getDictionary, langOf, p
 import { PC_CHECKED_AT, PC_PRICE_CHECKED_AT, PC_GAMES, STEAM_URL, filterPc } from "@/lib/pc";
 import { PcBrowser } from "./PcBrowser";
 import { PcCard } from "./PcCard";
+import { crossLabelMap } from "@/lib/cross-platform";
 import s from "../games/games.module.css";
 
 export async function generateMetadata({ params }: PageProps<"/[lang]/pc">): Promise<Metadata> {
@@ -15,12 +16,13 @@ export async function generateMetadata({ params }: PageProps<"/[lang]/pc">): Pro
 
 function StaticList({ lang }: { lang: Locale }) {
   const dict = getDictionary(lang);
+  const cross = crossLabelMap("pc", getDictionary(lang).cross);
   const all = filterPc(PC_GAMES, "", "all", false, "popular");
   return (
     <>
       <p className={s.count}>{fill(dict.list.count, { n: all.length })}</p>
       <ul className={s.grid}>
-        {all.map((g, i) => <PcCard key={g.slug} game={g} index={i} lang={lang} t={plain(dict.pc)} />)}
+        {all.map((g, i) => <PcCard key={g.slug} game={g} index={i} lang={lang} t={plain(dict.pc)} cross={cross[g.slug]} />)}
       </ul>
     </>
   );
@@ -41,7 +43,7 @@ function Content({ lang }: { lang: Locale }) {
       </p>
       <p className={s.source}>{t.priceAsOf} {priceDay} · {t.priceNote}</p>
       <Suspense fallback={<ListFallback loading={dict.list.loading}><StaticList lang={lang} /></ListFallback>}>
-        <PcBrowser lang={lang} l={dict.list} t={plain(t)} />
+        <PcBrowser cross={crossLabelMap("pc", dict.cross)} lang={lang} l={dict.list} t={plain(t)} />
       </Suspense>
     </section>
   );

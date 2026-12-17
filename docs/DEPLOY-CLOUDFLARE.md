@@ -10,7 +10,7 @@
    - (ตอนผูกโดเมน) Zone → Workers Routes → Edit
 3. ใส่ใน GitHub → Settings → Secrets and variables → Actions:
    `CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID` — **ห้ามวางในแชตหรือ issue**
-4. สร้าง R2 bucket ชื่อ `keykura-cache` (Dashboard → R2 → Create bucket หรือ `npx wrangler r2 bucket create keykura-cache`)
+4. (ยังไม่ต้องทำ) R2 – ตอนนี้ใช้ cache ใน static assets ของ Workers แทน ถ้าจะใช้ R2 ภายหลัง: เปิด R2 ใน Dashboard ก่อน แล้วสร้าง bucket `keykura-cache`
 5. เมื่อจดโดเมน keykura.com แล้ว: Workers & Pages → keykura → Settings → Domains & Routes → Add custom domain
 6. ปิด Vercel หลังตรวจว่า Cloudflare ใช้ได้จริง (ดู "ข้อควรรู้" ด้านล่างก่อน)
 
@@ -22,8 +22,8 @@
 - `npm run cf:typegen` – สร้าง type ของ bindings
 
 ## แคช
-Incremental cache เก็บใน R2 (`NEXT_INC_CACHE_R2_BUCKET`) และครอบด้วย regional cache (Cache API, โหมด `long-lived`)
-ใน `open-next.config.ts` เพื่อให้หน้า static ไม่ต้องอ่าน R2 ทุก request
+Incremental cache ตอนนี้เก็บใน **Workers static assets** (ฟรี ไม่ต้องใช้ R2) เพราะทุกหน้าสร้างตอน build และ deploy ใหม่ทุกครั้งที่ merge
+(16–17 ธ.ค. 2026: บัญชียังไม่ได้เปิด R2). วิธีสลับกลับไป R2 + regional cache อยู่ใน comment ของ `open-next.config.ts`
 
 ## ข้อควรรู้ (ความต่างที่พบ)
 - OpenNext เตือนว่า Node middleware (`proxy.ts`) และ Cache Components ยัง **experimental** บน Cloudflare

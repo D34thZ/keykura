@@ -10,7 +10,7 @@ import s from "../games/games.module.css";
 
 const TONE = { ok: "badge badge-ok", none: "badge", unknown: "badge badge-warn" } as const;
 
-export function Ps5Card({ game, index, lang, l, t }: { game: Ps5Game; index: number; lang: Locale; l: Dictionary["list"]; t: Plain<Dictionary["ps5"]> }) {
+export function Ps5Card({ game, index, lang, l, t, cross }: { game: Ps5Game; index: number; lang: Locale; l: Dictionary["list"]; t: Plain<Dictionary["ps5"]>; cross?: string }) {
   const initials = game.title.replace(/[^\p{L}\p{N} ]/gu, "").split(" ").filter(Boolean).slice(0, 2).map((w) => w[0]).join("");
   const price = psPrice(game.slug);
   return (
@@ -30,6 +30,7 @@ export function Ps5Card({ game, index, lang, l, t }: { game: Ps5Game; index: num
           {thaiBadges(game).map((b) => <span key={b.key} className={TONE[b.tone]}>{t.badges[b.key]}</span>)}
           {price?.psPlus.map((tier) => <span key={tier} className="badge badge-ok">{fill(t.plusBadge, { tier })}</span>)}
         </div>
+        {cross && <div className={s.badges}><span className="badge badge-ok">{cross}</span></div>}
       </div>
     </li>
   );

@@ -7,6 +7,8 @@ import { psStorePriceStats } from "@/lib/psstore-history";
 import type { CatalogEntry } from "@/lib/catalog";
 import { fill, formatDate, getDictionary, localeHref, type Locale } from "@/i18n";
 import { type Ps5Game, platformLabel, psPrice, sonyDisc, thaiBadges } from "@/lib/ps5";
+import { CrossPlatform } from "@/components/CrossPlatform";
+import { groupForSlug } from "@/lib/cross-platform";
 import s from "../games.module.css";
 
 
@@ -214,6 +216,8 @@ export function Ps5Detail({ game: g, more, lang }: { game: Ps5Game; more: Catalo
 
         <p><Link className={s.report} href={localeHref(lang, "/about#report")}>{d.reportLink}</Link></p>
       </div>
+
+      <CrossPlatform group={groupForSlug(g.slug)} currentSlug={g.slug} lang={lang} />
 
       {more.length > 0 && (
         <div className={s.more}>

@@ -7,7 +7,7 @@ import { localeHref, type Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n";
 import s from "./games.module.css";
 
-export function GameCard({ game, index, lang, l }: { game: Game; index: number; lang: Locale; l: Dictionary["list"] }) {
+export function GameCard({ game, index, lang, l, cross }: { game: Game; index: number; lang: Locale; l: Dictionary["list"]; cross?: string }) {
   const initials = game.title.replace(/[^\p{L}\p{N} ]/gu, "").split(" ").filter(Boolean).slice(0, 2).map((w) => w[0]).join("");
   return (
     <li className={s.card}>
@@ -31,6 +31,7 @@ export function GameCard({ game, index, lang, l }: { game: Game; index: number; 
           )}
           {game.formats.includes("digital") && <span className="badge">{l.download}</span>}
         </div>
+        {cross && <div className={s.badges}><span className="badge badge-ok">{cross}</span></div>}
       </div>
     </li>
   );

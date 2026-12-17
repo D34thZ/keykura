@@ -12,6 +12,8 @@ import { formatBaht } from "@/lib/pc";
 import { ThPrice } from "@/components/ThPrice";
 import { eshopPriceStats } from "@/lib/eshop-history";
 import { platformLabel, thaiBadges } from "@/lib/ps5";
+import { CrossPlatform } from "@/components/CrossPlatform";
+import { groupForSlug } from "@/lib/cross-platform";
 import s from "../games.module.css";
 
 type NintendoEntry = Exclude<CatalogEntry, { kind: "ps5" | "pc" }>;
@@ -293,6 +295,8 @@ async function Content({ slug, lang }: { slug: string; lang: Locale }) {
 
         <p><Link className={s.report} href={localeHref(lang, "/about#report")}>{d.reportLink}</Link></p>
       </div>
+
+      <CrossPlatform group={groupForSlug(e.slug)} currentSlug={e.slug} lang={lang} />
 
       {more.length > 0 && (
         <div className={s.more}>

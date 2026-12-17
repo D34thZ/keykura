@@ -3,7 +3,7 @@ import { psPrice } from "@/lib/ps5";
 import { priceDate } from "@/lib/pc";
 
 /** Public (Thai-style) paths of the static pages; the sitemap emits each one in Thai and English. */
-export const STATIC_PATHS = ["/", "/games", "/editions", "/playstation", "/pc", "/guides/game-key-card", "/about"] as const;
+export const STATIC_PATHS = ["/", "/games", "/editions", "/playstation", "/pc", "/compare", "/guides/game-key-card", "/about"] as const;
 
 const latest = (dates: (string | null | undefined)[]) => dates.filter((d): d is string => !!d).sort().at(-1);
 
