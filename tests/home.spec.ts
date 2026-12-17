@@ -6,6 +6,8 @@ import pcGames from "../src/data/steam-th/pc-games.json";
 import eshopGames from "../src/data/eshop-th/games.json";
 import upgradePacks from "../src/data/eshop-th/upgrade-packs.json";
 import psStore from "../src/data/psstore-th/games.json";
+import xboxGames from "../src/data/msstore-th/xbox-games.json";
+import { XBOX_GROUPS } from "../src/lib/xbox";
 
 type Priced = { kind?: string; currency?: string } | null | undefined;
 const paid = (p: Priced) => p?.kind === "paid" && (p.currency ?? "THB") === "THB";
@@ -19,7 +21,8 @@ function expectedThb() {
     .filter((r) => editions.has(r.editionSlug) && ((r.status === "ok" && paid(r.price)) || ((r.gamePrice?.status ?? "ok") === "ok" && paid(r.gamePrice?.price)))).length;
   const ps = (psStore as { slug: string; status: string; editions: { price: Priced }[] }[]).filter((r) => r.status === "ok" && paid(r.editions[0]?.price)).length;
   const pc = (pcGames as { price: { free: boolean; currency?: string } | null }[]).filter((g) => g.price && !g.price.free && g.price.currency === "THB").length;
-  return games + eds + ps + pc;
+  const xbox = (xboxGames as { price: { kind: string } | null }[]).filter((g) => g.price?.kind === "paid").length;
+  return games + eds + ps + pc + xbox;
 }
 
 const EXPECTED_STATS: Record<string, number> = {
@@ -28,6 +31,7 @@ const EXPECTED_STATS: Record<string, number> = {
   editions: nintendoEditions.length,
   ps5: ps5Games.length,
   pc: pcGames.length,
+  xbox: XBOX_GROUPS.length,
   thb: expectedThb(),
 };
 
