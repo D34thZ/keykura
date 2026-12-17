@@ -53,8 +53,9 @@ test("images that fail to load fall back to the tile (no broken image)", async (
       await expect.poll(() => page.locator("[data-cover] img").count(), { message: `no <img> was removed on ${path}`, timeout: 8000 }).toBeLessThan(total);
     }
     // nothing that is on screen may still be an <img> (images never scrolled to are pending, not broken)
-    const onScreen = await page.$$eval("[data-cover] img", (els) => els.filter((e) => { const r = e.getBoundingClientRect(); return r.bottom > 0 && r.top < innerHeight; }).length);
-    expect(onScreen, `broken <img> on screen at ${path}`).toBe(0);
+    // several on-screen images fail one after another (bigger screens show more): wait for all of them, don't race them
+    const onScreen = () => page.$$eval("[data-cover] img", (els) => els.filter((e) => { const r = e.getBoundingClientRect(); return r.bottom > 0 && r.top < innerHeight; }).length);
+    await expect.poll(onScreen, { message: `broken <img> on screen at ${path}`, timeout: 8000 }).toBe(0);
     // the credit lives and dies with its image: never a credit on a tile that has no image
     expect(await page.locator("[data-cover] small").count(), `credit count != image count on ${path}`).toBe(await page.locator("[data-cover] img").count());
     await expect(page.locator("[data-cover]").first()).toBeVisible();

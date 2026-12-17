@@ -21,7 +21,7 @@ for (const [name, records] of [["games", games], ["editions", editions]] as cons
         expect(r.title.trim(), r.slug).not.toBe("");
         expect(typeof r.bundle, r.slug).toBe("boolean");
         expect(Object.keys(r).sort(), r.slug).toEqual(
-          ["bundle", "checkedAt", "formats", "publisher", "releaseDateTh", "slug", "sourceUrl", "title"],
+          ["bundle", "checkedAt", "formats", "image", "publisher", "releaseDateTh", "slug", "sourceUrl", "title"],
         );
       }
     });
