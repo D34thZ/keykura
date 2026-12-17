@@ -5,6 +5,8 @@ import type { CatalogEntry } from "@/lib/catalog";
 import { formatDate, getDictionary, localeHref, plain, type Locale } from "@/i18n";
 import { type PcGame, formatBaht, pcPublisher, pcThaiBadge, priceDate, priceStats } from "@/lib/pc";
 import { PcPrice, reviewText } from "@/components/PcPrice";
+import { CrossPlatform } from "@/components/CrossPlatform";
+import { groupForSlug } from "@/lib/cross-platform";
 import s from "../games.module.css";
 
 
@@ -124,6 +126,8 @@ export function PcDetail({ game: g, more, lang }: { game: PcGame; more: CatalogE
 
         <p><Link className={s.report} href={localeHref(lang, "/about#report")}>{d.reportLink}</Link></p>
       </div>
+
+      <CrossPlatform group={groupForSlug(g.slug)} currentSlug={g.slug} lang={lang} />
 
       {more.length > 0 && (
         <div className={s.more}>

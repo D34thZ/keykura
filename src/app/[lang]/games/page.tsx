@@ -1,10 +1,12 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { Suspense } from "react";
 import { ListFallback } from "@/components/ListFallback";
-import { alternatesFor, openGraphFor, fill, formatDate, getDictionary, langOf, plain, type Locale } from "@/i18n";
+import { alternatesFor, openGraphFor, fill, formatDate, getDictionary, langOf, localeHref, plain, type Locale } from "@/i18n";
 import { GAMES, filterGames } from "@/lib/games";
 import { GameCard } from "./GameCard";
 import { GamesBrowser } from "./GamesBrowser";
+import { crossLabelMap } from "@/lib/cross-platform";
 import s from "./games.module.css";
 
 export async function generateMetadata({ params }: PageProps<"/[lang]/games">): Promise<Metadata> {
@@ -16,12 +18,13 @@ export async function generateMetadata({ params }: PageProps<"/[lang]/games">): 
 // Shown in the static HTML (and until the client hydrates): the full, unfiltered list.
 function StaticList({ lang }: { lang: Locale }) {
   const { list } = getDictionary(lang);
+  const cross = crossLabelMap("switch2", getDictionary(lang).cross);
   const all = filterGames(GAMES, "", "all", "latest");
   return (
     <>
       <p className={s.count}>{fill(list.count, { n: all.length })}</p>
       <ul className={s.grid}>
-        {all.map((g, i) => <GameCard key={g.slug} game={g} index={i} lang={lang} l={list} />)}
+        {all.map((g, i) => <GameCard key={g.slug} game={g} index={i} lang={lang} l={list} cross={cross[g.slug]} />)}
       </ul>
     </>
   );
@@ -40,8 +43,9 @@ function Content({ lang }: { lang: Locale }) {
         {t.dataFrom} <a href={sourceUrl} target="_blank" rel="noopener">Nintendo Thailand</a> · {t.checked}{" "}
         <time dateTime={checkedAt}>{formatDate(lang, checkedAt)}</time>
       </p>
+      <p className={s.source}><Link className={s.link} href={localeHref(lang, "/compare")}>{dict.cross.page.seeAll}</Link></p>
       <Suspense fallback={<ListFallback loading={dict.list.loading}><StaticList lang={lang} /></ListFallback>}>
-        <GamesBrowser lang={lang} l={dict.list} t={plain(t)} />
+        <GamesBrowser cross={crossLabelMap("switch2", dict.cross)} lang={lang} l={dict.list} t={plain(t)} />
       </Suspense>
     </section>
   );
