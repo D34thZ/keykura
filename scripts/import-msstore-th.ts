@@ -1,5 +1,5 @@
 // Xbox games from the Microsoft Store Thailand (THB, public, no login).
-// Run: npm run import:msstore-th [-- --limit N] [-- --only slug,slug] [-- --depth N] [-- --min-stars 4] [-- --min-reviews 10000] [-- --keep-all]
+// Run: npm run import:msstore-th [-- --limit N] [-- --only slug,slug] [-- --depth N] [-- --keep-all]
 //   (needs `npx playwright install chromium` once)
 //
 // 1. Lists  https://www.microsoft.com/en-th/store/{top-paid,most-played,deals}/games/xbox?skipitems=N  (50 cards per page,
@@ -7,9 +7,9 @@
 // 2. Each product page  /en-th/p/<slug>/<productId>  redirects to xbox.com/th-TH/games/store/...  and embeds
 //    `window.__PRELOADED_STATE__`; we read core2.products.productSummaries[<ID>] (price, ratings, languages, publisher …)
 //    instead of scraping text. Only the Game Pass plan names come from the rendered text ("รวมอยู่ใน <plan>").
-// 3. Filters: type game (not DLC/add-on/app/demo/bundle), no adult-only/sexual content, user rating >= --min-stars AND
-//    count >= --min-reviews (as the page shows them). Games below the rating bar are dropped, or kept with status
-//    "below-rating" when --keep-all is given. The report always prints the rating distribution so the bar can be chosen from facts.
+// 3. Filters: in the top 50 of "top paid" or "most played", type game (not DLC/add-on/app/demo/bundle), no adult-only/sexual
+//    content, and not rated below 3.5★ when at least 50 reviews back that score (owner, 17 Dec 2026). Low-rated games are
+//    dropped, or kept with status "below-rating" when --keep-all is given. The report always prints the rating distribution so the bar can be chosen from facts.
 // Output: src/data/msstore-th/xbox-games.json. With --limit/--only the result is merged into the existing file.
 import { chromium, type Page } from "@playwright/test";
 import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
@@ -77,6 +77,11 @@ function takenSlugs(): Set<string> {
 }
 
 /** Walks one list page by page until `depth` cards (or the list ends). */
+// Selection rule chosen by the owner on 17 Dec 2026 (Thai-store review counts are too small for a review-count bar):
+const TOP_N = 50; // top 50 of each popularity list
+const MIN_STARS = 3.5; // ...minus games rated below 3.5★
+const MIN_REVIEWS_TO_JUDGE = 50; // ...but only when at least 50 reviews back that score
+
 async function readList(page: Page, list: ListName, depth: number): Promise<Card[]> {
   const cards: Card[] = [];
   for (let skip = 0; skip < depth; skip += PAGE_SIZE) {
@@ -156,9 +161,9 @@ async function main() {
   const limit = arg("--limit") !== undefined ? num("--limit", 0) : Infinity;
   if (limit === 0) throw new Error("--limit needs a positive number");
   const only = arg("--only")?.split(",").map((s) => s.trim()).filter(Boolean);
-  const depth = Math.max(1, num("--depth", 200));
-  const minStars = num("--min-stars", 4);
-  const minReviews = num("--min-reviews", 10_000);
+  const depth = Math.max(1, num("--depth", TOP_N));
+  const minStars = MIN_STARS;
+  const minReviews = MIN_REVIEWS_TO_JUDGE;
   const keepAll = process.argv.includes("--keep-all");
   const partial = only !== undefined || limit !== Infinity;
   const checkedAt = bangkokDate();
@@ -199,7 +204,11 @@ async function main() {
         cand.set(card.productId, e);
       }
     }
-    let todo = [...cand.values()];
+    // Owner's rule (17 Dec 2026): popular in Thailand = top TOP_N of "top paid" or "most played" on Microsoft Store TH.
+    // The deals list only adds the onDealsList flag; it never brings a game in by itself.
+    let todo = [...cand.values()].filter(
+      (e) => (e.lists.topPaidRank !== null && e.lists.topPaidRank <= TOP_N) || (e.lists.mostPlayedRank !== null && e.lists.mostPlayedRank <= TOP_N),
+    );
     candidatesTotal = todo.length;
     if (only) {
       const wanted = new Set(only);
@@ -231,9 +240,11 @@ async function main() {
         }
         const rating = ratingOf(s);
         seen.push(rating);
-        const pass = meetsRating(rating, minStars, minReviews);
+        // "not hated": drop only when enough Thai-store reviews exist to trust a low score
+        const hated = rating.stars !== null && (rating.count ?? 0) >= MIN_REVIEWS_TO_JUDGE && rating.stars < MIN_STARS;
+        const pass = !hated;
         if (!pass && !keepAll) {
-          rejected.push({ title: s.title ?? card.title, productId: card.productId, why: `รีวิวไม่ถึงเกณฑ์ (${rating.stars ?? "-"}★ / ${rating.count ?? 0} รีวิว)` });
+          rejected.push({ title: s.title ?? card.title, productId: card.productId, why: `คะแนนต่ำ (${rating.stars}★ จาก ${rating.count} รีวิว)` });
           continue;
         }
         let slug = old.get(card.productId)?.slug ?? uniqueSlug(card.slug, taken);
