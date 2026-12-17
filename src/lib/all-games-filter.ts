@@ -1,7 +1,7 @@
 // Data-free half of the all-consoles search (safe for client components): slim item type, URL parsing, filtering.
 import { normalize } from "./normalize";
 
-export const ALL_PLATFORMS = ["switch2", "edition", "ps5", "pc"] as const; // Xbox joins this list when its data exists
+export const ALL_PLATFORMS = ["switch2", "edition", "ps5", "pc", "xbox"] as const;
 export type AllPlatform = (typeof ALL_PLATFORMS)[number];
 export type AllSort = "latest" | "az" | "price";
 

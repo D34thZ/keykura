@@ -87,9 +87,9 @@ test.describe("/games = search across every console", () => {
 });
 
 test.describe("navigation", () => {
-  test("/xbox is a coming-soon page with the Xbox theme", async ({ page }) => {
+  test("/xbox is the Xbox list with the Xbox theme", async ({ page }) => {
     await page.goto("/xbox");
-    await expect(page.getByText("กำลังเตรียมข้อมูลจาก Microsoft Store ไทย")).toBeVisible();
+    await expect(page.getByRole("heading", { level: 1 })).toHaveText("เกม Xbox ยอดนิยมในไทย");
     await expect(page.locator('[data-platform="xbox"]')).toHaveCount(1);
   });
 

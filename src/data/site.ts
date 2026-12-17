@@ -17,6 +17,7 @@ export const PLATFORMS = [
   { slug: "switch-1", name: "Nintendo Switch", short: "Switch", ready: true },
   { slug: "ps5", name: "PlayStation 5", short: "PS5", ready: true },
   { slug: "pc", name: "PC", short: "PC", ready: true },
+  { slug: "xbox", name: "Xbox", short: "Xbox", ready: true },
 ] as const;
 
 export const SOCIAL = {

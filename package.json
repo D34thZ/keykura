@@ -23,6 +23,7 @@
     "import:playstation-th": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/import-playstation-th.ts",
     "import:steam-th": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/import-steam-th.ts",
     "snapshot:steam-prices": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/snapshot-steam-prices.ts",
+    "snapshot:msstore-prices": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/snapshot-msstore-prices.ts",
     "import:msstore-th": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/import-msstore-th.ts",
     "import:eshop-th": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/import-eshop-th.ts",
     "import:eshop-th-games": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/import-eshop-th-games.ts",

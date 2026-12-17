@@ -1,4 +1,4 @@
-# Daily Steam TH + Nintendo eShop TH + PlayStation Store TH price snapshot (owner approved 15 Dec 2026).
+# Daily Steam TH + Nintendo eShop TH + PlayStation Store TH + Microsoft Store TH price snapshot (owner approved 15 Dec 2026).
 # Never pushes to main: results go to the branch `data/steam-prices`, with one open PR that grows each day.
 # Friday/the owner review and merge that PR (e.g. weekly) so the site shows newer prices.
 name: Price snapshot
@@ -45,6 +45,12 @@ jobs:
       - name: Snapshot PlayStation Store TH prices
         if: ${{ !cancelled() }}
         run: npm run snapshot:psstore-prices 2>&1 | tee -a "$RUNNER_TEMP/snapshot.log"
+      - name: Install Chromium (Microsoft Store pages need a browser)
+        if: ${{ !cancelled() }}
+        run: npx playwright install --with-deps chromium
+      - name: Snapshot Microsoft Store TH (Xbox) prices
+        if: ${{ !cancelled() }}
+        run: npm run snapshot:msstore-prices 2>&1 | tee -a "$RUNNER_TEMP/snapshot.log"
       - name: Guard – only price files changed
         run: |
           for f in $(git status --porcelain | awk '{print $2}'); do
@@ -52,6 +58,7 @@ jobs:
               src/data/steam-th/price-history.json|src/data/steam-th/pc-games.json) ;;
               src/data/eshop-th/price-history.json|src/data/eshop-th/games.json|src/data/eshop-th/upgrade-packs.json) ;;
               src/data/psstore-th/price-history.json|src/data/psstore-th/games.json) ;;
+              src/data/msstore-th/price-history.json|src/data/msstore-th/xbox-games.json) ;;
               *) echo "Unexpected change: $f"; exit 1 ;;
             esac
           done
@@ -59,13 +66,13 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          if [ -n "$(git status --porcelain -- src/data/steam-th src/data/eshop-th src/data/psstore-th)" ]; then
-            git add src/data/steam-th src/data/eshop-th src/data/psstore-th
-            git commit -m "data(prices): Steam + eShop + PS Store TH snapshot $(TZ=Asia/Bangkok date +%F)" -m "$(tail -n 5 "$RUNNER_TEMP/snapshot.log")"
+          if [ -n "$(git status --porcelain -- src/data/steam-th src/data/eshop-th src/data/psstore-th src/data/msstore-th)" ]; then
+            git add src/data/steam-th src/data/eshop-th src/data/psstore-th src/data/msstore-th
+            git commit -m "data(prices): Steam + eShop + PS Store + MS Store TH snapshot $(TZ=Asia/Bangkok date +%F)" -m "$(tail -n 5 "$RUNNER_TEMP/snapshot.log")"
           fi
           git push origin "$BRANCH"
           if [ -z "$(gh pr list --head "$BRANCH" --state open --json number --jq '.[].number')" ] && [ -n "$(git log --oneline origin/main..HEAD)" ]; then
-            gh pr create --base main --head "$BRANCH" --title "ราคา Steam + eShop + PS Store ไทย (snapshot รายวัน)" \
+            gh pr create --base main --head "$BRANCH" --title "ราคา Steam + eShop + PS Store + MS Store ไทย (snapshot รายวัน)" \
               --body "PR นี้อัปเดตอัตโนมัติทุกวันจาก workflow Price snapshot (เฉพาะไฟล์ราคา). Friday ตรวจแล้ว merge" \
               || echo "::warning::Could not open the PR (repo setting blocks Actions from creating PRs). Data is safe on $BRANCH – Friday opens the PR."
           fi

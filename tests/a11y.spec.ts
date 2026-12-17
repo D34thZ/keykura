@@ -12,6 +12,8 @@ const PAGES = [
   "/games?sale=1",
   "/games?platform=ps5",
   "/xbox",
+  "/games?platform=xbox",
+  "/games/forza-horizon-5-standard-edition",
   "/games/mario-kart-world",
   "/games/god-of-war-ragnarok",
   "/games/red-dead-redemption-2",

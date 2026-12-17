@@ -3,6 +3,7 @@ import { GAMES, isOnSale as switchOnSale } from "@/lib/games";
 import { EDITIONS, type ThPrice } from "@/lib/editions";
 import { PS5_GAMES, isOnSale as ps5OnSale, psPrice } from "@/lib/ps5";
 import { PC_GAMES, isOnSale as pcOnSale } from "@/lib/pc";
+import { XBOX_GROUPS, hasThai, isOnSale as xboxOnSale } from "@/lib/xbox";
 import type { SlimGame } from "./all-games-filter";
 
 function thb(p: ThPrice | null | undefined, onSale: boolean): Pick<SlimGame, "pr" | "o" | "x"> {
@@ -31,4 +32,13 @@ export const ALL_GAMES: SlimGame[] = [
           ? { pr: g.price.final, o: g.price.initial, x: g.price.discountPercent }
           : { pr: g.price.final }),
   })),
+  // one entry per game (its cheapest edition), like the Xbox list page; other editions stay reachable from that page
+  ...XBOX_GROUPS.map((x): SlimGame => {
+    const g = x.main;
+    const p = g.price;
+    return {
+      s: g.slug, t: x.title, p: "xbox", d: g.releaseDate ?? "", th: hasThai(g),
+      ...(p == null ? { pr: null } : p.kind === "free" ? { pr: 0 } : xboxOnSale(g) ? { pr: p.amount, o: p.regular!, x: p.discountPercent ?? 0 } : { pr: p.amount }),
+    };
+  }),
 ];

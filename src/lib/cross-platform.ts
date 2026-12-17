@@ -2,11 +2,12 @@ import linksRaw from "@/data/cross-platform-links.json";
 import { GAMES, normalize } from "@/lib/games";
 import { PS5_GAMES, psPrice, sonyDisc } from "@/lib/ps5";
 import { PC_GAMES, priceDate } from "@/lib/pc";
+import { XBOX_GAMES, baht as xboxBaht, priceDate as xboxPriceDate } from "@/lib/xbox";
 import type { ThPrice } from "@/lib/editions";
 import { fill } from "@/i18n/format";
 
-export type PlatformKey = "switch2" | "ps5" | "pc";
-export const PLATFORM_ORDER: PlatformKey[] = ["switch2", "ps5", "pc"];
+export type PlatformKey = "switch2" | "ps5" | "pc" | "xbox";
+export const PLATFORM_ORDER: PlatformKey[] = ["switch2", "ps5", "pc", "xbox"];
 
 /** Same game on one platform, with only values that exist in our data (null = "ยังไม่ยืนยัน"). */
 export type PlatformEntry = {
@@ -18,7 +19,7 @@ export type PlatformEntry = {
   /** YYYY-MM-DD (or full timestamp) the price was fetched; null when no price. */
   priceDate: string | null;
   /** Store the price comes from; null when no price. */
-  store: "eshop" | "psstore" | "steam" | null;
+  store: "eshop" | "psstore" | "steam" | "msstore" | null;
   thai: { text: boolean | null; voice: boolean | null };
   /** "cartridge" = Nintendo TH lists a cartridge (type NOT verified); "disc" = Sony Thailand sells a disc (pending). */
   physical: "cartridge" | "disc" | null;
@@ -100,7 +101,24 @@ function pcEntry(slug: string): PlatformEntry | null {
     digital: true,
   };
 }
-const BUILD: Record<PlatformKey, (slug: string) => PlatformEntry | null> = { switch2: switch2Entry, ps5: ps5Entry, pc: pcEntry };
+function xboxEntry(slug: string): PlatformEntry | null {
+  const g = XBOX_GAMES.find((x) => x.slug === slug);
+  if (!g) return null;
+  const baht = xboxBaht(g);
+  // Thai text = screen language; voice = audio. Subtitles are not part of the table (unknown stays unknown).
+  return {
+    platform: "xbox",
+    slug: g.slug,
+    title: g.title,
+    baht,
+    priceDate: baht != null ? xboxPriceDate(g) : null,
+    store: baht != null ? "msstore" : null,
+    thai: { text: g.thai.interface, voice: g.thai.audio },
+    physical: null, // Xbox discs in Thailand: not verified
+    digital: true,
+  };
+}
+const BUILD: Record<PlatformKey, (slug: string) => PlatformEntry | null> = { switch2: switch2Entry, ps5: ps5Entry, pc: pcEntry, xbox: xboxEntry };
 
 /** Key -> slugs per platform; a key that appears twice on one platform is ambiguous and is never grouped. */
 function indexBy(items: { slug: string; title: string }[]): Map<string, string[]> {
@@ -120,8 +138,9 @@ function build(): CrossGroup[] {
     switch2: indexBy(GAMES),
     ps5: indexBy(PS5_GAMES),
     pc: indexBy(PC_GAMES),
+    xbox: indexBy(XBOX_GAMES),
   };
-  const keys = new Set<string>([...idx.switch2.keys(), ...idx.ps5.keys(), ...idx.pc.keys()]);
+  const keys = new Set<string>([...idx.switch2.keys(), ...idx.ps5.keys(), ...idx.pc.keys(), ...idx.xbox.keys()]);
   const groups: CrossGroup[] = [];
   const used = new Set<string>();
 
