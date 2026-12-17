@@ -9,9 +9,9 @@ import type { Locale } from "@/i18n/config";
 import type { Dictionary, Plain } from "@/i18n";
 import s from "../games/games.module.css";
 
-type Props = { lang: Locale; l: Dictionary["list"]; t: Plain<Dictionary["pc"]> };
+type Props = { lang: Locale; l: Dictionary["list"]; t: Plain<Dictionary["pc"]>; cross: Record<string, string> };
 
-export function PcBrowser({ lang, l, t }: Props) {
+export function PcBrowser({ lang, l, t, cross }: Props) {
   const THAI: [PcThai, string][] = [
     ["all", t.thai.all],
     ["interface", t.thai.interface],
@@ -103,7 +103,7 @@ export function PcBrowser({ lang, l, t }: Props) {
 
       {results.length ? (
         <ul className={s.grid}>
-          {results.map((g, i) => <PcCard key={g.slug} game={g} index={i} lang={lang} t={t} />)}
+          {results.map((g, i) => <PcCard key={g.slug} game={g} index={i} lang={lang} t={t} cross={cross[g.slug]} />)}
         </ul>
       ) : (
         <div className={s.empty}>

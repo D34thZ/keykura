@@ -225,6 +225,9 @@ function HomeContent({ lang }: { lang: Locale }) {
               </Link>
             ))}
           </div>
+          <p className="reveal" style={{ marginTop: 20 }}>
+            <Link href={href("/compare")} className="btn btn-ghost">{t.cross.page.seeAll}</Link>
+          </p>
         </div>
       </section>
 

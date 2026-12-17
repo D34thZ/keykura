@@ -41,6 +41,7 @@ Note: `/games` and `/games/[slug]` are done as the JSON version (Nintendo TH dat
   - Round 1: `app/[lang]` + `src/proxy.ts` (Thai keeps bare URLs via rewrite, English at `/en/...`, no Accept-Language redirect), type-safe dictionaries in `src/i18n/`, header switch button, header/footer/home/about/404/ComingSoon translated, hreflang + canonical, `tests/i18n.spec.ts`.
   - Round 2: `/games`, `/games/[slug]` (Switch 2, Switch 2 Edition, PS5, PC), `/editions`, `/playstation`, `/pc`, `/guides/game-key-card` translated (metadata, hreflang/canonical, JSON-LD `inLanguage`, links via `localeHref`); `UntranslatedNote` removed; unknown slugs still get their real 404 from `src/proxy.ts` (`dynamicParams` is unsupported with Cache Components, and a page-level `notFound()` answered 200 on the first cold request, so the Next 16 docs' Proxy check stays).
   - Still open: `build:static` has no proxy, so it needs its own plan for `/` vs `/th`.
+- [x] Cross-platform comparison (#58): same game on Switch 2 / PS5 / PC grouped by exact normalised title (`src/lib/cross-platform.ts`, manual pairs in `src/data/cross-platform-links.json`, see `docs/cross-platform.md`), comparison table on game pages, "มีบน …" badge on list cards, `/compare` (TH/EN, in sitemap, not in NAV)
 - [ ] Authenticity guides per platform (PS1/PS2/Xbox first), our own photos + sources
 - [ ] Xbox news section
 - [ ] Marketplace: used discs/cartridges, consoles, accessories; affiliate links (owner approval, PDPA)

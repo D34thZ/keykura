@@ -5,7 +5,7 @@ import { PcPrice, reviewText, type PcText } from "@/components/PcPrice";
 import { localeHref, type Locale } from "@/i18n/config";
 import s from "../games/games.module.css";
 
-export function PcCard({ game, index, lang, t }: { game: PcGame; index: number; lang: Locale; t: PcText }) {
+export function PcCard({ game, index, lang, t, cross }: { game: PcGame; index: number; lang: Locale; t: PcText; cross?: string }) {
   const initials = game.title.replace(/[^\p{L}\p{N} ]/gu, "").split(" ").filter(Boolean).slice(0, 2).map((w) => w[0]).join("");
   const b = pcThaiBadge(game);
   const dev = game.developers.join(", ");
@@ -23,6 +23,7 @@ export function PcCard({ game, index, lang, t }: { game: PcGame; index: number; 
         <div className={s.badges}>
           <span className={b.ok ? "badge badge-ok" : "badge"}>{t.badges[b.key]}</span>
         </div>
+        {cross && <div className={s.badges}><span className="badge badge-ok">{cross}</span></div>}
       </div>
     </li>
   );

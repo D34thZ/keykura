@@ -9,9 +9,9 @@ import type { Locale } from "@/i18n/config";
 import type { Dictionary, Plain } from "@/i18n";
 import s from "./games.module.css";
 
-type Props = { lang: Locale; l: Dictionary["list"]; t: Plain<Dictionary["games"]> };
+type Props = { lang: Locale; l: Dictionary["list"]; t: Plain<Dictionary["games"]>; cross: Record<string, string> };
 
-export function GamesBrowser({ lang, l, t }: Props) {
+export function GamesBrowser({ lang, l, t, cross }: Props) {
   const FORMATS: [FormatFilter, string][] = [
     ["all", t.formats.all],
     ["cartridge", t.formats.cartridge],
@@ -103,7 +103,7 @@ export function GamesBrowser({ lang, l, t }: Props) {
 
       {results.length ? (
         <ul className={s.grid}>
-          {results.map((g, i) => <GameCard key={g.slug} game={g} index={i} lang={lang} l={l} />)}
+          {results.map((g, i) => <GameCard key={g.slug} game={g} index={i} lang={lang} l={l} cross={cross[g.slug]} />)}
         </ul>
       ) : (
         <div className={s.empty}>
