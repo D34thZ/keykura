@@ -16,7 +16,7 @@ export function PcCard({ game, index, lang, t, cross }: { game: PcGame; index: n
         <span>{initials}</span>
       </div>
       <div className={s.body}>
-        <h3><Link href={localeHref(lang, gameHref(game.slug))}>{game.title}</Link></h3>
+        <h2><Link href={localeHref(lang, gameHref(game.slug))}>{game.title}</Link></h2>
         <p>{dev === pub || !pub ? dev : `${dev} · ${pub}`}</p>
         <PcPrice game={game} t={t} />
         {game.reviews && <p title={`Steam: ${game.reviews.summary}`}>{reviewText(game, lang, t)}</p>}

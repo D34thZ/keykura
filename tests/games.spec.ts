@@ -10,7 +10,7 @@ test.describe("/games", () => {
   test("search 'mario kart' finds Mario Kart World and updates the URL", async ({ page }) => {
     await page.goto("/games");
     await page.getByRole("searchbox", { name: "ค้นหาเกม" }).fill("mario kart");
-    await expect(page.getByRole("heading", { level: 3, name: /Mario Kart World/ })).toBeVisible();
+    await expect(page.getByRole("heading", { level: 2, name: /Mario Kart World/ })).toBeVisible();
     await expect(page).toHaveURL(/q=mario(\+|%20)kart/);
   });
 
@@ -34,7 +34,7 @@ test.describe("/games", () => {
     await page.getByRole("search").getByRole("searchbox").fill("mario kart");
     await page.getByRole("button", { name: "เช็กเลย" }).click();
     await expect(page).toHaveURL(/\/games\?q=mario/);
-    await expect(page.getByRole("heading", { level: 3, name: /Mario Kart World/ })).toBeVisible();
+    await expect(page.getByRole("heading", { level: 2, name: /Mario Kart World/ })).toBeVisible();
   });
 
   test("empty state can be cleared", async ({ page }) => {

@@ -24,7 +24,7 @@ test.describe("/pc", () => {
   test("sale=1 cards all show a discount", async ({ page }) => {
     await page.goto("/pc?sale=1");
     expect(await count(page)).toBeGreaterThanOrEqual(1);
-    const cards = page.locator("ul li", { has: page.locator("h3") });
+    const cards = page.locator("ul li", { has: page.locator("h2") });
     const n = await cards.count();
     for (let i = 0; i < n; i++) await expect(cards.nth(i)).toContainText("-");
   });

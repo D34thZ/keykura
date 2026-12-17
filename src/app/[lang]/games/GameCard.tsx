@@ -15,7 +15,7 @@ export function GameCard({ game, index, lang, l, cross }: { game: Game; index: n
         <span>{initials}</span>
       </div>
       <div className={s.body}>
-        <h3><Link href={localeHref(lang, gameHref(game.slug))}>{game.title}</Link></h3>
+        <h2><Link href={localeHref(lang, gameHref(game.slug))}>{game.title}</Link></h2>
         <p>{game.publisher}</p>
         <p>
           {l.released} <time dateTime={game.releaseDateTh}>{formatDate(lang, game.releaseDateTh)}</time>
