@@ -46,7 +46,8 @@
       "width": 720,
       "height": 1080,
       "source": "msstore"
-    }
+    },
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "bioshock-legacy-collection",
@@ -68,10 +69,10 @@
     },
     "price": {
       "kind": "paid",
-      "amount": 165,
-      "regular": 1100,
-      "discountPercent": 85,
-      "saleEndsAt": "2026-12-17T09:59:59Z"
+      "amount": 1100,
+      "regular": null,
+      "discountPercent": null,
+      "saleEndsAt": null
     },
     "gamePass": [
       "PC Game Pass"
@@ -95,7 +96,8 @@
       "width": 1440,
       "height": 2160,
       "source": "msstore"
-    }
+    },
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "peak-xbox",
@@ -142,7 +144,8 @@
       "width": 1440,
       "height": 2160,
       "source": "msstore"
-    }
+    },
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "efootball-xbox",
@@ -186,7 +189,8 @@
       "width": 720,
       "height": 1080,
       "source": "msstore"
-    }
+    },
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "minecraft",
@@ -232,7 +236,8 @@
       "width": 720,
       "height": 1080,
       "source": "msstore"
-    }
+    },
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "forza-horizon-6-xbox",
@@ -323,7 +328,8 @@
       "width": 1440,
       "height": 2160,
       "source": "msstore"
-    }
+    },
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "marvels-guardians-of-the-galaxy",
@@ -345,10 +351,10 @@
     },
     "price": {
       "kind": "paid",
-      "amount": 298.5,
-      "regular": 1990,
-      "discountPercent": 85,
-      "saleEndsAt": "2026-12-17T09:59:59Z"
+      "amount": 1990,
+      "regular": null,
+      "discountPercent": null,
+      "saleEndsAt": null
     },
     "gamePass": [],
     "rating": {
@@ -370,7 +376,8 @@
       "width": 1440,
       "height": 2160,
       "source": "msstore"
-    }
+    },
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "path-of-exile-2",
@@ -411,7 +418,8 @@
       "width": 1440,
       "height": 2160,
       "source": "msstore"
-    }
+    },
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "phasmophobia-game-preview",
@@ -458,7 +466,8 @@
       "width": 720,
       "height": 1080,
       "source": "msstore"
-    }
+    },
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "nba-2k27-vice-city-edition",
@@ -504,7 +513,8 @@
       "width": 1440,
       "height": 2160,
       "source": "msstore"
-    }
+    },
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "forza-horizon-5",
@@ -570,10 +580,10 @@
     },
     "price": {
       "kind": "paid",
-      "amount": 619.65,
-      "regular": 729,
-      "discountPercent": 15,
-      "saleEndsAt": "2026-12-17T09:59:59Z"
+      "amount": 729,
+      "regular": null,
+      "discountPercent": null,
+      "saleEndsAt": null
     },
     "gamePass": [
       "PC Game Pass"
@@ -597,7 +607,8 @@
       "width": 1440,
       "height": 2160,
       "source": "msstore"
-    }
+    },
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "star-wars-galactic-racer-xbox",
@@ -642,7 +653,8 @@
       "width": 1440,
       "height": 2160,
       "source": "msstore"
-    }
+    },
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "gears-of-war-e-day",
@@ -667,7 +679,7 @@
       "amount": 1399.3,
       "regular": 1999,
       "discountPercent": 30,
-      "saleEndsAt": "2026-12-17T09:59:59Z"
+      "saleEndsAt": "2027-01-04T14:59:59Z"
     },
     "gamePass": [
       "PC Game Pass"
@@ -691,7 +703,8 @@
       "width": 1440,
       "height": 2160,
       "source": "msstore"
-    }
+    },
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "forza-horizon-5-standard-edition",
@@ -740,7 +753,8 @@
       "width": 1440,
       "height": 2160,
       "source": "msstore"
-    }
+    },
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "hogwarts-legacy-xbox",
@@ -789,7 +803,8 @@
       "width": 1440,
       "height": 2160,
       "source": "msstore"
-    }
+    },
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "totally-reliable-delivery-service",
@@ -837,7 +852,8 @@
       "width": 1440,
       "height": 2160,
       "source": "msstore"
-    }
+    },
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "metro-last-light-redux",
@@ -859,10 +875,10 @@
     },
     "price": {
       "kind": "paid",
-      "amount": 36.9,
-      "regular": 369,
-      "discountPercent": 90,
-      "saleEndsAt": "2026-12-17T09:59:59Z"
+      "amount": 369,
+      "regular": null,
+      "discountPercent": null,
+      "saleEndsAt": null
     },
     "gamePass": [],
     "rating": {
@@ -884,7 +900,8 @@
       "width": 1440,
       "height": 2160,
       "source": "msstore"
-    }
+    },
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "arc-raiders-xbox",
@@ -933,7 +950,8 @@
       "width": 1440,
       "height": 2160,
       "source": "msstore"
-    }
+    },
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "hogwarts-legacy-digital-deluxe-edition",
@@ -958,7 +976,7 @@
       "amount": 279.9,
       "regular": 2799,
       "discountPercent": 90,
-      "saleEndsAt": "2026-12-17T09:59:59Z"
+      "saleEndsAt": "2027-01-07T09:59:59Z"
     },
     "gamePass": [],
     "rating": {
@@ -980,7 +998,8 @@
       "width": 1440,
       "height": 2160,
       "source": "msstore"
-    }
+    },
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "marvel-rivals-xbox",
@@ -1021,7 +1040,8 @@
       "width": 1440,
       "height": 2160,
       "source": "msstore"
-    }
+    },
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "among-us",
@@ -1071,7 +1091,8 @@
       "width": 720,
       "height": 1080,
       "source": "msstore"
-    }
+    },
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "final-fantasy-vii-rebirth-xbox",
@@ -1096,7 +1117,7 @@
       "amount": 253.65,
       "regular": 1691,
       "discountPercent": 85,
-      "saleEndsAt": "2026-12-17T09:59:59Z"
+      "saleEndsAt": "2027-01-07T09:59:59Z"
     },
     "gamePass": [],
     "rating": {
@@ -1118,7 +1139,8 @@
       "width": 1440,
       "height": 2160,
       "source": "msstore"
-    }
+    },
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "hollow-knight-silksong-xbox",
@@ -1168,7 +1190,8 @@
       "width": 1440,
       "height": 2160,
       "source": "msstore"
-    }
+    },
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "a-game-about-digging-a-hole",
@@ -1216,7 +1239,8 @@
       "width": 1440,
       "height": 2160,
       "source": "msstore"
-    }
+    },
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "call-of-duty-modern-warfare-ii",
@@ -1262,7 +1286,8 @@
       "width": 720,
       "height": 1080,
       "source": "msstore"
-    }
+    },
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "whos-your-daddy",
@@ -1309,7 +1334,8 @@
       "width": 1440,
       "height": 2160,
       "source": "msstore"
-    }
+    },
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "a-game-about-digging-a-hole-together",
@@ -1358,7 +1384,8 @@
       "width": 1440,
       "height": 2160,
       "source": "msstore"
-    }
+    },
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "final-fantasy-vii-remake-intergrade-xbox",
@@ -1383,7 +1410,7 @@
       "amount": 278.2,
       "regular": 1391,
       "discountPercent": 80,
-      "saleEndsAt": "2026-12-17T09:59:59Z"
+      "saleEndsAt": "2027-01-07T09:59:59Z"
     },
     "gamePass": [
       "PC Game Pass"
@@ -1407,7 +1434,8 @@
       "width": 1440,
       "height": 2160,
       "source": "msstore"
-    }
+    },
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "ark-survival-ascended",
@@ -1432,7 +1460,7 @@
       "amount": 368.58,
       "regular": 1474.32,
       "discountPercent": 75,
-      "saleEndsAt": "2026-12-17T09:59:59Z"
+      "saleEndsAt": "2027-01-07T09:59:59Z"
     },
     "gamePass": [
       "PC Game Pass"
@@ -1456,7 +1484,8 @@
       "width": 1440,
       "height": 2160,
       "source": "msstore"
-    }
+    },
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "bunker-tidy-up",
@@ -1504,7 +1533,8 @@
       "width": 720,
       "height": 1080,
       "source": "msstore"
-    }
+    },
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "dragon-ball-xenoverse-2-deluxe-edition",
@@ -1526,10 +1556,10 @@
     },
     "price": {
       "kind": "paid",
-      "amount": 278,
-      "regular": 1390,
-      "discountPercent": 80,
-      "saleEndsAt": "2026-12-17T09:59:59Z"
+      "amount": 1390,
+      "regular": null,
+      "discountPercent": null,
+      "saleEndsAt": null
     },
     "gamePass": [],
     "rating": {
@@ -1551,7 +1581,8 @@
       "width": 1440,
       "height": 2160,
       "source": "msstore"
-    }
+    },
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "bioshock-legacy-edition",
@@ -1601,7 +1632,8 @@
       "width": 1440,
       "height": 2160,
       "source": "msstore"
-    }
+    },
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "metro-2033-redux",
@@ -1623,10 +1655,10 @@
     },
     "price": {
       "kind": "paid",
-      "amount": 36.9,
-      "regular": 369,
-      "discountPercent": 90,
-      "saleEndsAt": "2026-12-17T09:59:59Z"
+      "amount": 369,
+      "regular": null,
+      "discountPercent": null,
+      "saleEndsAt": null
     },
     "gamePass": [],
     "rating": {
@@ -1648,7 +1680,8 @@
       "width": 1440,
       "height": 2160,
       "source": "msstore"
-    }
+    },
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "007-first-light",
@@ -1709,10 +1742,10 @@
     },
     "price": {
       "kind": "paid",
-      "amount": 97.3,
-      "regular": 139,
-      "discountPercent": 30,
-      "saleEndsAt": "2026-12-17T09:59:59Z"
+      "amount": 139,
+      "regular": null,
+      "discountPercent": null,
+      "saleEndsAt": null
     },
     "gamePass": [],
     "rating": {
@@ -1734,7 +1767,8 @@
       "width": 1440,
       "height": 2160,
       "source": "msstore"
-    }
+    },
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "gang-beasts",
@@ -1784,7 +1818,8 @@
       "width": 1440,
       "height": 2160,
       "source": "msstore"
-    }
+    },
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "final-fantasy-vii-rebirth-digital-deluxe-edition",
@@ -1809,7 +1844,7 @@
       "amount": 355.65,
       "regular": 2371,
       "discountPercent": 85,
-      "saleEndsAt": "2026-12-17T09:59:59Z"
+      "saleEndsAt": "2027-01-07T09:59:59Z"
     },
     "gamePass": [],
     "rating": {
@@ -1831,7 +1866,8 @@
       "width": 1440,
       "height": 2160,
       "source": "msstore"
-    }
+    },
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "mortal-kombat-11",
@@ -1879,7 +1915,8 @@
       "width": 720,
       "height": 1080,
       "source": "msstore"
-    }
+    },
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "minecraft-dungeons-ii-xbox",
@@ -1927,7 +1964,8 @@
       "width": 720,
       "height": 1080,
       "source": "msstore"
-    }
+    },
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "call-of-duty-modern-warfare-iii",
@@ -1968,7 +2006,8 @@
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/call-of-duty-modern-warfare-iii/9pmfdkg5f9r7",
     "checkedAt": "2026-12-17",
-    "image": null
+    "image": null,
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "forza-horizon-6-premium-edition",
@@ -2014,7 +2053,8 @@
       "width": 1440,
       "height": 2160,
       "source": "msstore"
-    }
+    },
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "war-thunder",
@@ -2060,7 +2100,8 @@
       "width": 1440,
       "height": 2160,
       "source": "msstore"
-    }
+    },
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "forza-horizon-5-premium-edition",
@@ -2107,7 +2148,8 @@
       "width": 1440,
       "height": 2160,
       "source": "msstore"
-    }
+    },
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "forza-horizon-4",
@@ -2191,7 +2233,8 @@
       "width": 720,
       "height": 1080,
       "source": "msstore"
-    }
+    },
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "sea-of-thieves-2026-edition-xbox",
@@ -2217,7 +2260,7 @@
       "amount": 335,
       "regular": 1340,
       "discountPercent": 75,
-      "saleEndsAt": "2026-12-17T09:59:59Z"
+      "saleEndsAt": "2027-01-07T09:59:59Z"
     },
     "gamePass": [
       "PC Game Pass"
@@ -2241,7 +2284,8 @@
       "width": 1440,
       "height": 2160,
       "source": "msstore"
-    }
+    },
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "mortal-kombat-1",
@@ -2290,7 +2334,8 @@
       "width": 1440,
       "height": 2160,
       "source": "msstore"
-    }
+    },
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "metro-2033-redux-xbox-one",
@@ -2311,10 +2356,10 @@
     },
     "price": {
       "kind": "paid",
-      "amount": 69.9,
-      "regular": 699,
-      "discountPercent": 90,
-      "saleEndsAt": "2026-12-17T09:59:59Z"
+      "amount": 699,
+      "regular": null,
+      "discountPercent": null,
+      "saleEndsAt": null
     },
     "gamePass": [],
     "rating": {
@@ -2336,7 +2381,8 @@
       "width": 1440,
       "height": 2160,
       "source": "msstore"
-    }
+    },
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "fall-guys",
@@ -2378,7 +2424,8 @@
       "width": 720,
       "height": 1080,
       "source": "msstore"
-    }
+    },
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "content-warning-xbox",
@@ -2426,7 +2473,8 @@
       "width": 1440,
       "height": 2160,
       "source": "msstore"
-    }
+    },
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "microsoft-flight-simulator-2024",
@@ -2516,7 +2564,8 @@
       "width": 1440,
       "height": 2160,
       "source": "msstore"
-    }
+    },
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "resident-evil-2-xbox",
@@ -2542,7 +2591,7 @@
       "amount": 159.8,
       "regular": 799,
       "discountPercent": 80,
-      "saleEndsAt": "2026-12-17T09:59:59Z"
+      "saleEndsAt": "2027-01-07T09:59:59Z"
     },
     "gamePass": [
       "PC Game Pass"
@@ -2566,7 +2615,8 @@
       "width": 720,
       "height": 1080,
       "source": "msstore"
-    }
+    },
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "valheim",
@@ -2614,7 +2664,8 @@
       "width": 1440,
       "height": 2160,
       "source": "msstore"
-    }
+    },
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "where-winds-meet-xbox",
@@ -2659,7 +2710,8 @@
       "width": 1440,
       "height": 2160,
       "source": "msstore"
-    }
+    },
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "halo-campaign-evolved-standard-edition",
@@ -2683,7 +2735,7 @@
       "amount": 959.4,
       "regular": 1599,
       "discountPercent": 40,
-      "saleEndsAt": "2026-12-17T09:59:59Z"
+      "saleEndsAt": "2027-01-07T09:59:59Z"
     },
     "gamePass": [
       "PC Game Pass"
@@ -2707,7 +2759,8 @@
       "width": 1440,
       "height": 2160,
       "source": "msstore"
-    }
+    },
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "bombanana",
@@ -2755,7 +2808,8 @@
       "width": 1440,
       "height": 2160,
       "source": "msstore"
-    }
+    },
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "nba-2k27-standard-edition",
@@ -2803,7 +2857,8 @@
       "width": 1440,
       "height": 2160,
       "source": "msstore"
-    }
+    },
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "sniper-ghost-warrior-contracts-2",
@@ -2853,7 +2908,8 @@
       "width": 1440,
       "height": 2160,
       "source": "msstore"
-    }
+    },
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "cuphead-the-delicious-last-course",
@@ -2900,7 +2956,8 @@
       "width": 1440,
       "height": 2160,
       "source": "msstore"
-    }
+    },
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "stumble-guys",
@@ -2942,7 +2999,8 @@
       "width": 1440,
       "height": 2160,
       "source": "msstore"
-    }
+    },
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "starship-troopers-extermination-galactic-victory-edition",
@@ -2965,7 +3023,7 @@
       "amount": 489.65,
       "regular": 1399,
       "discountPercent": 65,
-      "saleEndsAt": "2026-12-17T09:59:59Z"
+      "saleEndsAt": "2027-01-07T09:59:59Z"
     },
     "gamePass": [],
     "rating": {
@@ -2987,7 +3045,8 @@
       "width": 1440,
       "height": 2160,
       "source": "msstore"
-    }
+    },
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "minecraft-dungeons-ii-xbox-9p5786pjb9rp",
@@ -3079,7 +3138,8 @@
       "width": 720,
       "height": 1080,
       "source": "msstore"
-    }
+    },
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "ready-or-not",
@@ -3126,7 +3186,8 @@
       "width": 1440,
       "height": 2160,
       "source": "msstore"
-    }
+    },
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "stardew-valley-xbox",
@@ -3172,7 +3233,8 @@
       "width": 720,
       "height": 1080,
       "source": "msstore"
-    }
+    },
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "kingdom-come-deliverance-ii-royal-edition",
@@ -3193,10 +3255,10 @@
     },
     "price": {
       "kind": "paid",
-      "amount": 947.7,
-      "regular": 3159,
-      "discountPercent": 70,
-      "saleEndsAt": "2026-12-17T09:59:59Z"
+      "amount": 3159,
+      "regular": null,
+      "discountPercent": null,
+      "saleEndsAt": null
     },
     "gamePass": [],
     "rating": {
@@ -3218,7 +3280,8 @@
       "width": 1440,
       "height": 2160,
       "source": "msstore"
-    }
+    },
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "subnautica-2-game-preview",
@@ -3267,7 +3330,8 @@
       "width": 1440,
       "height": 2160,
       "source": "msstore"
-    }
+    },
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "call-of-duty-black-ops-6-launcher",
@@ -3313,7 +3377,8 @@
       "width": 1440,
       "height": 2160,
       "source": "msstore"
-    }
+    },
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "halo-campaign-evolved-xbox",
@@ -3402,7 +3467,8 @@
       "width": 1440,
       "height": 2160,
       "source": "msstore"
-    }
+    },
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "bioshock-infinite-legacy-edition",
@@ -3452,7 +3518,8 @@
       "width": 1440,
       "height": 2160,
       "source": "msstore"
-    }
+    },
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "like-a-dragon-infinite-wealth",
@@ -3502,7 +3569,8 @@
       "width": 1440,
       "height": 2160,
       "source": "msstore"
-    }
+    },
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "cuphead",
@@ -3550,7 +3618,8 @@
       "width": 720,
       "height": 1080,
       "source": "msstore"
-    }
+    },
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "doki-doki-literature-club-plus",
@@ -3600,7 +3669,8 @@
       "width": 1440,
       "height": 2160,
       "source": "msstore"
-    }
+    },
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "batman-arkham-knight",
@@ -3650,7 +3720,8 @@
       "width": 720,
       "height": 1080,
       "source": "msstore"
-    }
+    },
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "rust-console-edition-x-s",
@@ -3695,7 +3766,8 @@
       "width": 1440,
       "height": 2160,
       "source": "msstore"
-    }
+    },
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "aniimo-xbox",
@@ -3740,7 +3812,8 @@
       "width": 1440,
       "height": 2160,
       "source": "msstore"
-    }
+    },
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "enlisted",
@@ -3785,7 +3858,8 @@
       "width": 1440,
       "height": 2160,
       "source": "msstore"
-    }
+    },
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "onimusha-way-of-the-sword-xbox",
@@ -3832,7 +3906,8 @@
       "width": 1440,
       "height": 2160,
       "source": "msstore"
-    }
+    },
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "silent-hill-f",
@@ -3879,7 +3954,8 @@
       "width": 1440,
       "height": 2160,
       "source": "msstore"
-    }
+    },
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "dead-by-daylight",
@@ -3925,7 +4001,8 @@
       "width": 1440,
       "height": 2160,
       "source": "msstore"
-    }
+    },
+    "priceCheckedAt": "2026-12-18"
   },
   {
     "slug": "pool-blitz",
@@ -3969,6 +4046,7 @@
       "width": 720,
       "height": 1080,
       "source": "msstore"
-    }
+    },
+    "priceCheckedAt": "2026-12-18"
   }
 ]
