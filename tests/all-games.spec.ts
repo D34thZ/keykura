@@ -31,7 +31,8 @@ test.describe("/games = search across every console", () => {
     await page.goto("/games?platform=ps5");
     await ready(page);
     await expect(page.getByRole("status")).toHaveText(new RegExp(`พบ ${total("ps5")} เกม|แสดง \\d+ จาก ${total("ps5")} เกม`));
-    const badges = await cards(page).locator(".badge-red").allTextContents();
+    // platform badges only – discount badges ("-60%") share the red style and come and go with real sales
+    const badges = (await cards(page).locator(".badge-red").allTextContents()).filter((t) => !/^-\d+%$/.test(t.trim()));
     expect(badges.length).toBeGreaterThan(0);
     expect(new Set(badges)).toEqual(new Set(["PS5"]));
   });
