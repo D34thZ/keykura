@@ -4,6 +4,7 @@ import { PS5_GAMES, psPrice, sonyDisc } from "@/lib/ps5";
 import { PC_GAMES, priceDate } from "@/lib/pc";
 import { XBOX_GAMES, baht as xboxBaht, priceDate as xboxPriceDate } from "@/lib/xbox";
 import type { ThPrice } from "@/lib/editions";
+import { ntThai } from "@/lib/nintendo-lang";
 import { fill } from "@/i18n/format";
 
 export type PlatformKey = "switch2" | "ps5" | "pc" | "xbox";
@@ -21,6 +22,8 @@ export type PlatformEntry = {
   /** Store the price comes from; null when no price. */
   store: "eshop" | "psstore" | "steam" | "msstore" | null;
   thai: { text: boolean | null; voice: boolean | null };
+  /** Switch 2 only: the Nintendo TH catalogue lists Thai without saying text or voice (true / false / null = not confirmed). */
+  thaiAny?: boolean | null;
   /** "cartridge" = Nintendo TH lists a cartridge (type NOT verified); "disc" = Sony Thailand sells a disc (pending). */
   physical: "cartridge" | "disc" | null;
   digital: boolean | null;
@@ -63,7 +66,8 @@ function switch2Entry(slug: string): PlatformEntry | null {
     baht,
     priceDate: baht != null ? g.thPriceDate : null,
     store: baht != null ? "eshop" : null,
-    thai: { text: null, voice: null }, // Nintendo TH data has no language field
+    thai: { text: null, voice: null }, // Nintendo TH catalogue does not split text / voice
+    thaiAny: ntThai(g.slug),
     physical: g.formats.includes("cartridge") ? "cartridge" : null,
     digital: g.formats.includes("digital") ? true : null,
   };

@@ -8,6 +8,15 @@ import s from "@/app/[lang]/games/games.module.css";
 type T = ReturnType<typeof getDictionary>["cross"];
 
 function ThaiCell({ e, t }: { e: PlatformEntry; t: T }) {
+  if (e.platform === "switch2") {
+    const v = e.thaiAny ?? null;
+    return (
+      <>
+        <span className={v === true ? "badge badge-ok" : v === false ? "badge" : "badge badge-warn"}>{v === true ? t.thaiAny : v === false ? t.thaiNone : t.unconfirmed}</span>
+        {v !== null && <small className={s.note} style={{ display: "block" }}>{t.thaiNotSplit}</small>}
+      </>
+    );
+  }
   const one = (label: string, v: boolean | null) => (
     <li>
       {label}: <span className={v === true ? "badge badge-ok" : v === false ? "badge" : "badge badge-warn"}>{v === true ? t.yes : v === false ? t.no : t.unconfirmed}</span>
