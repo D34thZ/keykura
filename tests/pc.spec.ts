@@ -35,7 +35,7 @@ test.describe("/pc", () => {
     await expect(page.getByText("฿").first()).toBeVisible();
     await expect(page.getByText(/ราคา Steam ไทย ณ/)).toBeVisible();
     await expect(page.getByText("แผ่น PC ในไทย")).toBeVisible();
-    await expect(page.getByText(/เริ่มบันทึก(ราคา)?เมื่อ/)).toBeVisible();
+    await expect(page.getByText(/เริ่มบันทึก(ราคา)?เมื่อ/).first()).toBeVisible();
     const ld = JSON.parse((await page.locator('script[type="application/ld+json"]').textContent()) ?? "{}");
     expect(ld.gamePlatform).toBe("PC");
   });
