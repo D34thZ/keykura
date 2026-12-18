@@ -2,6 +2,7 @@ import { PC_CHECKED_AT, PC_GAMES } from "@/lib/pc";
 import { XBOX_GAMES, XBOX_GROUPS, XBOX_CHECKED_AT, XBOX_STORE_URL } from "@/lib/xbox";
 import { GAMES, hasCartridge } from "@/lib/games";
 import { PS5_GAMES, psPrice, PS_STORE_CHECKED_AT, PS_STORE_URL, SONY_STORE_CHECKED_AT, SONY_STORE_URL } from "@/lib/ps5";
+import { NT_LANG_CHECKED_AT, NT_LANG_URL } from "@/lib/nintendo-lang";
 import { EDITIONS as ALL_EDITIONS, TH_PRICE_CHECKED_AT, ESHOP_TH_URL } from "@/lib/editions";
 
 // Home page content. Every figure here has a source in `SOURCES`.
@@ -25,6 +26,12 @@ export const SOURCES = {
     label: "Nintendo eShop ไทย – ราคาแพ็กอัปเกรด",
     url: ESHOP_TH_URL,
     checked: TH_PRICE_CHECKED_AT,
+  },
+  ntLanguages: {
+    name: "Nintendo Thailand",
+    label: "แคตตาล็อก Nintendo TH – ภาษาที่รองรับ",
+    url: NT_LANG_URL,
+    checked: NT_LANG_CHECKED_AT,
   },
   upgradePrices: {
     name: "Nintendo Everything",

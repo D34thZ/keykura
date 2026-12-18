@@ -8,7 +8,7 @@ import type { Dictionary } from "@/i18n";
 import { GameCover } from "@/components/GameCover";
 import s from "../games/games.module.css";
 
-export function GameCard({ game, index, lang, l, cross }: { game: Game; index: number; lang: Locale; l: Dictionary["list"]; cross?: string }) {
+export function GameCard({ game, index, lang, l, cross, thai }: { game: Game; index: number; lang: Locale; l: Dictionary["list"]; cross?: string; thai?: "y" | "n" }) {
   return (
     <li className={s.card}>
       <GameCover image={game.image} title={game.title} lang={lang} index={index} />
@@ -28,6 +28,8 @@ export function GameCard({ game, index, lang, l, cross }: { game: Game; index: n
             <span className="badge badge-red">{l.noCartridge}</span>
           )}
           {game.formats.includes("digital") && <span className="badge">{l.download}</span>}
+          {thai === "y" && <span className="badge badge-ok">{l.thaiBadge}</span>}
+          {thai === "n" && <span className="badge">{l.noThaiBadge}</span>}
         </div>
         {cross && <div className={s.badges}><span className="badge badge-ok">{cross}</span></div>}
       </div>

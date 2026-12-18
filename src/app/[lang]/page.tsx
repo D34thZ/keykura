@@ -7,6 +7,7 @@ import { PLATFORMS, SOCIAL } from "@/data/site";
 import { EDITIONS, EDITIONS_COUNT, FORMATS, SOURCES, SPOTLIGHT, STATS } from "@/data/home";
 import { GameCover } from "@/components/GameCover";
 import { gameHref, getEntry, imageOf, slugForTitle } from "@/lib/catalog";
+import { ntThai } from "@/lib/nintendo-lang";
 import { formatBaht } from "@/lib/money";
 import { SITE_URL, absoluteUrl } from "@/lib/site";
 import { alternatesFor, openGraphFor, formatDate, getDictionary, langOf, localeHref, type Locale } from "@/i18n";
@@ -165,6 +166,10 @@ function HomeContent({ lang }: { lang: Locale }) {
                   {g.formats.includes("cartridge") && <span className="badge badge-warn">{h.spotlight.cartridgePending}</span>}
                   {g.formats.includes("digital") && <span className="badge">{h.spotlight.download}</span>}
                   {!g.formats.includes("cartridge") && <span className="badge badge-red">{h.spotlight.noCartridge}</span>}
+                  {(() => {
+                    const thai = ntThai(slugForTitle(g.title) ?? "");
+                    return thai === true ? <span className="badge badge-ok">{t.list.thaiBadge}</span> : thai === false ? <span className="badge">{t.list.noThaiBadge}</span> : null;
+                  })()}
                 </div>
               </div>
             </article>

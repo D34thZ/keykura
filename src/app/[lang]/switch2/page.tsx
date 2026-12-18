@@ -6,6 +6,7 @@ import { alternatesFor, openGraphFor, fill, formatDate, getDictionary, langOf, l
 import { GAMES, filterGames } from "@/lib/games";
 import { GameCard } from "./GameCard";
 import { GamesBrowser } from "./GamesBrowser";
+import { thaiMap } from "@/lib/nintendo-lang";
 import { crossLabelMap } from "@/lib/cross-platform";
 import s from "../games/games.module.css";
 
@@ -20,11 +21,12 @@ function StaticList({ lang }: { lang: Locale }) {
   const { list } = getDictionary(lang);
   const cross = crossLabelMap("switch2", getDictionary(lang).cross);
   const all = filterGames(GAMES, "", "all", "latest");
+  const thai = thaiMap(GAMES.map((g) => g.slug));
   return (
     <>
       <p className={s.count}>{fill(list.count, { n: all.length })}</p>
       <ul className={s.grid}>
-        {all.map((g, i) => <GameCard key={g.slug} game={g} index={i} lang={lang} l={list} cross={cross[g.slug]} />)}
+        {all.map((g, i) => <GameCard key={g.slug} game={g} index={i} lang={lang} l={list} cross={cross[g.slug]} thai={thai[g.slug]} />)}
       </ul>
     </>
   );
@@ -45,7 +47,7 @@ function Content({ lang }: { lang: Locale }) {
       </p>
       <p className={s.source}><Link className={s.link} href={localeHref(lang, "/compare")}>{dict.cross.page.seeAll}</Link></p>
       <Suspense fallback={<ListFallback loading={dict.list.loading}><StaticList lang={lang} /></ListFallback>}>
-        <GamesBrowser cross={crossLabelMap("switch2", dict.cross)} lang={lang} l={dict.list} t={plain(t)} />
+        <GamesBrowser thai={thaiMap(GAMES.map((g) => g.slug))} cross={crossLabelMap("switch2", dict.cross)} lang={lang} l={dict.list} t={plain(t)} />
       </Suspense>
     </section>
   );

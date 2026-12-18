@@ -4,6 +4,7 @@ import { EDITIONS, type ThPrice } from "@/lib/editions";
 import { PS5_GAMES, isOnSale as ps5OnSale, psPrice } from "@/lib/ps5";
 import { PC_GAMES, isOnSale as pcOnSale } from "@/lib/pc";
 import { XBOX_GROUPS, hasThai, isOnSale as xboxOnSale } from "@/lib/xbox";
+import { ntThai } from "@/lib/nintendo-lang";
 import type { SlimGame } from "./all-games-filter";
 import type { GameImage } from "./cover";
 
@@ -17,9 +18,9 @@ function thb(p: ThPrice | null | undefined, onSale: boolean): Pick<SlimGame, "pr
 }
 
 export const ALL_GAMES: SlimGame[] = [
-  ...GAMES.map((g): SlimGame => ({ s: g.slug, t: g.title, p: "switch2", d: g.releaseDateTh, th: false, ...img(g.image), ...thb(g.thPrice, switchOnSale(g)) })),
+  ...GAMES.map((g): SlimGame => ({ s: g.slug, t: g.title, p: "switch2", d: g.releaseDateTh, th: ntThai(g.slug) === true, ...img(g.image), ...thb(g.thPrice, switchOnSale(g)) })),
   ...EDITIONS.map((e): SlimGame => ({
-    s: e.slug, t: e.fullTitle, p: "edition", d: e.releaseDateTh, th: false, ...img(e.image),
+    s: e.slug, t: e.fullTitle, p: "edition", d: e.releaseDateTh, th: ntThai(e.slug) === true, ...img(e.image),
     ...thb(e.thPrice, e.thPrice?.kind === "paid" && (e.thPrice.discountPercent ?? 0) > 0),
   })),
   ...PS5_GAMES.map((g): SlimGame => ({
