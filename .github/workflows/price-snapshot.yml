@@ -28,7 +28,12 @@ jobs:
           git config user.email "actions@users.noreply.github.com"
           if git ls-remote --exit-code --heads origin "$BRANCH" >/dev/null; then
             git checkout -B "$BRANCH" "origin/$BRANCH"
-            git merge --no-edit origin/main
+            if ! git merge --no-edit origin/main; then
+              # main moved on (e.g. the snapshot PR was squash-merged and other data changed): start again from main
+              git merge --abort
+              echo "::warning::data branch could not merge main – restarting it from main (earlier snapshots already merged?)"
+              git checkout -B "$BRANCH" origin/main
+            fi
           else
             git checkout -B "$BRANCH" origin/main
           fi
