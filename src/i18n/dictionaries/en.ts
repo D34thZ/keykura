@@ -54,6 +54,7 @@ export const en: Dictionary = {
     ntLineup: "Nintendo Thailand – Nintendo Switch 2 game list",
     ntEditions: "Nintendo Thailand – Nintendo Switch 2 Edition",
     eshopTh: "Nintendo eShop Thailand – upgrade pack prices",
+    ntLanguages: "Nintendo TH catalogue – supported languages",
     upgradePrices: "Nintendo Everything – US reference prices (Upgrade Packs)",
     playstation: "PlayStation Thailand – PS5 games",
     psStore: "PlayStation Store Thailand – PS5 game prices",

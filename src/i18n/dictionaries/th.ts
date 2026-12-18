@@ -53,6 +53,7 @@ export const th = {
     ntLineup: "Nintendo Thailand – รายชื่อเกม Nintendo Switch 2",
     ntEditions: "Nintendo Thailand – Nintendo Switch 2 Edition",
     eshopTh: "Nintendo eShop ไทย – ราคาแพ็กอัปเกรด",
+    ntLanguages: "แคตตาล็อก Nintendo TH – ภาษาที่รองรับ",
     upgradePrices: "Nintendo Everything – ราคาอ้างอิงสหรัฐฯ (Upgrade Pack)",
     playstation: "PlayStation Thailand – เกม PS5",
     psStore: "PlayStation Store ไทย – ราคาเกม PS5",
