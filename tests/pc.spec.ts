@@ -1,4 +1,7 @@
 import { expect, test } from "@playwright/test";
+import pcGames from "../src/data/steam-th/pc-games.json";
+// the weekly catalogue adds games – count from the data, never hardcode
+const PC_COUNT = pcGames.length;
 
 async function count(page: import("@playwright/test").Page) {
   const text = await page.getByRole("status").textContent();
@@ -9,7 +12,7 @@ test.describe("/pc", () => {
   test("list loads with heading, criteria, source and price date", async ({ page }) => {
     await page.goto("/pc");
     await expect(page.getByRole("heading", { level: 1 })).toHaveText("เกม PC ยอดนิยมบน Steam");
-    await expect(page.getByRole("status")).toHaveText("พบ 70 เกม");
+    await expect(page.getByRole("status")).toHaveText(`พบ ${PC_COUNT} เกม`);
     await expect(page.getByText("รีวิวอย่างน้อย 50,000 รีวิว และรีวิวบวกอย่างน้อย 80%")).toBeVisible();
     await expect(page.getByText(/ราคา Steam ไทย ณ/).first()).toBeVisible();
   });
