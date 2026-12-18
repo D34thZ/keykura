@@ -4,21 +4,19 @@ import { type XboxGroup, baht, formatBaht, xboxPublisher, xboxThaiBadge } from "
 import { XboxPrice, passBadgeText, xboxReviewText, type XboxText } from "@/components/XboxPrice";
 import { fill } from "@/i18n/format";
 import { localeHref, type Locale } from "@/i18n/config";
+import { GameCover } from "@/components/GameCover";
 import s from "../games/games.module.css";
 
 /** One card per game. The price is the cheapest edition's (named); the other editions are listed in the details below. */
 export function XboxCard({ group, index, lang, t, cross }: { group: XboxGroup; index: number; lang: Locale; t: XboxText; cross?: Record<string, string> }) {
   const g = group.main;
-  const initials = group.title.replace(/[^\p{L}\p{N} ]/gu, "").split(" ").filter(Boolean).slice(0, 2).map((w) => w[0]).join("");
   const thai = xboxThaiBadge(g);
   const pass = passBadgeText(g, t);
   const crossLabel = group.members.map((m) => cross?.[m.slug]).find(Boolean);
   const multi = group.members.length > 1;
   return (
     <li className={s.card}>
-      <div className={s.cover} aria-hidden="true" style={{ ["--h" as string]: (index * 47) % 360 }}>
-        <span>{initials}</span>
-      </div>
+      <GameCover image={g.image} title={group.title} lang={lang} index={index} />
       <div className={s.body}>
         <h2><Link href={localeHref(lang, gameHref(g.slug))}>{group.title}</Link></h2>
         <p>{xboxPublisher(g)}</p>

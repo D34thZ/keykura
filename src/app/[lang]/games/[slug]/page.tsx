@@ -3,7 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { SITE_URL } from "@/lib/site";
 import { alternatesFor, openGraphFor, fill, formatDate, getDictionary, langOf, localeHref, plain, type Locale } from "@/i18n";
-import { CATALOG, type CatalogEntry, gameHref, getEntry, samePublisher } from "@/lib/catalog";
+import { CATALOG, type CatalogEntry, gameHref, getEntry, samePublisher, imageOf } from "@/lib/catalog";
 import { ESHOP_TH_URL, PRICE_SOURCE_URL, formatUsd } from "@/lib/editions";
 import { UpgradePrice } from "../../editions/UpgradePrice";
 import { Ps5Detail } from "./Ps5Detail";
@@ -17,6 +17,7 @@ import { platformLabel, thaiBadges } from "@/lib/ps5";
 import { PriceHistory } from "@/components/PriceHistoryChart";
 import { CrossPlatform } from "@/components/CrossPlatform";
 import { groupForSlug } from "@/lib/cross-platform";
+import { GameCover } from "@/components/GameCover";
 import s from "../games.module.css";
 
 type NintendoEntry = Exclude<CatalogEntry, { kind: "ps5" | "pc" | "xbox" }>;
@@ -197,6 +198,7 @@ async function Content({ slug, lang, searchParams }: { slug: string; lang: Local
         <p>{d.platform}: {platform}</p>
       </div>
 
+      <GameCover image={imageOf(e)} title={name} lang={lang} size="hero" priority />
       <div className={s.detail}>
         <div className={s.panel}>
           <h2>{d.soldTh}</h2>
@@ -325,11 +327,10 @@ async function Content({ slug, lang, searchParams }: { slug: string; lang: Local
           <h2>{d.more}</h2>
           <ul className={s.grid}>
             {more.map((m, i) => {
-              const initials = displayTitle(m).replace(/[^\p{L}\p{N} ]/gu, "").split(" ").filter(Boolean).slice(0, 2).map((w) => w[0]).join("");
               const mf = formatsOf(m);
               return (
                 <li key={m.slug} className={s.card}>
-                  <div className={s.cover} aria-hidden="true" style={{ ["--h" as string]: (i * 47) % 360 }}><span>{initials}</span></div>
+                  <GameCover image={imageOf(m)} title={displayTitle(m)} lang={lang} index={i} />
                   <div className={s.body}>
                     <h3><Link href={localeHref(lang, gameHref(m.slug))}>{displayTitle(m)}</Link></h3>
                     <p>{m.publisher}{m.kind === "edition" ? ` · ${l.editionTag}` : ""}</p>

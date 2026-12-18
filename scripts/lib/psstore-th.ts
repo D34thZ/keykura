@@ -3,6 +3,7 @@
 // THB only, never converted, never guessed.
 import type { Page, Response } from "@playwright/test";
 import { sleep } from "./eshop-th.ts";
+import { makeImage, type GameImage } from "./image-hosts.ts";
 
 export type Price =
   | { kind: "free" }
@@ -35,6 +36,7 @@ export type GqlProduct = {
   platforms?: string[];
   edition?: { name?: string; type?: string } | null;
   webctas?: Cta[] | null;
+  media?: { role?: string; type?: string; url?: string }[] | null;
 };
 
 export const STORE = "https://store.playstation.com/en-th";
@@ -169,4 +171,16 @@ export function toEditions(products: GqlProduct[]): { editions: Edition[]; forei
   // Array.sort is stable: inside a group the store's own order stays.
   all.sort((a, b) => rank(a) - rank(b));
   return { editions: all.map((x) => x.e), foreignCurrency };
+}
+
+// Cover preference: portrait banner, then the square game-hub cover, then the edition key art, then MASTER (the store's own
+// main image). LOGO / SCREENSHOT / banners are never used. The API gives no sizes, so width/height stay null.
+const COVER_ROLES = ["PORTRAIT_BANNER", "GAMEHUB_COVER_ART", "EDITION_KEY_ART", "MASTER"];
+export function coverOf(product: GqlProduct | undefined): GameImage | null {
+  const imgs = (product?.media ?? []).filter((m) => m.type === "IMAGE");
+  for (const role of COVER_ROLES) {
+    const img = makeImage("psstore", imgs.find((m) => m.role === role)?.url);
+    if (img) return img;
+  }
+  return null;
 }

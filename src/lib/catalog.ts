@@ -3,6 +3,7 @@ import { PS5_GAMES, type Ps5Game } from "@/lib/ps5";
 import { PC_GAMES, type PcGame, pcPublisher } from "@/lib/pc";
 import { XBOX_GAMES, type XboxGame, xboxPublisher } from "@/lib/xbox";
 import { EDITIONS, type Edition } from "@/lib/editions";
+import type { GameImage } from "@/lib/cover";
 
 export type CatalogEntry =
   | { kind: "game"; slug: string; title: string; publisher: string; game: Game }
@@ -41,4 +42,15 @@ export function samePublisher(entry: CatalogEntry, limit = 4): CatalogEntry[] {
   // PS5, PC and Xbox pages only suggest games of their own platform; Nintendo pages never suggest them
   const group = (k: CatalogEntry["kind"]) => (k === "ps5" || k === "pc" || k === "xbox" ? k : "nintendo");
   return CATALOG.filter((e) => e.publisher === entry.publisher && e.slug !== entry.slug && group(e.kind) === group(entry.kind)).slice(0, limit);
+}
+
+/** The store cover of any catalog entry (null = none known). */
+export function imageOf(e: CatalogEntry): GameImage | null {
+  switch (e.kind) {
+    case "game": return e.game.image;
+    case "edition": return e.edition.image;
+    case "ps5": return e.ps5.image;
+    case "pc": return e.pc.image;
+    case "xbox": return e.xbox.image;
+  }
 }

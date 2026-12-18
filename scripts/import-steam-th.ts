@@ -7,6 +7,7 @@ import { createHash } from "node:crypto";
 import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
+import { makeImage, type GameImage } from "./lib/image-hosts.ts";
 
 // ---- Selection rules (set by the owner: big games people like, no hated games) ----
 const TOP_SELLERS_TH = 300; // list A: top sellers in Thailand
@@ -40,6 +41,7 @@ type GameRecord = {
   price: Price;
   reviews: Reviews;
   lists: { topSellerRankTh: number | null; thaiList: boolean };
+  image: GameImage | null; // appdetails `header_image` (landscape); appdetails gives no size, so width/height stay null
   sourceUrl: string;
   checkedAt: string;
 };
@@ -195,6 +197,7 @@ function parseThai(languagesRaw: string): { interface: boolean; audio: boolean }
 
 type Details = {
   type?: string;
+  header_image?: string;
   name?: string;
   is_free?: boolean;
   developers?: string[];
@@ -275,6 +278,7 @@ async function main() {
         price: toPrice(d),
         reviews: c.reviews!,
         lists: { topSellerRankTh: c.rankTh, thaiList: c.thaiList },
+        image: makeImage("steam", d.header_image),
         sourceUrl: `https://store.steampowered.com/app/${c.appid}/`,
         checkedAt,
       });
@@ -297,7 +301,7 @@ async function main() {
   console.log(`On sale: ${records.filter((r) => r.price && !r.price.free && r.price.discountPercent > 0).length}`);
   for (const r of records) {
     const price = !r.price ? "null" : r.price.free ? "free" : `${r.price.final} THB (-${r.price.discountPercent}%)`;
-    console.log(`- ${r.title} | thai=${JSON.stringify(r.thai)} | price=${price} | reviews=${r.reviews.total} ${r.reviews.positivePct}% ${r.reviews.summary}`);
+    console.log(`- ${r.title} | thai=${JSON.stringify(r.thai)} | price=${price} | reviews=${r.reviews.total} ${r.reviews.positivePct}% ${r.reviews.summary} | image=${r.image?.url ?? "null"}`);
   }
 
   if (Number.isFinite(limit)) {

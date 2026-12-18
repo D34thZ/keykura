@@ -3,6 +3,7 @@ import eshopRaw from "@/data/eshop-th/games.json";
 import type { ThPrice } from "@/lib/editions";
 export { formatBaht } from "./money";
 import { normalize } from "./normalize";
+import { parseImage, type GameImage } from "./cover";
 
 export type Game = {
   slug: string;
@@ -13,6 +14,8 @@ export type Game = {
   formats: string[];
   sourceUrl: string;
   checkedAt: string;
+  /** Cover from the Nintendo lineup card (hotlinked, allowlisted); null = none. */
+  image: GameImage | null;
   /** Thai Nintendo eShop price (THB, download version). null = not confirmed. */
   thPrice: ThPrice | null;
   /** eShop salesStatus: "onsale" | "pre_order" | "sales_termination" | "not_found" | null */
@@ -63,7 +66,11 @@ function thFields(r: EshopRecord | undefined): Pick<Game, "thPrice" | "thSalesSt
   };
 }
 
-export const GAMES: Game[] = (raw as Omit<Game, keyof ReturnType<typeof thFields>>[]).map((g) => ({ ...g, ...thFields(eshop.get(g.slug)) }));
+export const GAMES: Game[] = (raw as unknown as (Omit<Game, keyof ReturnType<typeof thFields> | "image"> & { image?: unknown })[]).map((g) => ({
+  ...g,
+  image: parseImage(g.image),
+  ...thFields(eshop.get(g.slug)),
+}));
 
 /** Discounted right now (paid price with a discount percentage). */
 export function isOnSale(g: Game): boolean {

@@ -6,18 +6,16 @@ import type { Dictionary, Plain } from "@/i18n";
 import { ThPrice } from "@/components/ThPrice";
 import { fill } from "@/i18n/format";
 import { type Ps5Game, platformLabel, psPrice, thaiBadges } from "@/lib/ps5";
+import { GameCover } from "@/components/GameCover";
 import s from "../games/games.module.css";
 
 const TONE = { ok: "badge badge-ok", none: "badge", unknown: "badge badge-warn" } as const;
 
 export function Ps5Card({ game, index, lang, l, t, cross }: { game: Ps5Game; index: number; lang: Locale; l: Dictionary["list"]; t: Plain<Dictionary["ps5"]>; cross?: string }) {
-  const initials = game.title.replace(/[^\p{L}\p{N} ]/gu, "").split(" ").filter(Boolean).slice(0, 2).map((w) => w[0]).join("");
   const price = psPrice(game.slug);
   return (
     <li className={s.card}>
-      <div className={s.cover} aria-hidden="true" style={{ ["--h" as string]: (index * 47) % 360 }}>
-        <span>{initials}</span>
-      </div>
+      <GameCover image={game.image} title={game.title} lang={lang} index={index} />
       <div className={s.body}>
         <h2><Link href={localeHref(lang, gameHref(game.slug))}>{game.title}</Link></h2>
         <p>{game.publisher}</p>
