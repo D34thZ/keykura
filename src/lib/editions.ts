@@ -2,6 +2,7 @@ import editionsRaw from "@/data/nintendo-th/switch2-editions.json";
 import pricesRaw from "@/data/upgrade-prices.json";
 import thRaw from "@/data/eshop-th/upgrade-packs.json";
 import { normalize } from "@/lib/games";
+import { parseImage, type GameImage } from "@/lib/cover";
 
 export type Upgrade = { kind: "free" } | { kind: "paid"; amount: number; currency: "USD" };
 export type PriceRecord = {
@@ -40,6 +41,7 @@ export type Edition = {
   formats: string[];
   sourceUrl: string;
   checkedAt: string;
+  image: GameImage | null; // Nintendo lineup card cover (allowlisted hotlink)
   /** US reference price (Nintendo Everything, USD). Only shown as a small reference on the game page. */
   price: PriceRecord | null;
   /** Thai eShop price; null = not confirmed. */
@@ -97,7 +99,7 @@ function gameFields(r: ThRecord | undefined): Pick<Edition, "gamePrice" | "upgra
 const thRecords = new Map((thRaw as unknown as ThRecord[]).map((r) => [r.editionSlug, r]));
 const prices = new Map((pricesRaw as PriceRecord[]).map((p) => [p.editionSlug, p]));
 
-export const EDITIONS: Edition[] = (editionsRaw as { slug: string; title: string; publisher: string; releaseDateTh: string; bundle?: boolean; formats: string[]; sourceUrl: string; checkedAt: string }[])
+export const EDITIONS: Edition[] = (editionsRaw as { slug: string; title: string; publisher: string; releaseDateTh: string; bundle?: boolean; formats: string[]; sourceUrl: string; checkedAt: string; image?: unknown }[])
   .map((e) => ({
     slug: e.slug,
     title: cleanTitle(e.title),
@@ -108,6 +110,7 @@ export const EDITIONS: Edition[] = (editionsRaw as { slug: string; title: string
     formats: e.formats,
     sourceUrl: e.sourceUrl,
     checkedAt: e.checkedAt,
+    image: parseImage(e.image),
     price: prices.get(e.slug) ?? null,
     ...thFields(thRecords.get(e.slug)),
     ...gameFields(thRecords.get(e.slug)),

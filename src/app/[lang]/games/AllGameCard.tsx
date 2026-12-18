@@ -5,10 +5,11 @@ import { ThPrice } from "@/components/ThPrice";
 import { formatDate } from "@/i18n/format";
 import { localeHref, type Locale } from "@/i18n/config";
 import type { Dictionary, Plain } from "@/i18n";
+import { GameCover } from "@/components/GameCover";
+import { imageFromUrl } from "@/lib/cover";
 import s from "./games.module.css";
 
 export function AllGameCard({ game, index, lang, l, t }: { game: SlimGame; index: number; lang: Locale; l: Dictionary["list"]; t: Plain<Dictionary["allGames"]> }) {
-  const initials = game.t.replace(/[^\p{L}\p{N} ]/gu, "").split(" ").filter(Boolean).slice(0, 2).map((w) => w[0]).join("");
   const price =
     game.pr == null
       ? null
@@ -17,9 +18,7 @@ export function AllGameCard({ game, index, lang, l, t }: { game: SlimGame; index
         : ({ kind: "paid", amount: game.pr, regular: game.o ?? null, discountPercent: game.x ?? null, saleEndsAt: null } as const);
   return (
     <li className={s.card}>
-      <div className={s.cover} aria-hidden="true" style={{ ["--h" as string]: (index * 47) % 360 }}>
-        <span>{initials}</span>
-      </div>
+      <GameCover image={imageFromUrl(game.i)} title={game.t} lang={lang} index={index} />
       <div className={s.body}>
         <h2><Link href={localeHref(lang, gameHref(game.s))}>{game.t}</Link></h2>
         {game.d && (

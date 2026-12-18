@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { SITE_URL } from "@/lib/site";
-import { gameHref } from "@/lib/catalog";
+import { gameHref, imageOf } from "@/lib/catalog";
 import type { CatalogEntry } from "@/lib/catalog";
 import { formatDate, getDictionary, localeHref, plain, type Locale } from "@/i18n";
 import { type PcGame, formatBaht, pcPublisher, pcThaiBadge, priceDate, priceStats } from "@/lib/pc";
@@ -8,6 +8,7 @@ import { PcPrice, reviewText } from "@/components/PcPrice";
 import { PriceHistory } from "@/components/PriceHistoryChart";
 import { CrossPlatform } from "@/components/CrossPlatform";
 import { groupForSlug } from "@/lib/cross-platform";
+import { GameCover } from "@/components/GameCover";
 import s from "../games.module.css";
 
 
@@ -56,6 +57,7 @@ export function PcDetail({ game: g, more, lang, searchParams }: { game: PcGame; 
         <p>{d.platform}: PC (Steam)</p>
       </div>
 
+      <GameCover image={g.image} title={g.title} lang={lang} size="hero" priority />
       <div className={s.detail}>
         <div className={s.panel}>
           <h2>{d.thaiHeading}</h2>
@@ -137,11 +139,10 @@ export function PcDetail({ game: g, more, lang, searchParams }: { game: PcGame; 
           <ul className={s.grid}>
             {more.map((m, i) => {
               if (m.kind !== "pc") return null;
-              const initials = m.title.replace(/[^\p{L}\p{N} ]/gu, "").split(" ").filter(Boolean).slice(0, 2).map((w) => w[0]).join("");
               const mb = pcThaiBadge(m.pc);
               return (
                 <li key={m.slug} className={s.card}>
-                  <div className={s.cover} aria-hidden="true" style={{ ["--h" as string]: (i * 47) % 360 }}><span>{initials}</span></div>
+                  <GameCover image={imageOf(m)} title={m.title} lang={lang} index={i} />
                   <div className={s.body}>
                     <h3><Link href={localeHref(lang, gameHref(m.slug))}>{m.title}</Link></h3>
                     <p>{m.publisher}</p>

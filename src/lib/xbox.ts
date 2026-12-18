@@ -3,6 +3,7 @@
 import raw from "@/data/msstore-th/xbox-games.json";
 import { normalize } from "./normalize";
 import { formatBaht } from "./money";
+import { parseImage, type GameImage } from "./cover";
 
 export { formatBaht };
 
@@ -26,12 +27,13 @@ export type XboxGame = {
   lists: { topPaidRank: number | null; mostPlayedRank: number | null; onDealsList: boolean };
   status: string;
   note: string | null;
+  image: GameImage | null; // poster / box art (allowlisted hotlink)
   sourceUrl: string;
   checkedAt: string;
   priceCheckedAt?: string;
 };
 
-export const XBOX_GAMES = raw as unknown as XboxGame[];
+export const XBOX_GAMES = (raw as unknown as (Omit<XboxGame, "image"> & { image?: unknown })[]).map((g): XboxGame => ({ ...g, image: parseImage(g.image) }));
 
 /** Date shown next to a price: when the price was last fetched, else the general check date. */
 export function priceDate(g: XboxGame): string {

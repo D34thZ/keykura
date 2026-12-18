@@ -40,7 +40,8 @@ test.describe("/xbox", () => {
   test("no Xbox or Microsoft logo images", async ({ page }) => {
     await page.goto("/xbox");
     await ready(page);
-    const srcs = await page.locator("main img").evaluateAll((els) => els.map((e) => (e as HTMLImageElement).src));
+    // game covers from the Microsoft Store CDN are allowed (AGENTS.md #6, owner 17 Dec 2026); logos are not
+    const srcs = await page.locator("main img:not([data-cover] img)").evaluateAll((els) => els.map((e) => (e as HTMLImageElement).src));
     expect(srcs.filter((s) => /xbox|microsoft/i.test(s))).toEqual([]);
   });
 

@@ -40,7 +40,13 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/schedule-i-game-preview/9nj383m4k6zl",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "image": {
+      "url": "https://store-images.s-microsoft.com/image/apps.64823.13684501202546767.ce050213-3a58-445d-abb8-2fc2d6a80480.acb89106-dfb4-485e-844b-bf5c8ad4692f",
+      "width": 720,
+      "height": 1080,
+      "source": "msstore"
+    }
   },
   {
     "slug": "bioshock-legacy-collection",
@@ -83,7 +89,13 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/bioshock-legacy-collection/c2hcdg7l1469",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "image": {
+      "url": "https://store-images.s-microsoft.com/image/apps.21645.65463610408817762.79858987-3454-4699-81bd-ab83e93fba47.836ba4bd-2b79-4935-995f-b28f280c439b",
+      "width": 1440,
+      "height": 2160,
+      "source": "msstore"
+    }
   },
   {
     "slug": "peak-xbox",
@@ -124,7 +136,13 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/peak/9nmkf7lpvx44",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "image": {
+      "url": "https://store-images.s-microsoft.com/image/apps.3656.13690576805036811.a692716b-bccb-4296-95be-ce651e257db8.ebfc93b2-fa82-491e-845d-93db854088bc",
+      "width": 1440,
+      "height": 2160,
+      "source": "msstore"
+    }
   },
   {
     "slug": "efootball-xbox",
@@ -162,7 +180,13 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/efootball/9nt1zbbv6wh6",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "image": {
+      "url": "https://store-images.s-microsoft.com/image/apps.3508.14422652290628995.01c7a6fa-e8df-435a-8a0c-0e4cc09c718a.6d71a18f-0866-42fe-8042-8791c4679689",
+      "width": 720,
+      "height": 1080,
+      "source": "msstore"
+    }
   },
   {
     "slug": "minecraft",
@@ -202,7 +226,13 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/minecraft/9mvxmvt8zkwc",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "image": {
+      "url": "https://store-images.s-microsoft.com/image/apps.53095.13850085746326678.06e2dc5c-7997-46e9-a8e6-0e48b57cb13b.419e3c9d-9dd3-4a28-a9f3-a12350215871",
+      "width": 720,
+      "height": 1080,
+      "source": "msstore"
+    }
   },
   {
     "slug": "forza-horizon-6-xbox",
@@ -239,7 +269,13 @@
     "status": "ok",
     "note": "หน้าไม่แสดงราคาซื้อ",
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/forza-horizon-6/9nr1r1xwlcnb",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "image": {
+      "url": "https://store-images.s-microsoft.com/image/apps.29856.13758467164481545.c998f207-34a5-4a78-8843-178e2acdf371.9472937a-30ec-4ce0-8cd4-62f282fd5d28",
+      "width": 1440,
+      "height": 2160,
+      "source": "msstore"
+    }
   },
   {
     "slug": "forza-horizon-6-standard-edition",
@@ -281,7 +317,13 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/forza-horizon-6-standard-edition/9n431px143p8",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "image": {
+      "url": "https://store-images.s-microsoft.com/image/apps.29856.14202278764680089.8e4c786a-0a1c-4737-a244-0bdfa34aab7b.64883cac-25a8-4715-a0dc-0dd42b0e5435",
+      "width": 1440,
+      "height": 2160,
+      "source": "msstore"
+    }
   },
   {
     "slug": "marvels-guardians-of-the-galaxy",
@@ -322,7 +364,13 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/marvels-guardians-of-the-galaxy/9pgll77c201j",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "image": {
+      "url": "https://store-images.s-microsoft.com/image/apps.65380.14183003051629257.3b865ad2-052d-4fc0-ad6a-2a83af20ce2d.3c9ed066-b31a-42e7-abf2-cd5a3f2c185f",
+      "width": 1440,
+      "height": 2160,
+      "source": "msstore"
+    }
   },
   {
     "slug": "path-of-exile-2",
@@ -357,7 +405,13 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/path-of-exile-2/9nd8n4rw5ghx",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "image": {
+      "url": "https://store-images.s-microsoft.com/image/apps.4110.13552671025471321.b17538a0-32e2-44bf-8b93-b09ffe80ef71.e289db9b-37d2-4b6a-a200-d8638201346b",
+      "width": 1440,
+      "height": 2160,
+      "source": "msstore"
+    }
   },
   {
     "slug": "phasmophobia-game-preview",
@@ -398,7 +452,13 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/phasmophobia-game-preview/9n6d60sbzn05",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "image": {
+      "url": "https://store-images.s-microsoft.com/image/apps.9045.14020606539089642.f080e5a8-2e29-4355-a9e1-8aad7f690719.33b8d401-f715-44b3-97c5-942cb99746f7",
+      "width": 720,
+      "height": 1080,
+      "source": "msstore"
+    }
   },
   {
     "slug": "nba-2k27-vice-city-edition",
@@ -438,7 +498,13 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/nba-2k27-vice-city-edition/9pdnr3hh2t17",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "image": {
+      "url": "https://store-images.s-microsoft.com/image/apps.50089.14146148147033134.748442ae-19af-43c2-84f1-87f1b3292483.019be218-b776-4d82-b154-36dec90c10cd",
+      "width": 1440,
+      "height": 2160,
+      "source": "msstore"
+    }
   },
   {
     "slug": "forza-horizon-5",
@@ -476,7 +542,13 @@
     "status": "ok",
     "note": "หน้าไม่แสดงราคาซื้อ",
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/forza-horizon-5/9nnx1vvr3knq",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "image": {
+      "url": "https://store-images.s-microsoft.com/image/apps.56329.13734397844529069.202e3fc9-37d6-4853-a58b-fabe504b71e8.b2447b97-7903-48de-8a49-9669d0495c4f",
+      "width": 1440,
+      "height": 2160,
+      "source": "msstore"
+    }
   },
   {
     "slug": "hela-of-mice-magic",
@@ -519,7 +591,13 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/hela-of-mice-magic/9nmbdprkk1xf",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "image": {
+      "url": "https://store-images.s-microsoft.com/image/apps.37680.13695455777746470.b5065f12-4f24-419f-8748-b2862b4eb30c.3be8773f-10df-4d40-a088-e321a9b99f87",
+      "width": 1440,
+      "height": 2160,
+      "source": "msstore"
+    }
   },
   {
     "slug": "star-wars-galactic-racer-xbox",
@@ -558,7 +636,13 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/star-wars-galactic-racer/9mxdpxsrvml5",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "image": {
+      "url": "https://store-images.s-microsoft.com/image/apps.55688.13895904591802218.0ea5fe04-8bbf-42fa-a074-e0f8955f7158.c3e74c61-e9eb-4e81-b0cb-6a926317b587",
+      "width": 1440,
+      "height": 2160,
+      "source": "msstore"
+    }
   },
   {
     "slug": "gears-of-war-e-day",
@@ -601,7 +685,13 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/gears-of-war-e-day/9n4pt8hgcdhq",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "image": {
+      "url": "https://store-images.s-microsoft.com/image/apps.58579.13978914104035031.46ab30c4-87b3-48d6-9e4a-ed44b301b17a.0c0f53d8-d3af-4c48-a1a6-22b31c4ec463",
+      "width": 1440,
+      "height": 2160,
+      "source": "msstore"
+    }
   },
   {
     "slug": "forza-horizon-5-standard-edition",
@@ -644,7 +734,13 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/forza-horizon-5-standard-edition/9nkx70bbcdrn",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "image": {
+      "url": "https://store-images.s-microsoft.com/image/apps.49800.13718773309227929.bebdcc0e-1ed5-4778-8732-f4ef65a2f445.9ac09d39-064d-466c-81ca-2f1b6f0b95c5",
+      "width": 1440,
+      "height": 2160,
+      "source": "msstore"
+    }
   },
   {
     "slug": "hogwarts-legacy-xbox",
@@ -687,7 +783,13 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/hogwarts-legacy/9mt5nj5w7b8z",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "image": {
+      "url": "https://store-images.s-microsoft.com/image/apps.11179.13814785456466922.4e78e496-4e8c-4f2c-93df-55ea1fa48e05.0d64da1c-8197-4d17-ba47-9e7494b62f6e",
+      "width": 1440,
+      "height": 2160,
+      "source": "msstore"
+    }
   },
   {
     "slug": "totally-reliable-delivery-service",
@@ -729,7 +831,13 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/totally-reliable-delivery-service/9nzg72sh3h4w",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "image": {
+      "url": "https://store-images.s-microsoft.com/image/apps.430.14481391283536320.2e278a9d-b63d-454a-a60e-ac81b25b445c.8b233a61-1f88-4fa2-9b47-4f02bebcd44c",
+      "width": 1440,
+      "height": 2160,
+      "source": "msstore"
+    }
   },
   {
     "slug": "metro-last-light-redux",
@@ -770,7 +878,13 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/metro-last-light-redux/9nm5w1tdnqz3",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "image": {
+      "url": "https://store-images.s-microsoft.com/image/apps.44903.13698525972908774.1668f9c1-55ce-4592-9005-02b9afbee8b8.bf579f97-1e1b-4514-b359-ec2c055d954d",
+      "width": 1440,
+      "height": 2160,
+      "source": "msstore"
+    }
   },
   {
     "slug": "arc-raiders-xbox",
@@ -813,7 +927,13 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/arc-raiders/9ndf1f263rz4",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "image": {
+      "url": "https://store-images.s-microsoft.com/image/apps.40178.13550041517005289.7fadc0f3-d2fc-4247-87c6-e0770d2479e6.cd23d778-5a71-4b01-aabc-291325fd514d",
+      "width": 1440,
+      "height": 2160,
+      "source": "msstore"
+    }
   },
   {
     "slug": "hogwarts-legacy-digital-deluxe-edition",
@@ -854,7 +974,13 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/hogwarts-legacy-digital-deluxe-edition/9mw10gx140n1",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "image": {
+      "url": "https://store-images.s-microsoft.com/image/apps.64128.13853283465555502.df9a42b7-95ee-4088-89b3-08a50204f8ef.da71d8cf-7bb7-4f0d-a0e0-9df90aba8b88",
+      "width": 1440,
+      "height": 2160,
+      "source": "msstore"
+    }
   },
   {
     "slug": "marvel-rivals-xbox",
@@ -889,7 +1015,13 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/marvel-rivals/9n8pmw7qmd3d",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "image": {
+      "url": "https://store-images.s-microsoft.com/image/apps.23057.14045436403630681.776760ff-62f4-4505-8fec-12902142bc01.b9ad83a4-d51b-40f2-8a3e-52f9a536c730",
+      "width": 1440,
+      "height": 2160,
+      "source": "msstore"
+    }
   },
   {
     "slug": "among-us",
@@ -933,7 +1065,13 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/among-us/9ng07qjnk38j",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "image": {
+      "url": "https://store-images.s-microsoft.com/image/apps.30063.13589262686196899.16e3418a-cbf2-4748-9724-1c9dc9b7a0b9.672da915-9117-4230-960d-4f59f3d7beb5",
+      "width": 720,
+      "height": 1080,
+      "source": "msstore"
+    }
   },
   {
     "slug": "final-fantasy-vii-rebirth-xbox",
@@ -974,7 +1112,13 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/final-fantasy-vii-rebirth/9np9f7wwkrp1",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "image": {
+      "url": "https://store-images.s-microsoft.com/image/apps.59681.13722499700478908.79be32cb-ccf7-491e-82c9-ae0451eb1de8.f7a452c2-148c-4e06-a88b-27ae5dd62af2",
+      "width": 1440,
+      "height": 2160,
+      "source": "msstore"
+    }
   },
   {
     "slug": "hollow-knight-silksong-xbox",
@@ -1018,7 +1162,13 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/hollow-knight-silksong/9n116v0599hb",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "image": {
+      "url": "https://store-images.s-microsoft.com/image/apps.21346.13915115277924383.ab2daab8-cb71-4e1a-ad73-9e4a3e87c3f3.508fc374-c9ac-44bf-b71a-9d4b29515e2f",
+      "width": 1440,
+      "height": 2160,
+      "source": "msstore"
+    }
   },
   {
     "slug": "a-game-about-digging-a-hole",
@@ -1060,7 +1210,13 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/a-game-about-digging-a-hole/9nglst31dg26",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "image": {
+      "url": "https://store-images.s-microsoft.com/image/apps.24203.13643221603035245.ddde7541-3c1c-43b1-8b36-964427f91e73.adc9d42b-63e9-4fae-822c-86eb5c5dae54",
+      "width": 1440,
+      "height": 2160,
+      "source": "msstore"
+    }
   },
   {
     "slug": "call-of-duty-modern-warfare-ii",
@@ -1100,7 +1256,13 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/call-of-duty-modern-warfare-ii/9n872nbw5xg5",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "image": {
+      "url": "https://store-images.s-microsoft.com/image/apps.39512.14054963169233798.dfad4b83-a18a-4b0a-a364-afa74b0ab375.6a5eb891-c18a-430c-ba6f-d59e1b5e8f03",
+      "width": 720,
+      "height": 1080,
+      "source": "msstore"
+    }
   },
   {
     "slug": "whos-your-daddy",
@@ -1141,7 +1303,13 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/whos-your-daddy/9ng3c8rl2sln",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "image": {
+      "url": "https://store-images.s-microsoft.com/image/apps.1143.13583060481379367.aa56f16e-6a32-414a-b02c-adcf5c3aa558.ba96db1d-ed62-4c07-adcf-0a47370f1f59",
+      "width": 1440,
+      "height": 2160,
+      "source": "msstore"
+    }
   },
   {
     "slug": "a-game-about-digging-a-hole-together",
@@ -1184,7 +1352,13 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/a-game-about-digging-a-hole-together/9nb9dvk9hxvf",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "image": {
+      "url": "https://store-images.s-microsoft.com/image/apps.60211.13517117757993190.63caa139-fd3a-4c85-bfa9-3a782d16fd6a.3b09a287-df84-43ca-864e-d2a8b71a1d8c",
+      "width": 1440,
+      "height": 2160,
+      "source": "msstore"
+    }
   },
   {
     "slug": "final-fantasy-vii-remake-intergrade-xbox",
@@ -1227,7 +1401,13 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/final-fantasy-vii-remake-intergrade/9nrqvq7zrm7z",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "image": {
+      "url": "https://store-images.s-microsoft.com/image/apps.50920.14378305291947412.8d8cbc22-0457-455b-807c-34822c76e54f.91e88811-dea2-4b9e-b0f8-ccebbb29f2aa",
+      "width": 1440,
+      "height": 2160,
+      "source": "msstore"
+    }
   },
   {
     "slug": "ark-survival-ascended",
@@ -1270,7 +1450,13 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/ark-survival-ascended/9p33vjgvphvp",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "image": {
+      "url": "https://store-images.s-microsoft.com/image/apps.47381.14545480955348978.f72b621c-2a7f-403c-8bd4-126f7310ad33.c2cc3983-f689-401d-9deb-e46cb33271be",
+      "width": 1440,
+      "height": 2160,
+      "source": "msstore"
+    }
   },
   {
     "slug": "bunker-tidy-up",
@@ -1312,7 +1498,13 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/bunker-tidy-up/9n99d6t8zg7g",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "image": {
+      "url": "https://store-images.s-microsoft.com/image/apps.40355.13540835241587703.1bd79482-0407-42a4-8af3-95c1262805ad.69cd2a7b-ef7e-4689-920c-e0b77ac1dc98",
+      "width": 720,
+      "height": 1080,
+      "source": "msstore"
+    }
   },
   {
     "slug": "dragon-ball-xenoverse-2-deluxe-edition",
@@ -1353,7 +1545,13 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/dragon-ball-xenoverse-2-deluxe-edition/c4vhlvcm017t",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "image": {
+      "url": "https://store-images.s-microsoft.com/image/apps.165.67436861878584280.4769056d-3614-4af0-912a-ea87e9f4ba5d.688d6553-cefc-49d1-bbda-d61c1c0bacf2",
+      "width": 1440,
+      "height": 2160,
+      "source": "msstore"
+    }
   },
   {
     "slug": "bioshock-legacy-edition",
@@ -1397,7 +1595,13 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/bioshock-legacy-edition/bncbcs5rjwh7",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "image": {
+      "url": "https://store-images.s-microsoft.com/image/apps.57022.67843716406394594.40c7cbec-b1dd-49d3-b179-44128c970fe2.03aeab90-713c-4cdb-9afe-dc853742e849",
+      "width": 1440,
+      "height": 2160,
+      "source": "msstore"
+    }
   },
   {
     "slug": "metro-2033-redux",
@@ -1438,7 +1642,13 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/metro-2033-redux/9nq387m27tmv",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "image": {
+      "url": "https://store-images.s-microsoft.com/image/apps.39755.13781561070841959.3012c98f-763b-4248-b04f-3b3461f99a40.a4c34b60-3b66-4537-be96-c6090d46f2a0",
+      "width": 1440,
+      "height": 2160,
+      "source": "msstore"
+    }
   },
   {
     "slug": "007-first-light",
@@ -1473,7 +1683,13 @@
     "status": "ok",
     "note": "หน้าไม่แสดงราคาซื้อ",
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/007-first-light/9pn198b459vb",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "image": {
+      "url": "https://store-images.s-microsoft.com/image/apps.191.14287567326939893.ff37a985-9c82-44eb-9262-378859f57481.084bd3ef-2746-41f3-8755-2e8a29d32387",
+      "width": 1440,
+      "height": 2160,
+      "source": "msstore"
+    }
   },
   {
     "slug": "the-exit-8",
@@ -1512,7 +1728,13 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/the-exit-8/9mwlqqk52cpp",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "image": {
+      "url": "https://store-images.s-microsoft.com/image/apps.36613.13836901359206320.6089c56f-6cad-47f1-8f0b-b41f435efc8f.64b48793-26e6-4c26-9214-b52e40212ba8",
+      "width": 1440,
+      "height": 2160,
+      "source": "msstore"
+    }
   },
   {
     "slug": "gang-beasts",
@@ -1556,7 +1778,13 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/gang-beasts/bpqzt43fwd49",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "image": {
+      "url": "https://store-images.s-microsoft.com/image/apps.35593.68150164172276526.ddc374d7-ef5e-43b9-940a-bbc04440bb33.e0c05607-881c-449f-826b-fec43403598c",
+      "width": 1440,
+      "height": 2160,
+      "source": "msstore"
+    }
   },
   {
     "slug": "final-fantasy-vii-rebirth-digital-deluxe-edition",
@@ -1597,7 +1825,13 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/final-fantasy-vii-rebirth-digital-deluxe-edition/9p83gxg3smzm",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "image": {
+      "url": "https://store-images.s-microsoft.com/image/apps.12426.14138155740799712.5555e66a-7f61-4888-8d94-42691494ab24.a1c4e18c-de91-455e-bd0d-b6a54b4e9561",
+      "width": 1440,
+      "height": 2160,
+      "source": "msstore"
+    }
   },
   {
     "slug": "mortal-kombat-11",
@@ -1639,7 +1873,13 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/mortal-kombat-11/btc0l0bw6lwc",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "image": {
+      "url": "https://store-images.s-microsoft.com/image/apps.9688.70804610839547354.8da93c46-fd13-4b16-8ebe-e8e02c53d93e.09c2e91e-28bd-4f6f-bfd6-79d6b241667a",
+      "width": 720,
+      "height": 1080,
+      "source": "msstore"
+    }
   },
   {
     "slug": "minecraft-dungeons-ii-xbox",
@@ -1681,7 +1921,13 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/minecraft-dungeons-ii/9pm3j18qm4q3",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "image": {
+      "url": "https://store-images.s-microsoft.com/image/apps.26573.14305479850136392.1d44bfb9-b43e-4fae-a421-d6f972529d66.fd3f91b2-3de0-4920-a853-4f5725b2495f",
+      "width": 720,
+      "height": 1080,
+      "source": "msstore"
+    }
   },
   {
     "slug": "call-of-duty-modern-warfare-iii",
@@ -1721,7 +1967,8 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/call-of-duty-modern-warfare-iii/9pmfdkg5f9r7",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "image": null
   },
   {
     "slug": "forza-horizon-6-premium-edition",
@@ -1761,7 +2008,13 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/forza-horizon-6-premium-edition/9n4xw3n02mnj",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "image": {
+      "url": "https://store-images.s-microsoft.com/image/apps.60342.13547047233571036.013c5ec3-a5d7-4e8a-83e7-470299116376.2346f664-c01a-4b06-a92c-4819a43e8f75",
+      "width": 1440,
+      "height": 2160,
+      "source": "msstore"
+    }
   },
   {
     "slug": "war-thunder",
@@ -1801,7 +2054,13 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/war-thunder/bx1dtcbd1hxj",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "image": {
+      "url": "https://store-images.s-microsoft.com/image/apps.30649.63381296256995371.be17fee6-2c85-4df9-885e-06e3d70f9a1b.4a3c1316-a5a3-4604-b6ff-8213da06ca42",
+      "width": 1440,
+      "height": 2160,
+      "source": "msstore"
+    }
   },
   {
     "slug": "forza-horizon-5-premium-edition",
@@ -1842,7 +2101,13 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/forza-horizon-5-premium-edition/9mtlkm2djmz2",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "image": {
+      "url": "https://store-images.s-microsoft.com/image/apps.23625.13806078025361171.9723cf5e-1e29-4d9d-ad0a-cc37a95bb75d.e02f4ead-d89b-45cd-8eb5-5dcbf44ae91f",
+      "width": 1440,
+      "height": 2160,
+      "source": "msstore"
+    }
   },
   {
     "slug": "forza-horizon-4",
@@ -1878,7 +2143,13 @@
     "status": "ok",
     "note": "หน้าไม่แสดงราคาซื้อ",
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/forza-horizon-4/9pnqkhfld2wq",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "image": {
+      "url": "https://store-images.s-microsoft.com/image/apps.36093.14339303838396367.725ab8dd-f8b7-4a29-a351-45ebd5d66edd.ba2a2523-7f32-4f92-a83d-26097b7b6ca1",
+      "width": 1440,
+      "height": 2160,
+      "source": "msstore"
+    }
   },
   {
     "slug": "starlit-kart-racing",
@@ -1914,7 +2185,13 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/starlit-kart-racing/9pp6rnf7v71t",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "image": {
+      "url": "https://store-images.s-microsoft.com/image/apps.12829.14329949037963316.a8135a3c-31d9-4a17-a223-9d5c2fb44557.b12ef3d0-e915-4599-8f49-349d6d3e1b1d",
+      "width": 720,
+      "height": 1080,
+      "source": "msstore"
+    }
   },
   {
     "slug": "sea-of-thieves-2026-edition-xbox",
@@ -1958,7 +2235,13 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/sea-of-thieves-2026-edition/9p2n57mc619k",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "image": {
+      "url": "https://store-images.s-microsoft.com/image/apps.29206.14554784103656548.069efce3-9249-4074-a169-183b727043f8.03688f8c-edc0-416b-bebb-9d98a01c25f5",
+      "width": 1440,
+      "height": 2160,
+      "source": "msstore"
+    }
   },
   {
     "slug": "mortal-kombat-1",
@@ -2001,7 +2284,13 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/mortal-kombat-1/9n7271qn4sgb",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "image": {
+      "url": "https://store-images.s-microsoft.com/image/apps.15385.14007497573636681.4ee0da90-8866-4e78-bc18-31395aa61837.794c9932-4346-4da4-86ed-5e5c1110a544",
+      "width": 1440,
+      "height": 2160,
+      "source": "msstore"
+    }
   },
   {
     "slug": "metro-2033-redux-xbox-one",
@@ -2041,7 +2330,13 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/metro-2033-redux-xbox-one/bpptrqzrj341",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "image": {
+      "url": "https://store-images.s-microsoft.com/image/apps.39755.68664808838028850.d1572a2a-8f45-4868-b7fb-c288162d4697.58224c90-ebe0-4a27-b386-3f64c72ae05f",
+      "width": 1440,
+      "height": 2160,
+      "source": "msstore"
+    }
   },
   {
     "slug": "fall-guys",
@@ -2077,7 +2372,13 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/fall-guys/9pmxh5249dg5",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "image": {
+      "url": "https://store-images.s-microsoft.com/image/apps.9916.14285042010965430.749d90f0-b4ea-409c-9c82-00ed83f65c96.96222148-9510-4dad-9cda-0570627fd146",
+      "width": 720,
+      "height": 1080,
+      "source": "msstore"
+    }
   },
   {
     "slug": "content-warning-xbox",
@@ -2119,7 +2420,13 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/content-warning/9mw267200n81",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "image": {
+      "url": "https://store-images.s-microsoft.com/image/apps.29720.13852432964379814.8cf60b96-a78e-4030-98e0-256e5a6886bb.e5838f21-d711-4f5c-b2c5-6479aff42078",
+      "width": 1440,
+      "height": 2160,
+      "source": "msstore"
+    }
   },
   {
     "slug": "microsoft-flight-simulator-2024",
@@ -2155,7 +2462,13 @@
     "status": "ok",
     "note": "หน้าไม่แสดงราคาซื้อ",
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/microsoft-flight-simulator-2024/9p38d19t7lrv",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "image": {
+      "url": "https://store-images.s-microsoft.com/image/apps.17285.14546949033229931.f4e841b6-7779-427d-8821-1b81b953e7fb.948eab19-e79f-4f0f-901d-6677c39b100d",
+      "width": 720,
+      "height": 1080,
+      "source": "msstore"
+    }
   },
   {
     "slug": "microsoft-flight-simulator-2024-standard-edition",
@@ -2197,7 +2510,13 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/microsoft-flight-simulator-2024-standard-edition/9p2vgctbmm52",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "image": {
+      "url": "https://store-images.s-microsoft.com/image/apps.59000.14550648823552491.458517e5-6b50-4124-b28b-b87004bdb3d1.961d2dcc-23a2-4997-a317-7237e2d47bbc",
+      "width": 1440,
+      "height": 2160,
+      "source": "msstore"
+    }
   },
   {
     "slug": "resident-evil-2-xbox",
@@ -2241,7 +2560,13 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/resident-evil-2/bwmh951m3g3p",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "image": {
+      "url": "https://store-images.s-microsoft.com/image/apps.36567.71571739681700792.c61fa2d7-3d69-4edf-8e51-accc41d47823.a8c614fc-0dcb-4788-89ed-958635753296",
+      "width": 720,
+      "height": 1080,
+      "source": "msstore"
+    }
   },
   {
     "slug": "valheim",
@@ -2283,7 +2608,13 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/valheim/9ncbl78cg9n7",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "image": {
+      "url": "https://store-images.s-microsoft.com/image/apps.18542.13571084888216164.64efec07-99a1-43e6-9f9f-994d4517a3a8.f7b6b5f5-12b9-45ee-94de-f768e09e9fce",
+      "width": 1440,
+      "height": 2160,
+      "source": "msstore"
+    }
   },
   {
     "slug": "where-winds-meet-xbox",
@@ -2322,7 +2653,13 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/where-winds-meet/9n76qgds5gjr",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "image": {
+      "url": "https://store-images.s-microsoft.com/image/apps.63562.14070230506579552.c6e9f089-9089-4b9a-bfba-8fbc01f63cb1.33b56325-7be7-427e-a24f-ab31a40a6721",
+      "width": 1440,
+      "height": 2160,
+      "source": "msstore"
+    }
   },
   {
     "slug": "halo-campaign-evolved-standard-edition",
@@ -2364,7 +2701,13 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/halo-campaign-evolved-standard-edition/9n6j4rnfpkkl",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "image": {
+      "url": "https://store-images.s-microsoft.com/image/apps.33604.14013303168404443.9aeddd2c-3066-401b-a64b-fbe89019f14a.d9903df6-1139-45ca-9be8-af50a3290e51",
+      "width": 1440,
+      "height": 2160,
+      "source": "msstore"
+    }
   },
   {
     "slug": "bombanana",
@@ -2406,7 +2749,13 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/bombanana/9p80x661l0qt",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "image": {
+      "url": "https://store-images.s-microsoft.com/image/apps.53501.14097153195873930.b88e1b33-6074-494f-a029-230a76c1d2c9.632f524d-cc00-42c9-ab58-8dfe924d879b",
+      "width": 1440,
+      "height": 2160,
+      "source": "msstore"
+    }
   },
   {
     "slug": "nba-2k27-standard-edition",
@@ -2448,7 +2797,13 @@
     "status": "ok",
     "note": "หน้ามีรหัส Game Pass แต่ไม่แสดงชื่อแผนในข้อความ – เก็บเป็นรหัสตามที่หน้าให้มา",
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/nba-2k27-standard-edition/9nb8z7tgs7lb",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "image": {
+      "url": "https://store-images.s-microsoft.com/image/apps.31609.13934234425416393.c16fba18-9d46-4e2f-9891-5efae739df3f.356d4164-080b-449e-ae1e-3c7b8c5e8277",
+      "width": 1440,
+      "height": 2160,
+      "source": "msstore"
+    }
   },
   {
     "slug": "sniper-ghost-warrior-contracts-2",
@@ -2492,7 +2847,13 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/sniper-ghost-warrior-contracts-2/9nv8bwgh15gn",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "image": {
+      "url": "https://store-images.s-microsoft.com/image/apps.26838.14403486953530579.8b4d5859-c0ba-42f4-a4b1-7157a546eaa8.89013b87-c493-4a18-9bd4-700b28776012",
+      "width": 1440,
+      "height": 2160,
+      "source": "msstore"
+    }
   },
   {
     "slug": "cuphead-the-delicious-last-course",
@@ -2533,7 +2894,13 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/cuphead-the-delicious-last-course/9nb0115c9wnm",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "image": {
+      "url": "https://store-images.s-microsoft.com/image/apps.36678.13527301958862136.ffa8c20b-226b-443c-8d6c-cce51dca9945.7170663c-a4e2-46db-a81b-aa22c30d6d44",
+      "width": 1440,
+      "height": 2160,
+      "source": "msstore"
+    }
   },
   {
     "slug": "stumble-guys",
@@ -2569,7 +2936,13 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/stumble-guys/9n9l211hc9lq",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "image": {
+      "url": "https://store-images.s-microsoft.com/image/apps.20384.13535531230137705.da10e97f-1db4-41fc-bf82-fc4fe5ddb484.a691de53-ee1f-43e1-822f-5ce5cbf35d09",
+      "width": 1440,
+      "height": 2160,
+      "source": "msstore"
+    }
   },
   {
     "slug": "starship-troopers-extermination-galactic-victory-edition",
@@ -2608,7 +2981,13 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/starship-troopers-extermination-galactic-victory-edition/9nzcfnr85h9d",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "image": {
+      "url": "https://store-images.s-microsoft.com/image/apps.21158.14478438189903145.74e1952f-8fce-47d9-9aa9-e2af3f78af89.b1590bac-622b-4388-8687-88b478393513",
+      "width": 1440,
+      "height": 2160,
+      "source": "msstore"
+    }
   },
   {
     "slug": "minecraft-dungeons-ii-xbox-9p5786pjb9rp",
@@ -2645,7 +3024,13 @@
     "status": "ok",
     "note": "หน้าไม่แสดงราคาซื้อ",
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/minecraft-dungeons-ii/9p5786pjb9rp",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "image": {
+      "url": "https://store-images.s-microsoft.com/image/apps.26573.14305479850136392.1d44bfb9-b43e-4fae-a421-d6f972529d66.fd3f91b2-3de0-4920-a853-4f5725b2495f",
+      "width": 720,
+      "height": 1080,
+      "source": "msstore"
+    }
   },
   {
     "slug": "descenders",
@@ -2688,7 +3073,13 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/descenders/c37xbx7dcbz0",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "image": {
+      "url": "https://store-images.s-microsoft.com/image/apps.24333.65934155925401073.cdde9208-c05c-4015-852b-3c48d95ed87b.52e0d392-5541-4ba1-84b8-656727390fd5",
+      "width": 720,
+      "height": 1080,
+      "source": "msstore"
+    }
   },
   {
     "slug": "ready-or-not",
@@ -2729,7 +3120,13 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/ready-or-not/9nbr63pt4fzc",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "image": {
+      "url": "https://store-images.s-microsoft.com/image/apps.39640.13578379328545234.9a5c7815-319e-44dd-b243-b580c45874f3.35017ade-207d-4d87-811e-3e41624595ad",
+      "width": 1440,
+      "height": 2160,
+      "source": "msstore"
+    }
   },
   {
     "slug": "stardew-valley-xbox",
@@ -2769,7 +3166,13 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/stardew-valley/c3d891z6tnqm",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "image": {
+      "url": "https://store-images.s-microsoft.com/image/apps.44413.65985311967005000.4f51b5e9-febf-4990-8951-33ba59b634c9.924253ef-36b2-4cc0-8bb1-9a97c88d4828",
+      "width": 720,
+      "height": 1080,
+      "source": "msstore"
+    }
   },
   {
     "slug": "kingdom-come-deliverance-ii-royal-edition",
@@ -2809,7 +3212,13 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/kingdom-come-deliverance-ii-royal-edition/9pbhx1s4dgz4",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "image": {
+      "url": "https://store-images.s-microsoft.com/image/apps.35162.14118317796561317.2d339886-59d1-413f-90c1-e09f8d1a87e8.c6160860-7dd7-444a-b96d-95ab654f18e1",
+      "width": 1440,
+      "height": 2160,
+      "source": "msstore"
+    }
   },
   {
     "slug": "subnautica-2-game-preview",
@@ -2852,7 +3261,13 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/subnautica-2-game-preview/9pjpcb188svg",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "image": {
+      "url": "https://store-images.s-microsoft.com/image/apps.10817.14278055120361213.05cde7c1-588b-4c61-b9b1-c8bb00f314a2.8942c710-7732-4c0c-b401-d76a9d802364",
+      "width": 1440,
+      "height": 2160,
+      "source": "msstore"
+    }
   },
   {
     "slug": "call-of-duty-black-ops-6-launcher",
@@ -2892,7 +3307,13 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/call-of-duty-black-ops-6-launcher/9p22thr57fv7",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "image": {
+      "url": "https://store-images.s-microsoft.com/image/apps.10491.14346543607136639.d932bf87-6edc-4da6-bbd5-c944ad33bc0d.f78757c0-6542-410f-a0cc-52fc592d79f1",
+      "width": 1440,
+      "height": 2160,
+      "source": "msstore"
+    }
   },
   {
     "slug": "halo-campaign-evolved-xbox",
@@ -2929,7 +3350,13 @@
     "status": "ok",
     "note": "หน้าไม่แสดงราคาซื้อ",
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/halo-campaign-evolved/9n683tdt5m7r",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "image": {
+      "url": "https://store-images.s-microsoft.com/image/apps.33604.14018605831064250.443dafeb-7b4f-43fb-9452-0232c2810ba0.ca64edbb-f443-42b5-8863-346fe5e0eb60",
+      "width": 1440,
+      "height": 2160,
+      "source": "msstore"
+    }
   },
   {
     "slug": "pga-tour-2k25-pro-edition",
@@ -2969,7 +3396,13 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/pga-tour-2k25-pro-edition/9n8mpzl62qkb",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "image": {
+      "url": "https://store-images.s-microsoft.com/image/apps.54664.14046359554077015.9899bdde-1c44-40e4-9233-a29a8f992702.38ebda31-e646-4046-a687-4d4f76bc1f0d",
+      "width": 1440,
+      "height": 2160,
+      "source": "msstore"
+    }
   },
   {
     "slug": "bioshock-infinite-legacy-edition",
@@ -3013,7 +3446,13 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/bioshock-infinite-legacy-edition/btc8br7v276x",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "image": {
+      "url": "https://store-images.s-microsoft.com/image/apps.36555.70803643320167611.124bf4f3-f51d-4a9a-8d86-d75f1b18776e.84757452-014f-4196-a702-6f49a8e7975d",
+      "width": 1440,
+      "height": 2160,
+      "source": "msstore"
+    }
   },
   {
     "slug": "like-a-dragon-infinite-wealth",
@@ -3057,7 +3496,13 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/like-a-dragon-infinite-wealth/9p00svgwdjcp",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "image": {
+      "url": "https://store-images.s-microsoft.com/image/apps.52365.14465728597087432.6e0f939a-1434-4a25-b368-df8616b251aa.e89504d8-6e5f-456f-bbb3-64d1970f0f8f",
+      "width": 1440,
+      "height": 2160,
+      "source": "msstore"
+    }
   },
   {
     "slug": "cuphead",
@@ -3099,7 +3544,13 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/cuphead/9njrx71m5x9p",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "image": {
+      "url": "https://store-images.s-microsoft.com/image/apps.37905.13670972585585116.7f29dc82-c969-4e89-aaf9-7c0e3f52d890.2e5a9c92-cf00-4c10-ae28-264c564478c3",
+      "width": 720,
+      "height": 1080,
+      "source": "msstore"
+    }
   },
   {
     "slug": "doki-doki-literature-club-plus",
@@ -3143,7 +3594,13 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/doki-doki-literature-club-plus/9mwq4nq5wx37",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "image": {
+      "url": "https://store-images.s-microsoft.com/image/apps.12718.13839137676655214.0b01fff9-297b-4f4c-a938-ca189d72cc5b.1ae6041b-7258-4b4c-89e5-66fc134224d7",
+      "width": 1440,
+      "height": 2160,
+      "source": "msstore"
+    }
   },
   {
     "slug": "batman-arkham-knight",
@@ -3187,7 +3644,13 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/batman-arkham-knight/bslx1rnxr6h7",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "image": {
+      "url": "https://store-images.s-microsoft.com/image/apps.27638.69836087516172366.d802940c-fd8a-4174-8a68-e41a2475e1a1.f1f791fa-f0bf-4e6a-8e7d-98f86a97b5a1",
+      "width": 720,
+      "height": 1080,
+      "source": "msstore"
+    }
   },
   {
     "slug": "rust-console-edition-x-s",
@@ -3226,7 +3689,13 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/rust-console-edition-x-s/9pjvj4wf031h",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "image": {
+      "url": "https://store-images.s-microsoft.com/image/apps.15971.14279102623462478.811a6ed1-1a33-43a8-a844-4c6205f09569.ef09919d-1281-4531-b9ae-2b087fc54a9f",
+      "width": 1440,
+      "height": 2160,
+      "source": "msstore"
+    }
   },
   {
     "slug": "aniimo-xbox",
@@ -3265,7 +3734,13 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/aniimo/9pk8phlcqdf6",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "image": {
+      "url": "https://store-images.s-microsoft.com/image/apps.20974.14271146495264987.a6aae5b4-332e-4c45-a94d-ee68e5bf2f03.850698e7-ed97-4da1-86a5-973a551c06c9",
+      "width": 1440,
+      "height": 2160,
+      "source": "msstore"
+    }
   },
   {
     "slug": "enlisted",
@@ -3304,7 +3779,13 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/enlisted/9nhkl695m9f2",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "image": {
+      "url": "https://store-images.s-microsoft.com/image/apps.18393.13628462776883363.92972fdd-d8d6-426e-94a0-00cd18eb498d.ae04340c-0442-43e4-a0d3-3dd561e0203a",
+      "width": 1440,
+      "height": 2160,
+      "source": "msstore"
+    }
   },
   {
     "slug": "onimusha-way-of-the-sword-xbox",
@@ -3345,7 +3826,13 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/onimusha-way-of-the-sword/9pjmhtrc9wkb",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "image": {
+      "url": "https://store-images.s-microsoft.com/image/apps.47721.13631205803488136.949bebf7-db71-42b3-ad22-004e43af0613.d7aa1cad-9de0-44a4-9234-88e028baf62f",
+      "width": 1440,
+      "height": 2160,
+      "source": "msstore"
+    }
   },
   {
     "slug": "silent-hill-f",
@@ -3386,7 +3873,13 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/silent-hill-f/9n5nfrqv2hqq",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "image": {
+      "url": "https://store-images.s-microsoft.com/image/apps.36887.14030507256335121.0bde14a7-81a3-4061-9434-658489d3a45b.fa39bcb9-0c09-4a40-a9d6-44b6573d2771",
+      "width": 1440,
+      "height": 2160,
+      "source": "msstore"
+    }
   },
   {
     "slug": "dead-by-daylight",
@@ -3426,7 +3919,13 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/dead-by-daylight/c0n22p73qz60",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "image": {
+      "url": "https://store-images.s-microsoft.com/image/apps.57090.64366672042187759.cbefda5a-be6e-404b-9026-557d1b27e814.975f8da6-86b1-44f6-b167-632b7e56b869",
+      "width": 1440,
+      "height": 2160,
+      "source": "msstore"
+    }
   },
   {
     "slug": "pool-blitz",
@@ -3464,6 +3963,12 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/pool-blitz/9nx2fljq8qbn",
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-17",
+    "image": {
+      "url": "https://store-images.s-microsoft.com/image/apps.45809.14438434831273183.b4669c50-53c5-4e93-b3e7-5c2db013a7ae.62090cc8-8327-4e1a-9b96-deea56fe96de",
+      "width": 720,
+      "height": 1080,
+      "source": "msstore"
+    }
   }
 ]

@@ -3,6 +3,7 @@ import storeRaw from "@/data/psstore-th/games.json";
 import sonyRaw from "@/data/sony-store-th/discs.json";
 import { normalize } from "@/lib/games";
 import type { ThPrice } from "@/lib/editions";
+import { parseImage, type GameImage } from "@/lib/cover";
 
 /** One edition on the PlayStation Store Thailand (THB, digital). `price` is null when the store shows none. */
 export type PsEdition = { name: string; productId: string; platforms: string[]; price: ThPrice | null; psPlus: string[] };
@@ -12,6 +13,7 @@ export type PsStoreRecord = {
   checkedAt: string;
   priceCheckedAt?: string;
   conceptId: string | null;
+  image?: unknown; // cover of the main edition (validated with parseImage before use)
   editions: PsEdition[];
   status: string;
   note: string | null;
@@ -52,9 +54,11 @@ export type Ps5Game = {
   languagesRaw: string | null;
   sourceUrl: string;
   checkedAt: string;
+  image: GameImage | null; // PlayStation Store cover (allowlisted hotlink)
 };
 
-export const PS5_GAMES = raw as Ps5Game[];
+const PS_IMAGES = new Map((storeRaw as unknown as PsStoreRecord[]).map((r) => [r.slug, parseImage(r.image)]));
+export const PS5_GAMES = (raw as unknown as Omit<Ps5Game, "image">[]).map((g): Ps5Game => ({ ...g, image: PS_IMAGES.get(g.slug) ?? null }));
 export const PS_STORE_URL = "https://store.playstation.com/th-th/";
 export const SONY_STORE_URL = "https://store.sony.co.th/";
 

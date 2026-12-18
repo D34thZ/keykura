@@ -5,7 +5,8 @@ import { CountUp } from "@/components/CountUp";
 import { RailControls } from "@/components/RailControls";
 import { PLATFORMS, SOCIAL } from "@/data/site";
 import { EDITIONS, EDITIONS_COUNT, FORMATS, SOURCES, SPOTLIGHT, STATS } from "@/data/home";
-import { gameHref, slugForTitle } from "@/lib/catalog";
+import { GameCover } from "@/components/GameCover";
+import { gameHref, getEntry, imageOf, slugForTitle } from "@/lib/catalog";
 import { formatBaht } from "@/lib/money";
 import { SITE_URL, absoluteUrl } from "@/lib/site";
 import { alternatesFor, openGraphFor, formatDate, getDictionary, langOf, localeHref, type Locale } from "@/i18n";
@@ -148,9 +149,10 @@ function HomeContent({ lang }: { lang: Locale }) {
         <RailControls className={s.rail} label={h.spotlight.railLabel}>
           {SPOTLIGHT.map((g, i) => (
             <article key={g.title} className={`reveal ${s.gameCard}`} style={{ ["--i" as string]: i % 4 }}>
-              <div className={s.cover} aria-hidden="true" style={{ ["--h" as string]: (i * 47) % 360 }}>
-                <span>{g.title.split(" ").slice(0, 2).map((w) => w[0]).join("")}</span>
-              </div>
+              {(() => {
+                const entry = getEntry(slugForTitle(g.title) ?? "");
+                return <GameCover image={entry ? imageOf(entry) : null} title={g.title} lang={lang} index={i} ratio="4 / 3" />;
+              })()}
               <div className={s.gameBody}>
                 <h3>
                   {(() => {

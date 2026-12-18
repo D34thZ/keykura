@@ -6,6 +6,7 @@ import { createHash } from "node:crypto";
 import { mkdirSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
+import { makeImage, type GameImage } from "./lib/image-hosts.ts";
 
 type Format = "cartridge" | "digital";
 type GameRecord = {
@@ -15,10 +16,11 @@ type GameRecord = {
   releaseDateTh: string;
   formats: Format[];
   bundle: boolean;
+  image: GameImage | null; // cover from the lineup card itself (img-eshop.cdn.nintendo.net only)
   sourceUrl: string;
   checkedAt: string;
 };
-type RawCard = { label: string; title: string; date: string; publisher: string };
+type RawCard = { label: string; title: string; date: string; publisher: string; img: string; imgW: number; imgH: number };
 
 const BASE = "https://www.nintendo.com/th/games/switch2/lineup/index.html";
 const TARGETS = [
@@ -89,6 +91,10 @@ async function scrape(category: string): Promise<RawCard[]> {
         title: text(e, ".software-schedule-card-ttl__label"),
         date: text(e, ".software-schedule-card-desc__label.--date"),
         publisher: text(e, ".software-schedule-card-desc__label.--maker"),
+        // the <source> srcset is the card's full-size URL (no resize query); width/height are on the same tag
+        img: e.querySelector("picture source")?.getAttribute("srcset")?.trim().split(/\s+/)[0] ?? "",
+        imgW: Number(e.querySelector("picture source")?.getAttribute("width")),
+        imgH: Number(e.querySelector("picture source")?.getAttribute("height")),
       }));
     });
   } finally {
@@ -104,13 +110,14 @@ function merge(cards: RawCard[], sourceUrl: string, checkedAt: string): GameReco
     const releaseDateTh = parseThaiDate(c.date);
     const prev = byTitle.get(c.title);
     if (!prev) {
-      byTitle.set(c.title, { title: c.title, publisher: c.publisher, releaseDateTh, formats, bundle, sourceUrl, checkedAt });
+      byTitle.set(c.title, { title: c.title, publisher: c.publisher, releaseDateTh, formats, bundle, image: makeImage("nintendo", c.img, c.imgW, c.imgH), sourceUrl, checkedAt });
       continue;
     }
     prev.formats = [...new Set([...prev.formats, ...formats])].sort() as Format[];
     prev.bundle ||= bundle;
     if (releaseDateTh < prev.releaseDateTh) prev.releaseDateTh = releaseDateTh; // earliest release
     if (!prev.publisher) prev.publisher = c.publisher;
+    prev.image ??= makeImage("nintendo", c.img, c.imgW, c.imgH);
   }
   const used = new Set<string>();
   return [...byTitle.values()]
@@ -125,17 +132,22 @@ function merge(cards: RawCard[], sourceUrl: string, checkedAt: string): GameReco
 }
 
 async function main() {
+  // --limit N: dry run. Prints N sample titles (with their image) and writes nothing.
+  const li = process.argv.indexOf("--limit");
+  const limit = li >= 0 ? Number(process.argv[li + 1]) : Infinity;
+  if (!(limit > 0)) throw new Error("--limit needs a positive number");
   const checkedAt = new Date().toISOString().slice(0, 10);
-  mkdirSync(OUT_DIR, { recursive: true });
+  if (limit === Infinity) mkdirSync(OUT_DIR, { recursive: true });
   for (const { category, file } of TARGETS) {
     const sourceUrl = `${BASE}?category=${category}`;
     const cards = await scrape(category);
     const records = merge(cards, sourceUrl, checkedAt);
-    writeFileSync(join(OUT_DIR, file), JSON.stringify(records, null, 2) + "\n");
+    if (limit === Infinity) writeFileSync(join(OUT_DIR, file), JSON.stringify(records, null, 2) + "\n");
     const withCartridge = records.filter((r) => r.formats.includes("cartridge")).length;
     console.log(
-      `${file}: ${cards.length} cards -> ${records.length} unique titles, ${withCartridge} with a cartridge`,
+      `${file}: ${cards.length} cards -> ${records.length} unique titles, ${withCartridge} with a cartridge, ${records.filter((r) => r.image).length} with an image`,
     );
+    for (const r of records.slice(0, limit === Infinity ? 0 : limit)) console.log(`  ${r.slug}: ${r.image ? JSON.stringify(r.image) : "no image"}`);
   }
 }
 

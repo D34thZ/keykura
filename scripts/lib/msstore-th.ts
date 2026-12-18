@@ -1,6 +1,7 @@
 // Pure parsing helpers for the Microsoft Store Thailand importer (import-msstore-th). No network here, so they can be unit-tested.
 // The product page (microsoft.com/en-th/p/<slug>/<id> -> redirects to xbox.com/th-TH/games/store/...) embeds its data in
 // `window.__PRELOADED_STATE__`; we read core2.products.productSummaries[<ID>] instead of scraping text. THB only, never converted.
+import { makeImage, type GameImage } from "./image-hosts.ts";
 
 export type Price =
   | { kind: "free" }
@@ -22,6 +23,7 @@ export type Summary = {
   includedWithPassesProductIds?: string[] | null;
   preferredSkuId?: string | null;
   isBundle?: boolean | null;
+  images?: Record<string, unknown> | null;
   contentRating?: { boardName?: string; rating?: string; ratingAge?: number; descriptors?: string[]; disclaimers?: string[] } | null;
   languagesSupported?: Record<string, { areSubtitlesSupported?: boolean; isAudioSupported?: boolean; isInterfaceSupported?: boolean; languageDisplayName?: string }> | null;
   specificPrices?: { purchaseable?: SpecificPrice[] | null } | null;
@@ -181,3 +183,13 @@ export const meetsRating = (r: { stars: number | null; count: number | null }, m
 
 /** Cards on a list page: `data-bi-pid` + the product link. `rank` is the position in the list (1-based). */
 export type Card = { productId: string; slug: string; title: string; url: string; rank: number };
+
+// Cover preference: poster (2:3), then box art (square), then super hero art (wide). Size is what the page states.
+export function coverOf(s: Summary): GameImage | null {
+  for (const key of ["poster", "boxArt", "superHeroArt"]) {
+    const i = s.images?.[key] as { url?: string; width?: number; height?: number } | undefined;
+    const img = makeImage("msstore", i?.url, i?.width, i?.height);
+    if (img) return img;
+  }
+  return null;
+}

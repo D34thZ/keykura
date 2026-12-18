@@ -11,6 +11,7 @@ export type SlimGame = {
   t: string; // title
   p: AllPlatform;
   d: string; // release date YYYY-MM-DD ("" = unknown)
+  i?: string; // cover image URL (allowlisted store CDN; the source follows from the host) – omitted when none
   th: boolean; // Thai language confirmed in the platform's source (Switch 2 sources carry no language data -> false)
   pr: number | null;
   o?: number;
