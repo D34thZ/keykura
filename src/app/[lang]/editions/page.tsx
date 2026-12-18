@@ -3,6 +3,7 @@ import { Suspense } from "react";
 import { ListFallback } from "@/components/ListFallback";
 import { alternatesFor, openGraphFor, fill, formatDate, getDictionary, langOf, plain, type Locale } from "@/i18n";
 import { EDITIONS, ESHOP_TH_URL, TH_PRICE_CHECKED_AT, filterEditions, priceCounts } from "@/lib/editions";
+import { thaiMap } from "@/lib/nintendo-lang";
 import { EditionCard } from "./EditionCard";
 import { EditionsBrowser } from "./EditionsBrowser";
 import s from "../games/games.module.css";
@@ -16,11 +17,12 @@ export async function generateMetadata({ params }: PageProps<"/[lang]/editions">
 function StaticList({ lang }: { lang: Locale }) {
   const dict = getDictionary(lang);
   const all = filterEditions(EDITIONS, "", "all");
+  const thai = thaiMap(EDITIONS.map((e) => e.slug));
   return (
     <>
       <p className={s.count}>{fill(dict.list.count, { n: all.length })}</p>
       <ul className={s.grid}>
-        {all.map((e, i) => <EditionCard key={e.slug} edition={e} index={i} lang={lang} l={dict.list} t={plain(dict.editionsPage)} />)}
+        {all.map((e, i) => <EditionCard key={e.slug} edition={e} index={i} lang={lang} l={dict.list} t={plain(dict.editionsPage)} thai={thai[e.slug]} />)}
       </ul>
     </>
   );
@@ -49,7 +51,7 @@ function Content({ lang }: { lang: Locale }) {
         <p style={{ margin: "6px 0 0" }}>{t.how}</p>
       </div>
       <Suspense fallback={<ListFallback loading={dict.list.loading}><StaticList lang={lang} /></ListFallback>}>
-        <EditionsBrowser lang={lang} l={dict.list} t={plain(t)} />
+        <EditionsBrowser thai={thaiMap(EDITIONS.map((e) => e.slug))} lang={lang} l={dict.list} t={plain(t)} />
       </Suspense>
       <p className={s.source} style={{ marginTop: "24px" }}>{t.priceNote}</p>
     </section>

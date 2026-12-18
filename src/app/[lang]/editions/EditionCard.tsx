@@ -9,7 +9,7 @@ import { localeHref } from "@/i18n/config";
 import { GameCover } from "@/components/GameCover";
 import s from "../games/games.module.css";
 
-export function EditionCard({ edition, index, lang, l, t }: { edition: Edition; index: number; lang: Locale; l: Dictionary["list"]; t: Plain<Dictionary["editionsPage"]> }) {
+export function EditionCard({ edition, index, lang, l, t, thai }: { edition: Edition; index: number; lang: Locale; l: Dictionary["list"]; t: Plain<Dictionary["editionsPage"]>; thai?: "y" | "n" }) {
   return (
     <li className={s.card}>
       <GameCover image={edition.image} title={edition.title} lang={lang} index={index} />
@@ -21,6 +21,8 @@ export function EditionCard({ edition, index, lang, l, t }: { edition: Edition; 
         <div className={s.badges}>
           {hasBox(edition) && <span className="badge badge-warn">{l.editionBoxPending}</span>}
           {edition.formats.includes("digital") && <span className="badge">{l.download}</span>}
+          {thai === "y" && <span className="badge badge-ok">{l.thaiBadge}</span>}
+          {thai === "n" && <span className="badge">{l.noThaiBadge}</span>}
         </div>
       </div>
     </li>
