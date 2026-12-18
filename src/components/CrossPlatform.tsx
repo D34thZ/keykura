@@ -13,7 +13,7 @@ function ThaiCell({ e, t }: { e: PlatformEntry; t: T }) {
     return (
       <>
         <span className={v === true ? "badge badge-ok" : v === false ? "badge" : "badge badge-warn"}>{v === true ? t.thaiAny : v === false ? t.thaiNone : t.unconfirmed}</span>
-        {v !== null && <small className={s.note} style={{ display: "block" }}>{t.thaiNotSplit}</small>}
+        {v !== null && <small style={{ display: "block", fontSize: "0.85em" }}>{t.thaiNotSplit}</small>}
       </>
     );
   }
