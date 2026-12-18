@@ -4,7 +4,12 @@ import { EDITIONS, type ThPrice } from "@/lib/editions";
 import { PS5_GAMES, isOnSale as ps5OnSale, psPrice } from "@/lib/ps5";
 import { PC_GAMES, isOnSale as pcOnSale } from "@/lib/pc";
 import { XBOX_GROUPS, hasThai, isOnSale as xboxOnSale } from "@/lib/xbox";
+import { ntThai } from "@/lib/nintendo-lang";
 import type { SlimGame } from "./all-games-filter";
+import type { GameImage } from "./cover";
+
+/** `{ i: url }` only when there is an image, so the slim JSON does not grow for games without one. */
+const img = (x: GameImage | null): { i?: string } => (x ? { i: x.url } : {});
 
 function thb(p: ThPrice | null | undefined, onSale: boolean): Pick<SlimGame, "pr" | "o" | "x"> {
   if (!p) return { pr: null };
@@ -13,17 +18,17 @@ function thb(p: ThPrice | null | undefined, onSale: boolean): Pick<SlimGame, "pr
 }
 
 export const ALL_GAMES: SlimGame[] = [
-  ...GAMES.map((g): SlimGame => ({ s: g.slug, t: g.title, p: "switch2", d: g.releaseDateTh, th: false, ...thb(g.thPrice, switchOnSale(g)) })),
+  ...GAMES.map((g): SlimGame => ({ s: g.slug, t: g.title, p: "switch2", d: g.releaseDateTh, th: ntThai(g.slug) === true, ...img(g.image), ...thb(g.thPrice, switchOnSale(g)) })),
   ...EDITIONS.map((e): SlimGame => ({
-    s: e.slug, t: e.fullTitle, p: "edition", d: e.releaseDateTh, th: false,
+    s: e.slug, t: e.fullTitle, p: "edition", d: e.releaseDateTh, th: ntThai(e.slug) === true, ...img(e.image),
     ...thb(e.thPrice, e.thPrice?.kind === "paid" && (e.thPrice.discountPercent ?? 0) > 0),
   })),
   ...PS5_GAMES.map((g): SlimGame => ({
-    s: g.slug, t: g.title, p: "ps5", d: g.releaseDate, th: g.thai.text === true || g.thai.voice === true || g.thaiVersion,
+    s: g.slug, t: g.title, p: "ps5", d: g.releaseDate, th: g.thai.text === true || g.thai.voice === true || g.thaiVersion, ...img(g.image),
     ...thb(psPrice(g.slug)?.main?.price, ps5OnSale(g.slug)),
   })),
   ...PC_GAMES.map((g): SlimGame => ({
-    s: g.slug, t: g.title, p: "pc", d: g.releaseDate ?? "", th: g.thai.interface === true || g.thai.audio === true,
+    s: g.slug, t: g.title, p: "pc", d: g.releaseDate ?? "", th: g.thai.interface === true || g.thai.audio === true, ...img(g.image),
     ...(g.price == null
       ? { pr: null }
       : g.price.free
@@ -37,7 +42,7 @@ export const ALL_GAMES: SlimGame[] = [
     const g = x.main;
     const p = g.price;
     return {
-      s: g.slug, t: x.title, p: "xbox", d: g.releaseDate ?? "", th: hasThai(g),
+      s: g.slug, t: x.title, p: "xbox", d: g.releaseDate ?? "", th: hasThai(g), ...img(g.image),
       ...(p == null ? { pr: null } : p.kind === "free" ? { pr: 0 } : xboxOnSale(g) ? { pr: p.amount, o: p.regular!, x: p.discountPercent ?? 0 } : { pr: p.amount }),
     };
   }),

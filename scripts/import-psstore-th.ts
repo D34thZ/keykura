@@ -13,8 +13,9 @@ import { chromium, type Page } from "@playwright/test";
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
+import type { GameImage } from "./lib/image-hosts.ts";
 import { bangkokDate, normalizeName, UA } from "./lib/eshop-th.ts";
-import { fetchProducts, STORE, throttle, toEditions, type Edition, type GqlProduct, type Status } from "./lib/psstore-th.ts";
+import { coverOf, fetchProducts, STORE, throttle, toEditions, type Edition, type GqlProduct, type Status } from "./lib/psstore-th.ts";
 
 type GameRecord = {
   slug: string;
@@ -22,6 +23,7 @@ type GameRecord = {
   editions: Edition[];
   status: Status;
   note: string | null;
+  image: GameImage | null; // cover of the main edition (image.api.playstation.com only)
   sourceUrl: string;
   checkedAt: string;
   idMethod?: string; // kept out of the file; used for the console report
@@ -67,7 +69,7 @@ async function searchConcepts(page: Page, title: string): Promise<string[]> {
 async function importGame(page: Page, g: Game, checkedAt: string): Promise<GameRecord> {
   const base = { slug: g.slug, sourceUrl: g.sourceUrl, checkedAt };
   const miss = (status: Status, note: string, conceptId: string | null = null, idMethod?: string): GameRecord => ({
-    ...base, conceptId, editions: [], status, note, idMethod,
+    ...base, conceptId, editions: [], status, note, image: null, idMethod,
   });
 
   // 1) find the concept id
@@ -108,15 +110,16 @@ async function importGame(page: Page, g: Game, checkedAt: string): Promise<GameR
   if (!gql || gql.length === 0) return miss("not-found", "หน้าร้านไม่มีข้อมูลสินค้าของ concept นี้", conceptId, idMethod);
   const { editions, foreignCurrency } = toEditions(gql);
   const main = editions[0];
-  if (!main.platforms.includes("PS5")) return { ...base, conceptId, editions, status: "no-price", note: "ไม่มี edition ที่ลง PS5 ใน concept นี้", idMethod };
+  const image = coverOf(gql.find((p) => p.id === main.productId) ?? gql[0]);
+  if (!main.platforms.includes("PS5")) return { ...base, conceptId, editions, status: "no-price", note: "ไม่มี edition ที่ลง PS5 ใน concept นี้", image, idMethod };
   if (!main.price) {
     const status: Status = foreignCurrency ? "not-thb" : "no-price";
     const note = foreignCurrency ? `ราคาไม่ใช่บาท (${foreignCurrency}) จึงไม่เก็บ` : "ร้านไม่แสดงราคาซื้อขาดของ edition หลัก (มีแต่ trial/demo หรือราคาสมาชิก PS Plus – ไม่เดาเป็นราคาปกติ)";
-    return { ...base, conceptId, editions, status, note, idMethod };
+    return { ...base, conceptId, editions, status, note, image, idMethod };
   }
   const standardPs5 = gql.filter((p) => p.edition?.type === "STANDARD" && p.platforms?.includes("PS5")).length;
   const note = [pickNote, standardPs5 > 1 ? `มี Standard ที่ลง PS5 ${standardPs5} รายการ – ใช้ตัวแรกตามลำดับของร้านเป็นราคาหลัก` : null].filter(Boolean).join(" | ") || null;
-  return { ...base, conceptId, editions, status: "ok", note, idMethod };
+  return { ...base, conceptId, editions, status: "ok", note, image, idMethod };
 }
 
 async function main() {
@@ -175,7 +178,7 @@ async function main() {
     const m = r.editions[0];
     const p = m?.price;
     const price = !p ? "-" : p.kind === "free" ? "ฟรี" : p.regular ? `${p.amount} (ปกติ ${p.regular}, -${p.discountPercent}%)` : `${p.amount}`;
-    console.log([r.slug, r.conceptId ?? "-", m ? `${m.name} [${m.platforms.join("/")}]` : "-", price, m?.psPlus.join(",") || "-", r.status, r.idMethod ?? "-"].join(" | "));
+    console.log([r.slug, r.conceptId ?? "-", m ? `${m.name} [${m.platforms.join("/")}]` : "-", price, m?.psPlus.join(",") || "-", r.status, r.idMethod ?? "-", r.image?.url ?? "no image"].join(" | "));
     if (r.note) console.log(`    note: ${r.note}`);
   }
   const by = (s: Status) => results.filter((r) => r.status === s).length;

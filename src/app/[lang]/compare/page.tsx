@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { alternatesFor, openGraphFor, getDictionary, langOf } from "@/i18n";
 import { CROSS_GROUPS, cheapestSlugs } from "@/lib/cross-platform";
 import { normalize } from "@/lib/games";
+import { getEntry, imageOf } from "@/lib/catalog";
 import { CompareBrowser, type CompareRow } from "./CompareBrowser";
 import s from "../games/games.module.css";
 
@@ -21,6 +22,7 @@ export default async function Page({ params }: PageProps<"/[lang]/compare">) {
       key: g.key,
       title: g.title,
       search: normalize(g.title),
+      image: g.entries.map((e) => getEntry(e.slug)).map((x) => (x ? imageOf(x) : null)).find(Boolean)?.url,
       entries: g.entries.map((e) => ({ platform: e.platform, slug: e.slug, baht: e.baht, cheapest: cheap.has(e.slug) })),
     };
   });

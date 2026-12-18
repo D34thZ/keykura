@@ -55,7 +55,7 @@ function AboutContent({ lang }: { lang: Locale }) {
         <h2 id="sources">{a.sourcesTitle}</h2>
         <ul className={s.sources}>
           {Object.entries(SOURCES).map(([key, src]) => (
-            <li key={src.url}>
+            <li key={key}>
               <a href={src.url} target="_blank" rel="noopener">{t.sources[key as keyof typeof t.sources]}</a>
               <span>{a.lastChecked} <time dateTime={src.checked}>{formatDate(lang, src.checked)}</time></span>
             </li>
@@ -92,6 +92,20 @@ function AboutContent({ lang }: { lang: Locale }) {
         ) : (
           <p>{a.fbSearch}</p>
         )}
+      </section>
+
+      <section className={s.sec} id="covers" aria-labelledby="covers-h">
+        <h2 id="covers-h">{a.coversTitle}</h2>
+        <p>{a.covers}</p>
+        <p>
+          {a.coversRemove}
+          {hasFacebookPage && (
+            <>
+              {" "}
+              <a className={s.fb} href={SOCIAL.facebook} target="_blank" rel="noopener">{a.fbLink}</a>
+            </>
+          )}
+        </p>
       </section>
 
       <section className={s.sec} aria-labelledby="disclaimer">

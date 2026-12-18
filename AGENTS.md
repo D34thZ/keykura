@@ -55,8 +55,11 @@ Every fact must have a source. Users are Thai gamers of all ages, on phones up t
 4. **Design language.** Red `#E3262F` + white, lots of space, rounded cards (Apple calm × Nintendo friendly).
    Thai font: Anuphan. One idea per section. Fun = small touches (key glint, unlock pop), never clutter.
 5. **Accessibility.** Real headings in order, `alt` on images, labels on inputs, colour is never the only signal.
-6. **Legal/brand.** No Nintendo/Sony logos, box art or character art in our UI. Game names in text are fine.
-   Footer disclaimer stays on every page. Mascot "Kagi" and the k-key logo are ours.
+6. **Legal/brand.** No platform/publisher logos, and no character art we made ourselves. **Cover/product images that the
+   official store itself shows are allowed** (Nintendo, PlayStation Store/Sony, Steam, Microsoft Store): hotlink from that
+   store's CDN only (allowlist in `scripts/lib/image-hosts.ts`), never edit/crop their content, never keep copies in the repo,
+   and always show the credit "ภาพ: <store>" on every image. Owner approved 17 Dec 2026 (copyright risk accepted).
+   Game names in text are fine. Footer disclaimer stays on every page. Mascot "Kagi" and the k-key logo are ours.
 7. **Next.js version.** This project uses a recent Next.js; read `node_modules/next/dist/docs/` before using an API.
 
 ## PR checklist (copy into every PR)

@@ -1,5 +1,5 @@
 // Xbox games from the Microsoft Store Thailand (THB, public, no login).
-// Run: npm run import:msstore-th [-- --limit N] [-- --only slug,slug] [-- --depth N] [-- --keep-all]
+// Run: npm run import:msstore-th [-- --limit N] [-- --only slug,slug] [-- --depth N] [-- --out PATH]
 //   (needs `npx playwright install chromium` once)
 //
 // 1. Lists  https://www.microsoft.com/en-th/store/{top-paid,most-played,deals}/games/xbox?skipitems=N  (50 cards per page,
@@ -9,14 +9,17 @@
 //    instead of scraping text. Only the Game Pass plan names come from the rendered text ("รวมอยู่ใน <plan>").
 // 3. Filters: in the top 50 of "top paid" or "most played", type game (not DLC/add-on/app/demo/bundle), no adult-only/sexual
 //    content, and not rated below 3.5★ when at least 50 reviews back that score (owner, 17 Dec 2026). Low-rated games are
-//    dropped, or kept with status "below-rating" when --keep-all is given. The report always prints the rating distribution so the bar can be chosen from facts.
-// Output: src/data/msstore-th/xbox-games.json. With --limit/--only the result is merged into the existing file.
+//    not added (a game already in our file is never deleted: it stays with status "below-rating" and listing.meetsCriteria=false). The report always prints the rating distribution so the bar can be chosen from facts.
+// Output: src/data/msstore-th/xbox-games.json (or --out PATH). Always merged into the existing file; see scripts/lib/merge-catalog.ts.
 import { chromium, type Page } from "@playwright/test";
 import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { bangkokDate, sleep } from "./lib/eshop-th.ts";
+import type { GameImage } from "./lib/image-hosts.ts";
+import { formatSummary, loadRemoved, mergeCatalog, removedSlugs, type Incoming, type Listing } from "./lib/merge-catalog.ts";
 import {
+  coverOf,
   adultReason, gamePassNames, isFirstParty, meetsRating, notGameReason, platformsOf, preloadedState, priceOf, ratingOf,
   slugFromUrl, thaiOf, uniqueSlug, type Card, type Price, type Status, type Summary, type Thai,
 } from "./lib/msstore-th.ts";
@@ -44,12 +47,15 @@ type Record = {
   lists: { topPaidRank: number | null; mostPlayedRank: number | null; onDealsList: boolean };
   status: Status;
   note: string | null;
+  image: GameImage | null; // poster / box art from productSummaries (store-images.s-microsoft.com only)
   sourceUrl: string;
   checkedAt: string;
+  listing?: Listing;
 };
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const OUT_FILE = join(ROOT, "src", "data", "msstore-th", "xbox-games.json");
+const REMOVED_FILE = join(ROOT, "src", "data", "removed.json");
 const OTHER_DIRS = ["nintendo-th", "playstation-th", "steam-th"].map((d) => join(ROOT, "src", "data", d));
 
 let last = 0;
@@ -143,6 +149,7 @@ function buildRecord(c: Card, f: Fetched, lists: Record["lists"], slug: string, 
     lists,
     status,
     note: notes.join(" | ") || null,
+    image: coverOf(s),
     sourceUrl: f.finalUrl.split("?")[0],
     checkedAt,
   };
@@ -164,7 +171,7 @@ async function main() {
   const depth = Math.max(1, num("--depth", TOP_N));
   const minStars = MIN_STARS;
   const minReviews = MIN_REVIEWS_TO_JUDGE;
-  const keepAll = process.argv.includes("--keep-all");
+  const outFile = arg("--out") ?? OUT_FILE;
   const partial = only !== undefined || limit !== Infinity;
   const checkedAt = bangkokDate();
 
@@ -173,7 +180,8 @@ async function main() {
   const taken = takenSlugs();
 
   const browser = await chromium.launch(process.env.PW_CHROME ? { executablePath: process.env.PW_CHROME } : {});
-  const results: Record[] = [];
+  const incoming: Incoming<Record>[] = [];
+  const results: Record[] = []; // fresh records, for the report
   const rejected: { title: string; productId: string; why: string }[] = [];
   const seen: { stars: number | null; count: number | null }[] = []; // every real game that was read (rating distribution)
   let errors = 0;
@@ -218,8 +226,20 @@ async function main() {
     }
     todo = todo.slice(0, limit);
 
-    // 2) product pages
+    // 2) product pages. Games already in our file but outside today's lists are read too (inSource=false).
+    const inTodo = new Set(todo.map((e) => e.card.productId));
+    const inLists = new Set(cand.keys());
+    if (!partial) {
+      for (const o of old.values()) {
+        if (inTodo.has(o.productId)) continue;
+        const lists = { topPaidRank: null, mostPlayedRank: null, onDealsList: false };
+        const card: Card = { productId: o.productId, slug: o.slug, title: o.title, url: o.sourceUrl, rank: 0 };
+        todo.push({ card, lists: inLists.has(o.productId) ? cand.get(o.productId)!.lists : lists });
+      }
+    }
     for (const [i, { card, lists }] of todo.entries()) {
+      const prev = old.get(card.productId);
+      const inSource = inTodo.has(card.productId);
       try {
         const f = await readProduct(page, card.url, card.productId);
         if (!f) {
@@ -229,29 +249,29 @@ async function main() {
         }
         const s = f.summary;
         const bad = notGameReason(s);
-        if (bad) {
-          rejected.push({ title: s.title ?? card.title, productId: card.productId, why: `ไม่ใช่เกม (${bad})` });
-          continue;
-        }
         const adult = adultReason(s);
-        if (adult) {
-          rejected.push({ title: s.title ?? card.title, productId: card.productId, why: `adult/เนื้อหาทางเพศ (${adult})` });
+        if (!prev && (bad || adult)) {
+          rejected.push({ title: s.title ?? card.title, productId: card.productId, why: bad ? `ไม่ใช่เกม (${bad})` : `adult/เนื้อหาทางเพศ (${adult})` });
           continue;
         }
         const rating = ratingOf(s);
-        seen.push(rating);
+        if (!bad && !adult) seen.push(rating);
         // "not hated": drop only when enough Thai-store reviews exist to trust a low score
         const hated = rating.stars !== null && (rating.count ?? 0) >= MIN_REVIEWS_TO_JUDGE && rating.stars < MIN_STARS;
-        const pass = !hated;
-        if (!pass && !keepAll) {
+        const pass = !bad && !adult && !hated;
+        if (!prev && !pass) {
           rejected.push({ title: s.title ?? card.title, productId: card.productId, why: `คะแนนต่ำ (${rating.stars}★ จาก ${rating.count} รีวิว)` });
           continue;
         }
-        let slug = old.get(card.productId)?.slug ?? uniqueSlug(card.slug, taken);
+        // a game already in our file keeps its slug (URL); a new one gets a unique slug
+        let slug = prev?.slug ?? uniqueSlug(card.slug, taken);
         // two products can share one URL slug: the later one gets its productId appended (slugs must stay unique in our file)
         const clash = (x: string) => results.some((r) => r.slug === x) || [...old.values()].some((r) => r.slug === x && r.productId !== card.productId);
-        if (clash(slug)) slug = `${slug}-${card.productId.toLowerCase()}`;
-        results.push(buildRecord(card, f, lists, slug, checkedAt, pass ? "ok" : "below-rating"));
+        if (!prev && clash(slug)) slug = `${slug}-${card.productId.toLowerCase()}`;
+        const status: Status = bad ? "not-game" : adult ? "adult" : hated ? "below-rating" : "ok";
+        const rec = buildRecord(card, f, lists, slug, checkedAt, status);
+        results.push(rec);
+        incoming.push({ record: rec, inSource, meetsCriteria: pass });
       } catch (e) {
         errors++;
         console.warn(`error ${card.slug}: ${(e as Error).message} (keeps the old record, if any)`);
@@ -262,11 +282,25 @@ async function main() {
     await browser.close();
   }
 
-  // Merge with the old file: refreshed records replace old ones, the rest is kept. Order: by productId first seen, new last.
-  const fresh = new Map(results.map((r) => [r.productId, r]));
-  const out = [...[...old.values()].map((r) => fresh.get(r.productId) ?? r), ...results.filter((r) => !old.has(r.productId))];
-  mkdirSync(dirname(OUT_FILE), { recursive: true });
-  writeFileSync(OUT_FILE, JSON.stringify(out, null, 2) + "\n");
+  // Merge with the old file: nothing already in it is deleted (docs/data-policy.md). A partial run (--limit/--only) only
+  // judges the games it actually read; the others are left exactly as they were.
+  const removed = removedSlugs(loadRemoved(REMOVED_FILE));
+  const touched = new Set(incoming.map((i) => i.record.productId));
+  const oldList = [...old.values()];
+  const { records: merged, summary } = mergeCatalog<Record>({
+    old: partial ? oldList.filter((o) => touched.has(o.productId)) : oldList,
+    incoming,
+    keyOf: (r) => r.productId,
+    today: checkedAt,
+    removed,
+  });
+  const mergedByKey = new Map(merged.map((r) => [r.productId, r]));
+  const out = partial
+    ? [...oldList.filter((o) => !removed.has(o.slug)).map((o) => mergedByKey.get(o.productId) ?? o), ...merged.filter((r) => !old.has(r.productId))]
+    : merged;
+  mkdirSync(dirname(outFile), { recursive: true });
+  writeFileSync(outFile, JSON.stringify(out, null, 2) + "\n");
+  console.log(formatSummary("msstore-th", summary));
 
   // Report
   console.log("\ntitle | price | gamePass | thai (ui/audio/sub) | rating | firstParty | status | slug");
@@ -275,7 +309,7 @@ async function main() {
     const price = !p ? "-" : p.kind === "free" ? "ฟรี" : p.regular ? `${p.amount} (ปกติ ${p.regular}, -${p.discountPercent}%)` : `${p.amount}`;
     const t = r.thai;
     const thai = t.interface === null ? "ไม่มีตารางภาษา" : [t.interface, t.audio, t.subtitles].map((b) => (b ? "✓" : "✗")).join("/");
-    console.log([r.title, price, r.gamePass.join(",") || "-", thai, `${r.rating.stars ?? "-"}★ ${r.rating.count ?? 0}`, r.firstParty ? "ใช่" : "-", r.status, r.slug].join(" | "));
+    console.log([r.title, price, r.gamePass.join(",") || "-", thai, `${r.rating.stars ?? "-"}★ ${r.rating.count ?? 0}`, r.firstParty ? "ใช่" : "-", r.status, r.slug, r.image?.url ?? "no image"].join(" | "));
     if (r.note) console.log(`    note: ${r.note}`);
   }
   const reasons = new Map<string, number>();

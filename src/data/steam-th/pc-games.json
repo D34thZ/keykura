@@ -31,7 +31,13 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/570/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-18",
+    "image": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg?t=1796860592",
+      "width": null,
+      "height": null,
+      "source": "steam"
+    }
   },
   {
     "slug": "grand-theft-auto-v-enhanced",
@@ -69,7 +75,13 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/3240220/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-18",
+    "image": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg?t=1781187782",
+      "width": null,
+      "height": null,
+      "source": "steam"
+    }
   },
   {
     "slug": "resident-evil-requiem-pc",
@@ -107,7 +119,13 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/3764200/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-18",
+    "image": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg?t=1779840172",
+      "width": null,
+      "height": null,
+      "source": "steam"
+    }
   },
   {
     "slug": "counter-strike-2",
@@ -141,7 +159,13 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/730/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-18",
+    "image": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730/162664aa5da85f418105350c5d67ca565f6c3713/header.jpg?t=1793054556",
+      "width": null,
+      "height": null,
+      "source": "steam"
+    }
   },
   {
     "slug": "warframe-pc",
@@ -175,7 +199,13 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/230410/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-18",
+    "image": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/230410/5d14c0d5b8f09af3b7ee5f84aea51c1e0a357076/header.jpg?t=1796961151",
+      "width": null,
+      "height": null,
+      "source": "steam"
+    }
   },
   {
     "slug": "palworld-pc",
@@ -213,7 +243,13 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/1623730/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-18",
+    "image": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/191f80e09e0374234a87a87a6a258f7f9a7c1eeb/header_alt_assets_4.jpg?t=1797307552",
+      "width": null,
+      "height": null,
+      "source": "steam"
+    }
   },
   {
     "slug": "resident-evil-4",
@@ -251,7 +287,13 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/2050650/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-18",
+    "image": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2050650/header.jpg?t=1772502922",
+      "width": null,
+      "height": null,
+      "source": "steam"
+    }
   },
   {
     "slug": "project-zomboid",
@@ -289,7 +331,13 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/108600/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-18",
+    "image": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108600/header.jpg?t=1794338497",
+      "width": null,
+      "height": null,
+      "source": "steam"
+    }
   },
   {
     "slug": "where-winds-meet-pc",
@@ -323,7 +371,13 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/3564740/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-18",
+    "image": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3564740/0247f0fd5d9007ac397fbed65c62f6ed14e0341f/header_alt_assets_11.jpg?t=1794552485",
+      "width": null,
+      "height": null,
+      "source": "steam"
+    }
   },
   {
     "slug": "monster-hunter-world",
@@ -361,7 +415,13 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/582010/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-18",
+    "image": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/582010/header.jpg?t=1791439347",
+      "width": null,
+      "height": null,
+      "source": "steam"
+    }
   },
   {
     "slug": "once-human",
@@ -396,7 +456,13 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/2139460/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-18",
+    "image": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2139460/8af850ebf637ea738add68231db67ce451b1fadf/header.jpg?t=1797302355",
+      "width": null,
+      "height": null,
+      "source": "steam"
+    }
   },
   {
     "slug": "astroneer",
@@ -434,7 +500,13 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/361420/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-18",
+    "image": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/361420/9a8a3fd6647673e32beed65fb82347d195598712/header_alt_assets_0.jpg?t=1797445319",
+      "width": null,
+      "height": null,
+      "source": "steam"
+    }
   },
   {
     "slug": "mount-and-blade-ii-bannerlord",
@@ -472,7 +544,13 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/261550/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-18",
+    "image": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/261550/header.jpg?t=1797001968",
+      "width": null,
+      "height": null,
+      "source": "steam"
+    }
   },
   {
     "slug": "tom-clancys-rainbow-six-siege",
@@ -506,7 +584,13 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/359550/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-18",
+    "image": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/359550/f9fa77ab29e5e5b1f034ef5ab74858cdfba05e00/header_alt_assets_30.jpg?t=1797341176",
+      "width": null,
+      "height": null,
+      "source": "steam"
+    }
   },
   {
     "slug": "rust",
@@ -544,7 +628,13 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/252490/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-18",
+    "image": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252490/header.jpg?t=1781536981",
+      "width": null,
+      "height": null,
+      "source": "steam"
+    }
   },
   {
     "slug": "red-dead-redemption-2",
@@ -582,7 +672,13 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/1174180/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-18",
+    "image": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/header.jpg?t=1759502961",
+      "width": null,
+      "height": null,
+      "source": "steam"
+    }
   },
   {
     "slug": "crimson-desert-enhanced",
@@ -620,7 +716,13 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/3321460/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-18",
+    "image": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/236f3814be7a97d86831800691b6096d449222a8/header.jpg?t=1795743151",
+      "width": null,
+      "height": null,
+      "source": "steam"
+    }
   },
   {
     "slug": "phasmophobia",
@@ -658,7 +760,13 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/739630/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-18",
+    "image": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/b43d958e243f086ae7c1903d17e30cc9edd0baaa/header_alt_assets_15.jpg?t=1796737201",
+      "width": null,
+      "height": null,
+      "source": "steam"
+    }
   },
   {
     "slug": "assassins-creed-odyssey",
@@ -702,7 +810,13 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/812140/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-18",
+    "image": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/812140/header.jpg?t=1793886405",
+      "width": null,
+      "height": null,
+      "source": "steam"
+    }
   },
   {
     "slug": "ark-survival-evolved",
@@ -744,7 +858,13 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/346110/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-18",
+    "image": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/346110/header.jpg?t=1793226330",
+      "width": null,
+      "height": null,
+      "source": "steam"
+    }
   },
   {
     "slug": "r-e-p-o",
@@ -782,7 +902,13 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/3241660/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-18",
+    "image": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3241660/62177765c05399116f0453fe1177b00ceed698c4/header_alt_assets_3.jpg?t=1796910897",
+      "width": null,
+      "height": null,
+      "source": "steam"
+    }
   },
   {
     "slug": "resident-evil-2",
@@ -820,7 +946,13 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/883710/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-18",
+    "image": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/883710/header.jpg?t=1779433152",
+      "width": null,
+      "height": null,
+      "source": "steam"
+    }
   },
   {
     "slug": "hollow-knight-silksong",
@@ -858,7 +990,13 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/1030300/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-18",
+    "image": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/825cc71ed73a41c2c172be2ed8c4d970838a4720/header.jpg?t=1797001238",
+      "width": null,
+      "height": null,
+      "source": "steam"
+    }
   },
   {
     "slug": "limbus-company",
@@ -892,7 +1030,13 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/1973530/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-18",
+    "image": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1973530/header.jpg?t=1796719596",
+      "width": null,
+      "height": null,
+      "source": "steam"
+    }
   },
   {
     "slug": "dying-light",
@@ -930,7 +1074,13 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/239140/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-18",
+    "image": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239140/9d1b810b85ae46a0acbdfddf583ccbb81271183e/header.jpg?t=1793627304",
+      "width": null,
+      "height": null,
+      "source": "steam"
+    }
   },
   {
     "slug": "team-fortress-2",
@@ -964,7 +1114,13 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/440/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-18",
+    "image": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/header.jpg?t=1757348372",
+      "width": null,
+      "height": null,
+      "source": "steam"
+    }
   },
   {
     "slug": "black-myth-wukong",
@@ -1002,7 +1158,13 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/2358720/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-18",
+    "image": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2358720/header.jpg?t=1760601605",
+      "width": null,
+      "height": null,
+      "source": "steam"
+    }
   },
   {
     "slug": "the-sims-4",
@@ -1036,7 +1198,13 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/1222670/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-18",
+    "image": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222670/header.jpg?t=1796320862",
+      "width": null,
+      "height": null,
+      "source": "steam"
+    }
   },
   {
     "slug": "warhammer-40-000-space-marine-2",
@@ -1074,7 +1242,13 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/2183900/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-18",
+    "image": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2183900/header.jpg?t=1796377677",
+      "width": null,
+      "height": null,
+      "source": "steam"
+    }
   },
   {
     "slug": "terraria",
@@ -1112,7 +1286,13 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/105600/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-18",
+    "image": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/105600/header.jpg?t=1792530636",
+      "width": null,
+      "height": null,
+      "source": "steam"
+    }
   },
   {
     "slug": "arc-raiders",
@@ -1150,7 +1330,13 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/1808500/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-18",
+    "image": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1808500/11ddff01a57313a3cc3fa0b74dc78a13b3a3fce1/header_alt_assets_11.jpg?t=1796894673",
+      "width": null,
+      "height": null,
+      "source": "steam"
+    }
   },
   {
     "slug": "hollow-knight",
@@ -1188,7 +1374,8 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/367520/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-18",
+    "image": null
   },
   {
     "slug": "stardew-valley",
@@ -1226,7 +1413,13 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/413150/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-18",
+    "image": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/413150/header.jpg?t=1786554168",
+      "width": null,
+      "height": null,
+      "source": "steam"
+    }
   },
   {
     "slug": "cyberpunk-2077",
@@ -1264,7 +1457,8 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/1091500/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-18",
+    "image": null
   },
   {
     "slug": "clair-obscur-expedition-33",
@@ -1302,7 +1496,13 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/1903340/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-18",
+    "image": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1903340/be3305b02d4db0dffa3458537118423bf2792d7e/header.jpg?t=1794930905",
+      "width": null,
+      "height": null,
+      "source": "steam"
+    }
   },
   {
     "slug": "rimworld",
@@ -1340,7 +1540,8 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/294100/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-18",
+    "image": null
   },
   {
     "slug": "undertale",
@@ -1378,7 +1579,13 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/391540/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-18",
+    "image": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/391540/header.jpg?t=1757349115",
+      "width": null,
+      "height": null,
+      "source": "steam"
+    }
   },
   {
     "slug": "enshrouded",
@@ -1416,7 +1623,13 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/1203620/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-18",
+    "image": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1203620/731368301f231d622bd0b1e34afd2afcd86a1dcf/header.jpg?t=1797346238",
+      "width": null,
+      "height": null,
+      "source": "steam"
+    }
   },
   {
     "slug": "euro-truck-simulator-2",
@@ -1454,7 +1667,13 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/227300/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-18",
+    "image": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/227300/9a81dc3126c56637297b654f9dcac057cfd79b77/header.jpg?t=1797325380",
+      "width": null,
+      "height": null,
+      "source": "steam"
+    }
   },
   {
     "slug": "peak-pc",
@@ -1493,7 +1712,13 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/3527290/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-18",
+    "image": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3527290/31bac6b2eccf09b368f5e95ce510bae2baf3cfcd/header.jpg?t=1797261619",
+      "width": null,
+      "height": null,
+      "source": "steam"
+    }
   },
   {
     "slug": "dispatch",
@@ -1531,7 +1756,13 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/2592160/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-18",
+    "image": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2592160/header.jpg?t=1796288533",
+      "width": null,
+      "height": null,
+      "source": "steam"
+    }
   },
   {
     "slug": "elden-ring-nightreign",
@@ -1570,7 +1801,13 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/2622380/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-18",
+    "image": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2622380/header.jpg?t=1791488960",
+      "width": null,
+      "height": null,
+      "source": "steam"
+    }
   },
   {
     "slug": "beamng-drive-pc",
@@ -1608,7 +1845,8 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/284160/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-18",
+    "image": null
   },
   {
     "slug": "cities-skylines",
@@ -1646,7 +1884,13 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/255710/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-18",
+    "image": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/255710/header.jpg?t=1796738892",
+      "width": null,
+      "height": null,
+      "source": "steam"
+    }
   },
   {
     "slug": "slay-the-spire-2",
@@ -1684,7 +1928,13 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/2868840/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-18",
+    "image": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/b0958d387dc366211e0f353443710cfcf9fdb020/header.jpg?t=1787169309",
+      "width": null,
+      "height": null,
+      "source": "steam"
+    }
   },
   {
     "slug": "7-days-to-die",
@@ -1722,7 +1972,13 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/251570/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-18",
+    "image": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/251570/header.jpg?t=1796335623",
+      "width": null,
+      "height": null,
+      "source": "steam"
+    }
   },
   {
     "slug": "raft",
@@ -1760,7 +2016,13 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/648800/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-18",
+    "image": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/648800/header.jpg?t=1727184011",
+      "width": null,
+      "height": null,
+      "source": "steam"
+    }
   },
   {
     "slug": "crusader-kings-iii",
@@ -1798,7 +2060,13 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/1158310/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-18",
+    "image": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1158310/8a7e814d13f8e73c0d40471f585ece908f9be282/header.jpg?t=1796026637",
+      "width": null,
+      "height": null,
+      "source": "steam"
+    }
   },
   {
     "slug": "star-wars-the-old-republic",
@@ -1832,7 +2100,8 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/1286830/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-18",
+    "image": null
   },
   {
     "slug": "no-mans-sky-pc",
@@ -1870,7 +2139,13 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/275850/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-18",
+    "image": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/275850/84d0df065c36eb8ded7bdf0d8fccd19d43b6c005/header.jpg?t=1795617043",
+      "width": null,
+      "height": null,
+      "source": "steam"
+    }
   },
   {
     "slug": "schedule-i",
@@ -1908,7 +2183,8 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/3164500/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-18",
+    "image": null
   },
   {
     "slug": "dave-the-diver",
@@ -1946,7 +2222,13 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/1868140/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-18",
+    "image": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1868140/81bdb3bce15d27ca1b4554a642d91096e89be229/header.jpg?t=1791478061",
+      "width": null,
+      "height": null,
+      "source": "steam"
+    }
   },
   {
     "slug": "teardown",
@@ -1984,7 +2266,13 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/1167630/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-18",
+    "image": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1167630/38bac946654a2cc775607518fb5c8e4e0a0f9a87/header.jpg?t=1797496681",
+      "width": null,
+      "height": null,
+      "source": "steam"
+    }
   },
   {
     "slug": "assetto-corsa",
@@ -2022,7 +2310,8 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/244210/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-18",
+    "image": null
   },
   {
     "slug": "sea-of-thieves-2026-edition",
@@ -2060,7 +2349,13 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/1172620/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-18",
+    "image": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172620/579c6d544424019a032f4add98e8f923925c1cef/header.jpg?t=1793617680",
+      "width": null,
+      "height": null,
+      "source": "steam"
+    }
   },
   {
     "slug": "satisfactory",
@@ -2098,7 +2393,8 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/526870/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-18",
+    "image": null
   },
   {
     "slug": "garrys-mod",
@@ -2136,7 +2432,13 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/4000/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-18",
+    "image": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4000/header.jpg?t=1796661749",
+      "width": null,
+      "height": null,
+      "source": "steam"
+    }
   },
   {
     "slug": "subnautica-2",
@@ -2175,7 +2477,8 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/1962700/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-18",
+    "image": null
   },
   {
     "slug": "the-finals",
@@ -2209,7 +2512,13 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/2073850/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-18",
+    "image": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2073850/4b0efa1275c8cedc030209eb174af726a5ca1776/header.jpg?t=1796896659",
+      "width": null,
+      "height": null,
+      "source": "steam"
+    }
   },
   {
     "slug": "hearts-of-iron-iv",
@@ -2247,7 +2556,8 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/394360/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-18",
+    "image": null
   },
   {
     "slug": "aimlabs",
@@ -2281,7 +2591,13 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/714010/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-18",
+    "image": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/714010/d5e9221e92990e5736994f070ffcd7c4e3af9345/header.jpg?t=1796842117",
+      "width": null,
+      "height": null,
+      "source": "steam"
+    }
   },
   {
     "slug": "bloons-td-6",
@@ -2319,7 +2635,13 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/960090/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-18",
+    "image": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/960090/header.jpg?t=1782123772",
+      "width": null,
+      "height": null,
+      "source": "steam"
+    }
   },
   {
     "slug": "elden-ring",
@@ -2358,7 +2680,13 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/1245620/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-18",
+    "image": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/header.jpg?t=1790290043",
+      "width": null,
+      "height": null,
+      "source": "steam"
+    }
   },
   {
     "slug": "factorio",
@@ -2396,7 +2724,13 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/427520/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-18",
+    "image": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/427520/ab9a2df0a77caebde20dc45adc021de8cdcf7cc5/header.jpg?t=1792752343",
+      "width": null,
+      "height": null,
+      "source": "steam"
+    }
   },
   {
     "slug": "insurgency-sandstorm",
@@ -2434,7 +2768,13 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/581320/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-18",
+    "image": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/581320/5cea6f39f733394deda9f85e36722d4ca5e3db5f/header.jpg?t=1791994390",
+      "width": null,
+      "height": null,
+      "source": "steam"
+    }
   },
   {
     "slug": "left-4-dead-2",
@@ -2472,7 +2812,13 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/550/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-18",
+    "image": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/550/header.jpg?t=1772742214",
+      "width": null,
+      "height": null,
+      "source": "steam"
+    }
   },
   {
     "slug": "megabonk",
@@ -2510,7 +2856,13 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/3405340/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-18",
+    "image": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3405340/d06cb39a82a703e42541085fc61b42d80904b3f8/header.jpg?t=1760445338",
+      "width": null,
+      "height": null,
+      "source": "steam"
+    }
   },
   {
     "slug": "path-of-exile",
@@ -2544,7 +2896,13 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/238960/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-18",
+    "image": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/238960/19a8acaddb5659ef3c1c91e5d6beb89abf10718d/header.jpg?t=1794430224",
+      "width": null,
+      "height": null,
+      "source": "steam"
+    }
   },
   {
     "slug": "portal",
@@ -2582,7 +2940,8 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/400/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-18",
+    "image": null
   },
   {
     "slug": "slay-the-spire",
@@ -2620,6 +2979,12 @@
     },
     "sourceUrl": "https://store.steampowered.com/app/646570/",
     "checkedAt": "2026-12-15T13:48:54.039Z",
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-18",
+    "image": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/646570/header.jpg?t=1774015376",
+      "width": null,
+      "height": null,
+      "source": "steam"
+    }
   }
 ]

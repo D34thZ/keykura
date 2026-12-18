@@ -1,11 +1,14 @@
 // Copies the official Nintendo Thailand Switch 2 lists into JSON files.
 // Run: npm run import:nintendo-th   (needs `npx playwright install chromium` once)
 // Only what the page shows is stored: no genre, Thai-language support or prices.
+// Games already in the files are never deleted (docs/data-policy.md): one that left the lineup stays with listing.inSource=false.
 import { chromium } from "@playwright/test";
 import { createHash } from "node:crypto";
-import { mkdirSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
+import { makeImage, type GameImage } from "./lib/image-hosts.ts";
+import { formatSummary, loadRemoved, mergeCatalog, removedSlugs, type Incoming, type Listing } from "./lib/merge-catalog.ts";
 
 type Format = "cartridge" | "digital";
 type GameRecord = {
@@ -15,10 +18,12 @@ type GameRecord = {
   releaseDateTh: string;
   formats: Format[];
   bundle: boolean;
+  image: GameImage | null; // cover from the lineup card itself (img-eshop.cdn.nintendo.net only)
   sourceUrl: string;
   checkedAt: string;
+  listing?: Listing;
 };
-type RawCard = { label: string; title: string; date: string; publisher: string };
+type RawCard = { label: string; title: string; date: string; publisher: string; img: string; imgW: number; imgH: number };
 
 const BASE = "https://www.nintendo.com/th/games/switch2/lineup/index.html";
 const TARGETS = [
@@ -26,6 +31,8 @@ const TARGETS = [
   { category: "edition", file: "switch2-editions.json" },
 ];
 const OUT_DIR = join(dirname(fileURLToPath(import.meta.url)), "..", "src", "data", "nintendo-th");
+
+const REMOVED_FILE = join(OUT_DIR, "..", "removed.json");
 
 const MONTHS: Record<string, number> = {
   มกราคม: 1, กุมภาพันธ์: 2, มีนาคม: 3, เมษายน: 4, พฤษภาคม: 5, มิถุนายน: 6,
@@ -89,6 +96,10 @@ async function scrape(category: string): Promise<RawCard[]> {
         title: text(e, ".software-schedule-card-ttl__label"),
         date: text(e, ".software-schedule-card-desc__label.--date"),
         publisher: text(e, ".software-schedule-card-desc__label.--maker"),
+        // the <source> srcset is the card's full-size URL (no resize query); width/height are on the same tag
+        img: e.querySelector("picture source")?.getAttribute("srcset")?.trim().split(/\s+/)[0] ?? "",
+        imgW: Number(e.querySelector("picture source")?.getAttribute("width")),
+        imgH: Number(e.querySelector("picture source")?.getAttribute("height")),
       }));
     });
   } finally {
@@ -96,7 +107,7 @@ async function scrape(category: string): Promise<RawCard[]> {
   }
 }
 
-function merge(cards: RawCard[], sourceUrl: string, checkedAt: string): GameRecord[] {
+function mergeCards(cards: RawCard[], sourceUrl: string, checkedAt: string): Omit<GameRecord, "slug">[] {
   const byTitle = new Map<string, Omit<GameRecord, "slug">>();
   for (const c of cards) {
     if (!c.title || !c.date) throw new Error(`Card missing title/date: ${JSON.stringify(c)}`);
@@ -104,38 +115,60 @@ function merge(cards: RawCard[], sourceUrl: string, checkedAt: string): GameReco
     const releaseDateTh = parseThaiDate(c.date);
     const prev = byTitle.get(c.title);
     if (!prev) {
-      byTitle.set(c.title, { title: c.title, publisher: c.publisher, releaseDateTh, formats, bundle, sourceUrl, checkedAt });
+      byTitle.set(c.title, { title: c.title, publisher: c.publisher, releaseDateTh, formats, bundle, image: makeImage("nintendo", c.img, c.imgW, c.imgH), sourceUrl, checkedAt });
       continue;
     }
     prev.formats = [...new Set([...prev.formats, ...formats])].sort() as Format[];
     prev.bundle ||= bundle;
     if (releaseDateTh < prev.releaseDateTh) prev.releaseDateTh = releaseDateTh; // earliest release
     if (!prev.publisher) prev.publisher = c.publisher;
+    prev.image ??= makeImage("nintendo", c.img, c.imgW, c.imgH);
   }
-  const used = new Set<string>();
-  return [...byTitle.values()]
-    .sort((a, b) => a.releaseDateTh.localeCompare(b.releaseDateTh) || a.title.localeCompare(b.title))
-    .map((r) => {
-      const base = slugify(r.title);
-      let slug = base;
-      for (let n = 2; used.has(slug); n++) slug = `${base}-${n}`;
-      used.add(slug);
-      return { slug, ...r };
-    });
+  return [...byTitle.values()].sort((a, b) => a.releaseDateTh.localeCompare(b.releaseDateTh) || a.title.localeCompare(b.title));
 }
 
 async function main() {
+  // --limit N: dry run. Prints N sample titles (with their image) and writes nothing.
+  const li = process.argv.indexOf("--limit");
+  const limit = li >= 0 ? Number(process.argv[li + 1]) : Infinity;
+  if (!(limit > 0)) throw new Error("--limit needs a positive number");
   const checkedAt = new Date().toISOString().slice(0, 10);
-  mkdirSync(OUT_DIR, { recursive: true });
+  if (limit === Infinity) mkdirSync(OUT_DIR, { recursive: true });
+  const removed = removedSlugs(loadRemoved(REMOVED_FILE));
   for (const { category, file } of TARGETS) {
     const sourceUrl = `${BASE}?category=${category}`;
     const cards = await scrape(category);
-    const records = merge(cards, sourceUrl, checkedAt);
-    writeFileSync(join(OUT_DIR, file), JSON.stringify(records, null, 2) + "\n");
+    const fresh = mergeCards(cards, sourceUrl, checkedAt);
+    const path = join(OUT_DIR, file);
+    const old: GameRecord[] = existsSync(path) ? (JSON.parse(readFileSync(path, "utf8")) as GameRecord[]) : [];
+    const oldTitles = new Set(old.map((r) => r.title));
+    const used = new Set(old.map((r) => r.slug));
+    // Old games keep their slug (URL). A new title gets a unique one; every card on the lineup page meets the owner's rule.
+    const incoming: Incoming<GameRecord>[] = fresh.map((r) => {
+      const base = slugify(r.title);
+      let slug = base;
+      if (!oldTitles.has(r.title)) {
+        for (let n = 2; used.has(slug); n++) slug = `${base}-${n}`;
+        used.add(slug);
+      }
+      return { record: { slug, ...r }, inSource: true, meetsCriteria: true };
+    });
+    const { records, summary } = mergeCatalog<GameRecord>({
+      old,
+      incoming,
+      keyOf: (r) => r.title,
+      today: checkedAt,
+      removed,
+      combine: (o, f) => ({ ...o, ...f, image: f.image ?? o.image ?? null }),
+    });
+    records.sort((a, b) => a.releaseDateTh.localeCompare(b.releaseDateTh) || a.title.localeCompare(b.title));
+    if (limit === Infinity) writeFileSync(path, JSON.stringify(records, null, 2) + "\n");
     const withCartridge = records.filter((r) => r.formats.includes("cartridge")).length;
     console.log(
-      `${file}: ${cards.length} cards -> ${records.length} unique titles, ${withCartridge} with a cartridge`,
+      `${file}: ${cards.length} cards -> ${records.length} unique titles, ${withCartridge} with a cartridge, ${records.filter((r) => r.image).length} with an image`,
     );
+    console.log(formatSummary(file, summary));
+    for (const r of records.slice(0, limit === Infinity ? 0 : limit)) console.log(`  ${r.slug}: ${r.image ? JSON.stringify(r.image) : "no image"}`);
   }
 }
 

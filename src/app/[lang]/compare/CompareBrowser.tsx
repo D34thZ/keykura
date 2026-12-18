@@ -5,12 +5,15 @@ import { useState } from "react";
 import { fill } from "@/i18n/format";
 import { localeHref, type Locale } from "@/i18n/config";
 import { formatBaht } from "@/lib/money";
+import { GameCover } from "@/components/GameCover";
+import { imageFromUrl } from "@/lib/cover";
 import s from "../games/games.module.css";
 
 export type CompareRow = {
   key: string;
   title: string;
   search: string; // normalized title
+  image?: string; // cover URL of the first platform entry that has one (allowlisted store CDN)
   entries: { platform: "switch2" | "ps5" | "pc" | "xbox"; slug: string; baht: number | null; cheapest: boolean }[];
 };
 
@@ -39,8 +42,9 @@ export function CompareBrowser({ lang, rows, labels: t }: { lang: Locale; rows: 
       <p className={s.count} aria-live="polite" role="status">{fill(t.count, { n: shown.length })}</p>
       {shown.length ? (
         <ul className={s.crossList}>
-          {shown.map((r) => (
+          {shown.map((r, i) => (
             <li key={r.key} className={s.crossCard} data-testid="compare-row">
+              <div className={s.crossCover}><GameCover image={imageFromUrl(r.image)} title={r.title} lang={lang} index={i} /></div>
               <h2>{r.title}</h2>
               <ul>
                 {r.entries.map((e) => (

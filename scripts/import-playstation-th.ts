@@ -1,12 +1,14 @@
 // Copies PS5 game facts from the official PlayStation Thailand pages into JSON.
 // Run: npm run import:playstation-th [-- --limit N]   (needs `npx playwright install chromium` once)
 // Only what the page states is stored; missing = null. No disc/digital format and no prices
-// (the pages do not state them per game). --limit N fetches only the first N games (for tests).
+// (the pages do not state them per game). --limit N fetches only the first N games (for tests; only those are merged).
+// --out PATH writes there instead of src/data. Games already in the file are never deleted (docs/data-policy.md).
 import { chromium, type Page } from "@playwright/test";
 import { createHash } from "node:crypto";
 import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
+import { formatSummary, loadRemoved, mergeCatalog, removedSlugs, type Incoming, type Listing } from "./lib/merge-catalog.ts";
 
 type GameRecord = {
   slug: string;
@@ -20,6 +22,7 @@ type GameRecord = {
   languagesRaw: string | null;
   sourceUrl: string;
   checkedAt: string;
+  listing?: Listing;
 };
 type RawPage = {
   title: string;
@@ -35,6 +38,7 @@ const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const LIST_URL = "https://www.playstation.com/th-th/ps5/games/";
 const ORIGIN = "https://www.playstation.com";
 const OUT_FILE = join(ROOT, "src", "data", "playstation-th", "ps5-games.json");
+const REMOVED_FILE = join(ROOT, "src", "data", "removed.json");
 const DELAY_MS = 1100; // >= 1 second between requests
 const UA = "Keykura-importer/1.0 (+https://github.com/D34thZ/keykura; Thai game-info site)";
 
@@ -192,25 +196,37 @@ async function main() {
   if (!(limit > 0)) throw new Error("--limit needs a positive number");
   const checkedAt = new Date().toISOString().slice(0, 10);
 
+  const oi = process.argv.indexOf("--out");
+  const outFile = oi >= 0 ? process.argv[oi + 1] : OUT_FILE;
+  if (!outFile) throw new Error("--out needs a path");
+  const old: GameRecord[] = existsSync(OUT_FILE) ? (JSON.parse(readFileSync(OUT_FILE, "utf8")) as GameRecord[]) : [];
+  const oldByUrl = new Map(old.map((r) => [r.sourceUrl, r]));
+  const removed = removedSlugs(loadRemoved(REMOVED_FILE));
+
   const browser = await chromium.launch(process.env.PW_CHROME ? { executablePath: process.env.PW_CHROME } : {});
-  const records: Omit<GameRecord, "slug">[] = [];
+  const records: { rec: Omit<GameRecord, "slug">; inSource: boolean }[] = [];
   let skipped = 0;
+  let processed = 0;
   try {
     const ctx = await browser.newContext({ userAgent: UA, locale: "th-TH" });
     const page = await ctx.newPage();
     const links = await collectLinks(page, limit);
     console.log(`found ${links.length} links on the list page`);
-    const todo = links.slice(0, limit);
-    for (const [i, s] of todo.entries()) {
+    const urlOf = (s: string) => `${ORIGIN}/th-th/games/${s}/`;
+    const inList = new Set(links.map(urlOf));
+    const todo = links.slice(0, limit).map((s) => ({ url: urlOf(s), inSource: true }));
+    // Games already in our file but gone from the list: still read their page (inSource=false). Not on partial runs.
+    if (limit === Infinity) for (const o of old) if (!inList.has(o.sourceUrl)) todo.push({ url: o.sourceUrl, inSource: false });
+    for (const [i, { url, inSource }] of todo.entries()) {
       await sleep(DELAY_MS);
-      const url = `${ORIGIN}/th-th/games/${s}/`;
+      processed++;
       try {
         const rec = toRecord(await scrapeGame(page, url), url, checkedAt);
-        if (rec) records.push(rec);
+        if (rec) records.push({ rec, inSource });
         else skipped++;
       } catch (e) {
         skipped++;
-        console.warn(`skip ${url}: ${(e as Error).message}`);
+        console.warn(`skip ${url}: ${(e as Error).message}${oldByUrl.has(url) ? " (old record kept)" : ""}`);
       }
       if ((i + 1) % 25 === 0) console.log(`  ${i + 1}/${todo.length}`);
     }
@@ -219,26 +235,45 @@ async function main() {
   }
 
   const taken = nintendoSlugs();
-  const used = new Set<string>();
-  const out: GameRecord[] = records
-    .sort((a, b) => a.title.localeCompare(b.title) || a.sourceUrl.localeCompare(b.sourceUrl))
-    .map((r) => {
+  const used = new Set(old.map((r) => r.slug));
+  const incoming: Incoming<GameRecord>[] = records
+    .sort((a, b) => a.rec.title.localeCompare(b.rec.title) || a.rec.sourceUrl.localeCompare(b.rec.sourceUrl))
+    .map(({ rec, inSource }) => {
+      const prev = oldByUrl.get(rec.sourceUrl);
+      if (prev) return { record: { slug: prev.slug, ...rec }, inSource, meetsCriteria: true }; // slug never changes
       // Sony's own URL segment is stable and readable even when the product name is Thai.
-      const base = slugify(new URL(r.sourceUrl).pathname.split("/").filter(Boolean).pop() ?? r.title);
+      const base = slugify(new URL(rec.sourceUrl).pathname.split("/").filter(Boolean).pop() ?? rec.title);
       let slug = taken.has(base) ? `${base}-ps5` : base;
       for (let n = 2; used.has(slug); n++) slug = `${base}-ps5-${n}`;
       used.add(slug);
-      return { slug, ...r };
+      return { record: { slug, ...rec }, inSource, meetsCriteria: true };
     });
 
-  mkdirSync(dirname(OUT_FILE), { recursive: true });
-  writeFileSync(OUT_FILE, JSON.stringify(out, null, 2) + "\n");
+  // Partial run (--limit): judge only the games that were read; the rest stay exactly as they were.
+  const partial = limit !== Infinity;
+  const touched = new Set(incoming.map((i) => i.record.sourceUrl));
+  const { records: merged, summary } = mergeCatalog<GameRecord>({
+    old: partial ? old.filter((o) => touched.has(o.sourceUrl)) : old,
+    incoming,
+    keyOf: (r) => r.sourceUrl,
+    today: checkedAt,
+    removed,
+  });
+  const byUrl = new Map(merged.map((r) => [r.sourceUrl, r]));
+  const out: GameRecord[] = partial
+    ? [...old.filter((o) => !removed.has(o.slug)).map((o) => byUrl.get(o.sourceUrl) ?? o), ...merged.filter((r) => !oldByUrl.has(r.sourceUrl))]
+    : merged;
+  if (!partial) out.sort((a, b) => a.title.localeCompare(b.title) || a.sourceUrl.localeCompare(b.sourceUrl));
+
+  mkdirSync(dirname(outFile), { recursive: true });
+  writeFileSync(outFile, JSON.stringify(out, null, 2) + "\n");
   console.log(
-    `games: ${out.length} (skipped non-games/VR2-only/errors: ${skipped})\n` +
+    `games: ${out.length} (pages read: ${processed}, skipped non-games/VR2-only/errors: ${skipped})\n` +
       `Thai text: ${out.filter((r) => r.thai.text === true).length}\n` +
       `Thai version in product name: ${out.filter((r) => r.thaiVersion).length}\n` +
       `no language info: ${out.filter((r) => r.languagesRaw === null).length}`,
   );
+  console.log(formatSummary("playstation-th", summary));
 }
 
 main().catch((e) => {

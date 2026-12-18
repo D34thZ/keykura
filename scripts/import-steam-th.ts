@@ -3,10 +3,15 @@
 // Only what Steam states is stored; missing = null. Review data comes from the search results
 // (span.search_review_summary tooltip) - the appreviews endpoint redirects to the home page.
 // --limit N = at most N appids get an appdetails request (and fewer search pages are read, for tests).
+// --out PATH = write to PATH instead of src/data (use with --limit for a safe trial run; never commit the result).
+// --only-old = skip new candidates; only refresh games already in the file (with --limit it still caps requests).
+// Games already in the file are NEVER deleted (docs/data-policy.md): see scripts/lib/merge-catalog.ts.
 import { createHash } from "node:crypto";
 import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
+import { makeImage, type GameImage } from "./lib/image-hosts.ts";
+import { formatSummary, loadRemoved, mergeCatalog, removedSlugs, type Incoming, type Listing } from "./lib/merge-catalog.ts";
 
 // ---- Selection rules (set by the owner: big games people like, no hated games) ----
 const TOP_SELLERS_TH = 300; // list A: top sellers in Thailand
@@ -40,13 +45,17 @@ type GameRecord = {
   price: Price;
   reviews: Reviews;
   lists: { topSellerRankTh: number | null; thaiList: boolean };
+  image: GameImage | null; // appdetails `header_image` (landscape); appdetails gives no size, so width/height stay null
   sourceUrl: string;
   checkedAt: string;
+  priceCheckedAt?: string;
+  listing?: Listing;
 };
 type Candidate = { appid: number; name: string; reviews: Reviews | null; rankTh: number | null; thaiList: boolean };
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const OUT_FILE = join(ROOT, "src", "data", "steam-th", "pc-games.json");
+const REMOVED_FILE = join(ROOT, "src", "data", "removed.json");
 const SEARCH = "https://store.steampowered.com/search/results/";
 const DETAILS = "https://store.steampowered.com/api/appdetails";
 
@@ -195,6 +204,7 @@ function parseThai(languagesRaw: string): { interface: boolean; audio: boolean }
 
 type Details = {
   type?: string;
+  header_image?: string;
   name?: string;
   is_free?: boolean;
   developers?: string[];
@@ -233,56 +243,95 @@ async function main() {
   console.log(`Candidates: A=${listA.length} B=${listB.length} union=${cands.size}`);
 
   const reject = { type: 0, reviews: 0, score: 0, adult: 0, error: 0 };
-  // Step 1: reviews from the search results (no extra request).
-  const reviewed: Candidate[] = [];
+  const onlyOld = process.argv.includes("--only-old");
+  const outIdx = process.argv.indexOf("--out");
+  const outFile = outIdx > -1 ? process.argv[outIdx + 1] : OUT_FILE;
+  if (!outFile) throw new Error("--out needs a path");
+  const today = checkedAt.slice(0, 10);
+
+  const old: GameRecord[] = existsSync(OUT_FILE) ? (JSON.parse(readFileSync(OUT_FILE, "utf8")) as GameRecord[]) : [];
+  const oldByAppid = new Map(old.map((r) => [r.appid, r]));
+  const removed = loadRemoved(REMOVED_FILE);
+  const removedSet = removedSlugs(removed);
+
+  // Step 1: reviews from the search results (no extra request). Owner's criteria for NEW games.
+  const passReviews = (c: Candidate) => !!c.reviews && c.reviews.total >= MIN_REVIEWS && c.reviews.positivePct / 100 >= MIN_POSITIVE_RATIO;
+  const toFetch: Candidate[] = [];
   for (const c of cands.values()) {
-    if (!c.reviews || c.reviews.total < MIN_REVIEWS) reject.reviews++;
-    else if (c.reviews.positivePct / 100 < MIN_POSITIVE_RATIO) reject.score++;
-    else reviewed.push(c);
+    if (passReviews(c)) toFetch.push(c);
+    else if (oldByAppid.has(c.appid)) toFetch.push(c); // already ours: refresh anyway, meetsCriteria=false
+    else if (!c.reviews || c.reviews.total < MIN_REVIEWS) reject.reviews++;
+    else reject.score++;
   }
-  // Step 2: appdetails only for games that passed the review rules.
-  const taken = reviewed.slice(0, Number.isFinite(limit) ? limit : undefined);
+  // Old games that fell out of both lists: still read their appdetails (price, languages ...).
+  for (const o of old) if (!cands.has(o.appid)) toFetch.push({ appid: o.appid, name: o.title, reviews: null, rankTh: null, thaiList: false });
+  // Step 2: appdetails only for those. With --limit the old games go first so a trial run proves they stay.
+  const isOld = (c: Candidate) => oldByAppid.has(c.appid);
+  const queue = toFetch.filter((c) => (onlyOld ? isOld(c) : true)).sort((x, y) => Number(isOld(y)) - Number(isOld(x)));
+  const taken = queue.slice(0, Number.isFinite(limit) ? limit : undefined);
   const consoleSlugs = existingConsoleSlugs();
-  const usedSlugs = new Set<string>();
-  const records: GameRecord[] = [];
+  const usedSlugs = new Set(old.map((r) => r.slug));
+  const incoming: Incoming<GameRecord>[] = [];
 
   for (const c of taken) {
+    const prev = oldByAppid.get(c.appid);
     try {
       const data = (await getJson(`${DETAILS}?appids=${c.appid}&cc=th&l=english`)) as Record<string, { success?: boolean; data?: Details }>;
       const entry = data[String(c.appid)];
       if (!entry?.success || !entry.data) throw new Error("appdetails unsuccessful");
       const d = entry.data;
-      if (d.type !== REQUIRED_TYPE) { reject.type++; continue; }
-      if (d.content_descriptors?.ids?.some((id) => ADULT_DESCRIPTOR_IDS.includes(id))) { reject.adult++; continue; }
+      let meets: boolean | null = cands.has(c.appid) ? passReviews(c) : null;
+      if (d.type !== REQUIRED_TYPE) { if (!prev) { reject.type++; continue; } meets = false; }
+      if (d.content_descriptors?.ids?.some((id) => ADULT_DESCRIPTOR_IDS.includes(id))) { if (!prev) { reject.adult++; continue; } meets = false; }
       const title = d.name ?? c.name;
-      let slug = slugify(title);
-      if (consoleSlugs.has(slug)) slug += "-pc";
-      if (usedSlugs.has(slug)) slug = slug.replace(/(-pc)?$/, "") + "-pc-2";
-      usedSlugs.add(slug);
+      let slug = prev?.slug ?? slugify(title);
+      if (!prev) {
+        if (consoleSlugs.has(slug)) slug += "-pc";
+        if (usedSlugs.has(slug)) slug = slug.replace(/(-pc)?$/, "") + "-pc-2";
+        usedSlugs.add(slug);
+      }
       const languagesRaw = stripTags((d.supported_languages ?? "").replace(/<br\s*\/?>[\s\S]*$/i, ""));
       const raw = (d.supported_languages ?? "").replace(/<br\s*\/?>[\s\S]*$/i, "").replace(/<strong>\s*\*\s*<\/strong>/gi, "*");
       const dateRaw = d.release_date?.date?.trim() || null;
-      records.push({
-        slug,
-        appid: c.appid,
-        title,
-        developers: d.developers ?? [],
-        publishers: d.publishers ?? [],
-        releaseDate: parseDate(dateRaw),
-        releaseDateRaw: dateRaw,
-        thai: parseThai(stripTags(raw)),
-        languagesRaw,
-        price: toPrice(d),
-        reviews: c.reviews!,
-        lists: { topSellerRankTh: c.rankTh, thaiList: c.thaiList },
-        sourceUrl: `https://store.steampowered.com/app/${c.appid}/`,
-        checkedAt,
+      const inList = cands.has(c.appid);
+      incoming.push({
+        inSource: inList,
+        meetsCriteria: meets,
+        record: {
+          slug,
+          appid: c.appid,
+          title,
+          developers: d.developers ?? [],
+          publishers: d.publishers ?? [],
+          releaseDate: parseDate(dateRaw),
+          releaseDateRaw: dateRaw,
+          thai: parseThai(stripTags(raw)),
+          languagesRaw,
+          price: toPrice(d),
+          // reviews only come from the search results; a game outside the lists keeps its last known reviews
+          reviews: c.reviews ?? prev?.reviews ?? { total: 0, positivePct: 0, summary: "", source: "steam-search" },
+          lists: { topSellerRankTh: c.rankTh, thaiList: c.thaiList },
+          image: makeImage("steam", d.header_image) ?? prev?.image ?? null,
+          sourceUrl: `https://store.steampowered.com/app/${c.appid}/`,
+          checkedAt,
+          priceCheckedAt: today,
+        },
       });
     } catch (e) {
       reject.error++;
-      console.warn(`appid ${c.appid} (${c.name}): ${(e as Error).message}`);
+      console.warn(`appid ${c.appid} (${c.name}): ${(e as Error).message}${prev ? " (old record kept)" : ""}`);
     }
   }
+
+  // Games that were fetched but have no review data at all (not in lists, never had any) keep the old record's reviews.
+  const { records, summary } = mergeCatalog<GameRecord>({
+    old,
+    incoming,
+    keyOf: (r) => String(r.appid),
+    today,
+    removed: removedSet,
+    combine: (o, f) => ({ ...o, ...f, reviews: f.reviews.total > 0 ? f.reviews : o.reviews }),
+  });
 
   records.sort((a, b) => {
     const [x, y] = [a.lists.topSellerRankTh, b.lists.topSellerRankTh];
@@ -297,16 +346,17 @@ async function main() {
   console.log(`On sale: ${records.filter((r) => r.price && !r.price.free && r.price.discountPercent > 0).length}`);
   for (const r of records) {
     const price = !r.price ? "null" : r.price.free ? "free" : `${r.price.final} THB (-${r.price.discountPercent}%)`;
-    console.log(`- ${r.title} | thai=${JSON.stringify(r.thai)} | price=${price} | reviews=${r.reviews.total} ${r.reviews.positivePct}% ${r.reviews.summary}`);
+    console.log(`- ${r.title} | thai=${JSON.stringify(r.thai)} | price=${price} | reviews=${r.reviews.total} ${r.reviews.positivePct}% ${r.reviews.summary} | image=${r.image?.url ?? "null"}`);
   }
 
-  if (Number.isFinite(limit)) {
-    console.log("--limit used: JSON not written.");
+  console.log(formatSummary("steam-th", summary));
+  if (Number.isFinite(limit) && outIdx < 0) {
+    console.log("--limit used without --out: JSON not written.");
     return;
   }
-  mkdirSync(dirname(OUT_FILE), { recursive: true });
-  writeFileSync(OUT_FILE, JSON.stringify(records, null, 2) + "\n");
-  console.log(`Wrote ${records.length} games to ${OUT_FILE}`);
+  mkdirSync(dirname(outFile), { recursive: true });
+  writeFileSync(outFile, JSON.stringify(records, null, 2) + "\n");
+  console.log(`Wrote ${records.length} games to ${outFile}`);
 }
 
 main().catch((e) => {

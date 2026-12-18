@@ -3,7 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { SITE_URL } from "@/lib/site";
 import { alternatesFor, openGraphFor, fill, formatDate, getDictionary, langOf, localeHref, plain, type Locale } from "@/i18n";
-import { CATALOG, type CatalogEntry, gameHref, getEntry, samePublisher } from "@/lib/catalog";
+import { CATALOG, type CatalogEntry, gameHref, getEntry, samePublisher, imageOf } from "@/lib/catalog";
 import { ESHOP_TH_URL, PRICE_SOURCE_URL, formatUsd } from "@/lib/editions";
 import { UpgradePrice } from "../../editions/UpgradePrice";
 import { Ps5Detail } from "./Ps5Detail";
@@ -15,8 +15,10 @@ import { ThPrice } from "@/components/ThPrice";
 import { eshopPriceStats } from "@/lib/eshop-history";
 import { platformLabel, thaiBadges } from "@/lib/ps5";
 import { PriceHistory } from "@/components/PriceHistoryChart";
+import { NT_LANG_URL, languageName, ntLang } from "@/lib/nintendo-lang";
 import { CrossPlatform } from "@/components/CrossPlatform";
 import { groupForSlug } from "@/lib/cross-platform";
+import { GameCover } from "@/components/GameCover";
 import s from "../games.module.css";
 
 type NintendoEntry = Exclude<CatalogEntry, { kind: "ps5" | "pc" | "xbox" }>;
@@ -150,6 +152,8 @@ async function Content({ slug, lang, searchParams }: { slug: string; lang: Local
   const upgradeStats = edition ? eshopPriceStats(edition.upgradeNsuid) : null;
   const hasAnyPrice = game ? !!game.thPrice : !!(edition?.thPrice || edition?.gamePrice);
 
+  const nt = ntLang(e.slug);
+
   const jsonLd: Record<string, unknown> = {
     "@context": "https://schema.org",
     "@type": "VideoGame",
@@ -197,6 +201,7 @@ async function Content({ slug, lang, searchParams }: { slug: string; lang: Local
         <p>{d.platform}: {platform}</p>
       </div>
 
+      <GameCover image={imageOf(e)} title={name} lang={lang} size="hero" priority />
       <div className={s.detail}>
         <div className={s.panel}>
           <h2>{d.soldTh}</h2>
@@ -279,9 +284,40 @@ async function Content({ slug, lang, searchParams }: { slug: string; lang: Local
         )}
 
         <div className={s.panel}>
+          <h2>{d.thaiHeading}</h2>
+          <div className={s.badges}>
+            {nt?.any === true ? (
+              <span className="badge badge-ok">{l.thaiBadge}</span>
+            ) : nt?.any === false ? (
+              <span className="badge">{l.noThaiBadge}</span>
+            ) : (
+              <span className="badge badge-warn">{d.thaiNtUnknown}</span>
+            )}
+          </div>
+          {nt?.any === true && <p className={s.note}>{d.thaiNtAny}</p>}
+          {nt?.any === false && <p className={s.note}>{d.thaiNtNo}</p>}
+          {nt?.codes && (
+            <details className={s.note}>
+              <summary>{d.ntLangAll} ({nt.codes.length})</summary>
+              <ul>
+                {nt.codes.map((c) => (
+                  <li key={c}>{languageName(c, lang)} <span lang="en">({d.ntLangCodes}: <code>{c}</code>)</span></li>
+                ))}
+              </ul>
+            </details>
+          )}
+          {nt && (
+            <p className={s.note}>
+              <a href={NT_LANG_URL} target="_blank" rel="noopener">{d.ntLangSource}</a> · {d.lastChecked}{" "}
+              <time dateTime={nt.checkedAt}>{formatDate(lang, nt.checkedAt)}</time>
+            </p>
+          )}
+        </div>
+
+        <div className={s.panel}>
           <h2>{d.noDataHeading}</h2>
           <ul className={s.unknown}>
-            {[d.thaiSupport, ...(hasAnyPrice ? [] : [d.priceTh]), d.genre].map((k) => (
+            {[...(hasAnyPrice ? [] : [d.priceTh]), d.genre].map((k) => (
               <li key={k}><span>{k}</span><span className="badge">{d.unconfirmed}</span></li>
             ))}
           </ul>
@@ -325,11 +361,10 @@ async function Content({ slug, lang, searchParams }: { slug: string; lang: Local
           <h2>{d.more}</h2>
           <ul className={s.grid}>
             {more.map((m, i) => {
-              const initials = displayTitle(m).replace(/[^\p{L}\p{N} ]/gu, "").split(" ").filter(Boolean).slice(0, 2).map((w) => w[0]).join("");
               const mf = formatsOf(m);
               return (
                 <li key={m.slug} className={s.card}>
-                  <div className={s.cover} aria-hidden="true" style={{ ["--h" as string]: (i * 47) % 360 }}><span>{initials}</span></div>
+                  <GameCover image={imageOf(m)} title={displayTitle(m)} lang={lang} index={i} />
                   <div className={s.body}>
                     <h3><Link href={localeHref(lang, gameHref(m.slug))}>{displayTitle(m)}</Link></h3>
                     <p>{m.publisher}{m.kind === "edition" ? ` · ${l.editionTag}` : ""}</p>
