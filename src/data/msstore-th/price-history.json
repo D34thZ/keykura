@@ -2,7 +2,8 @@
   "source": "https://www.microsoft.com/en-th/store/ (Thai Microsoft Store, THB)",
   "checks": [
     "2026-12-17",
-    "2026-12-18"
+    "2026-12-18",
+    "2026-12-19"
   ],
   "games": {
     "9NJ383M4K6ZL": [
@@ -149,6 +150,12 @@
         519,
         51.9,
         90
+      ],
+      [
+        "2026-12-19",
+        519,
+        519,
+        0
       ]
     ],
     "9NM5W1TDNQZ3": [

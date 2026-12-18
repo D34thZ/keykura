@@ -52,7 +52,7 @@
       "lastSeenInSource": "2026-12-18",
       "meetsCriteria": true
     },
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-19"
   },
   {
     "slug": "bioshock-legacy-collection",
@@ -107,7 +107,7 @@
       "lastSeenInSource": "2026-12-18",
       "meetsCriteria": true
     },
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-19"
   },
   {
     "slug": "peak-xbox",
@@ -160,7 +160,7 @@
       "lastSeenInSource": "2026-12-18",
       "meetsCriteria": true
     },
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-19"
   },
   {
     "slug": "efootball-xbox",
@@ -210,7 +210,7 @@
       "lastSeenInSource": "2026-12-18",
       "meetsCriteria": true
     },
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-19"
   },
   {
     "slug": "minecraft",
@@ -262,7 +262,7 @@
       "lastSeenInSource": "2026-12-18",
       "meetsCriteria": true
     },
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-19"
   },
   {
     "slug": "forza-horizon-6-xbox",
@@ -364,7 +364,7 @@
       "lastSeenInSource": "2026-12-18",
       "meetsCriteria": true
     },
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-19"
   },
   {
     "slug": "marvels-guardians-of-the-galaxy",
@@ -417,7 +417,7 @@
       "lastSeenInSource": "2026-12-18",
       "meetsCriteria": true
     },
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-19"
   },
   {
     "slug": "path-of-exile-2",
@@ -464,7 +464,7 @@
       "lastSeenInSource": "2026-12-18",
       "meetsCriteria": true
     },
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-19"
   },
   {
     "slug": "phasmophobia-game-preview",
@@ -517,7 +517,7 @@
       "lastSeenInSource": "2026-12-18",
       "meetsCriteria": true
     },
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-19"
   },
   {
     "slug": "nba-2k27-vice-city-edition",
@@ -569,7 +569,7 @@
       "lastSeenInSource": "2026-12-18",
       "meetsCriteria": true
     },
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-19"
   },
   {
     "slug": "forza-horizon-5",
@@ -673,7 +673,7 @@
       "lastSeenInSource": "2026-12-18",
       "meetsCriteria": true
     },
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-19"
   },
   {
     "slug": "star-wars-galactic-racer-xbox",
@@ -724,7 +724,7 @@
       "lastSeenInSource": "2026-12-18",
       "meetsCriteria": true
     },
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-19"
   },
   {
     "slug": "gears-of-war-e-day",
@@ -779,7 +779,7 @@
       "lastSeenInSource": "2026-12-18",
       "meetsCriteria": true
     },
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-19"
   },
   {
     "slug": "forza-horizon-5-standard-edition",
@@ -834,7 +834,7 @@
       "lastSeenInSource": "2026-12-18",
       "meetsCriteria": true
     },
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-19"
   },
   {
     "slug": "hogwarts-legacy-xbox",
@@ -889,7 +889,7 @@
       "lastSeenInSource": "2026-12-18",
       "meetsCriteria": true
     },
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-19"
   },
   {
     "slug": "totally-reliable-delivery-service",
@@ -912,10 +912,10 @@
     },
     "price": {
       "kind": "paid",
-      "amount": 51.9,
-      "regular": 519,
-      "discountPercent": 90,
-      "saleEndsAt": "2026-12-18T09:59:59Z"
+      "amount": 519,
+      "regular": null,
+      "discountPercent": null,
+      "saleEndsAt": null
     },
     "gamePass": [],
     "rating": {
@@ -943,7 +943,7 @@
       "lastSeenInSource": "2026-12-18",
       "meetsCriteria": true
     },
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-19"
   },
   {
     "slug": "metro-last-light-redux",
@@ -996,7 +996,7 @@
       "lastSeenInSource": "2026-12-18",
       "meetsCriteria": true
     },
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-19"
   },
   {
     "slug": "arc-raiders-xbox",
@@ -1051,7 +1051,7 @@
       "lastSeenInSource": "2026-12-18",
       "meetsCriteria": true
     },
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-19"
   },
   {
     "slug": "hogwarts-legacy-digital-deluxe-edition",
@@ -1104,7 +1104,7 @@
       "lastSeenInSource": "2026-12-18",
       "meetsCriteria": true
     },
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-19"
   },
   {
     "slug": "marvel-rivals-xbox",
@@ -1151,7 +1151,7 @@
       "lastSeenInSource": "2026-12-18",
       "meetsCriteria": true
     },
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-19"
   },
   {
     "slug": "among-us",
@@ -1207,7 +1207,7 @@
       "lastSeenInSource": "2026-12-18",
       "meetsCriteria": true
     },
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-19"
   },
   {
     "slug": "final-fantasy-vii-rebirth-xbox",
@@ -1260,7 +1260,7 @@
       "lastSeenInSource": "2026-12-18",
       "meetsCriteria": true
     },
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-19"
   },
   {
     "slug": "hollow-knight-silksong-xbox",
@@ -1316,7 +1316,7 @@
       "lastSeenInSource": "2026-12-18",
       "meetsCriteria": true
     },
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-19"
   },
   {
     "slug": "a-game-about-digging-a-hole",
@@ -1370,7 +1370,7 @@
       "lastSeenInSource": "2026-12-18",
       "meetsCriteria": true
     },
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-19"
   },
   {
     "slug": "call-of-duty-modern-warfare-ii",
@@ -1422,7 +1422,7 @@
       "lastSeenInSource": "2026-12-18",
       "meetsCriteria": true
     },
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-19"
   },
   {
     "slug": "whos-your-daddy",
@@ -1475,7 +1475,7 @@
       "lastSeenInSource": "2026-12-18",
       "meetsCriteria": true
     },
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-19"
   },
   {
     "slug": "a-game-about-digging-a-hole-together",
@@ -1530,7 +1530,7 @@
       "lastSeenInSource": "2026-12-18",
       "meetsCriteria": true
     },
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-19"
   },
   {
     "slug": "final-fantasy-vii-remake-intergrade-xbox",
@@ -1585,7 +1585,7 @@
       "lastSeenInSource": "2026-12-18",
       "meetsCriteria": true
     },
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-19"
   },
   {
     "slug": "ark-survival-ascended",
@@ -1640,7 +1640,7 @@
       "lastSeenInSource": "2026-12-18",
       "meetsCriteria": true
     },
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-19"
   },
   {
     "slug": "bunker-tidy-up",
@@ -1694,7 +1694,7 @@
       "lastSeenInSource": "2026-12-18",
       "meetsCriteria": true
     },
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-19"
   },
   {
     "slug": "dragon-ball-xenoverse-2-deluxe-edition",
@@ -1747,7 +1747,7 @@
       "lastSeenInSource": "2026-12-18",
       "meetsCriteria": true
     },
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-19"
   },
   {
     "slug": "bioshock-legacy-edition",
@@ -1803,7 +1803,7 @@
       "lastSeenInSource": "2026-12-18",
       "meetsCriteria": true
     },
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-19"
   },
   {
     "slug": "metro-2033-redux",
@@ -1856,7 +1856,7 @@
       "lastSeenInSource": "2026-12-18",
       "meetsCriteria": true
     },
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-19"
   },
   {
     "slug": "007-first-light",
@@ -1953,7 +1953,7 @@
       "lastSeenInSource": "2026-12-18",
       "meetsCriteria": true
     },
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-19"
   },
   {
     "slug": "gang-beasts",
@@ -2009,7 +2009,7 @@
       "lastSeenInSource": "2026-12-18",
       "meetsCriteria": true
     },
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-19"
   },
   {
     "slug": "final-fantasy-vii-rebirth-digital-deluxe-edition",
@@ -2062,7 +2062,7 @@
       "lastSeenInSource": "2026-12-18",
       "meetsCriteria": true
     },
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-19"
   },
   {
     "slug": "mortal-kombat-11",
@@ -2116,7 +2116,7 @@
       "lastSeenInSource": "2026-12-18",
       "meetsCriteria": true
     },
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-19"
   },
   {
     "slug": "minecraft-dungeons-ii-xbox",
@@ -2170,7 +2170,7 @@
       "lastSeenInSource": "2026-12-18",
       "meetsCriteria": true
     },
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-19"
   },
   {
     "slug": "call-of-duty-modern-warfare-iii",
@@ -2222,7 +2222,7 @@
       "lastSeenInSource": "2026-12-18",
       "meetsCriteria": true
     },
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-19"
   },
   {
     "slug": "forza-horizon-6-premium-edition",
@@ -2274,7 +2274,7 @@
       "lastSeenInSource": "2026-12-18",
       "meetsCriteria": true
     },
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-19"
   },
   {
     "slug": "war-thunder",
@@ -2326,7 +2326,7 @@
       "lastSeenInSource": "2026-12-18",
       "meetsCriteria": true
     },
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-19"
   },
   {
     "slug": "forza-horizon-5-premium-edition",
@@ -2379,7 +2379,7 @@
       "lastSeenInSource": "2026-12-18",
       "meetsCriteria": true
     },
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-19"
   },
   {
     "slug": "forza-horizon-4",
@@ -2474,7 +2474,7 @@
       "lastSeenInSource": "2026-12-18",
       "meetsCriteria": true
     },
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-19"
   },
   {
     "slug": "sea-of-thieves-2026-edition-xbox",
@@ -2530,7 +2530,7 @@
       "lastSeenInSource": "2026-12-18",
       "meetsCriteria": true
     },
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-19"
   },
   {
     "slug": "mortal-kombat-1",
@@ -2585,7 +2585,7 @@
       "lastSeenInSource": "2026-12-18",
       "meetsCriteria": true
     },
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-19"
   },
   {
     "slug": "metro-2033-redux-xbox-one",
@@ -2637,7 +2637,7 @@
       "lastSeenInSource": "2026-12-18",
       "meetsCriteria": true
     },
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-19"
   },
   {
     "slug": "fall-guys",
@@ -2685,7 +2685,7 @@
       "lastSeenInSource": "2026-12-18",
       "meetsCriteria": true
     },
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-19"
   },
   {
     "slug": "content-warning-xbox",
@@ -2739,7 +2739,7 @@
       "lastSeenInSource": "2026-12-18",
       "meetsCriteria": true
     },
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-19"
   },
   {
     "slug": "microsoft-flight-simulator-2024",
@@ -2840,7 +2840,7 @@
       "lastSeenInSource": "2026-12-18",
       "meetsCriteria": true
     },
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-19"
   },
   {
     "slug": "resident-evil-2-xbox",
@@ -2896,7 +2896,7 @@
       "lastSeenInSource": "2026-12-18",
       "meetsCriteria": true
     },
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-19"
   },
   {
     "slug": "valheim",
@@ -2950,7 +2950,7 @@
       "lastSeenInSource": "2026-12-18",
       "meetsCriteria": true
     },
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-19"
   },
   {
     "slug": "where-winds-meet-xbox",
@@ -3001,7 +3001,7 @@
       "lastSeenInSource": "2026-12-18",
       "meetsCriteria": true
     },
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-19"
   },
   {
     "slug": "halo-campaign-evolved-standard-edition",
@@ -3055,7 +3055,7 @@
       "lastSeenInSource": "2026-12-18",
       "meetsCriteria": true
     },
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-19"
   },
   {
     "slug": "bombanana",
@@ -3109,7 +3109,7 @@
       "lastSeenInSource": "2026-12-18",
       "meetsCriteria": true
     },
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-19"
   },
   {
     "slug": "nba-2k27-standard-edition",
@@ -3163,7 +3163,7 @@
       "lastSeenInSource": "2026-12-18",
       "meetsCriteria": true
     },
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-19"
   },
   {
     "slug": "sniper-ghost-warrior-contracts-2",
@@ -3219,7 +3219,7 @@
       "lastSeenInSource": "2026-12-18",
       "meetsCriteria": true
     },
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-19"
   },
   {
     "slug": "cuphead-the-delicious-last-course",
@@ -3272,7 +3272,7 @@
       "lastSeenInSource": "2026-12-18",
       "meetsCriteria": true
     },
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-19"
   },
   {
     "slug": "stumble-guys",
@@ -3320,7 +3320,7 @@
       "lastSeenInSource": "2026-12-18",
       "meetsCriteria": true
     },
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-19"
   },
   {
     "slug": "starship-troopers-extermination-galactic-victory-edition",
@@ -3371,7 +3371,7 @@
       "lastSeenInSource": "2026-12-18",
       "meetsCriteria": true
     },
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-19"
   },
   {
     "slug": "minecraft-dungeons-ii-xbox-9p5786pjb9rp",
@@ -3474,7 +3474,7 @@
       "lastSeenInSource": "2026-12-18",
       "meetsCriteria": true
     },
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-19"
   },
   {
     "slug": "ready-or-not",
@@ -3527,7 +3527,7 @@
       "lastSeenInSource": "2026-12-18",
       "meetsCriteria": true
     },
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-19"
   },
   {
     "slug": "stardew-valley-xbox",
@@ -3579,7 +3579,7 @@
       "lastSeenInSource": "2026-12-18",
       "meetsCriteria": true
     },
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-19"
   },
   {
     "slug": "kingdom-come-deliverance-ii-royal-edition",
@@ -3631,7 +3631,7 @@
       "lastSeenInSource": "2026-12-18",
       "meetsCriteria": true
     },
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-19"
   },
   {
     "slug": "subnautica-2-game-preview",
@@ -3686,7 +3686,7 @@
       "lastSeenInSource": "2026-12-18",
       "meetsCriteria": true
     },
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-19"
   },
   {
     "slug": "call-of-duty-black-ops-6-launcher",
@@ -3738,7 +3738,7 @@
       "lastSeenInSource": "2026-12-18",
       "meetsCriteria": true
     },
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-19"
   },
   {
     "slug": "halo-campaign-evolved-xbox",
@@ -3838,7 +3838,7 @@
       "lastSeenInSource": "2026-12-18",
       "meetsCriteria": true
     },
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-19"
   },
   {
     "slug": "bioshock-infinite-legacy-edition",
@@ -3894,7 +3894,7 @@
       "lastSeenInSource": "2026-12-18",
       "meetsCriteria": true
     },
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-19"
   },
   {
     "slug": "like-a-dragon-infinite-wealth",
@@ -3950,7 +3950,7 @@
       "lastSeenInSource": "2026-12-18",
       "meetsCriteria": true
     },
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-19"
   },
   {
     "slug": "cuphead",
@@ -4004,7 +4004,7 @@
       "lastSeenInSource": "2026-12-18",
       "meetsCriteria": true
     },
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-19"
   },
   {
     "slug": "doki-doki-literature-club-plus",
@@ -4060,7 +4060,7 @@
       "lastSeenInSource": "2026-12-18",
       "meetsCriteria": true
     },
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-19"
   },
   {
     "slug": "batman-arkham-knight",
@@ -4116,7 +4116,7 @@
       "lastSeenInSource": "2026-12-18",
       "meetsCriteria": true
     },
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-19"
   },
   {
     "slug": "rust-console-edition-x-s",
@@ -4167,7 +4167,7 @@
       "lastSeenInSource": "2026-12-18",
       "meetsCriteria": true
     },
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-19"
   },
   {
     "slug": "aniimo-xbox",
@@ -4218,7 +4218,7 @@
       "lastSeenInSource": "2026-12-18",
       "meetsCriteria": true
     },
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-19"
   },
   {
     "slug": "enlisted",
@@ -4270,7 +4270,7 @@
       "meetsCriteria": true,
       "note": "ไม่อยู่ในรายการของแหล่งข้อมูลแล้ว (ตรวจเมื่อ 2026-12-18, เห็นล่าสุด ไม่ทราบ) ยังอัปเดตข้อมูลได้ จึงคงหน้าเกมไว้"
     },
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-19"
   },
   {
     "slug": "onimusha-way-of-the-sword-xbox",
@@ -4323,7 +4323,7 @@
       "lastSeenInSource": "2026-12-18",
       "meetsCriteria": true
     },
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-19"
   },
   {
     "slug": "silent-hill-f",
@@ -4377,7 +4377,7 @@
       "meetsCriteria": true,
       "note": "ไม่อยู่ในรายการของแหล่งข้อมูลแล้ว (ตรวจเมื่อ 2026-12-18, เห็นล่าสุด ไม่ทราบ) ยังอัปเดตข้อมูลได้ จึงคงหน้าเกมไว้"
     },
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-19"
   },
   {
     "slug": "dead-by-daylight",
@@ -4401,7 +4401,7 @@
       "amount": 239.6,
       "regular": 599,
       "discountPercent": 60,
-      "saleEndsAt": "2026-12-18T09:59:59Z"
+      "saleEndsAt": "2027-01-07T09:59:59Z"
     },
     "gamePass": [],
     "rating": {
@@ -4430,7 +4430,7 @@
       "meetsCriteria": true,
       "note": "ไม่อยู่ในรายการของแหล่งข้อมูลแล้ว (ตรวจเมื่อ 2026-12-18, เห็นล่าสุด ไม่ทราบ) ยังอัปเดตข้อมูลได้ จึงคงหน้าเกมไว้"
     },
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-19"
   },
   {
     "slug": "pool-blitz",
@@ -4480,7 +4480,7 @@
       "lastSeenInSource": "2026-12-18",
       "meetsCriteria": true
     },
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-19"
   },
   {
     "slug": "asphalt-legends",
@@ -4532,7 +4532,7 @@
       "lastSeenInSource": "2026-12-18",
       "meetsCriteria": true
     },
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-19"
   },
   {
     "slug": "the-outlast-trials",
@@ -4588,7 +4588,7 @@
       "lastSeenInSource": "2026-12-18",
       "meetsCriteria": true
     },
-    "priceCheckedAt": "2026-12-18"
+    "priceCheckedAt": "2026-12-19"
   },
   {
     "slug": "resident-evil-village",
