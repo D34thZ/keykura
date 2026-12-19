@@ -37,8 +37,10 @@ export type GqlProduct = {
   platforms?: string[];
   edition?: { name?: string; type?: string } | null;
   webctas?: Cta[] | null;
-  media?: { role?: string; type?: string; url?: string }[] | null;
+  media?: GqlMedia[] | null;
 };
+
+export type GqlMedia = { role?: string; type?: string; url?: string };
 
 export const STORE = "https://store.playstation.com/en-th";
 const GAME_DELAY_MS = 1600; // >= 1.5 s between any two requests
@@ -52,6 +54,32 @@ export async function throttle() {
 }
 
 
+
+/**
+ * Concept-level media from the server-rendered concept page. The `conceptRetrieveForCtasWithPrice` fallback has no
+ * `media`; the page itself embeds an Apollo cache (`__NEXT_DATA__` -> pageProps.batarangs[...].text, an HTML snippet with
+ * a `<script type="application/json">`) where `Concept:<id>.media` lists the store's own images/videos. Returns null if absent.
+ */
+export function conceptMediaFromNextData(nextData: string, conceptId: string): GqlMedia[] | null {
+  let batarangs: { [name: string]: { text?: string } | undefined };
+  try {
+    batarangs = (JSON.parse(nextData) as { props?: { pageProps?: { batarangs?: typeof batarangs } } }).props?.pageProps?.batarangs ?? {};
+  } catch {
+    return null;
+  }
+  for (const name of ["media-carousel", "background-image"]) {
+    const m = batarangs[name]?.text?.match(/<script[^>]*type="application\/json"[^>]*>([\s\S]*?)<\/script>/);
+    if (!m) continue;
+    try {
+      const cache = (JSON.parse(m[1]) as { cache?: { [k: string]: { media?: GqlMedia[] | null } | undefined } }).cache;
+      const media = cache?.[`Concept:${conceptId}`]?.media;
+      if (media?.some((x) => x.url)) return media;
+    } catch {
+      /* try the next batarang */
+    }
+  }
+  return null;
+}
 
 /**
  * Opens the concept page and returns the products of the GraphQL calls the page makes itself.
@@ -89,8 +117,13 @@ export async function fetchProducts(page: Page, conceptId: string): Promise<GqlP
   const c = got.conceptRetrieveForCtasWithPrice;
   const list = c?.products?.some((p) => p.webctas?.length) ? c.products! : c?.defaultProduct ? [c.defaultProduct] : [];
   if (list.length === 0) return null;
+  // The fallback call carries no media: use the concept's own media from the page (official store images, same host allowlist).
+  const conceptMedia = list.some((p) => !p.media?.length)
+    ? conceptMediaFromNextData(await page.evaluate(() => document.getElementById("__NEXT_DATA__")?.textContent ?? "").catch(() => ""), conceptId)
+    : null;
   return list.map((p) => ({
     ...p,
+    media: p.media?.length ? p.media : conceptMedia,
     platforms: p.platforms ?? (/-PPSA\d/.test(p.id) ? ["PS5"] : /-CUSA\d/.test(p.id) ? ["PS4"] : []),
   }));
 }
