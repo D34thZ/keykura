@@ -1,0 +1,51 @@
+// Official-channel YouTube trailers -> src/data/youtube-trailers.json (issue #91).
+// Run: YOUTUBE_API_KEY=... npm run import:youtube-trailers [-- --pages N] [-- --out PATH]
+// Only the uploads playlists of the channels in src/data/youtube-channels.json are read (no search.list). No key -> exits 0, writes nothing.
+import { existsSync, readFileSync, writeFileSync } from "node:fs";
+import { dirname, join } from "node:path";
+import { fileURLToPath } from "node:url";
+import { addDurations, apiClient, fetchChannelClips, pickClips, type Channel, type Picked } from "./lib/youtube.ts";
+
+const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
+const arg = (n: string) => {
+  const i = process.argv.indexOf(n);
+  return i >= 0 ? process.argv[i + 1] : undefined;
+};
+
+async function main() {
+  const key = process.env.YOUTUBE_API_KEY;
+  if (!key) {
+    console.log("YOUTUBE_API_KEY is not set - nothing to do (no file written).");
+    return;
+  }
+  const outFile = arg("--out") ?? join(ROOT, "src", "data", "youtube-trailers.json");
+  const pages = arg("--pages") ? Number(arg("--pages")) : 10;
+  if (!(pages > 0)) throw new Error("--pages needs a positive number");
+  const channels = JSON.parse(readFileSync(join(ROOT, "src", "data", "youtube-channels.json"), "utf8")) as Channel[];
+  const read = (f: string) => JSON.parse(readFileSync(join(ROOT, "src", "data", ...f.split("/")), "utf8")) as { slug: string; title?: string }[];
+  const games = [...read("nintendo-th/switch2-games.json"), ...read("eshop-th/games.json")].filter((g): g is { slug: string; title: string } => !!g.title);
+  const uniq = [...new Map(games.map((g) => [g.slug, g])).values()];
+
+  const quota = { units: 0 };
+  const get = apiClient(key);
+  const all = await fetchChannelClips(get, channels, pages, quota);
+  // lengths only for clips whose title already matches some game (keeps videos.list to a few calls)
+  const prelim = pickClips(uniq, all.map((c) => ({ ...c, durationSec: null })));
+  const ids = new Set(Object.values(prelim).flatMap((l) => l.map((p) => p.youtubeId)));
+  const timed = await addDurations(get, all.filter((c) => ids.has(c.youtubeId)), quota);
+  const found = pickClips(uniq, timed);
+
+  const out: { [slug: string]: Picked[] } = existsSync(outFile) ? JSON.parse(readFileSync(outFile, "utf8")) : {};
+  for (const [slug, list] of Object.entries(found)) out[slug] = list; // no new match -> old entry stays
+  writeFileSync(outFile, JSON.stringify(out, null, 2) + "\n");
+
+  const got = Object.keys(found);
+  console.log(`channels: ${channels.length}, clips scanned: ${all.length}`);
+  console.log(`games with clips: ${got.length}, without: ${uniq.length - got.length}`);
+  console.log(`approx. API quota used: ${quota.units} units (daily default 10,000)`);
+}
+
+main().catch((e) => {
+  console.error((e as Error).message); // never print request URLs (they carry the key)
+  process.exit(1);
+});

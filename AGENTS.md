@@ -59,6 +59,7 @@ Every fact must have a source. Users are Thai gamers of all ages, on phones up t
    official store itself shows are allowed** (Nintendo, PlayStation Store/Sony, Steam, Microsoft Store): hotlink from that
    store's CDN only (allowlist in `scripts/lib/image-hosts.ts`), never edit/crop their content, never keep copies in the repo,
    and always show the credit "ภาพ: <store>" on every image. Owner approved 17 Dec 2026 (copyright risk accepted).
+   Videos from YouTube only from the official channels in `src/data/youtube-channels.json`, embedded via youtube-nocookie when the user presses play – owner approved 19 Dec 2026.
    Game names in text are fine. Footer disclaimer stays on every page. Mascot "Kagi" and the k-key logo are ours.
 7. **Next.js version.** This project uses a recent Next.js; read `node_modules/next/dist/docs/` before using an API.
 

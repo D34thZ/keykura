@@ -6,7 +6,7 @@
 import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
-import { parseMedia, type MediaFile } from "./lib/media.ts";
+import { mediaVideo, parseMedia, type MediaFile, type MediaVideo } from "./lib/media.ts";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const STORES = ["nintendo-th", "playstation-th", "psstore-th", "steam-th", "msstore-th"];
@@ -19,6 +19,20 @@ function read(path: string): MediaFile {
 const all: MediaFile = {};
 for (const s of STORES) Object.assign(all, read(join(ROOT, "src", "data", s, "media.json")));
 if (process.env.MEDIA_FIXTURE === "1") Object.assign(all, read(join(ROOT, "tests", "fixtures", "media.json")));
+
+// Official-channel YouTube clips (scripts/import-youtube-trailers.ts): added to games whose store has no video of its own.
+type Clip = { youtubeId: string; title?: string; channelName?: string };
+const clips = JSON.parse(existsSync(join(ROOT, "src", "data", "youtube-trailers.json")) ? readFileSync(join(ROOT, "src", "data", "youtube-trailers.json"), "utf8") : "{}") as { [slug: string]: Clip[] };
+for (const [slug, list] of Object.entries(clips)) {
+  const vids = list
+    .map((c) => mediaVideo("nintendo", { youtubeId: c.youtubeId, poster: `https://i.ytimg.com/vi/${c.youtubeId}/hqdefault.jpg`, title: c.title, channel: c.channelName }))
+    .filter((v): v is MediaVideo => !!v);
+  const cur = all[slug];
+  if (!vids.length || (cur && cur.items.some((i) => i.type === "video"))) continue;
+  const seen = new Set<string>();
+  const fresh = vids.filter((v) => v.youtubeId && !seen.has(v.youtubeId) && seen.add(v.youtubeId));
+  all[slug] = cur ? { ...cur, items: [...fresh, ...cur.items] } : { source: "nintendo", checkedAt: "", items: fresh };
+}
 
 const slugsFile = join(ROOT, "src", "lib", "slugs.generated.json");
 const known = existsSync(slugsFile) ? new Set(JSON.parse(readFileSync(slugsFile, "utf8")) as string[]) : null;
