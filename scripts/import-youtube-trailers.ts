@@ -19,7 +19,7 @@ async function main() {
     return;
   }
   const outFile = arg("--out") ?? join(ROOT, "src", "data", "youtube-trailers.json");
-  const pages = arg("--pages") ? Number(arg("--pages")) : 10;
+  const pages = arg("--pages") ? Number(arg("--pages")) : 30; // 30 x 50 = newest 1,500 uploads per channel (~1 quota unit per 50)
   if (!(pages > 0)) throw new Error("--pages needs a positive number");
   const channels = JSON.parse(readFileSync(join(ROOT, "src", "data", "youtube-channels.json"), "utf8")) as Channel[];
   const read = (f: string) => JSON.parse(readFileSync(join(ROOT, "src", "data", ...f.split("/")), "utf8")) as { slug: string; title?: string }[];
