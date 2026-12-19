@@ -14,6 +14,8 @@ export type MediaVideo = {
   youtubeId: string | null;
   poster: string | null;
   title: string | null;
+  /** Official YouTube channel the clip comes from (youtube-trailers.json); null for store videos. Shown as "วิดีโอ: <channel> บน YouTube". */
+  channel?: string | null;
 };
 export type MediaItem = MediaImage | MediaVideo;
 export type GameMedia = { items: MediaItem[]; source: ImageSource; checkedAt: string };
@@ -28,10 +30,10 @@ export function mediaImage(source: ImageSource, url: unknown, thumb?: unknown, w
 }
 
 /** A store-hosted video (needs `src` on the store's own domain) or a YouTube embed (`youtubeId` as found on the store page). */
-export function mediaVideo(source: ImageSource, v: { src?: unknown; youtubeId?: unknown; poster?: unknown; title?: unknown }): MediaVideo | null {
+export function mediaVideo(source: ImageSource, v: { src?: unknown; youtubeId?: unknown; poster?: unknown; title?: unknown; channel?: unknown }): MediaVideo | null {
   const poster = isAllowedMediaUrl(v.poster, source) ? v.poster : null;
   if (typeof v.youtubeId === "string" && YOUTUBE_ID.test(v.youtubeId)) {
-    return { type: "video", provider: "youtube", src: null, youtubeId: v.youtubeId, poster, title: text(v.title) };
+    return { type: "video", provider: "youtube", src: null, youtubeId: v.youtubeId, poster, title: text(v.title), ...(text(v.channel) ? { channel: text(v.channel) } : {}) };
   }
   if (!isAllowedMediaUrl(v.src, source) || !/\.(mp4|webm|m3u8)(\?|$)/i.test(v.src)) return null;
   return { type: "video", provider: "store", src: v.src, youtubeId: null, poster, title: text(v.title) };

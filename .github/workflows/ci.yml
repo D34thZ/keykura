@@ -35,7 +35,7 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
-      - run: npm run build
+      - run: MEDIA_FIXTURE=1 npm run build # gallery e2e uses tests/fixtures/media.json
       - run: npx playwright install --with-deps chromium
       - run: npx playwright test --project=${{ matrix.project }}
       - uses: actions/upload-artifact@v6

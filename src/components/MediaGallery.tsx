@@ -16,12 +16,12 @@ const TXT = {
   th: {
     heading: "ภาพและวิดีโอเกม", region: "แกลเลอรีภาพและวิดีโอ", prev: "ก่อนหน้า", next: "ถัดไป", play: "เล่นวิดีโอ", close: "ปิด",
     image: (t: string, n: number) => `ภาพตัวอย่างเกม ${t} (${n})`, video: (t: string) => `วิดีโอตัวอย่างเกม ${t}`, thumbs: "เลือกภาพหรือวิดีโอ",
-    thumb: (n: number, video: boolean) => `${video ? "วิดีโอ" : "ภาพ"}ที่ ${n}`, credit: "ภาพ/วิดีโอ", yt: "ฝังจาก YouTube", enlarge: "ขยายภาพ",
+    thumb: (n: number, video: boolean) => `${video ? "วิดีโอ" : "ภาพ"}ที่ ${n}`, credit: "ภาพ/วิดีโอ", videoBy: "วิดีโอ", onYt: "บน YouTube", yt: "ฝังจาก YouTube", enlarge: "ขยายภาพ",
   },
   en: {
     heading: "Screenshots & trailers", region: "Screenshot and video gallery", prev: "Previous", next: "Next", play: "Play video", close: "Close",
     image: (t: string, n: number) => `Screenshot of ${t} (${n})`, video: (t: string) => `Trailer of ${t}`, thumbs: "Pick an image or video",
-    thumb: (n: number, video: boolean) => `${video ? "Video" : "Image"} ${n}`, credit: "Images/videos", yt: "embedded from YouTube", enlarge: "Enlarge image",
+    thumb: (n: number, video: boolean) => `${video ? "Video" : "Image"} ${n}`, credit: "Images/videos", videoBy: "Video", onYt: "on YouTube", yt: "embedded from YouTube", enlarge: "Enlarge image",
   },
 } as const;
 
@@ -145,7 +145,7 @@ export function MediaGallery({ slug, title, lang, total, source }: Props) {
           </div>
           <div className={s.bar}>
             <p className={s.counter} aria-live="polite" data-counter>{Math.min(cur + 1, n)} / {n}</p>
-            <p className={s.credit}>{t.credit}: {credit}{here?.type === "video" && here.provider === "youtube" ? ` (${t.yt})` : ""}</p>
+            <p className={s.credit}>{here?.type === "video" && here.provider === "youtube" && here.channel ? `${t.videoBy}: ${here.channel} ${t.onYt}` : `${t.credit}: ${credit}${here?.type === "video" && here.provider === "youtube" ? ` (${t.yt})` : ""}`}</p>
           </div>
           <ul className={s.thumbs} aria-label={t.thumbs}>
             {items.map(({ it, i }, k) => {
