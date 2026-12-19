@@ -16757,5 +16757,642 @@
     ],
     "source": "nintendo",
     "checkedAt": "2026-12-19"
+  },
+  "mario-kart-world": {
+    "items": [
+      {
+        "type": "video",
+        "provider": "youtube",
+        "src": null,
+        "youtubeId": "8nX7R2DI_tE",
+        "poster": "https://i.ytimg.com/vi/8nX7R2DI_tE/hqdefault.jpg",
+        "title": null
+      },
+      {
+        "type": "video",
+        "provider": "youtube",
+        "src": null,
+        "youtubeId": "g8_OBWs5YCQ",
+        "poster": "https://i.ytimg.com/vi/g8_OBWs5YCQ/hqdefault.jpg",
+        "title": null
+      },
+      {
+        "type": "image",
+        "url": "https://www.nintendo.com/th/games/switch2/aaaaa/assets/img/top/lead_onparade_01.webp",
+        "thumb": null,
+        "width": null,
+        "height": null
+      },
+      {
+        "type": "image",
+        "url": "https://www.nintendo.com/th/games/switch2/aaaaa/assets/img/top/lead_onparade_02.webp",
+        "thumb": null,
+        "width": null,
+        "height": null
+      },
+      {
+        "type": "image",
+        "url": "https://www.nintendo.com/th/games/switch2/aaaaa/assets/img/top/lead_onparade_03.webp",
+        "thumb": null,
+        "width": null,
+        "height": null
+      },
+      {
+        "type": "image",
+        "url": "https://www.nintendo.com/th/games/switch2/aaaaa/assets/img/top/lead_onparade_04.webp",
+        "thumb": null,
+        "width": null,
+        "height": null
+      },
+      {
+        "type": "image",
+        "url": "https://www.nintendo.com/th/games/switch2/aaaaa/assets/img/top/lead_onparade_05.webp",
+        "thumb": null,
+        "width": null,
+        "height": null
+      },
+      {
+        "type": "image",
+        "url": "https://www.nintendo.com/th/games/switch2/aaaaa/assets/img/top/lead_onparade_06.webp",
+        "thumb": null,
+        "width": null,
+        "height": null
+      },
+      {
+        "type": "image",
+        "url": "https://www.nintendo.com/th/games/switch2/aaaaa/assets/img/top/lead_onparade_07.webp",
+        "thumb": null,
+        "width": null,
+        "height": null
+      },
+      {
+        "type": "image",
+        "url": "https://www.nintendo.com/th/games/switch2/aaaaa/assets/img/top/lead_onparade_08.webp",
+        "thumb": null,
+        "width": null,
+        "height": null
+      },
+      {
+        "type": "image",
+        "url": "https://www.nintendo.com/th/games/switch2/aaaaa/assets/img/top/world_pic_01.webp",
+        "thumb": null,
+        "width": null,
+        "height": null
+      },
+      {
+        "type": "image",
+        "url": "https://www.nintendo.com/th/games/switch2/aaaaa/assets/img/top/world_pic_02.webp",
+        "thumb": null,
+        "width": null,
+        "height": null
+      }
+    ],
+    "source": "nintendo",
+    "checkedAt": "2026-12-19"
+  },
+  "donkey-kong-bananza": {
+    "items": [
+      {
+        "type": "video",
+        "provider": "youtube",
+        "src": null,
+        "youtubeId": "1A82CKELD9I",
+        "poster": "https://i.ytimg.com/vi/1A82CKELD9I/hqdefault.jpg",
+        "title": null
+      },
+      {
+        "type": "video",
+        "provider": "youtube",
+        "src": null,
+        "youtubeId": "yAebZ8aHK18",
+        "poster": "https://i.ytimg.com/vi/yAebZ8aHK18/hqdefault.jpg",
+        "title": null
+      },
+      {
+        "type": "image",
+        "url": "https://www.nintendo.com/th/games/switch2/aaaca/assets/img/story-slide3.jpg",
+        "thumb": null,
+        "width": null,
+        "height": null
+      },
+      {
+        "type": "image",
+        "url": "https://www.nintendo.com/th/games/switch2/aaaca/assets/img/story-slide4.png",
+        "thumb": null,
+        "width": null,
+        "height": null
+      },
+      {
+        "type": "image",
+        "url": "https://www.nintendo.com/th/games/switch2/aaaca/assets/img/story-slide1.jpg",
+        "thumb": null,
+        "width": null,
+        "height": null
+      },
+      {
+        "type": "image",
+        "url": "https://www.nintendo.com/th/games/switch2/aaaca/assets/img/story-slide2.jpg",
+        "thumb": null,
+        "width": null,
+        "height": null
+      },
+      {
+        "type": "image",
+        "url": "https://www.nintendo.com/th/games/switch2/aaaca/assets/img/layers-slide4.png",
+        "thumb": null,
+        "width": null,
+        "height": null
+      },
+      {
+        "type": "image",
+        "url": "https://www.nintendo.com/th/games/switch2/aaaca/assets/img/layers-slide5.png",
+        "thumb": null,
+        "width": null,
+        "height": null
+      },
+      {
+        "type": "image",
+        "url": "https://www.nintendo.com/th/games/switch2/aaaca/assets/img/layers-slide1.png",
+        "thumb": null,
+        "width": null,
+        "height": null
+      },
+      {
+        "type": "image",
+        "url": "https://www.nintendo.com/th/games/switch2/aaaca/assets/img/layers-slide2.png",
+        "thumb": null,
+        "width": null,
+        "height": null
+      },
+      {
+        "type": "image",
+        "url": "https://www.nintendo.com/th/games/switch2/aaaca/assets/img/layers-slide3.png",
+        "thumb": null,
+        "width": null,
+        "height": null
+      },
+      {
+        "type": "image",
+        "url": "https://www.nintendo.com/th/games/switch2/aaaca/assets/img/bananas-modal-img01.jpg",
+        "thumb": null,
+        "width": null,
+        "height": null
+      }
+    ],
+    "source": "nintendo",
+    "checkedAt": "2026-12-19"
+  },
+  "kirby-air-riders": {
+    "items": [
+      {
+        "type": "video",
+        "provider": "youtube",
+        "src": null,
+        "youtubeId": "Fs6fYLRfFMg",
+        "poster": "https://i.ytimg.com/vi/Fs6fYLRfFMg/hqdefault.jpg",
+        "title": null
+      },
+      {
+        "type": "video",
+        "provider": "youtube",
+        "src": null,
+        "youtubeId": "_ZHYjYHHiBM",
+        "poster": "https://i.ytimg.com/vi/_ZHYjYHHiBM/hqdefault.jpg",
+        "title": null
+      },
+      {
+        "type": "image",
+        "url": "https://www.nintendo.com/th/games/switch2/aaaba/img/screenshot01.jpg",
+        "thumb": null,
+        "width": null,
+        "height": null
+      },
+      {
+        "type": "image",
+        "url": "https://www.nintendo.com/th/games/switch2/aaaba/img/screenshot02.jpg",
+        "thumb": null,
+        "width": null,
+        "height": null
+      },
+      {
+        "type": "image",
+        "url": "https://www.nintendo.com/th/games/switch2/aaaba/img/screenshot03.jpg",
+        "thumb": null,
+        "width": null,
+        "height": null
+      },
+      {
+        "type": "image",
+        "url": "https://www.nintendo.com/th/games/switch2/aaaba/img/screenshot04.jpg",
+        "thumb": null,
+        "width": null,
+        "height": null
+      },
+      {
+        "type": "image",
+        "url": "https://www.nintendo.com/th/games/switch2/aaaba/img/screenshot05.jpg",
+        "thumb": null,
+        "width": null,
+        "height": null
+      },
+      {
+        "type": "image",
+        "url": "https://www.nintendo.com/th/games/switch2/aaaba/img/screenshot06.jpg",
+        "thumb": null,
+        "width": null,
+        "height": null
+      }
+    ],
+    "source": "nintendo",
+    "checkedAt": "2026-12-19"
+  },
+  "mario-tennis-fever": {
+    "items": [
+      {
+        "type": "video",
+        "provider": "youtube",
+        "src": null,
+        "youtubeId": "RSyoMsWRL9I",
+        "poster": "https://i.ytimg.com/vi/RSyoMsWRL9I/hqdefault.jpg",
+        "title": null
+      },
+      {
+        "type": "image",
+        "url": "https://www.nintendo.com/th/games/switch2/aaaea/img/slide01.png",
+        "thumb": null,
+        "width": null,
+        "height": null
+      },
+      {
+        "type": "image",
+        "url": "https://www.nintendo.com/th/games/switch2/aaaea/img/slide02.png",
+        "thumb": null,
+        "width": null,
+        "height": null
+      },
+      {
+        "type": "image",
+        "url": "https://www.nintendo.com/th/games/switch2/aaaea/img/slide03.png",
+        "thumb": null,
+        "width": null,
+        "height": null
+      },
+      {
+        "type": "image",
+        "url": "https://www.nintendo.com/th/games/switch2/aaaea/img/slide04.png",
+        "thumb": null,
+        "width": null,
+        "height": null
+      },
+      {
+        "type": "image",
+        "url": "https://www.nintendo.com/th/games/switch2/aaaea/img/slide05.png",
+        "thumb": null,
+        "width": null,
+        "height": null
+      },
+      {
+        "type": "image",
+        "url": "https://www.nintendo.com/th/games/switch2/aaaea/img/slide06.png",
+        "thumb": null,
+        "width": null,
+        "height": null
+      }
+    ],
+    "source": "nintendo",
+    "checkedAt": "2026-12-19"
+  },
+  "pokemon-pokopia": {
+    "items": [
+      {
+        "type": "video",
+        "provider": "youtube",
+        "src": null,
+        "youtubeId": "SDh6COB0Nqk",
+        "poster": "https://i.ytimg.com/vi/SDh6COB0Nqk/hqdefault.jpg",
+        "title": null
+      },
+      {
+        "type": "image",
+        "url": "https://www.nintendo.com/th/games/switch2/aab5a/img/slide01.jpg",
+        "thumb": null,
+        "width": null,
+        "height": null
+      },
+      {
+        "type": "image",
+        "url": "https://www.nintendo.com/th/games/switch2/aab5a/img/slide02.jpg",
+        "thumb": null,
+        "width": null,
+        "height": null
+      },
+      {
+        "type": "image",
+        "url": "https://www.nintendo.com/th/games/switch2/aab5a/img/slide03.jpg",
+        "thumb": null,
+        "width": null,
+        "height": null
+      },
+      {
+        "type": "image",
+        "url": "https://www.nintendo.com/th/games/switch2/aab5a/img/slide04.jpg",
+        "thumb": null,
+        "width": null,
+        "height": null
+      },
+      {
+        "type": "image",
+        "url": "https://www.nintendo.com/th/games/switch2/aab5a/img/slide05.jpg",
+        "thumb": null,
+        "width": null,
+        "height": null
+      },
+      {
+        "type": "image",
+        "url": "https://www.nintendo.com/th/games/switch2/aab5a/img/slide06.jpg",
+        "thumb": null,
+        "width": null,
+        "height": null
+      }
+    ],
+    "source": "nintendo",
+    "checkedAt": "2026-12-19"
+  },
+  "yoshi-and-the-mysterious-book": {
+    "items": [
+      {
+        "type": "video",
+        "provider": "youtube",
+        "src": null,
+        "youtubeId": "UpjMm3DGsVc",
+        "poster": "https://i.ytimg.com/vi/UpjMm3DGsVc/hqdefault.jpg",
+        "title": null
+      },
+      {
+        "type": "video",
+        "provider": "youtube",
+        "src": null,
+        "youtubeId": "d3q4Cv7Frzs",
+        "poster": "https://i.ytimg.com/vi/d3q4Cv7Frzs/hqdefault.jpg",
+        "title": null
+      },
+      {
+        "type": "image",
+        "url": "https://www.nintendo.com/th/games/switch2/aakga/img/slide01.png",
+        "thumb": null,
+        "width": null,
+        "height": null
+      },
+      {
+        "type": "image",
+        "url": "https://www.nintendo.com/th/games/switch2/aakga/img/slide02.png",
+        "thumb": null,
+        "width": null,
+        "height": null
+      },
+      {
+        "type": "image",
+        "url": "https://www.nintendo.com/th/games/switch2/aakga/img/slide03.png",
+        "thumb": null,
+        "width": null,
+        "height": null
+      },
+      {
+        "type": "image",
+        "url": "https://www.nintendo.com/th/games/switch2/aakga/img/slide04.png",
+        "thumb": null,
+        "width": null,
+        "height": null
+      },
+      {
+        "type": "image",
+        "url": "https://www.nintendo.com/th/games/switch2/aakga/img/slide05.png",
+        "thumb": null,
+        "width": null,
+        "height": null
+      },
+      {
+        "type": "image",
+        "url": "https://www.nintendo.com/th/games/switch2/aakga/img/slide06.png",
+        "thumb": null,
+        "width": null,
+        "height": null
+      }
+    ],
+    "source": "nintendo",
+    "checkedAt": "2026-12-19"
+  },
+  "star-fox": {
+    "items": [
+      {
+        "type": "video",
+        "provider": "youtube",
+        "src": null,
+        "youtubeId": "cWJR_d9gBZ4",
+        "poster": "https://i.ytimg.com/vi/cWJR_d9gBZ4/hqdefault.jpg",
+        "title": null
+      },
+      {
+        "type": "video",
+        "provider": "youtube",
+        "src": null,
+        "youtubeId": "VPdobtLUa2Y",
+        "poster": "https://i.ytimg.com/vi/VPdobtLUa2Y/hqdefault.jpg",
+        "title": null
+      },
+      {
+        "type": "image",
+        "url": "https://www.nintendo.com/th/games/switch2/abgwa/img/slide01.jpg",
+        "thumb": null,
+        "width": null,
+        "height": null
+      },
+      {
+        "type": "image",
+        "url": "https://www.nintendo.com/th/games/switch2/abgwa/img/slide02.jpg",
+        "thumb": null,
+        "width": null,
+        "height": null
+      },
+      {
+        "type": "image",
+        "url": "https://www.nintendo.com/th/games/switch2/abgwa/img/slide03.jpg",
+        "thumb": null,
+        "width": null,
+        "height": null
+      },
+      {
+        "type": "image",
+        "url": "https://www.nintendo.com/th/games/switch2/abgwa/img/slide04.jpg",
+        "thumb": null,
+        "width": null,
+        "height": null
+      },
+      {
+        "type": "image",
+        "url": "https://www.nintendo.com/th/games/switch2/abgwa/img/slide05.jpg",
+        "thumb": null,
+        "width": null,
+        "height": null
+      }
+    ],
+    "source": "nintendo",
+    "checkedAt": "2026-12-19"
+  },
+  "splatoon-raiders": {
+    "items": [
+      {
+        "type": "video",
+        "provider": "youtube",
+        "src": null,
+        "youtubeId": "x3pE9YRCM2g",
+        "poster": "https://i.ytimg.com/vi/x3pE9YRCM2g/hqdefault.jpg",
+        "title": null
+      },
+      {
+        "type": "video",
+        "provider": "youtube",
+        "src": null,
+        "youtubeId": "Jaag4cVKOo8",
+        "poster": "https://i.ytimg.com/vi/Jaag4cVKOo8/hqdefault.jpg",
+        "title": null
+      },
+      {
+        "type": "image",
+        "url": "https://www.nintendo.com/th/games/switch2/aadla/img/slide01.png",
+        "thumb": null,
+        "width": null,
+        "height": null
+      },
+      {
+        "type": "image",
+        "url": "https://www.nintendo.com/th/games/switch2/aadla/img/slide02.png",
+        "thumb": null,
+        "width": null,
+        "height": null
+      },
+      {
+        "type": "image",
+        "url": "https://www.nintendo.com/th/games/switch2/aadla/img/slide03.png",
+        "thumb": null,
+        "width": null,
+        "height": null
+      },
+      {
+        "type": "image",
+        "url": "https://www.nintendo.com/th/games/switch2/aadla/img/slide04.png",
+        "thumb": null,
+        "width": null,
+        "height": null
+      },
+      {
+        "type": "image",
+        "url": "https://www.nintendo.com/th/games/switch2/aadla/img/slide05.png",
+        "thumb": null,
+        "width": null,
+        "height": null
+      },
+      {
+        "type": "image",
+        "url": "https://www.nintendo.com/th/games/switch2/aadla/img/slide06.png",
+        "thumb": null,
+        "width": null,
+        "height": null
+      }
+    ],
+    "source": "nintendo",
+    "checkedAt": "2026-12-19"
+  },
+  "fire-emblem-fortunes-weave": {
+    "items": [
+      {
+        "type": "video",
+        "provider": "youtube",
+        "src": null,
+        "youtubeId": "kmF38S_0vPs",
+        "poster": "https://i.ytimg.com/vi/kmF38S_0vPs/hqdefault.jpg",
+        "title": null
+      },
+      {
+        "type": "video",
+        "provider": "youtube",
+        "src": null,
+        "youtubeId": "L1gvaBYKFy8",
+        "poster": "https://i.ytimg.com/vi/L1gvaBYKFy8/hqdefault.jpg",
+        "title": null
+      },
+      {
+        "type": "image",
+        "url": "https://www.nintendo.com/th/games/switch2/aacsa/img/slide01.jpg",
+        "thumb": null,
+        "width": null,
+        "height": null
+      },
+      {
+        "type": "image",
+        "url": "https://www.nintendo.com/th/games/switch2/aacsa/img/slide02.jpg",
+        "thumb": null,
+        "width": null,
+        "height": null
+      },
+      {
+        "type": "image",
+        "url": "https://www.nintendo.com/th/games/switch2/aacsa/img/slide03.jpg",
+        "thumb": null,
+        "width": null,
+        "height": null
+      },
+      {
+        "type": "image",
+        "url": "https://www.nintendo.com/th/games/switch2/aacsa/img/slide04.jpg",
+        "thumb": null,
+        "width": null,
+        "height": null
+      },
+      {
+        "type": "image",
+        "url": "https://www.nintendo.com/th/games/switch2/aacsa/img/slide05.png",
+        "thumb": null,
+        "width": null,
+        "height": null
+      },
+      {
+        "type": "image",
+        "url": "https://www.nintendo.com/th/games/switch2/aacsa/img/slide06.png",
+        "thumb": null,
+        "width": null,
+        "height": null
+      },
+      {
+        "type": "image",
+        "url": "https://www.nintendo.com/th/games/switch2/aacsa/img/slide07.png",
+        "thumb": null,
+        "width": null,
+        "height": null
+      },
+      {
+        "type": "image",
+        "url": "https://www.nintendo.com/th/games/switch2/aacsa/img/slide08.png",
+        "thumb": null,
+        "width": null,
+        "height": null
+      },
+      {
+        "type": "image",
+        "url": "https://www.nintendo.com/th/games/switch2/aacsa/img/slide09.png",
+        "thumb": null,
+        "width": null,
+        "height": null
+      },
+      {
+        "type": "image",
+        "url": "https://www.nintendo.com/th/games/switch2/aacsa/img/slide10.png",
+        "thumb": null,
+        "width": null,
+        "height": null
+      }
+    ],
+    "source": "nintendo",
+    "checkedAt": "2026-12-19"
   }
 }
