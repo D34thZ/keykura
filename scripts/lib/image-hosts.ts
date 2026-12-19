@@ -66,7 +66,7 @@ export const MEDIA_HOSTS: Record<ImageSource, readonly string[]> = {
   nintendo: [],
   psstore: ["vulcan.dl.playstation.net"], // trailers (.mp4) as the store page itself serves them
   steam: ["video.akamai.steamstatic.com", "video.fastly.steamstatic.com", "video.cloudflare.steamstatic.com"],
-  msstore: ["store-images.s-microsoft.com", "images-eds-ssl.xboxlive.com", "xboxlive.com"],
+  msstore: ["cdn.trailers.xboxservices.com"], // trailers: HLS manifest.m3u8 from the product page
 };
 /** YouTube hosts: embed (`www.youtube-nocookie.com`) and poster thumbnails (`i.ytimg.com`). Only for ids the store page embeds. */
 export const YOUTUBE_HOSTS = ["www.youtube-nocookie.com", "i.ytimg.com"] as const;

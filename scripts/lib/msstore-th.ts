@@ -2,6 +2,7 @@
 // The product page (microsoft.com/en-th/p/<slug>/<id> -> redirects to xbox.com/th-TH/games/store/...) embeds its data in
 // `window.__PRELOADED_STATE__`; we read core2.products.productSummaries[<ID>] instead of scraping text. THB only, never converted.
 import { makeImage, type GameImage } from "./image-hosts.ts";
+import { buildMedia, mediaImage, mediaVideo, type GameMedia } from "./media.ts";
 
 export type Price =
   | { kind: "free" }
@@ -24,6 +25,8 @@ export type Summary = {
   preferredSkuId?: string | null;
   isBundle?: boolean | null;
   images?: Record<string, unknown> | null;
+  cmsVideos?: { url?: string; purpose?: string; title?: string; previewImage?: { url?: string } | null }[] | null;
+  videos?: { url?: string; purpose?: string; title?: string; previewImage?: { url?: string } | null }[] | null;
   contentRating?: { boardName?: string; rating?: string; ratingAge?: number; descriptors?: string[]; disclaimers?: string[] } | null;
   languagesSupported?: Record<string, { areSubtitlesSupported?: boolean; isAudioSupported?: boolean; isInterfaceSupported?: boolean; languageDisplayName?: string }> | null;
   specificPrices?: { purchaseable?: SpecificPrice[] | null } | null;
@@ -192,4 +195,16 @@ export function coverOf(s: Summary): GameImage | null {
     if (img) return img;
   }
   return null;
+}
+
+/** Screenshots (`images.screenshots`) and trailers (`cmsVideos` / `videos`, HLS manifests on cdn.trailers.xboxservices.com) of the product page. */
+export function mediaOf(s: Summary, checkedAt: string): GameMedia | null {
+  const shots = (s.images?.screenshots as { url?: string; width?: number; height?: number }[] | undefined) ?? [];
+  const vids = [...(s.cmsVideos ?? []), ...(s.videos ?? [])].filter((v) => !v.purpose || v.purpose === "trailer");
+  return buildMedia(
+    "msstore",
+    checkedAt,
+    vids.map((v) => mediaVideo("msstore", { src: v.url, poster: v.previewImage?.url, title: v.title })),
+    shots.map((x) => mediaImage("msstore", x.url, null, x.width, x.height)),
+  );
 }
