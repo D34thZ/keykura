@@ -47,5 +47,80 @@
     "name": "Official ATLUS West",
     "owner": "publisher",
     "verifiedBy": "https://atlus.com/ (links to youtube.com/c/atlus, which redirects to this channel)"
+  },
+  {
+    "officialSite": "https://www.capcom-games.com/en-us/",
+    "name": "CAPCOM",
+    "owner": "publisher"
+  },
+  {
+    "officialSite": "https://www.sega.com/",
+    "name": "SEGA",
+    "owner": "publisher"
+  },
+  {
+    "officialSite": "https://www.ubisoft.com/en-us/",
+    "name": "Ubisoft",
+    "owner": "publisher"
+  },
+  {
+    "officialSite": "https://www.ea.com/",
+    "name": "EA",
+    "owner": "publisher"
+  },
+  {
+    "officialSite": "https://www.koeitecmoamerica.com/",
+    "name": "KOEI TECMO",
+    "owner": "publisher"
+  },
+  {
+    "officialSite": "https://www.warnerbrosgames.com/",
+    "name": "Warner Bros. Games",
+    "owner": "publisher"
+  },
+  {
+    "officialSite": "https://2k.com/",
+    "name": "2K",
+    "owner": "publisher"
+  },
+  {
+    "officialSite": "https://www.bandainamcoent.co.jp/",
+    "name": "Bandai Namco (global)",
+    "owner": "publisher"
+  },
+  {
+    "officialSite": "https://www.level5.co.jp/en/",
+    "name": "Level-5",
+    "owner": "publisher"
+  },
+  {
+    "officialSite": "https://www.marv.jp/",
+    "name": "Marvelous",
+    "owner": "publisher"
+  },
+  {
+    "officialSite": "https://www.spike-chunsoft.co.jp/",
+    "name": "Spike Chunsoft",
+    "owner": "publisher"
+  },
+  {
+    "officialSite": "https://nisamerica.com/",
+    "name": "NIS America",
+    "owner": "publisher"
+  },
+  {
+    "officialSite": "https://www.devolverdigital.com/",
+    "name": "Devolver Digital",
+    "owner": "publisher"
+  },
+  {
+    "officialSite": "https://annapurnainteractive.com/",
+    "name": "Annapurna Interactive",
+    "owner": "publisher"
+  },
+  {
+    "officialSite": "https://www.team17.com/",
+    "name": "Team17",
+    "owner": "publisher"
   }
 ]

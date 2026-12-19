@@ -5,7 +5,8 @@
 import { YOUTUBE_ID } from "./image-hosts.ts";
 
 // channelId, or forUsername (legacy youtube.com/<user> link as printed on the official site) resolved via channels.list
-export type Channel = { channelId: string; forUsername?: string; name: string; owner: "Nintendo" | "publisher"; verifiedBy: string };
+// officialSite (no channelId): the channel is discovered at run time from the links on that official site (scripts/lib/youtube-discover.ts)
+export type Channel = { channelId: string; forUsername?: string; officialSite?: string; name: string; owner: "Nintendo" | "publisher"; verifiedBy?: string };
 export type Clip = { youtubeId: string; title: string; channelId: string; channelName: string; publishedAt: string; durationSec: number | null; live?: boolean };
 export type MatchedBy = "switch2-trailer" | "launch-trailer" | "trailer" | "gameplay";
 export type Picked = { youtubeId: string; title: string; channelId: string; channelName: string; publishedAt: string; durationSec: number | null; matchedBy: MatchedBy };
