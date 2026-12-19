@@ -59,3 +59,28 @@ export function imageFromUrl(url: unknown): GameImage | null {
   }
   return null;
 }
+
+// ---- Media (screenshots + trailers, issue #89) ----
+// Extra hosts the store serves its screenshots/videos from. Image hosts above are allowed too.
+export const MEDIA_HOSTS: Record<ImageSource, readonly string[]> = {
+  nintendo: [],
+  psstore: ["image.api.playstation.com", "gmedia.playstation.com", "video.api.playstation.com"],
+  steam: ["video.akamai.steamstatic.com", "video.fastly.steamstatic.com", "video.cloudflare.steamstatic.com"],
+  msstore: ["store-images.s-microsoft.com", "images-eds-ssl.xboxlive.com", "xboxlive.com"],
+};
+/** YouTube hosts: embed (`www.youtube-nocookie.com`) and poster thumbnails (`i.ytimg.com`). Only for ids the store page embeds. */
+export const YOUTUBE_HOSTS = ["www.youtube-nocookie.com", "i.ytimg.com"] as const;
+export const YOUTUBE_ID = /^[A-Za-z0-9_-]{11}$/;
+
+/** https URL on one of the store's own image or media hosts (or i.ytimg.com for YouTube posters). */
+export function isAllowedMediaUrl(url: unknown, source: ImageSource): url is string {
+  if (typeof url !== "string") return false;
+  let u: URL;
+  try {
+    u = new URL(url);
+  } catch {
+    return false;
+  }
+  if (u.protocol !== "https:" || u.username || u.password || u.port !== "") return false;
+  return IMAGE_HOSTS[source].includes(u.hostname) || MEDIA_HOSTS[source].includes(u.hostname) || (YOUTUBE_HOSTS as readonly string[]).includes(u.hostname);
+}
