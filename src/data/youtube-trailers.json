@@ -743,6 +743,15 @@
       "publishedAt": "2026-04-17T20:00:12Z",
       "durationSec": 133,
       "matchedBy": "switch2-trailer"
+    },
+    {
+      "youtubeId": "jKsOZWGYPQk",
+      "title": "PRAGMATA - Eight Trailer",
+      "channelId": "UCyuEAZQzRqhcaLZvQd9ZUNA",
+      "channelName": "CAPCOM",
+      "publishedAt": "2026-04-14T23:59:35Z",
+      "durationSec": 132,
+      "matchedBy": "trailer"
     }
   ],
   "people-of-note": [
@@ -766,6 +775,15 @@
     }
   ],
   "virtua-fighter-5-r-e-v-o-world-stage": [
+    {
+      "youtubeId": "1snQ7q2Tpao",
+      "title": "VIRTUA FIGHTER 5 R.E.V.O. World Stage – Nintendo Switch 2 ACCOLADES TRAILER",
+      "channelId": "UCWfXR0-F7MI-TbqikgEdJcQ",
+      "channelName": "SEGA",
+      "publishedAt": "2026-04-24T21:43:41Z",
+      "durationSec": 60,
+      "matchedBy": "switch2-trailer"
+    },
     {
       "youtubeId": "B2hTh6qJfkI",
       "title": "Virtua Fighter 5 R.E.V.O. World Stage – Launch Trailer – Nintendo Switch 2",
@@ -1139,13 +1157,13 @@
   ],
   "shinobi-art-of-vengeance": [
     {
-      "youtubeId": "m0vn1PHoSnM",
-      "title": "SHINOBI: Art of Vengeance – Demo Trailer – Nintendo Switch",
-      "channelId": "UCGIY_O-8vW4rfX98KlMkvRg",
-      "channelName": "Nintendo of America",
-      "publishedAt": "2025-07-31T13:32:06Z",
-      "durationSec": 60,
-      "matchedBy": "trailer"
+      "youtubeId": "QGLvm8hASbw",
+      "title": "SHINOBI: Art of Vengeance ❘ Launch Trailer",
+      "channelId": "UCWfXR0-F7MI-TbqikgEdJcQ",
+      "channelName": "SEGA",
+      "publishedAt": "2025-08-26T04:00:33Z",
+      "durationSec": 94,
+      "matchedBy": "launch-trailer"
     }
   ],
   "drag-x-drive": [
@@ -1507,6 +1525,50 @@
       "publishedAt": "2026-06-01T19:03:30Z",
       "durationSec": 82,
       "matchedBy": "launch-trailer"
+    }
+  ],
+  "devil-may-cry-5-devil-hunter-edition": [
+    {
+      "youtubeId": "xcC4yro6uGE",
+      "title": "『Devil May Cry 5 Devil Hunter Edition』 - Launch Trailer ｜Nintendo Switch 2",
+      "channelId": "UCyuEAZQzRqhcaLZvQd9ZUNA",
+      "channelName": "CAPCOM",
+      "publishedAt": "2026-07-31T06:21:49Z",
+      "durationSec": 82,
+      "matchedBy": "switch2-trailer"
+    }
+  ],
+  "puyo-puyo-tetris-2s": [
+    {
+      "youtubeId": "qBWKSxRDtHw",
+      "title": "Puyo Puyo Tetris 2S – Launch Trailer",
+      "channelId": "UCWfXR0-F7MI-TbqikgEdJcQ",
+      "channelName": "SEGA",
+      "publishedAt": "2025-07-03T17:47:02Z",
+      "durationSec": 75,
+      "matchedBy": "launch-trailer"
+    }
+  ],
+  "the-crew-motorfest": [
+    {
+      "youtubeId": "AZEtxljPsbY",
+      "title": "The Crew Motorfest: SEASON 11 EXPEDITIONS LAUNCH TRAILER",
+      "channelId": "UC0KU8F9jJqSLS11LRXvFWmg",
+      "channelName": "Ubisoft",
+      "publishedAt": "2026-10-06T16:00:23Z",
+      "durationSec": 132,
+      "matchedBy": "launch-trailer"
+    }
+  ],
+  "the-rogue-prince-of-persia": [
+    {
+      "youtubeId": "YZpw9BApDmk",
+      "title": "The Rogue Prince of Persia - Launch Trailer - Nintendo Switch 2",
+      "channelId": "UC0KU8F9jJqSLS11LRXvFWmg",
+      "channelName": "Ubisoft",
+      "publishedAt": "2025-12-16T17:00:56Z",
+      "durationSec": 72,
+      "matchedBy": "switch2-trailer"
     }
   ]
 }
