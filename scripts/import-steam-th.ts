@@ -11,6 +11,7 @@ import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { makeImage, type GameImage } from "./lib/image-hosts.ts";
+import { buildMedia, mediaImage, mediaVideo, type MediaFile } from "./lib/media.ts";
 import { formatSummary, loadRemoved, mergeCatalog, removedSlugs, type Incoming, type Listing } from "./lib/merge-catalog.ts";
 
 // ---- Selection rules (set by the owner: big games people like, no hated games) ----
@@ -213,7 +214,19 @@ type Details = {
   supported_languages?: string;
   price_overview?: { currency?: string; initial?: number; final?: number; discount_percent?: number };
   content_descriptors?: { ids?: number[] };
+  screenshots?: { path_thumbnail?: string; path_full?: string }[];
+  movies?: { name?: string; thumbnail?: string; mp4?: { max?: string; "480"?: string }; webm?: { max?: string; "480"?: string }; hls_h264?: string }[];
 };
+
+// Gallery media (issue #89). Steam now only serves DASH/HLS for trailers (no mp4/webm in appdetails); we keep the HLS master playlist,
+// which the page plays natively where the browser can (Safari/iOS) and skips elsewhere. Older mp4/webm fields are preferred when present.
+export function steamMedia(d: Details, checkedAt: string) {
+  const videos = (d.movies ?? []).map((m) =>
+    mediaVideo("steam", { src: m.mp4?.max ?? m.webm?.max ?? m.hls_h264, poster: m.thumbnail, title: m.name }),
+  );
+  const images = (d.screenshots ?? []).map((x) => mediaImage("steam", x.path_full, x.path_thumbnail));
+  return buildMedia("steam", checkedAt, videos, images);
+}
 
 function toPrice(d: Details): Price {
   if (d.is_free) return { free: true };
@@ -272,6 +285,9 @@ async function main() {
   const consoleSlugs = existingConsoleSlugs();
   const usedSlugs = new Set(old.map((r) => r.slug));
   const incoming: Incoming<GameRecord>[] = [];
+  const mediaFile = join(dirname(outFile), "media.json");
+  const media: MediaFile = existsSync(mediaFile) ? (JSON.parse(readFileSync(mediaFile, "utf8")) as MediaFile) : {};
+  const mediaSeen: string[] = [];
 
   for (const c of taken) {
     const prev = oldByAppid.get(c.appid);
@@ -294,6 +310,11 @@ async function main() {
       const raw = (d.supported_languages ?? "").replace(/<br\s*\/?>[\s\S]*$/i, "").replace(/<strong>\s*\*\s*<\/strong>/gi, "*");
       const dateRaw = d.release_date?.date?.trim() || null;
       const inList = cands.has(c.appid);
+      const m = steamMedia(d, checkedAt);
+      if (m) {
+        media[slug] = m; // media is refreshed every run; when Steam gives none the old entry stays (keep rule, #83)
+        mediaSeen.push(`${title}: ${m.items.filter((i) => i.type === "image").length} images, ${m.items.filter((i) => i.type === "video").length} videos | e.g. ${m.items[0].type === "video" ? (m.items[0].src ?? m.items[0].youtubeId) : m.items[0].url}`);
+      }
       incoming.push({
         inSource: inList,
         meetsCriteria: meets,
@@ -349,6 +370,7 @@ async function main() {
     console.log(`- ${r.title} | thai=${JSON.stringify(r.thai)} | price=${price} | reviews=${r.reviews.total} ${r.reviews.positivePct}% ${r.reviews.summary} | image=${r.image?.url ?? "null"}`);
   }
 
+  for (const line of mediaSeen) console.log(`media: ${line}`);
   console.log(formatSummary("steam-th", summary));
   if (Number.isFinite(limit) && outIdx < 0) {
     console.log("--limit used without --out: JSON not written.");
@@ -357,6 +379,10 @@ async function main() {
   mkdirSync(dirname(outFile), { recursive: true });
   writeFileSync(outFile, JSON.stringify(records, null, 2) + "\n");
   console.log(`Wrote ${records.length} games to ${outFile}`);
+  const kept: MediaFile = {};
+  for (const r of records) if (media[r.slug]) kept[r.slug] = media[r.slug];
+  writeFileSync(mediaFile, JSON.stringify(kept, null, 2) + "\n");
+  console.log(`Wrote media for ${Object.keys(kept).length} games to ${mediaFile}`);
 }
 
 main().catch((e) => {

@@ -1,0 +1,121 @@
+{
+ "mario-kart-world": {
+  "source": "nintendo",
+  "checkedAt": "2026-12-19",
+  "items": [
+   {
+    "type": "video",
+    "provider": "youtube",
+    "src": null,
+    "youtubeId": "dQw4w9WgXcQ",
+    "poster": "https://i.ytimg.com/vi/dQw4w9WgXcQ/hqdefault.jpg",
+    "title": "Fixture trailer"
+   },
+   {
+    "type": "image",
+    "url": "https://img-eshop.cdn.nintendo.net/i/fixture01.jpg",
+    "thumb": "https://img-eshop.cdn.nintendo.net/i/fixture01.jpg?w=234",
+    "width": null,
+    "height": null
+   },
+   {
+    "type": "image",
+    "url": "https://img-eshop.cdn.nintendo.net/i/fixture02.jpg",
+    "thumb": "https://img-eshop.cdn.nintendo.net/i/fixture02.jpg?w=234",
+    "width": null,
+    "height": null
+   },
+   {
+    "type": "image",
+    "url": "https://img-eshop.cdn.nintendo.net/i/fixture03.jpg",
+    "thumb": "https://img-eshop.cdn.nintendo.net/i/fixture03.jpg?w=234",
+    "width": null,
+    "height": null
+   },
+   {
+    "type": "image",
+    "url": "https://img-eshop.cdn.nintendo.net/i/fixture04.jpg",
+    "thumb": "https://img-eshop.cdn.nintendo.net/i/fixture04.jpg?w=234",
+    "width": null,
+    "height": null
+   },
+   {
+    "type": "image",
+    "url": "https://img-eshop.cdn.nintendo.net/i/fixture05.jpg",
+    "thumb": "https://img-eshop.cdn.nintendo.net/i/fixture05.jpg?w=234",
+    "width": null,
+    "height": null
+   }
+  ]
+ },
+ "elden-ring": {
+  "source": "steam",
+  "checkedAt": "2026-12-19",
+  "items": [
+   {
+    "type": "video",
+    "provider": "store",
+    "src": "https://video.akamai.steamstatic.com/store_trailers/fixture/hls_264_master.m3u8",
+    "youtubeId": null,
+    "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/fixture/movie.jpg",
+    "title": "Fixture trailer"
+   },
+   {
+    "type": "image",
+    "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/fixture/ss1.1920x1080.jpg",
+    "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/fixture/ss1.600x338.jpg",
+    "width": null,
+    "height": null
+   },
+   {
+    "type": "image",
+    "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/fixture/ss2.1920x1080.jpg",
+    "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/fixture/ss2.600x338.jpg",
+    "width": null,
+    "height": null
+   },
+   {
+    "type": "image",
+    "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/fixture/ss3.1920x1080.jpg",
+    "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/fixture/ss3.600x338.jpg",
+    "width": null,
+    "height": null
+   }
+  ]
+ },
+ "ace-combat-8-wings-of-theve": {
+  "source": "psstore",
+  "checkedAt": "2026-12-19",
+  "items": [
+   {
+    "type": "video",
+    "provider": "store",
+    "src": "https://vulcan.dl.playstation.net/img/rnd/fixture/trailer.mp4",
+    "youtubeId": null,
+    "poster": null,
+    "title": null
+   },
+   {
+    "type": "image",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/fixture/ss1.jpg",
+    "thumb": null,
+    "width": null,
+    "height": null
+   },
+   {
+    "type": "image",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/fixture/ss2.jpg",
+    "thumb": null,
+    "width": null,
+    "height": null
+   },
+   {
+    "type": "image",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/fixture/ss3.jpg",
+    "thumb": null,
+    "width": null,
+    "height": null
+   }
+  ]
+ }
+}

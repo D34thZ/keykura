@@ -4,6 +4,7 @@
 import type { Page, Response } from "@playwright/test";
 import { sleep } from "./eshop-th.ts";
 import { makeImage, type GameImage } from "./image-hosts.ts";
+import { buildMedia, mediaImage, mediaVideo, type GameMedia } from "./media.ts";
 
 export type Price =
   | { kind: "free" }
@@ -181,6 +182,21 @@ export function coverOf(product: GqlProduct | undefined): GameImage | null {
   for (const role of COVER_ROLES) {
     const img = makeImage("psstore", imgs.find((m) => m.role === role)?.url);
     if (img) return img;
+  }
+  return null;
+}
+
+/** Screenshots (role SCREENSHOT) and trailers (type VIDEO, role PREVIEW) of the main edition, falling back to another product with media. */
+export function mediaOf(products: GqlProduct[], main: GqlProduct | undefined, checkedAt: string): GameMedia | null {
+  for (const p of [main, ...products]) {
+    const list = p?.media ?? [];
+    const m = buildMedia(
+      "psstore",
+      checkedAt,
+      list.filter((x) => x.type === "VIDEO").map((x) => mediaVideo("psstore", { src: x.url })),
+      list.filter((x) => x.type === "IMAGE" && x.role === "SCREENSHOT").map((x) => mediaImage("psstore", x.url)),
+    );
+    if (m) return m;
   }
   return null;
 }

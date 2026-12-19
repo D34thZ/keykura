@@ -14,8 +14,9 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import type { GameImage } from "./lib/image-hosts.ts";
+import type { GameMedia, MediaFile } from "./lib/media.ts";
 import { bangkokDate, normalizeName, UA } from "./lib/eshop-th.ts";
-import { coverOf, fetchProducts, STORE, throttle, toEditions, type Edition, type GqlProduct, type Status } from "./lib/psstore-th.ts";
+import { mediaOf, coverOf, fetchProducts, STORE, throttle, toEditions, type Edition, type GqlProduct, type Status } from "./lib/psstore-th.ts";
 
 type GameRecord = {
   slug: string;
@@ -27,12 +28,14 @@ type GameRecord = {
   sourceUrl: string;
   checkedAt: string;
   idMethod?: string; // kept out of the file; used for the console report
+  media?: GameMedia | null; // goes to media.json, not into this file
 };
 type Game = { slug: string; title: string; sourceUrl: string };
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const GAMES_FILE = join(ROOT, "src", "data", "playstation-th", "ps5-games.json");
 const OUT_FILE = join(ROOT, "src", "data", "psstore-th", "games.json");
+const MEDIA_FILE = join(ROOT, "src", "data", "psstore-th", "media.json");
 
 /** Distinct concept ids and product ids that a playstation.com game page embeds. */
 async function idsFromGamePage(url: string): Promise<{ concepts: string[]; products: string[] }> {
@@ -110,16 +113,18 @@ async function importGame(page: Page, g: Game, checkedAt: string): Promise<GameR
   if (!gql || gql.length === 0) return miss("not-found", "หน้าร้านไม่มีข้อมูลสินค้าของ concept นี้", conceptId, idMethod);
   const { editions, foreignCurrency } = toEditions(gql);
   const main = editions[0];
-  const image = coverOf(gql.find((p) => p.id === main.productId) ?? gql[0]);
-  if (!main.platforms.includes("PS5")) return { ...base, conceptId, editions, status: "no-price", note: "ไม่มี edition ที่ลง PS5 ใน concept นี้", image, idMethod };
+  const mainProduct = gql.find((p) => p.id === main.productId) ?? gql[0];
+  const image = coverOf(mainProduct);
+  const media = mediaOf(gql, mainProduct, checkedAt);
+  if (!main.platforms.includes("PS5")) return { ...base, conceptId, editions, status: "no-price", note: "ไม่มี edition ที่ลง PS5 ใน concept นี้", image, idMethod, media };
   if (!main.price) {
     const status: Status = foreignCurrency ? "not-thb" : "no-price";
     const note = foreignCurrency ? `ราคาไม่ใช่บาท (${foreignCurrency}) จึงไม่เก็บ` : "ร้านไม่แสดงราคาซื้อขาดของ edition หลัก (มีแต่ trial/demo หรือราคาสมาชิก PS Plus – ไม่เดาเป็นราคาปกติ)";
-    return { ...base, conceptId, editions, status, note, image, idMethod };
+    return { ...base, conceptId, editions, status, note, image, idMethod, media };
   }
   const standardPs5 = gql.filter((p) => p.edition?.type === "STANDARD" && p.platforms?.includes("PS5")).length;
   const note = [pickNote, standardPs5 > 1 ? `มี Standard ที่ลง PS5 ${standardPs5} รายการ – ใช้ตัวแรกตามลำดับของร้านเป็นราคาหลัก` : null].filter(Boolean).join(" | ") || null;
-  return { ...base, conceptId, editions, status: "ok", note, image, idMethod };
+  return { ...base, conceptId, editions, status: "ok", note, image, idMethod, media };
 }
 
 async function main() {
@@ -168,9 +173,16 @@ async function main() {
   const out = all
     .map((g) => fresh.get(g.slug) ?? old.get(g.slug))
     .filter((r): r is GameRecord => !!r)
-    .map((r) => ({ ...r, idMethod: undefined })); // JSON.stringify drops undefined
+    .map((r) => ({ ...r, idMethod: undefined, media: undefined })); // JSON.stringify drops undefined
   mkdirSync(dirname(OUT_FILE), { recursive: true });
   writeFileSync(OUT_FILE, JSON.stringify(out, null, 2) + "\n");
+  // Gallery media: refreshed when the store gave some, otherwise the old entry stays (keep rule, #83).
+  const media: MediaFile = existsSync(MEDIA_FILE) ? (JSON.parse(readFileSync(MEDIA_FILE, "utf8")) as MediaFile) : {};
+  for (const r of results) if (r.media) media[r.slug] = r.media;
+  const keptMedia: MediaFile = {};
+  for (const g of all) if (media[g.slug]) keptMedia[g.slug] = media[g.slug];
+  writeFileSync(MEDIA_FILE, JSON.stringify(keptMedia, null, 2) + "\n");
+  for (const r of results) if (r.media) console.log(`media ${r.slug}: ${r.media.items.filter((i) => i.type === "image").length} images, ${r.media.items.filter((i) => i.type === "video").length} videos | e.g. ${r.media.items[0].type === "video" ? r.media.items[0].src : r.media.items[0].url}`);
 
   // Report
   console.log("\nslug | conceptId | edition หลัก | ราคา | psPlus | status | วิธีหา id");

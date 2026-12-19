@@ -10,6 +10,7 @@ import { PriceHistory } from "@/components/PriceHistoryChart";
 import { CrossPlatform } from "@/components/CrossPlatform";
 import { groupForSlug } from "@/lib/cross-platform";
 import { GameCover } from "@/components/GameCover";
+import { GameMedia } from "@/components/GameMedia";
 import s from "../games.module.css";
 
 function ThaiRow({ label, value, d }: { label: string; value: boolean | null; d: { yes: string; no: string; unconfirmed: string } }) {
@@ -66,6 +67,8 @@ export function XboxDetail({ game: g, more, lang, searchParams }: { game: XboxGa
       </div>
 
       <GameCover image={g.image} title={g.title} lang={lang} size="hero" priority />
+
+      <GameMedia slug={g.slug} title={g.title} lang={lang} />
       <div className={s.detail}>
         <div className={s.panel}>
           <h2>{t.priceHeading}</h2>

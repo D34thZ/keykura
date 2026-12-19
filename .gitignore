@@ -54,3 +54,5 @@ next-env.d.ts
 /public/en/og/
 /src/lib/slugs.generated.json
 /public/fonts/
+/public/media/
+/src/lib/media-index.generated.json

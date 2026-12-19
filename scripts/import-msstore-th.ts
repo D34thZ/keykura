@@ -17,9 +17,11 @@ import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { bangkokDate, sleep } from "./lib/eshop-th.ts";
 import type { GameImage } from "./lib/image-hosts.ts";
+import type { GameMedia, MediaFile } from "./lib/media.ts";
 import { formatSummary, loadRemoved, mergeCatalog, removedSlugs, type Incoming, type Listing } from "./lib/merge-catalog.ts";
 import {
   coverOf,
+  mediaOf,
   adultReason, gamePassNames, isFirstParty, meetsRating, notGameReason, platformsOf, preloadedState, priceOf, ratingOf,
   slugFromUrl, thaiOf, uniqueSlug, type Card, type Price, type Status, type Summary, type Thai,
 } from "./lib/msstore-th.ts";
@@ -55,6 +57,7 @@ type Record = {
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const OUT_FILE = join(ROOT, "src", "data", "msstore-th", "xbox-games.json");
+const freshMedia = new Map<string, GameMedia>(); // productId -> media read this run (goes to media.json, not into the games file)
 const REMOVED_FILE = join(ROOT, "src", "data", "removed.json");
 const OTHER_DIRS = ["nintendo-th", "playstation-th", "steam-th"].map((d) => join(ROOT, "src", "data", d));
 
@@ -270,6 +273,8 @@ async function main() {
         if (!prev && clash(slug)) slug = `${slug}-${card.productId.toLowerCase()}`;
         const status: Status = bad ? "not-game" : adult ? "adult" : hated ? "below-rating" : "ok";
         const rec = buildRecord(card, f, lists, slug, checkedAt, status);
+        const media = mediaOf(s, checkedAt);
+        if (media) freshMedia.set(rec.slug, media);
         results.push(rec);
         incoming.push({ record: rec, inSource, meetsCriteria: pass });
       } catch (e) {
@@ -301,6 +306,14 @@ async function main() {
   mkdirSync(dirname(outFile), { recursive: true });
   writeFileSync(outFile, JSON.stringify(out, null, 2) + "\n");
   console.log(formatSummary("msstore-th", summary));
+  // Gallery media: refreshed when the store gave some, otherwise the old entry stays (keep rule, #83).
+  const mediaFile = join(dirname(outFile), "media.json");
+  const media: MediaFile = existsSync(mediaFile) ? (JSON.parse(readFileSync(mediaFile, "utf8")) as MediaFile) : {};
+  for (const [slug, m] of freshMedia) media[slug] = m;
+  const keptMedia: MediaFile = {};
+  for (const r of out) if (media[r.slug]) keptMedia[r.slug] = media[r.slug];
+  writeFileSync(mediaFile, JSON.stringify(keptMedia, null, 2) + "\n");
+  for (const [slug, m] of freshMedia) console.log(`media ${slug}: ${m.items.filter((i) => i.type === "image").length} images, ${m.items.filter((i) => i.type === "video").length} videos | e.g. ${m.items[0].type === "video" ? m.items[0].src : m.items[0].url}`);
 
   // Report
   console.log("\ntitle | price | gamePass | thai (ui/audio/sub) | rating | firstParty | status | slug");

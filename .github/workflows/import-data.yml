@@ -19,6 +19,7 @@ on:
           - import:sony-store-th
           - import:msstore-th
           - import:nintendo-th-languages
+          - import:nintendo-th-media
       ref:
         description: "Branch that has the importer script"
         required: false
