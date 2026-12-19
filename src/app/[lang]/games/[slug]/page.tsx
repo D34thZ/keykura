@@ -19,6 +19,7 @@ import { NT_LANG_URL, languageName, ntLang } from "@/lib/nintendo-lang";
 import { CrossPlatform } from "@/components/CrossPlatform";
 import { groupForSlug } from "@/lib/cross-platform";
 import { GameCover } from "@/components/GameCover";
+import { GameMedia } from "@/components/GameMedia";
 import s from "../games.module.css";
 
 type NintendoEntry = Exclude<CatalogEntry, { kind: "ps5" | "pc" | "xbox" }>;
@@ -202,6 +203,8 @@ async function Content({ slug, lang, searchParams }: { slug: string; lang: Local
       </div>
 
       <GameCover image={imageOf(e)} title={name} lang={lang} size="hero" priority />
+
+      <GameMedia slug={e.slug} title={name} lang={lang} />
       <div className={s.detail}>
         <div className={s.panel}>
           <h2>{d.soldTh}</h2>

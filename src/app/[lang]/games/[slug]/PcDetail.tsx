@@ -9,6 +9,7 @@ import { PriceHistory } from "@/components/PriceHistoryChart";
 import { CrossPlatform } from "@/components/CrossPlatform";
 import { groupForSlug } from "@/lib/cross-platform";
 import { GameCover } from "@/components/GameCover";
+import { GameMedia } from "@/components/GameMedia";
 import s from "../games.module.css";
 
 
@@ -58,6 +59,8 @@ export function PcDetail({ game: g, more, lang, searchParams }: { game: PcGame; 
       </div>
 
       <GameCover image={g.image} title={g.title} lang={lang} size="hero" priority />
+
+      <GameMedia slug={g.slug} title={g.title} lang={lang} />
       <div className={s.detail}>
         <div className={s.panel}>
           <h2>{d.thaiHeading}</h2>
