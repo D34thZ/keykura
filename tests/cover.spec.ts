@@ -93,6 +93,6 @@ test("list images are lazy with a reserved box (CLS stays ~0)", async ({ page })
 
 test("/about explains cover images and how to ask for removal", async ({ page }) => {
   await page.goto("/about");
-  await expect(page.getByRole("heading", { name: "ภาพปกเกม" })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "ภาพและวิดีโอเกม" })).toBeVisible();
   await expect(page.locator("#covers")).toContainText("นำภาพ");
 });
