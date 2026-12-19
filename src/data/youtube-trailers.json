@@ -216,6 +216,15 @@
       "publishedAt": "2026-09-18T19:00:31Z",
       "durationSec": 103,
       "matchedBy": "switch2-trailer"
+    },
+    {
+      "youtubeId": "KBehMbUbrhk",
+      "title": "LEGO® Batman™: Legacy of the Dark Knight – Official Nintendo Switch™ 2 Launch Trailer",
+      "channelId": "UCHqAOjD1bj-PvtPcK8qDFMQ",
+      "channelName": "Warner Bros. Games",
+      "publishedAt": "2026-09-16T15:00:23Z",
+      "durationSec": 105,
+      "matchedBy": "switch2-trailer"
     }
   ],
   "fire-emblem-fortunes-weave": [
@@ -1077,6 +1086,15 @@
       "publishedAt": "2025-09-12T14:11:28Z",
       "durationSec": 69,
       "matchedBy": "switch2-trailer"
+    },
+    {
+      "youtubeId": "nqgbZ_2puYw",
+      "title": "FATAL FRAME II: Crimson Butterfly REMAKE - Launch Trailer",
+      "channelId": "UCvGWdOpqf44AChMzqV9Ja5Q",
+      "channelName": "KOEI TECMO",
+      "publishedAt": "2026-03-12T02:00:49Z",
+      "durationSec": 93,
+      "matchedBy": "launch-trailer"
     }
   ],
   "daemon-x-machina-titanic-scion": [
@@ -1108,6 +1126,15 @@
       "publishedAt": "2025-08-15T16:14:10Z",
       "durationSec": 166,
       "matchedBy": "switch2-trailer"
+    },
+    {
+      "youtubeId": "9-kNd1_xG9Q",
+      "title": "Apex Legends: From the Rift Launch Trailer",
+      "channelId": "UC0ZV6M2THA81QT9hrVWJG3A",
+      "channelName": "EA",
+      "publishedAt": "2024-11-07T16:00:06Z",
+      "durationSec": 76,
+      "matchedBy": "launch-trailer"
     }
   ],
   "shinobi-art-of-vengeance": [
@@ -1203,15 +1230,6 @@
       "publishedAt": "2025-05-13T23:01:09Z",
       "durationSec": 60,
       "matchedBy": "switch2-trailer"
-    },
-    {
-      "youtubeId": "ur6uDhYq8yU",
-      "title": "The Wizarding World Awaits – Hogwarts Legacy – Creator's Voice | Nintendo Switch 2",
-      "channelId": "UCGIY_O-8vW4rfX98KlMkvRg",
-      "channelName": "Nintendo of America",
-      "publishedAt": "2025-04-22T19:19:40Z",
-      "durationSec": 207,
-      "matchedBy": "trailer"
     }
   ],
   "street-fighter-6": [
@@ -1315,6 +1333,179 @@
       "channelName": "Square Enix",
       "publishedAt": "2023-11-02T17:00:42Z",
       "durationSec": 191,
+      "matchedBy": "launch-trailer"
+    }
+  ],
+  "dynasty-warriors-3-complete-edition-remastered": [
+    {
+      "youtubeId": "9Ks0_QgYYmQ",
+      "title": "DYNASTY WARRIORS 3: Complete Edition Remastered - Launch Trailer",
+      "channelId": "UCvGWdOpqf44AChMzqV9Ja5Q",
+      "channelName": "KOEI TECMO",
+      "publishedAt": "2026-10-01T01:00:24Z",
+      "durationSec": 62,
+      "matchedBy": "launch-trailer"
+    },
+    {
+      "youtubeId": "O8hfaFyKMq0",
+      "title": "DYNASTY WARRIORS 3: Complete Edition Remastered Overview Trailer",
+      "channelId": "UCvGWdOpqf44AChMzqV9Ja5Q",
+      "channelName": "KOEI TECMO",
+      "publishedAt": "2026-06-02T22:50:31Z",
+      "durationSec": 149,
+      "matchedBy": "launch-trailer"
+    }
+  ],
+  "blue-reflection-quartet": [
+    {
+      "youtubeId": "CdcEVNbW5Kw",
+      "title": "Blue Reflection Quartet - Launch Trailer",
+      "channelId": "UCvGWdOpqf44AChMzqV9Ja5Q",
+      "channelName": "KOEI TECMO",
+      "publishedAt": "2026-07-30T12:57:46Z",
+      "durationSec": 143,
+      "matchedBy": "launch-trailer"
+    },
+    {
+      "youtubeId": "dlXuI9mRQDk",
+      "title": "BLUE REFLECTION Quartet - Second Trailer",
+      "channelId": "UCvGWdOpqf44AChMzqV9Ja5Q",
+      "channelName": "KOEI TECMO",
+      "publishedAt": "2026-06-22T01:30:10Z",
+      "durationSec": 126,
+      "matchedBy": "trailer"
+    }
+  ],
+  "wo-long-fallen-dynasty-complete-edition": [
+    {
+      "youtubeId": "WV9su2fv1pc",
+      "title": "Wo Long: Fallen Dynasty Complete Edition - Nintendo Switch™ 2 Announcement Trailer",
+      "channelId": "UCvGWdOpqf44AChMzqV9Ja5Q",
+      "channelName": "KOEI TECMO",
+      "publishedAt": "2026-06-10T01:00:34Z",
+      "durationSec": 117,
+      "matchedBy": "switch2-trailer"
+    }
+  ],
+  "dynasty-warriors-origins": [
+    {
+      "youtubeId": "PfvFk_dzYCQ",
+      "title": "DYNASTY WARRIORS: ORIGINS - Overview Trailer",
+      "channelId": "UCvGWdOpqf44AChMzqV9Ja5Q",
+      "channelName": "KOEI TECMO",
+      "publishedAt": "2026-04-17T18:54:09Z",
+      "durationSec": 105,
+      "matchedBy": "launch-trailer"
+    },
+    {
+      "youtubeId": "ewCtS4LbOQw",
+      "title": "DYNASTY WARRIORS: ORIGINS Vision of Four Heroes - Overview Trailer",
+      "channelId": "UCvGWdOpqf44AChMzqV9Ja5Q",
+      "channelName": "KOEI TECMO",
+      "publishedAt": "2026-04-17T18:53:56Z",
+      "durationSec": 89,
+      "matchedBy": "launch-trailer"
+    }
+  ],
+  "wild-hearts-s": [
+    {
+      "youtubeId": "H-T6v626vs4",
+      "title": "Wild Hearts S - Launch Trailer",
+      "channelId": "UCvGWdOpqf44AChMzqV9Ja5Q",
+      "channelName": "KOEI TECMO",
+      "publishedAt": "2025-07-25T13:00:34Z",
+      "durationSec": 87,
+      "matchedBy": "launch-trailer"
+    },
+    {
+      "youtubeId": "gGflRQNZk-I",
+      "title": "WILD HEARTS S: Announcement Trailer",
+      "channelId": "UCvGWdOpqf44AChMzqV9Ja5Q",
+      "channelName": "KOEI TECMO",
+      "publishedAt": "2025-04-02T14:27:25Z",
+      "durationSec": 148,
+      "matchedBy": "trailer"
+    }
+  ],
+  "nobunagas-ambition-awakening-complete-edition": [
+    {
+      "youtubeId": "TD3f0j0ba54",
+      "title": "NOBUNAGA'S AMBITION: Awakening Complete Edition: Announcement Trailer",
+      "channelId": "UCvGWdOpqf44AChMzqV9Ja5Q",
+      "channelName": "KOEI TECMO",
+      "publishedAt": "2025-04-02T14:15:40Z",
+      "durationSec": 164,
+      "matchedBy": "trailer"
+    }
+  ],
+  "brigandine-abyss": [
+    {
+      "youtubeId": "5snsTSe5G1M",
+      "title": "BRIGANDINE ABYSS -  Launch Trailer (Nintendo Switch 2, PS5, Steam and XBOX Series X|S)",
+      "channelId": "UC23CkkRDleBbvcwu_CcB3rA",
+      "channelName": "NIS America",
+      "publishedAt": "2026-08-27T16:00:01Z",
+      "durationSec": 99,
+      "matchedBy": "switch2-trailer"
+    },
+    {
+      "youtubeId": "tW2O8xh3pZQ",
+      "title": "BRIGANDINE ABYSS - Release Date Announcement Trailer (Nintendo Switch 2, PS5, Steam and XBOX)",
+      "channelId": "UC23CkkRDleBbvcwu_CcB3rA",
+      "channelName": "NIS America",
+      "publishedAt": "2026-04-23T16:01:34Z",
+      "durationSec": 117,
+      "matchedBy": "switch2-trailer"
+    }
+  ],
+  "r-type-tactics-i-ii-cosmos": [
+    {
+      "youtubeId": "fta9bxmnbA0",
+      "title": "R-Type Tactics I • II Cosmos -  Launch Trailer (NSW, NSW2, PS4, PS5, Xbox Series X|S, and Steam)",
+      "channelId": "UC23CkkRDleBbvcwu_CcB3rA",
+      "channelName": "NIS America",
+      "publishedAt": "2026-06-18T13:00:27Z",
+      "durationSec": 75,
+      "matchedBy": "launch-trailer"
+    },
+    {
+      "youtubeId": "FKippZVYitA",
+      "title": "R-Type Tactics I • II Cosmos - Release Date Announcement Trailer",
+      "channelId": "UC23CkkRDleBbvcwu_CcB3rA",
+      "channelName": "NIS America",
+      "publishedAt": "2026-03-31T13:00:14Z",
+      "durationSec": 185,
+      "matchedBy": "launch-trailer"
+    }
+  ],
+  "ys-x-proud-nordics": [
+    {
+      "youtubeId": "Zlid6mlpkcM",
+      "title": "Ys X: Proud Nordics - Launch Trailer (Nintendo Switch 2, PS5, PC)",
+      "channelId": "UC23CkkRDleBbvcwu_CcB3rA",
+      "channelName": "NIS America",
+      "publishedAt": "2026-02-20T17:00:53Z",
+      "durationSec": 69,
+      "matchedBy": "switch2-trailer"
+    }
+  ],
+  "silver-pines": [
+    {
+      "youtubeId": "INvwzryTXAw",
+      "title": "Silver Pines | Launch Trailer",
+      "channelId": "UC-pYdpQSasQvmocEDWZUotQ",
+      "channelName": "Team17",
+      "publishedAt": "2026-10-08T17:02:23Z",
+      "durationSec": 111,
+      "matchedBy": "launch-trailer"
+    },
+    {
+      "youtubeId": "-60Gz20auQs",
+      "title": "Silver Pines | Release Date and Demo Trailer",
+      "channelId": "UC-pYdpQSasQvmocEDWZUotQ",
+      "channelName": "Team17",
+      "publishedAt": "2026-06-01T19:03:30Z",
+      "durationSec": 82,
       "matchedBy": "launch-trailer"
     }
   ]
