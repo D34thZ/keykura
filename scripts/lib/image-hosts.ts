@@ -63,7 +63,7 @@ export function imageFromUrl(url: unknown): GameImage | null {
 // ---- Media (screenshots + trailers, issue #89) ----
 // Extra hosts the store serves its screenshots/videos from. Image hosts above are allowed too.
 export const MEDIA_HOSTS: Record<ImageSource, readonly string[]> = {
-  nintendo: [],
+  nintendo: ["www.nintendo.com"], // first-party special pages (/th/games/...) - path-checked in isAllowedMediaUrl
   psstore: ["vulcan.dl.playstation.net"], // trailers (.mp4) as the store page itself serves them
   steam: ["video.akamai.steamstatic.com", "video.fastly.steamstatic.com", "video.cloudflare.steamstatic.com"],
   msstore: ["cdn.trailers.xboxservices.com"], // trailers: HLS manifest.m3u8 from the product page
@@ -82,5 +82,6 @@ export function isAllowedMediaUrl(url: unknown, source: ImageSource): url is str
     return false;
   }
   if (u.protocol !== "https:" || u.username || u.password || u.port !== "") return false;
+  if (source === "nintendo" && u.hostname === "www.nintendo.com") return /^\/th\/games\/[^?#]+\.(webp|jpe?g|png|mp4)$/i.test(u.pathname);
   return IMAGE_HOSTS[source].includes(u.hostname) || MEDIA_HOSTS[source].includes(u.hostname) || (YOUTUBE_HOSTS as readonly string[]).includes(u.hostname);
 }
