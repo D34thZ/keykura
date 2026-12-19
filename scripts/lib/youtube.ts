@@ -4,7 +4,8 @@
 // and match game names locally. Erasable syntax only (Node runs it directly).
 import { YOUTUBE_ID } from "./image-hosts.ts";
 
-export type Channel = { channelId: string; name: string; owner: "Nintendo" | "publisher"; verifiedBy: string };
+// channelId, or forUsername (legacy youtube.com/<user> link as printed on the official site) resolved via channels.list
+export type Channel = { channelId: string; forUsername?: string; name: string; owner: "Nintendo" | "publisher"; verifiedBy: string };
 export type Clip = { youtubeId: string; title: string; channelId: string; channelName: string; publishedAt: string; durationSec: number | null; live?: boolean };
 export type MatchedBy = "switch2-trailer" | "launch-trailer" | "trailer" | "gameplay";
 export type Picked = { youtubeId: string; title: string; channelId: string; channelName: string; publishedAt: string; durationSec: number | null; matchedBy: MatchedBy };
@@ -121,6 +122,18 @@ export type Quota = { units: number };
 export async function fetchChannelClips(get: GetJson, channels: Channel[], pages: number, quota: Quota = { units: 0 }): Promise<Clip[]> {
   const clips: Clip[] = [];
   const uploads = new Map<string, string>();
+  // resolve legacy usernames (e.g. youtube.com/nintendo linked from nintendo.com/us) to channel ids
+  channels = await Promise.all(
+    channels.map(async (c) => {
+      if (c.channelId || !c.forUsername) return c;
+      const r = await get("channels", { part: "id", forUsername: c.forUsername });
+      quota.units += 1;
+      const id = r.items?.[0]?.id;
+      if (typeof id !== "string") console.warn(`  channel ${c.name}: username ${c.forUsername} not found (skipped)`);
+      return { ...c, channelId: typeof id === "string" ? id : "" };
+    }),
+  );
+  channels = channels.filter((c) => c.channelId);
   for (let i = 0; i < channels.length; i += 50) {
     const batch = channels.slice(i, i + 50);
     const r = await get("channels", { part: "contentDetails", id: batch.map((c) => c.channelId).join(","), maxResults: "50" });
