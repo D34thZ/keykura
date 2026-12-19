@@ -27,8 +27,42 @@ const TXT = {
 
 const reduced = () => window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 const isHls = (src: string) => /\.m3u8(\?|$)/i.test(src);
-// HLS plays natively only in Safari/iOS (no hls.js: AGENTS.md dependency budget). Elsewhere that video is skipped, not faked.
-const canPlay = (it: MediaItem) => it.type === "image" || it.provider === "youtube" || (!!it.src && (!isHls(it.src) || !!document.createElement("video").canPlayType("application/vnd.apple.mpegurl")));
+
+// Steam/Xbox trailers are HLS (.m3u8). Safari/iOS play them natively; elsewhere hls.js (light build) is loaded with a dynamic import
+// only when the user presses play on such a clip - it is never part of any page's initial bundle. A clip that really cannot play is hidden.
+function StoreVideo({ src, poster, label, onFail }: { src: string; poster?: string; label: string; onFail: () => void }) {
+  const ref = useRef<HTMLVideoElement>(null);
+  const fail = useRef(onFail);
+  useEffect(() => { fail.current = onFail; });
+  useEffect(() => {
+    const v = ref.current;
+    const onFail = () => fail.current(); // stable: a re-render must not restart the player
+    if (!v) return;
+    if (!isHls(src) || v.canPlayType("application/vnd.apple.mpegurl")) {
+      v.src = src;
+      return;
+    }
+    let dead = false;
+    let hls: { destroy(): void } | null = null;
+    import("hls.js/light")
+      .then(({ default: Hls }) => {
+        if (dead) return;
+        if (!Hls.isSupported()) return onFail();
+        const h = new Hls();
+        hls = h;
+        h.on(Hls.Events.ERROR, (_e, d) => d.fatal && !dead && onFail());
+        h.loadSource(src);
+        h.attachMedia(v);
+        v.play().catch(() => {}); // autoplay may be refused: the controls stay
+      })
+      .catch(() => !dead && onFail());
+    return () => {
+      dead = true;
+      hls?.destroy(); // scrolled away / closed
+    };
+  }, [src]);
+  return <video ref={ref} className={s.media} poster={poster} controls autoPlay preload="none" playsInline aria-label={label} onError={onFail} />;
+}
 
 export function MediaGallery({ slug, title, lang, total, source }: Props) {
   const t = TXT[lang];
@@ -56,7 +90,7 @@ export function MediaGallery({ slug, title, lang, total, source }: Props) {
     let live = true;
     fetch(`/media/${slug}.json`)
       .then((r) => (r.ok ? (r.json() as Promise<Loaded>) : Promise.reject(new Error(String(r.status)))))
-      .then((j) => live && setData({ ...j, items: j.items.filter(canPlay) }))
+      .then((j) => live && setData(j))
       .catch(() => live && setData("none"));
     return () => { live = false; };
   }, [near, slug]);
@@ -125,7 +159,7 @@ export function MediaGallery({ slug, title, lang, total, source }: Props) {
                     {on && it.provider === "youtube" ? (
                       <iframe className={s.media} src={`https://www.youtube-nocookie.com/embed/${it.youtubeId}?autoplay=1&rel=0`} title={it.title ?? t.video(title)} allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowFullScreen referrerPolicy="strict-origin-when-cross-origin" />
                     ) : on ? (
-                      <video className={s.media} src={it.src ?? undefined} poster={it.poster ?? undefined} controls autoPlay preload="none" playsInline aria-label={it.title ?? t.video(title)} onError={() => hide(i)} />
+                      it.src ? <StoreVideo src={it.src} poster={it.poster ?? undefined} label={it.title ?? t.video(title)} onFail={() => hide(i)} /> : null
                     ) : (
                       <button type="button" className={s.facade} onClick={() => setPlaying(k)} aria-label={`${t.play}: ${it.title ?? t.video(title)}`}>
                         {it.poster && <img src={it.poster} alt="" loading="lazy" decoding="async" referrerPolicy="no-referrer" className={s.media} onError={(e) => { e.currentTarget.style.display = "none"; }} />}

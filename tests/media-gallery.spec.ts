@@ -87,7 +87,7 @@ test("video is a facade: no <video>/iframe until play, then one youtube-nocookie
   await expect(g.locator("iframe")).toHaveCount(0);
 });
 
-test("store mp4 video: <video> only after play; HLS trailers are skipped where the browser cannot play them", async ({ page }) => {
+test("store mp4 video: <video> only after play", async ({ page }) => {
   const g = await open(page, "/games/ace-combat-8-wings-of-theve");
   await page.route(/\.mp4$/, () => {}); // keep the request pending: the <video> stays in the DOM (a failed video is removed on purpose)
   await expect(g.locator("video")).toHaveCount(0);
@@ -96,10 +96,59 @@ test("store mp4 video: <video> only after play; HLS trailers are skipped where t
   await expect(v).toHaveCount(1);
   await expect(v).toHaveAttribute("preload", "none");
   await expect(v).toHaveAttribute("controls", "");
-  // elden-ring's only trailer is HLS: skipped in Chromium (no native HLS), the 3 images remain
-  const hls = await page.evaluate(() => !!document.createElement("video").canPlayType("application/vnd.apple.mpegurl"));
-  await page.goto("/games/elden-ring", { waitUntil: "domcontentloaded" });
-  await expect(page.locator("[data-counter]")).toHaveText(hls ? "1 / 4" : "1 / 3");
+});
+
+// hls.js (light) is a lazy chunk: identified by a string only the HLS parser contains.
+const HLS_MARK = "EXT-X-STREAM-INF";
+function watchHls(page: Page) {
+  const hits: string[] = [];
+  page.on("response", async (r) => {
+    if (!/javascript/.test(r.headers()["content-type"] ?? "")) return;
+    if ((await r.text().catch(() => "")).includes(HLS_MARK)) hits.push(r.url());
+  });
+  return hits;
+}
+
+test("HLS trailer is shown everywhere; hls.js is not loaded before play (home, lists, game pages)", async ({ page }) => {
+  const hits = watchHls(page);
+  for (const path of ["/", "/switch2", "/games", "/pc", "/xbox", "/games/mario-kart-world", "/games/ace-combat-8-wings-of-theve"]) await page.goto(path, { waitUntil: "load" });
+  const g = await open(page, "/games/elden-ring");
+  await expect(g.locator("[data-counter]")).toHaveText("1 / 4"); // HLS clip + 3 images: no longer skipped
+  await expect(g.locator("video")).toHaveCount(0);
+  await page.waitForTimeout(500);
+  expect(hits).toEqual([]);
+});
+
+test("HLS trailer: play loads hls.js and attaches a blob/MediaSource <video>; leaving the slide destroys it", async ({ page }) => {
+  const hits = watchHls(page);
+  // newer Chrome plays HLS natively (then hls.js is rightly not used): pretend it does not, like Chrome <142 / Firefox
+  await page.addInitScript(() => {
+    const can = HTMLMediaElement.prototype.canPlayType;
+    HTMLMediaElement.prototype.canPlayType = function (t: string) { return /mpegurl/i.test(t) ? "" : can.call(this, t); };
+  });
+  const g = await open(page, "/games/elden-ring");
+  let manifest = 0;
+  await page.route(/\.m3u8/, () => { manifest++; }); // never answered: the player stays attached
+  await g.getByRole("button", { name: /^เล่นวิดีโอ/ }).click();
+  const v = g.locator("video");
+  await expect(v).toHaveCount(1);
+  await expect(v).toHaveAttribute("src", /^blob:/);
+  expect(hits.length).toBe(1);
+  expect(manifest).toBeGreaterThan(0);
+  await g.getByRole("button", { name: "ถัดไป" }).click();
+  await expect(g.locator("video")).toHaveCount(0);
+});
+
+test("HLS trailer that cannot be played is hidden", async ({ page }) => {
+  await page.addInitScript(() => {
+    const can = HTMLMediaElement.prototype.canPlayType;
+    HTMLMediaElement.prototype.canPlayType = function (t: string) { return /mpegurl/i.test(t) ? "" : can.call(this, t); };
+  });
+  const g = await open(page, "/games/elden-ring");
+  await page.route(/\.m3u8/, (r) => r.fulfill({ status: 404, body: "" }));
+  await g.getByRole("button", { name: /^เล่นวิดีโอ/ }).click();
+  await expect(g.locator("[data-counter]")).toHaveText("1 / 3");
+  await expect(g.locator("video")).toHaveCount(0);
 });
 
 test("image dialog opens with Esc / button to close and gives focus back", async ({ page }) => {
