@@ -64,7 +64,7 @@ export function imageFromUrl(url: unknown): GameImage | null {
 // Extra hosts the store serves its screenshots/videos from. Image hosts above are allowed too.
 export const MEDIA_HOSTS: Record<ImageSource, readonly string[]> = {
   nintendo: [],
-  psstore: ["image.api.playstation.com", "gmedia.playstation.com", "video.api.playstation.com"],
+  psstore: ["vulcan.dl.playstation.net"], // trailers (.mp4) as the store page itself serves them
   steam: ["video.akamai.steamstatic.com", "video.fastly.steamstatic.com", "video.cloudflare.steamstatic.com"],
   msstore: ["store-images.s-microsoft.com", "images-eds-ssl.xboxlive.com", "xboxlive.com"],
 };
