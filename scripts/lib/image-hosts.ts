@@ -15,7 +15,8 @@ export const IMAGE_HOSTS: Record<ImageSource, readonly string[]> = {
 
 /** Credit line text, shown on every image: "ภาพ: <store>". */
 export const IMAGE_CREDIT: Record<ImageSource, { th: string; en: string }> = {
-  nintendo: { th: "Nintendo eShop", en: "Nintendo eShop" },
+  // "Nintendo" covers both the eShop image CDN and official nintendo.com/th game pages
+  nintendo: { th: "Nintendo", en: "Nintendo" },
   psstore: { th: "PlayStation Store", en: "PlayStation Store" },
   steam: { th: "Steam", en: "Steam" },
   msstore: { th: "Microsoft Store", en: "Microsoft Store" },

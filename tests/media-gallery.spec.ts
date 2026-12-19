@@ -53,7 +53,7 @@ test("slider: arrows, counter, keyboard, thumbnails", async ({ page }) => {
   await g.getByRole("button", { name: "ภาพที่ 5", exact: true }).click(); // thumbnails: index 5 (1 video + 5 images)
   await expect(g.getByRole("button", { name: "ถัดไป" })).toBeVisible();
   // the credit is on show
-  await expect(g.locator("p", { hasText: "ภาพ/วิดีโอ: Nintendo eShop" })).toBeVisible();
+  await expect(g.locator("p", { hasText: "ภาพ/วิดีโอ: Nintendo" })).toBeVisible();
 });
 
 test("slider: at the end the next arrow is aria-disabled but keeps focus", async ({ page }) => {

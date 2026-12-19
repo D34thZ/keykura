@@ -16,6 +16,8 @@ jobs:
   catalogue:
     runs-on: ubuntu-latest
     timeout-minutes: 150
+    env:
+      YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }} # only read by import:youtube-trailers; never printed
     steps:
       - uses: actions/checkout@v4
         with:
@@ -34,7 +36,7 @@ jobs:
       - name: Run importers (each one may fail without stopping the others)
         run: |
           : > "$RUNNER_TEMP/catalogue.log"
-          for imp in import:nintendo-th import:nintendo-th-languages import:eshop-th import:eshop-th-games import:nintendo-th-media import:upgrade-prices import:playstation-th import:psstore-th import:sony-store-th import:steam-th import:msstore-th; do
+          for imp in import:nintendo-th import:nintendo-th-languages import:eshop-th import:eshop-th-games import:nintendo-th-media import:youtube-trailers import:upgrade-prices import:playstation-th import:psstore-th import:sony-store-th import:steam-th import:msstore-th; do
             echo "::group::$imp"
             if npm run "$imp" >> "$RUNNER_TEMP/catalogue.log" 2>&1; then echo "$imp ok" | tee -a "$GITHUB_STEP_SUMMARY"; else echo "$imp FAILED" | tee -a "$GITHUB_STEP_SUMMARY"; fi
             echo "::endgroup::"

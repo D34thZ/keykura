@@ -20,6 +20,7 @@ on:
           - import:msstore-th
           - import:nintendo-th-languages
           - import:nintendo-th-media
+          - import:youtube-trailers
       ref:
         description: "Branch that has the importer script"
         required: false
@@ -30,6 +31,8 @@ jobs:
   import:
     runs-on: ubuntu-latest
     timeout-minutes: 120
+    env:
+      YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }} # only read by import:youtube-trailers; never printed
     steps:
       - uses: actions/checkout@v4
         with:
