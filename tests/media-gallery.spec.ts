@@ -133,8 +133,9 @@ test("HLS trailer: play loads hls.js and attaches a blob/MediaSource <video>; le
   const v = g.locator("video");
   await expect(v).toHaveCount(1);
   await expect(v).toHaveAttribute("src", /^blob:/);
-  expect(hits.length).toBe(1);
-  expect(manifest).toBeGreaterThan(0);
+  // both are observed asynchronously (response body is read after the event; hls.js requests the manifest after attachMedia): poll, don't read once
+  await expect.poll(() => hits.length).toBe(1);
+  await expect.poll(() => manifest).toBeGreaterThan(0);
   await g.getByRole("button", { name: "ถัดไป" }).click();
   await expect(g.locator("video")).toHaveCount(0);
 });
