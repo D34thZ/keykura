@@ -148,7 +148,7 @@ export async function resolveOfficialSites(get: GetJson, fetchHtml: FetchHtml, c
   const ok: string[] = [];
   const no: string[] = [];
   for (const c of channels) {
-    if (c.channelId || c.forUsername || !c.officialSite) {
+    if (c.channelId || c.forUsername || c.forHandle || !c.officialSite) {
       out.push(c);
       continue;
     }

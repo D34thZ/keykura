@@ -6,7 +6,7 @@ import { YOUTUBE_ID } from "./image-hosts.ts";
 
 // channelId, or forUsername (legacy youtube.com/<user> link as printed on the official site) resolved via channels.list
 // officialSite (no channelId): the channel is discovered at run time from the links on that official site (scripts/lib/youtube-discover.ts)
-export type Channel = { channelId: string; forUsername?: string; officialSite?: string; name: string; owner: "Nintendo" | "publisher"; verifiedBy?: string };
+export type Channel = { channelId: string; forUsername?: string; forHandle?: string; officialSite?: string; name: string; owner: "Nintendo" | "publisher"; verifiedBy?: string };
 export type Clip = { youtubeId: string; title: string; channelId: string; channelName: string; publishedAt: string; durationSec: number | null; live?: boolean };
 export type MatchedBy = "switch2-trailer" | "launch-trailer" | "trailer" | "gameplay";
 export type Picked = { youtubeId: string; title: string; channelId: string; channelName: string; publishedAt: string; durationSec: number | null; matchedBy: MatchedBy };
@@ -126,15 +126,18 @@ export async function fetchChannelClips(get: GetJson, channels: Channel[], pages
   // resolve legacy usernames (e.g. youtube.com/nintendo linked from nintendo.com/us) to channel ids
   channels = await Promise.all(
     channels.map(async (c) => {
-      if (c.channelId || !c.forUsername) return c;
-      const r = await get("channels", { part: "id", forUsername: c.forUsername });
+      if (c.channelId || (!c.forUsername && !c.forHandle)) return c;
+      const q: Record<string, string> = c.forHandle ? { part: "id", forHandle: c.forHandle } : { part: "id", forUsername: c.forUsername! };
+      const r = await get("channels", q);
       quota.units += 1;
       const id = r.items?.[0]?.id;
-      if (typeof id !== "string") console.warn(`  channel ${c.name}: username ${c.forUsername} not found (skipped)`);
+      if (typeof id !== "string") console.warn(`  channel ${c.name}: ${c.forHandle ?? c.forUsername} not found (skipped)`);
+      else console.log(`  channel ${c.name}: ${c.forHandle ?? c.forUsername} -> ${id}`);
       return { ...c, channelId: typeof id === "string" ? id : "" };
     }),
   );
-  channels = channels.filter((c) => c.channelId);
+  // the same channel listed twice (e.g. a username and a handle) is scanned once
+  channels = channels.filter((c, i, all) => c.channelId && all.findIndex((o) => o.channelId === c.channelId) === i);
   for (let i = 0; i < channels.length; i += 50) {
     const batch = channels.slice(i, i + 50);
     const r = await get("channels", { part: "contentDetails", id: batch.map((c) => c.channelId).join(","), maxResults: "50" });
