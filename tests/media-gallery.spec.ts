@@ -17,9 +17,15 @@ async function stub(page: Page) {
   });
 }
 
-async function open(page: Page, path: string) {
+// Real data now has media for mario-kart-world too: only run these tests when the build used the fixture
+// (fixture files are named fixtureNN.jpg), otherwise counts/IDs would not match.
+async function hasFixture(page: Page) {
   const res = await page.request.get("/media/mario-kart-world.json");
-  test.skip(res.status() !== 200, "build has no MEDIA_FIXTURE media");
+  return res.status() === 200 && (await res.text()).includes("fixture");
+}
+
+async function open(page: Page, path: string) {
+  test.skip(!(await hasFixture(page)), "build has no MEDIA_FIXTURE media");
   await stub(page);
   await page.goto(path, { waitUntil: "domcontentloaded" });
   const g = page.locator('[data-media-gallery="ready"]');
@@ -126,8 +132,7 @@ test("images: lazy, async, no-referrer, alt text, 16:9 box reserved", async ({ p
 });
 
 test("a broken image is hidden (no broken-image icon)", async ({ page }) => {
-  const res = await page.request.get("/media/mario-kart-world.json");
-  test.skip(res.status() !== 200, "build has no MEDIA_FIXTURE media");
+  test.skip(!(await hasFixture(page)), "build has no MEDIA_FIXTURE media");
   await stub(page);
   await page.route(/^https:\/\/img-eshop\.cdn\.nintendo\.net\/i\/fixture02\.jpg$/, (r) => r.abort()); // later routes win
   await page.goto("/games/mario-kart-world", { waitUntil: "domcontentloaded" });
