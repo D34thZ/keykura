@@ -19,6 +19,20 @@
     "verifiedBy": "https://www.nintendo.com/us/ (footer links to https://www.youtube.com/nintendo)"
   },
   {
+    "channelId": "",
+    "forHandle": "@NintendoAmerica",
+    "name": "Nintendo of America (handle)",
+    "owner": "Nintendo",
+    "verifiedBy": "owner-provided 19 Dec 2026 (บอส ส่งลิงก์ช่องทางการ): https://www.youtube.com/@NintendoAmerica"
+  },
+  {
+    "channelId": "",
+    "forHandle": "@NintendoJP",
+    "name": "任天堂 (Nintendo Japan)",
+    "owner": "Nintendo",
+    "verifiedBy": "owner-provided 19 Dec 2026 (บอส ส่งลิงก์ช่องทางการ): https://www.youtube.com/@NintendoJP"
+  },
+  {
     "channelId": "UC_ntXHv-XdKCD7CPynVvnQw",
     "name": "Bandai Namco Entertainment America",
     "owner": "publisher",
@@ -49,19 +63,25 @@
     "verifiedBy": "https://atlus.com/ (links to youtube.com/c/atlus, which redirects to this channel)"
   },
   {
-    "officialSite": "https://www.capcom-games.com/en-us/",
     "name": "CAPCOM",
-    "owner": "publisher"
+    "owner": "publisher",
+    "channelId": "",
+    "forHandle": "@capcom",
+    "verifiedBy": "owner-provided 19 Dec 2026 (บอส ส่งลิงก์ช่องทางการ): https://www.youtube.com/@capcom"
   },
   {
-    "officialSite": "https://www.sega.com/",
     "name": "SEGA",
-    "owner": "publisher"
+    "owner": "publisher",
+    "channelId": "",
+    "forHandle": "@SEGA_West",
+    "verifiedBy": "owner-provided 19 Dec 2026 (บอส ส่งลิงก์ช่องทางการ): https://www.youtube.com/@SEGA_West"
   },
   {
-    "officialSite": "https://www.ubisoft.com/en-us/",
     "name": "Ubisoft",
-    "owner": "publisher"
+    "owner": "publisher",
+    "channelId": "",
+    "forHandle": "@Ubisoft",
+    "verifiedBy": "owner-provided 19 Dec 2026 (บอส ส่งลิงก์ช่องทางการ): https://www.youtube.com/@Ubisoft"
   },
   {
     "officialSite": "https://www.ea.com/",
