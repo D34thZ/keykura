@@ -68,3 +68,17 @@ test("urls, slugs, state and Game Pass names", () => {
   assert.deepEqual(gamePassNames("nothing", ["CFQ7TTC0KGQ8"]).names, ["pass:CFQ7TTC0KGQ8"]);
   assert.deepEqual(gamePassNames("รวมอยู่ใน PC Game Pass", []).names, []);
 });
+
+import { mediaOf as mediaOfFixture, videoDiagnosis } from "../../scripts/lib/msstore-th.ts";
+const vid = (purpose: string | undefined, u: string) => ({ url: `https://cdn.trailers.xboxservices.com/${u}/manifest.m3u8`, ...(purpose ? { purpose } : {}), title: u });
+
+test("mediaOf reads trailers from cmsVideos and videos, ignores other purposes", () => {
+  const m = mediaOfFixture({ cmsVideos: [vid("trailer", "a")], videos: [vid(undefined, "b"), vid("gameplay", "c")] } as never, "2026-12-21");
+  assert.deepEqual(m?.items.filter((i) => i.type === "video").map((i) => (i as { title?: string }).title), ["a", "b"]);
+  assert.equal(mediaOfFixture({ cmsVideos: [], videos: null } as never, "2026-12-21"), null);
+});
+
+test("videoDiagnosis names the fields and purposes when no trailer is read", () => {
+  assert.match(videoDiagnosis({ videos: [vid("gameplay", "c")] } as never), /video fields: videos; purposes: gameplay/);
+  assert.match(videoDiagnosis({} as never), /none; purposes: no items/);
+});

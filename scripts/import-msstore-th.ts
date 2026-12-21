@@ -22,6 +22,7 @@ import { formatSummary, loadRemoved, mergeCatalog, removedSlugs, type Incoming, 
 import {
   coverOf,
   mediaOf,
+  videoDiagnosis,
   adultReason, gamePassNames, isFirstParty, meetsRating, notGameReason, platformsOf, preloadedState, priceOf, ratingOf,
   slugFromUrl, thaiOf, uniqueSlug, type Card, type Price, type Status, type Summary, type Thai,
 } from "./lib/msstore-th.ts";
@@ -275,6 +276,7 @@ async function main() {
         const rec = buildRecord(card, f, lists, slug, checkedAt, status);
         const media = mediaOf(s, checkedAt);
         if (media) freshMedia.set(rec.slug, media);
+        if (!media?.items.some((i) => i.type === "video")) console.log(`no video ${rec.slug}: ${videoDiagnosis(s)}`);
         results.push(rec);
         incoming.push({ record: rec, inSource, meetsCriteria: pass });
       } catch (e) {

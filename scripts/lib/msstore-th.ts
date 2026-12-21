@@ -197,6 +197,14 @@ export function coverOf(s: Summary): GameImage | null {
   return null;
 }
 
+/** Why a product page gave no trailer: which video-ish fields exist and with which `purpose` (printed by the importer so the real cause is visible in the run log). */
+export function videoDiagnosis(s: Summary): string {
+  const rec = s as Record<string, unknown>;
+  const fields = Object.keys(rec).filter((k) => /video|trailer/i.test(k));
+  const purposes = [...(s.cmsVideos ?? []), ...(s.videos ?? [])].map((v) => v.purpose ?? "(none)");
+  return `video fields: ${fields.join(",") || "none"}; purposes: ${purposes.join(",") || "no items"}`;
+}
+
 /** Screenshots (`images.screenshots`) and trailers (`cmsVideos` / `videos`, HLS manifests on cdn.trailers.xboxservices.com) of the product page. */
 export function mediaOf(s: Summary, checkedAt: string): GameMedia | null {
   const shots = (s.images?.screenshots as { url?: string; width?: number; height?: number }[] | undefined) ?? [];
