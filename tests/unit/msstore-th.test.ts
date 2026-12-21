@@ -78,6 +78,11 @@ test("mediaOf reads trailers from cmsVideos and videos, ignores other purposes",
   assert.equal(mediaOfFixture({ cmsVideos: [], videos: null } as never, "2026-12-21"), null);
 });
 
+test("mediaOf takes HeroTrailer (the main trailer) as a trailer", () => {
+  const m = mediaOfFixture({ cmsVideos: [vid("HeroTrailer", "h")], videos: [vid("Gameplay", "g")] } as never, "2026-12-21");
+  assert.deepEqual(m?.items.filter((i) => i.type === "video").map((i) => (i as { title?: string }).title), ["h"]);
+});
+
 test("videoDiagnosis names the fields and purposes when no trailer is read", () => {
   assert.match(videoDiagnosis({ videos: [vid("gameplay", "c")] } as never), /video fields: videos; purposes: gameplay/);
   assert.match(videoDiagnosis({} as never), /none; purposes: no items/);
