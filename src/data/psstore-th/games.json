@@ -2,7 +2,7 @@
   {
     "slug": "ace-combat-8-wings-of-theve",
     "sourceUrl": "https://www.playstation.com/th-th/games/ace-combat-8-wings-of-theve/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "10011942",
     "editions": [
       {
@@ -13,14 +13,12 @@
         ],
         "price": {
           "kind": "paid",
-          "amount": 2190,
-          "regular": null,
-          "discountPercent": null,
-          "saleEndsAt": null
+          "amount": 1752,
+          "regular": 2190,
+          "discountPercent": 20,
+          "saleEndsAt": "2027-01-08T14:59:00.000Z"
         },
-        "psPlus": [
-          "PS Plus"
-        ]
+        "psPlus": []
       },
       {
         "name": "Deluxe Edition",
@@ -59,7 +57,7 @@
   {
     "slug": "aces-of-thunder",
     "sourceUrl": "https://www.playstation.com/th-th/games/aces-of-thunder/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "10007306",
     "editions": [
       {
@@ -70,12 +68,14 @@
         ],
         "price": {
           "kind": "paid",
-          "amount": 1059,
-          "regular": null,
-          "discountPercent": null,
-          "saleEndsAt": null
+          "amount": 635,
+          "regular": 1059,
+          "discountPercent": 40,
+          "saleEndsAt": "2027-01-08T14:59:00.000Z"
         },
-        "psPlus": []
+        "psPlus": [
+          "PS Plus"
+        ]
       },
       {
         "name": "Deluxe Edition",
@@ -85,12 +85,14 @@
         ],
         "price": {
           "kind": "paid",
-          "amount": 1701,
-          "regular": null,
-          "discountPercent": null,
-          "saleEndsAt": null
+          "amount": 1020,
+          "regular": 1701,
+          "discountPercent": 40,
+          "saleEndsAt": "2027-01-08T14:59:00.000Z"
         },
-        "psPlus": []
+        "psPlus": [
+          "PS Plus"
+        ]
       }
     ],
     "status": "ok",
@@ -105,7 +107,7 @@
   {
     "slug": "alien-rogue-incursion",
     "sourceUrl": "https://www.playstation.com/th-th/games/alien-rogue-incursion/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "10004478",
     "editions": [
       {
@@ -151,7 +153,7 @@
   {
     "slug": "aliens-fireteam-elite-2",
     "sourceUrl": "https://www.playstation.com/th-th/games/aliens-fireteam-elite-2/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "10014695",
     "editions": [
       {
@@ -197,7 +199,7 @@
   {
     "slug": "ananta",
     "sourceUrl": "https://www.playstation.com/th-th/games/ananta/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "10009022",
     "editions": [
       {
@@ -228,7 +230,7 @@
   {
     "slug": "aniimo",
     "sourceUrl": "https://www.playstation.com/th-th/games/aniimo/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "10018491",
     "editions": [
       {
@@ -255,7 +257,7 @@
   {
     "slug": "apex-legends-ps5",
     "sourceUrl": "https://www.playstation.com/th-th/games/apex-legends/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "232352",
     "editions": [
       {
@@ -293,7 +295,7 @@
   {
     "slug": "arizona-sunshine-2",
     "sourceUrl": "https://www.playstation.com/th-th/games/arizona-sunshine-2/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "10008622",
     "editions": [
       {
@@ -334,10 +336,10 @@
         ],
         "price": {
           "kind": "paid",
-          "amount": 1380,
-          "regular": null,
-          "discountPercent": null,
-          "saleEndsAt": null
+          "amount": 345,
+          "regular": 1380,
+          "discountPercent": 75,
+          "saleEndsAt": "2027-01-08T14:59:00.000Z"
         },
         "psPlus": []
       }
@@ -354,7 +356,7 @@
   {
     "slug": "arknights-endfield",
     "sourceUrl": "https://www.playstation.com/th-th/games/arknights-endfield/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "10009205",
     "editions": [
       {
@@ -381,7 +383,7 @@
   {
     "slug": "assassins-creed-black-flag-resynced",
     "sourceUrl": "https://www.playstation.com/th-th/games/assassins-creed-black-flag-resynced/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "10013987",
     "editions": [
       {
@@ -392,14 +394,12 @@
         ],
         "price": {
           "kind": "paid",
-          "amount": 2090,
-          "regular": null,
-          "discountPercent": null,
-          "saleEndsAt": null
+          "amount": 1567,
+          "regular": 2090,
+          "discountPercent": 25,
+          "saleEndsAt": "2027-01-08T14:59:00.000Z"
         },
-        "psPlus": [
-          "PS Plus"
-        ]
+        "psPlus": []
       },
       {
         "name": "Deluxe Edition",
@@ -429,7 +429,7 @@
   {
     "slug": "astro-bot",
     "sourceUrl": "https://www.playstation.com/th-th/games/astro-bot/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "10002684",
     "editions": [
       {
@@ -477,7 +477,7 @@
   {
     "slug": "beamng-drive",
     "sourceUrl": "https://www.playstation.com/th-th/games/beamng-drive/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "10015321",
     "editions": [
       {
@@ -488,10 +488,10 @@
         ],
         "price": {
           "kind": "paid",
-          "amount": 845,
-          "regular": null,
-          "discountPercent": null,
-          "saleEndsAt": null
+          "amount": 676,
+          "regular": 845,
+          "discountPercent": 20,
+          "saleEndsAt": "2027-01-08T14:59:00.000Z"
         },
         "psPlus": []
       }
@@ -508,7 +508,7 @@
   {
     "slug": "beast-of-reincarnation",
     "sourceUrl": "https://www.playstation.com/th-th/games/beast-of-reincarnation/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "10014719",
     "editions": [
       {
@@ -519,10 +519,10 @@
         ],
         "price": {
           "kind": "paid",
-          "amount": 1499,
-          "regular": null,
-          "discountPercent": null,
-          "saleEndsAt": null
+          "amount": 1049,
+          "regular": 1499,
+          "discountPercent": 30,
+          "saleEndsAt": "2027-01-08T14:59:00.000Z"
         },
         "psPlus": []
       },
@@ -534,10 +534,10 @@
         ],
         "price": {
           "kind": "paid",
-          "amount": 1698,
-          "regular": null,
-          "discountPercent": null,
-          "saleEndsAt": null
+          "amount": 1188,
+          "regular": 1698,
+          "discountPercent": 30,
+          "saleEndsAt": "2027-01-08T14:59:00.000Z"
         },
         "psPlus": []
       }
@@ -554,7 +554,7 @@
   {
     "slug": "beat-saber",
     "sourceUrl": "https://www.playstation.com/th-th/games/beat-saber/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "232492",
     "editions": [
       {
@@ -746,7 +746,7 @@
   {
     "slug": "big-walk-ps5",
     "sourceUrl": "https://www.playstation.com/th-th/games/big-walk/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "10017189",
     "editions": [
       {
@@ -757,10 +757,10 @@
         ],
         "price": {
           "kind": "paid",
-          "amount": 738,
-          "regular": null,
-          "discountPercent": null,
-          "saleEndsAt": null
+          "amount": 553,
+          "regular": 738,
+          "discountPercent": 25,
+          "saleEndsAt": "2027-01-08T14:59:00.000Z"
         },
         "psPlus": []
       }
@@ -777,7 +777,7 @@
   {
     "slug": "cairn",
     "sourceUrl": "https://www.playstation.com/th-th/games/cairn/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "10014085",
     "editions": [
       {
@@ -788,10 +788,10 @@
         ],
         "price": {
           "kind": "paid",
-          "amount": 1059,
-          "regular": null,
-          "discountPercent": null,
-          "saleEndsAt": null
+          "amount": 698,
+          "regular": 1059,
+          "discountPercent": 34,
+          "saleEndsAt": "2027-01-08T14:59:00.000Z"
         },
         "psPlus": []
       },
@@ -823,7 +823,7 @@
   {
     "slug": "call-of-duty-modern-warfare-4",
     "sourceUrl": "https://www.playstation.com/th-th/games/call-of-duty-modern-warfare-4/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "10001130",
     "editions": [
       {
@@ -834,14 +834,12 @@
         ],
         "price": {
           "kind": "paid",
-          "amount": 2573,
-          "regular": null,
-          "discountPercent": null,
-          "saleEndsAt": null
+          "amount": 1801,
+          "regular": 2573,
+          "discountPercent": 30,
+          "saleEndsAt": "2027-01-08T14:59:00.000Z"
         },
-        "psPlus": [
-          "PS Plus"
-        ]
+        "psPlus": []
       },
       {
         "name": "FREE TRIAL",
@@ -873,34 +871,16 @@
         ],
         "price": {
           "kind": "paid",
-          "amount": 3548,
-          "regular": null,
-          "discountPercent": null,
-          "saleEndsAt": null
-        },
-        "psPlus": [
-          "PS Plus"
-        ]
-      },
-      {
-        "name": "MWIII Cross-Gen",
-        "productId": "HP0002-PPSA07953_00-CODMW3CROSSGEN01",
-        "platforms": [
-          "PS4",
-          "PS5"
-        ],
-        "price": {
-          "kind": "paid",
-          "amount": 2322,
-          "regular": null,
-          "discountPercent": null,
-          "saleEndsAt": null
+          "amount": 2661,
+          "regular": 3548,
+          "discountPercent": 25,
+          "saleEndsAt": "2027-01-08T14:59:00.000Z"
         },
         "psPlus": []
       },
       {
-        "name": "MWII Cross-Gen",
-        "productId": "HP0002-PPSA07953_00-CODMW2CROSSGEN01",
+        "name": "MWIII Cross-Gen",
+        "productId": "HP0002-PPSA07953_00-CODMW3CROSSGEN01",
         "platforms": [
           "PS4",
           "PS5"
@@ -923,7 +903,23 @@
         ],
         "price": {
           "kind": "paid",
-          "amount": 2573,
+          "amount": 1286,
+          "regular": 2573,
+          "discountPercent": 50,
+          "saleEndsAt": "2027-01-08T14:59:00.000Z"
+        },
+        "psPlus": []
+      },
+      {
+        "name": "MWII Cross-Gen",
+        "productId": "HP0002-PPSA07953_00-CODMW2CROSSGEN01",
+        "platforms": [
+          "PS4",
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 2322,
           "regular": null,
           "discountPercent": null,
           "saleEndsAt": null
@@ -939,10 +935,10 @@
         ],
         "price": {
           "kind": "paid",
-          "amount": 2449,
-          "regular": null,
-          "discountPercent": null,
-          "saleEndsAt": null
+          "amount": 979,
+          "regular": 2449,
+          "discountPercent": 60,
+          "saleEndsAt": "2027-01-08T14:59:00.000Z"
         },
         "psPlus": []
       }
@@ -959,7 +955,7 @@
   {
     "slug": "castlevania-belmonts-curse",
     "sourceUrl": "https://www.playstation.com/th-th/games/castlevania-belmonts-curse/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "10018186",
     "editions": [
       {
@@ -985,14 +981,12 @@
         ],
         "price": {
           "kind": "paid",
-          "amount": 1055,
-          "regular": null,
-          "discountPercent": null,
-          "saleEndsAt": null
+          "amount": 844,
+          "regular": 1055,
+          "discountPercent": 20,
+          "saleEndsAt": "2027-01-08T14:59:00.000Z"
         },
-        "psPlus": [
-          "PS Plus"
-        ]
+        "psPlus": []
       },
       {
         "name": "Castlevania: Belmont's Curse Demo",
@@ -1016,7 +1010,7 @@
   {
     "slug": "code-vein-ii",
     "sourceUrl": "https://www.playstation.com/th-th/games/code-vein-ii/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "10011448",
     "editions": [
       {
@@ -1027,10 +1021,10 @@
         ],
         "price": {
           "kind": "paid",
-          "amount": 2190,
-          "regular": null,
-          "discountPercent": null,
-          "saleEndsAt": null
+          "amount": 876,
+          "regular": 2190,
+          "discountPercent": 60,
+          "saleEndsAt": "2027-01-08T14:59:00.000Z"
         },
         "psPlus": []
       },
@@ -1086,7 +1080,7 @@
   {
     "slug": "control-resonant",
     "sourceUrl": "https://www.playstation.com/th-th/games/control-resonant/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "10017682",
     "editions": [
       {
@@ -1097,10 +1091,10 @@
         ],
         "price": {
           "kind": "paid",
-          "amount": 1808,
-          "regular": null,
-          "discountPercent": null,
-          "saleEndsAt": null
+          "amount": 1446,
+          "regular": 1808,
+          "discountPercent": 20,
+          "saleEndsAt": "2027-01-08T14:59:00.000Z"
         },
         "psPlus": []
       },
@@ -1132,7 +1126,7 @@
   {
     "slug": "darwins-paradox-ps5",
     "sourceUrl": "https://www.playstation.com/th-th/games/darwins-paradox/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "10014258",
     "editions": [
       {
@@ -1143,10 +1137,10 @@
         ],
         "price": {
           "kind": "paid",
-          "amount": 795,
-          "regular": null,
-          "discountPercent": null,
-          "saleEndsAt": null
+          "amount": 318,
+          "regular": 795,
+          "discountPercent": 60,
+          "saleEndsAt": "2027-01-08T14:59:00.000Z"
         },
         "psPlus": []
       },
@@ -1172,7 +1166,7 @@
   {
     "slug": "days-gone",
     "sourceUrl": "https://www.playstation.com/th-th/games/days-gone/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "229018",
     "editions": [
       {
@@ -1183,10 +1177,10 @@
         ],
         "price": {
           "kind": "paid",
-          "amount": 1690,
-          "regular": null,
-          "discountPercent": null,
-          "saleEndsAt": null
+          "amount": 1014,
+          "regular": 1690,
+          "discountPercent": 40,
+          "saleEndsAt": "2027-01-08T14:59:00.000Z"
         },
         "psPlus": []
       },
@@ -1235,7 +1229,7 @@
   {
     "slug": "dead-or-alive-6",
     "sourceUrl": "https://www.playstation.com/th-th/games/dead-or-alive-6/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "231800",
     "editions": [
       {
@@ -1246,10 +1240,10 @@
         ],
         "price": {
           "kind": "paid",
-          "amount": 1327,
-          "regular": null,
-          "discountPercent": null,
-          "saleEndsAt": null
+          "amount": 928,
+          "regular": 1327,
+          "discountPercent": 30,
+          "saleEndsAt": "2027-01-08T14:59:00.000Z"
         },
         "psPlus": []
       },
@@ -1288,7 +1282,7 @@
   {
     "slug": "death-stranding-2-on-the-beach",
     "sourceUrl": "https://www.playstation.com/th-th/games/death-stranding-2-on-the-beach/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "10001538",
     "editions": [
       {
@@ -1336,7 +1330,7 @@
   {
     "slug": "demons-souls",
     "sourceUrl": "https://www.playstation.com/th-th/games/demons-souls/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "10000368",
     "editions": [
       {
@@ -1364,10 +1358,10 @@
         ],
         "price": {
           "kind": "paid",
-          "amount": 2890,
-          "regular": null,
-          "discountPercent": null,
-          "saleEndsAt": null
+          "amount": 1445,
+          "regular": 2890,
+          "discountPercent": 50,
+          "saleEndsAt": "2027-01-08T14:59:00.000Z"
         },
         "psPlus": []
       }
@@ -1384,7 +1378,7 @@
   {
     "slug": "denshattack-ps5",
     "sourceUrl": "https://www.playstation.com/th-th/games/denshattack/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "10015063",
     "editions": [
       {
@@ -1410,10 +1404,10 @@
         ],
         "price": {
           "kind": "paid",
-          "amount": 499,
-          "regular": null,
-          "discountPercent": null,
-          "saleEndsAt": null
+          "amount": 374,
+          "regular": 499,
+          "discountPercent": 25,
+          "saleEndsAt": "2027-01-08T14:59:00.000Z"
         },
         "psPlus": []
       }
@@ -1430,17 +1424,17 @@
   {
     "slug": "destiny-2",
     "sourceUrl": "https://www.playstation.com/th-th/games/destiny-2/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": null,
     "editions": [],
     "status": "ambiguous",
-    "note": "หน้า Sony มี conceptId หลายตัว: 221852, 10073372",
+    "note": "หน้า Sony มี conceptId หลายตัว: 221852, 10073372 (ลิงก์สินค้าที่บอสให้ JP9200-PPSA02411_00-D2COLLECTION0001 ตรงกับ 0 concept)",
     "image": null
   },
   {
     "slug": "directive-8020",
     "sourceUrl": "https://www.playstation.com/th-th/games/directive-8020/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "10008357",
     "editions": [
       {
@@ -1466,10 +1460,10 @@
         ],
         "price": {
           "kind": "paid",
-          "amount": 2022,
-          "regular": null,
-          "discountPercent": null,
-          "saleEndsAt": null
+          "amount": 1213,
+          "regular": 2022,
+          "discountPercent": 40,
+          "saleEndsAt": "2027-01-08T14:59:00.000Z"
         },
         "psPlus": []
       }
@@ -1486,7 +1480,7 @@
   {
     "slug": "dune-awakening",
     "sourceUrl": "https://www.playstation.com/th-th/games/dune-awakening/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "10001899",
     "editions": [
       {
@@ -1497,14 +1491,12 @@
         ],
         "price": {
           "kind": "paid",
-          "amount": 1701,
-          "regular": null,
-          "discountPercent": null,
-          "saleEndsAt": null
+          "amount": 1190,
+          "regular": 1701,
+          "discountPercent": 30,
+          "saleEndsAt": "2027-01-08T14:59:00.000Z"
         },
-        "psPlus": [
-          "PS Plus"
-        ]
+        "psPlus": []
       },
       {
         "name": "Deluxe Edition",
@@ -1529,14 +1521,12 @@
         ],
         "price": {
           "kind": "paid",
-          "amount": 2985,
-          "regular": null,
-          "discountPercent": null,
-          "saleEndsAt": null
+          "amount": 2089,
+          "regular": 2985,
+          "discountPercent": 30,
+          "saleEndsAt": "2027-01-08T14:59:00.000Z"
         },
-        "psPlus": [
-          "PS Plus"
-        ]
+        "psPlus": []
       }
     ],
     "status": "ok",
@@ -1551,7 +1541,7 @@
   {
     "slug": "ea-sports-fc-26-ps5",
     "sourceUrl": "https://www.playstation.com/th-th/games/ea-sports-fc-26/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "10011898",
     "editions": [
       {
@@ -1582,7 +1572,7 @@
   {
     "slug": "ea-sports-fc",
     "sourceUrl": "https://www.playstation.com/th-th/games/ea-sports-fc/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "10017332",
     "editions": [
       {
@@ -1594,10 +1584,10 @@
         ],
         "price": {
           "kind": "paid",
-          "amount": 2299,
-          "regular": null,
-          "discountPercent": null,
-          "saleEndsAt": null
+          "amount": 919,
+          "regular": 2299,
+          "discountPercent": 60,
+          "saleEndsAt": "2027-01-08T14:59:00.000Z"
         },
         "psPlus": []
       },
@@ -1660,26 +1650,9 @@
   {
     "slug": "ea-sports-college-football",
     "sourceUrl": "https://www.playstation.com/th-th/games/ea-sports-college-football/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "10016592",
     "editions": [
-      {
-        "name": "Standard Edition",
-        "productId": "UP0006-PPSA32814_00-COLLEGEFOOTBAL27",
-        "platforms": [
-          "PS5"
-        ],
-        "price": {
-          "kind": "paid",
-          "amount": 2299,
-          "regular": null,
-          "discountPercent": null,
-          "saleEndsAt": null
-        },
-        "psPlus": [
-          "PS Plus"
-        ]
-      },
       {
         "name": "EA SPORTS™ Playoff Bundle",
         "productId": "UP0006-PPSA32814_00-C27KICKOFFBUNDLE",
@@ -1688,14 +1661,27 @@
         ],
         "price": {
           "kind": "paid",
-          "amount": 3399,
-          "regular": null,
-          "discountPercent": null,
-          "saleEndsAt": null
+          "amount": 1699,
+          "regular": 3399,
+          "discountPercent": 50,
+          "saleEndsAt": "2027-01-08T14:59:00.000Z"
         },
-        "psPlus": [
-          "PS Plus"
-        ]
+        "psPlus": []
+      },
+      {
+        "name": "Standard Edition",
+        "productId": "UP0006-PPSA32814_00-COLLEGEFOOTBAL27",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 919,
+          "regular": 2299,
+          "discountPercent": 60,
+          "saleEndsAt": "2027-01-08T14:59:00.000Z"
+        },
+        "psPlus": []
       },
       {
         "name": "Deluxe Edition",
@@ -1731,7 +1717,7 @@
     "status": "ok",
     "note": "มี Standard ที่ลง PS5 2 รายการ – ใช้ตัวแรกตามลำดับของร้านเป็นราคาหลัก",
     "image": {
-      "url": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0412/54ba26e1b21f5414178d513558c4fbd8432bf3e0b007a0e3.png",
+      "url": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0412/1b2c5309f198b2b9a4982c7999188f9ae7c1dbd7bd743cbe.png",
       "width": null,
       "height": null,
       "source": "psstore"
@@ -1740,7 +1726,7 @@
   {
     "slug": "madden-nfl",
     "sourceUrl": "https://www.playstation.com/th-th/games/madden-nfl/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "10016736",
     "editions": [
       {
@@ -1751,14 +1737,12 @@
         ],
         "price": {
           "kind": "paid",
-          "amount": 2299,
-          "regular": null,
-          "discountPercent": null,
-          "saleEndsAt": null
+          "amount": 919,
+          "regular": 2299,
+          "discountPercent": 60,
+          "saleEndsAt": "2027-01-08T14:59:00.000Z"
         },
-        "psPlus": [
-          "PS Plus"
-        ]
+        "psPlus": []
       },
       {
         "name": "EA SPORTS™ Playoff Bundle",
@@ -1768,14 +1752,12 @@
         ],
         "price": {
           "kind": "paid",
-          "amount": 3399,
-          "regular": null,
-          "discountPercent": null,
-          "saleEndsAt": null
+          "amount": 1699,
+          "regular": 3399,
+          "discountPercent": 50,
+          "saleEndsAt": "2027-01-08T14:59:00.000Z"
         },
-        "psPlus": [
-          "PS Plus"
-        ]
+        "psPlus": []
       },
       {
         "name": "EA SPORTS™ Madden NFL 27 Deluxe Edition",
@@ -1820,7 +1802,7 @@
   {
     "slug": "ea-sports-nhl",
     "sourceUrl": "https://www.playstation.com/th-th/games/ea-sports-nhl/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "10012851",
     "editions": [
       {
@@ -1851,7 +1833,7 @@
   {
     "slug": "ea-sports-pga-tour",
     "sourceUrl": "https://www.playstation.com/th-th/games/ea-sports-pga-tour/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "10001789",
     "editions": [
       {
@@ -1862,10 +1844,10 @@
         ],
         "price": {
           "kind": "paid",
-          "amount": 2353,
-          "regular": null,
-          "discountPercent": null,
-          "saleEndsAt": null
+          "amount": 235,
+          "regular": 2353,
+          "discountPercent": 90,
+          "saleEndsAt": "2027-01-08T14:59:00.000Z"
         },
         "psPlus": []
       },
@@ -1897,7 +1879,7 @@
   {
     "slug": "echoes-of-aincrad",
     "sourceUrl": "https://www.playstation.com/th-th/games/echoes-of-aincrad/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "10010956",
     "editions": [
       {
@@ -1908,10 +1890,10 @@
         ],
         "price": {
           "kind": "paid",
-          "amount": 1990,
-          "regular": null,
-          "discountPercent": null,
-          "saleEndsAt": null
+          "amount": 1194,
+          "regular": 1990,
+          "discountPercent": 40,
+          "saleEndsAt": "2027-01-08T14:59:00.000Z"
         },
         "psPlus": []
       },
@@ -1967,7 +1949,7 @@
   {
     "slug": "efootball",
     "sourceUrl": "https://www.playstation.com/th-th/games/efootball/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "10002427",
     "editions": [
       {
@@ -1990,7 +1972,23 @@
         ],
         "price": {
           "kind": "paid",
-          "amount": 449,
+          "amount": 269,
+          "regular": 449,
+          "discountPercent": 40,
+          "saleEndsAt": "2027-01-08T14:59:00.000Z"
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Leo Messi Edition [Deluxe]",
+        "productId": "HP0101-CUSA26994_00-EDITION000000013",
+        "platforms": [
+          "PS4",
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 699,
           "regular": null,
           "discountPercent": null,
           "saleEndsAt": null
@@ -2006,32 +2004,16 @@
         ],
         "price": {
           "kind": "paid",
-          "amount": 449,
-          "regular": null,
-          "discountPercent": null,
-          "saleEndsAt": null
+          "amount": 269,
+          "regular": 449,
+          "discountPercent": 40,
+          "saleEndsAt": "2027-01-08T14:59:00.000Z"
         },
         "psPlus": []
       },
       {
         "name": "Lamine Yamal Edition [DX]",
         "productId": "HP0101-CUSA26994_00-EDITION000000015",
-        "platforms": [
-          "PS4",
-          "PS5"
-        ],
-        "price": {
-          "kind": "paid",
-          "amount": 699,
-          "regular": null,
-          "discountPercent": null,
-          "saleEndsAt": null
-        },
-        "psPlus": []
-      },
-      {
-        "name": "Leo Messi Edition [Deluxe]",
-        "productId": "HP0101-CUSA26994_00-EDITION000000013",
         "platforms": [
           "PS4",
           "PS5"
@@ -2069,7 +2051,7 @@
   {
     "slug": "f1",
     "sourceUrl": "https://www.playstation.com/th-th/games/f1/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "10011830",
     "editions": [
       {
@@ -2095,10 +2077,10 @@
         ],
         "price": {
           "kind": "paid",
-          "amount": 1788,
-          "regular": null,
-          "discountPercent": null,
-          "saleEndsAt": null
+          "amount": 1072,
+          "regular": 1788,
+          "discountPercent": 40,
+          "saleEndsAt": "2027-01-08T14:59:00.000Z"
         },
         "psPlus": []
       }
@@ -2115,7 +2097,7 @@
   {
     "slug": "fable",
     "sourceUrl": "https://www.playstation.com/th-th/games/fable/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "10015869",
     "editions": [
       {
@@ -2161,7 +2143,7 @@
   {
     "slug": "fall-guys-ultimate-knockout",
     "sourceUrl": "https://www.playstation.com/th-th/games/fall-guys-ultimate-knockout/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "10003354",
     "editions": [
       {
@@ -2188,7 +2170,7 @@
   {
     "slug": "final-fantasy-vii-revelation",
     "sourceUrl": "https://www.playstation.com/th-th/games/final-fantasy-vii-revelation/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "10018084",
     "editions": [
       {
@@ -2324,7 +2306,7 @@
   {
     "slug": "fortnite",
     "sourceUrl": "https://www.playstation.com/th-th/games/fortnite/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "228748",
     "editions": [
       {
@@ -2406,7 +2388,7 @@
   {
     "slug": "forza-horizon-6",
     "sourceUrl": "https://www.playstation.com/th-th/games/forza-horizon-6/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "10016335",
     "editions": [
       {
@@ -2467,7 +2449,7 @@
   {
     "slug": "genshin-impact",
     "sourceUrl": "https://www.playstation.com/th-th/games/genshin-impact/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "10000896",
     "editions": [
       {
@@ -2494,7 +2476,7 @@
   {
     "slug": "ghost-of-tsushima",
     "sourceUrl": "https://www.playstation.com/th-th/games/ghost-of-tsushima/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "235227",
     "editions": [
       {
@@ -2582,7 +2564,7 @@
   {
     "slug": "ghostbusters-rise-of-the-ghost-lord",
     "sourceUrl": "https://www.playstation.com/th-th/games/ghostbusters-rise-of-the-ghost-lord/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "10007130",
     "editions": [
       {
@@ -2628,7 +2610,7 @@
   {
     "slug": "god-of-war-sons-of-sparta",
     "sourceUrl": "https://www.playstation.com/th-th/games/god-of-war-sons-of-sparta/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "10012744",
     "editions": [
       {
@@ -2676,7 +2658,7 @@
   {
     "slug": "gothic-1-remake",
     "sourceUrl": "https://www.playstation.com/th-th/games/gothic-1-remake/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "10005976",
     "editions": [
       {
@@ -2716,7 +2698,7 @@
   {
     "slug": "gran-turismo-7",
     "sourceUrl": "https://www.playstation.com/th-th/games/gran-turismo-7/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "10000956",
     "editions": [
       {
@@ -2744,10 +2726,10 @@
         ],
         "price": {
           "kind": "paid",
-          "amount": 2890,
-          "regular": null,
-          "discountPercent": null,
-          "saleEndsAt": null
+          "amount": 1271,
+          "regular": 2890,
+          "discountPercent": 56,
+          "saleEndsAt": "2027-01-08T14:59:00.000Z"
         },
         "psPlus": []
       },
@@ -2779,7 +2761,7 @@
   {
     "slug": "grand-theft-auto-vi",
     "sourceUrl": "https://www.playstation.com/th-th/games/grand-theft-auto-vi/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "10000730",
     "editions": [
       {
@@ -2825,7 +2807,7 @@
   {
     "slug": "gundam-rogue-orbit",
     "sourceUrl": "https://www.playstation.com/th-th/games/gundam-rogue-orbit/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "10006022",
     "editions": [
       {
@@ -2871,7 +2853,7 @@
   {
     "slug": "halo-campaign-evolved",
     "sourceUrl": "https://www.playstation.com/th-th/games/halo-campaign-evolved/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "10013884",
     "editions": [
       {
@@ -2882,14 +2864,12 @@
         ],
         "price": {
           "kind": "paid",
-          "amount": 1600,
-          "regular": null,
-          "discountPercent": null,
-          "saleEndsAt": null
+          "amount": 960,
+          "regular": 1600,
+          "discountPercent": 40,
+          "saleEndsAt": "2027-01-08T14:59:00.000Z"
         },
-        "psPlus": [
-          "PS Plus"
-        ]
+        "psPlus": []
       },
       {
         "name": "Premium Edition",
@@ -2899,14 +2879,12 @@
         ],
         "price": {
           "kind": "paid",
-          "amount": 2200,
-          "regular": null,
-          "discountPercent": null,
-          "saleEndsAt": null
+          "amount": 1320,
+          "regular": 2200,
+          "discountPercent": 40,
+          "saleEndsAt": "2027-01-08T14:59:00.000Z"
         },
-        "psPlus": [
-          "PS Plus"
-        ]
+        "psPlus": []
       }
     ],
     "status": "ok",
@@ -2921,7 +2899,7 @@
   {
     "slug": "helldivers-2",
     "sourceUrl": "https://www.playstation.com/th-th/games/helldivers-2/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "10000657",
     "editions": [
       {
@@ -2969,7 +2947,7 @@
   {
     "slug": "honkai-star-rail",
     "sourceUrl": "https://www.playstation.com/th-th/games/honkai-star-rail/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "10005275",
     "editions": [
       {
@@ -2996,7 +2974,7 @@
   {
     "slug": "horizon-call-of-the-mountain",
     "sourceUrl": "https://www.playstation.com/th-th/games/horizon-call-of-the-mountain/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "10004029",
     "editions": [
       {
@@ -3027,7 +3005,7 @@
   {
     "slug": "horizon-zero-dawn",
     "sourceUrl": "https://www.playstation.com/th-th/games/horizon-zero-dawn/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "221727",
     "editions": [
       {
@@ -3092,7 +3070,7 @@
   {
     "slug": "hot-wheels-infinite-rush-ps5",
     "sourceUrl": "https://www.playstation.com/th-th/games/hot-wheels-infinite-rush/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "10010731",
     "editions": [
       {
@@ -3103,12 +3081,14 @@
         ],
         "price": {
           "kind": "paid",
-          "amount": 1701,
-          "regular": null,
-          "discountPercent": null,
-          "saleEndsAt": null
+          "amount": 1190,
+          "regular": 1701,
+          "discountPercent": 30,
+          "saleEndsAt": "2027-01-08T14:59:00.000Z"
         },
-        "psPlus": []
+        "psPlus": [
+          "PS Plus"
+        ]
       },
       {
         "name": "Deluxe Edition",
@@ -3133,12 +3113,14 @@
         ],
         "price": {
           "kind": "paid",
-          "amount": 3306,
-          "regular": null,
-          "discountPercent": null,
-          "saleEndsAt": null
+          "amount": 2314,
+          "regular": 3306,
+          "discountPercent": 30,
+          "saleEndsAt": "2027-01-08T14:59:00.000Z"
         },
-        "psPlus": []
+        "psPlus": [
+          "PS Plus"
+        ]
       }
     ],
     "status": "ok",
@@ -3153,7 +3135,7 @@
   {
     "slug": "infinity-nikki",
     "sourceUrl": "https://www.playstation.com/th-th/games/infinity-nikki/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "10004842",
     "editions": [
       {
@@ -3180,7 +3162,7 @@
   {
     "slug": "invincible-vs",
     "sourceUrl": "https://www.playstation.com/th-th/games/invincible-vs/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "10015370",
     "editions": [
       {
@@ -3191,14 +3173,12 @@
         ],
         "price": {
           "kind": "paid",
-          "amount": 1701,
-          "regular": null,
-          "discountPercent": null,
-          "saleEndsAt": null
+          "amount": 850,
+          "regular": 1701,
+          "discountPercent": 50,
+          "saleEndsAt": "2027-01-08T14:59:00.000Z"
         },
-        "psPlus": [
-          "PS Plus"
-        ]
+        "psPlus": []
       },
       {
         "name": "Standard Edition",
@@ -3208,14 +3188,12 @@
         ],
         "price": {
           "kind": "paid",
-          "amount": 1059,
-          "regular": null,
-          "discountPercent": null,
-          "saleEndsAt": null
+          "amount": 709,
+          "regular": 1059,
+          "discountPercent": 33,
+          "saleEndsAt": "2027-01-08T14:59:00.000Z"
         },
-        "psPlus": [
-          "PS Plus"
-        ]
+        "psPlus": []
       }
     ],
     "status": "ok",
@@ -3230,7 +3208,7 @@
   {
     "slug": "kiln",
     "sourceUrl": "https://www.playstation.com/th-th/games/kiln/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "10017667",
     "editions": [
       {
@@ -3241,10 +3219,10 @@
         ],
         "price": {
           "kind": "paid",
-          "amount": 364,
-          "regular": null,
-          "discountPercent": null,
-          "saleEndsAt": null
+          "amount": 182,
+          "regular": 364,
+          "discountPercent": 50,
+          "saleEndsAt": "2027-01-08T14:59:00.000Z"
         },
         "psPlus": []
       },
@@ -3276,7 +3254,7 @@
   {
     "slug": "lego-fortnite",
     "sourceUrl": "https://www.playstation.com/th-th/games/lego-fortnite/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "228748",
     "editions": [
       {
@@ -3358,7 +3336,7 @@
   {
     "slug": "lego-horizon-adventures",
     "sourceUrl": "https://www.playstation.com/th-th/games/lego-horizon-adventures/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "10007722",
     "editions": [
       {
@@ -3406,7 +3384,7 @@
   {
     "slug": "lost-soul-aside",
     "sourceUrl": "https://www.playstation.com/th-th/games/lost-soul-aside/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "10012778",
     "editions": [
       {
@@ -3461,7 +3439,7 @@
   {
     "slug": "marathon",
     "sourceUrl": "https://www.playstation.com/th-th/games/marathon/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "10008864",
     "editions": [
       {
@@ -3516,7 +3494,7 @@
   {
     "slug": "marvel-rivals",
     "sourceUrl": "https://www.playstation.com/th-th/games/marvel-rivals/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "10010451",
     "editions": [
       {
@@ -3554,7 +3532,7 @@
   {
     "slug": "marvel-tokon-fighting-souls",
     "sourceUrl": "https://www.playstation.com/th-th/games/marvel-tokon-fighting-souls/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "10008019",
     "editions": [
       {
@@ -3595,10 +3573,10 @@
         ],
         "price": {
           "kind": "paid",
-          "amount": 2849,
-          "regular": null,
-          "discountPercent": null,
-          "saleEndsAt": null
+          "amount": 1994,
+          "regular": 2849,
+          "discountPercent": 30,
+          "saleEndsAt": "2027-01-08T14:59:00.000Z"
         },
         "psPlus": []
       }
@@ -3615,7 +3593,7 @@
   {
     "slug": "marvels-spider-man-2",
     "sourceUrl": "https://www.playstation.com/th-th/games/marvels-spider-man-2/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "10002456",
     "editions": [
       {
@@ -3663,7 +3641,7 @@
   {
     "slug": "marvels-spider-man-miles-morales",
     "sourceUrl": "https://www.playstation.com/th-th/games/marvels-spider-man-miles-morales/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "10000649",
     "editions": [
       {
@@ -3693,10 +3671,10 @@
         ],
         "price": {
           "kind": "paid",
-          "amount": 2290,
-          "regular": null,
-          "discountPercent": null,
-          "saleEndsAt": null
+          "amount": 961,
+          "regular": 2290,
+          "discountPercent": 58,
+          "saleEndsAt": "2027-01-08T14:59:00.000Z"
         },
         "psPlus": []
       }
@@ -3713,7 +3691,7 @@
   {
     "slug": "marvels-wolverine",
     "sourceUrl": "https://www.playstation.com/th-th/games/marvels-wolverine/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "10002861",
     "editions": [
       {
@@ -3739,10 +3717,10 @@
         ],
         "price": {
           "kind": "paid",
-          "amount": 2690,
-          "regular": null,
-          "discountPercent": null,
-          "saleEndsAt": null
+          "amount": 2017,
+          "regular": 2690,
+          "discountPercent": 25,
+          "saleEndsAt": "2027-01-08T14:59:00.000Z"
         },
         "psPlus": []
       }
@@ -3759,24 +3737,9 @@
   {
     "slug": "metal-gear-solid-master-collection-vol-2",
     "sourceUrl": "https://www.playstation.com/th-th/games/metal-gear-solid-master-collection-vol-2/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "10009075",
     "editions": [
-      {
-        "name": "METAL GEAR SOLID 4: Guns of the Patriots - Master Collection Version",
-        "productId": "UP0101-PPSA18194_00-METALGEARSOLID04",
-        "platforms": [
-          "PS5"
-        ],
-        "price": {
-          "kind": "paid",
-          "amount": 850,
-          "regular": null,
-          "discountPercent": null,
-          "saleEndsAt": null
-        },
-        "psPlus": []
-      },
       {
         "name": "METAL GEAR SOLID: Peace Walker - Master Collection Version",
         "productId": "UP0101-PPSA18216_00-METALGEARSOLIDPW",
@@ -3786,6 +3749,21 @@
         "price": {
           "kind": "paid",
           "amount": 531,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      },
+      {
+        "name": "METAL GEAR SOLID 4: Guns of the Patriots - Master Collection Version",
+        "productId": "UP0101-PPSA18194_00-METALGEARSOLID04",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 850,
           "regular": null,
           "discountPercent": null,
           "saleEndsAt": null
@@ -3811,7 +3789,7 @@
     "status": "ok",
     "note": "มี Standard ที่ลง PS5 3 รายการ – ใช้ตัวแรกตามลำดับของร้านเป็นราคาหลัก",
     "image": {
-      "url": "https://image.api.playstation.com/vulcan/ap/rnd/202608/0211/f5f3062ba5f58a7fa8f716ec6e92935994dbc1d09ac72b75.jpg",
+      "url": "https://image.api.playstation.com/vulcan/ap/rnd/202608/0408/46f14b52d6a12d33edd3bb4ba1839e347e2eb5bfc6635638.jpg",
       "width": null,
       "height": null,
       "source": "psstore"
@@ -3820,7 +3798,7 @@
   {
     "slug": "minecraft-dungeons-ii-ps5",
     "sourceUrl": "https://www.playstation.com/th-th/games/minecraft-dungeons-ii/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "10008220",
     "editions": [
       {
@@ -3846,10 +3824,10 @@
         ],
         "price": {
           "kind": "paid",
-          "amount": 1499,
-          "regular": null,
-          "discountPercent": null,
-          "saleEndsAt": null
+          "amount": 1004,
+          "regular": 1499,
+          "discountPercent": 33,
+          "saleEndsAt": "2027-01-08T14:59:00.000Z"
         },
         "psPlus": []
       }
@@ -3866,7 +3844,7 @@
   {
     "slug": "mlb-the-show",
     "sourceUrl": "https://www.playstation.com/th-th/games/mlb-the-show/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "10015430",
     "editions": [
       {
@@ -3912,7 +3890,7 @@
   {
     "slug": "mouse-p-i-for-hire-ps5",
     "sourceUrl": "https://www.playstation.com/th-th/games/mouse-p-i-for-hire/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "10012945",
     "editions": [
       {
@@ -3923,10 +3901,10 @@
         ],
         "price": {
           "kind": "paid",
-          "amount": 1059,
-          "regular": null,
-          "discountPercent": null,
-          "saleEndsAt": null
+          "amount": 794,
+          "regular": 1059,
+          "discountPercent": 25,
+          "saleEndsAt": "2027-01-08T14:59:00.000Z"
         },
         "psPlus": []
       }
@@ -3943,7 +3921,7 @@
   {
     "slug": "mouthwashing",
     "sourceUrl": "https://www.playstation.com/th-th/games/mouthwashing/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "10014081",
     "editions": [
       {
@@ -3989,7 +3967,7 @@
   {
     "slug": "nba-2k",
     "sourceUrl": "https://www.playstation.com/th-th/games/nba-2k/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "10018502",
     "editions": [
       {
@@ -4052,7 +4030,7 @@
   {
     "slug": "no-mans-sky",
     "sourceUrl": "https://www.playstation.com/th-th/games/no-mans-sky/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "216600",
     "editions": [
       {
@@ -4063,10 +4041,10 @@
         ],
         "price": {
           "kind": "paid",
-          "amount": 2022,
-          "regular": null,
-          "discountPercent": null,
-          "saleEndsAt": null
+          "amount": 808,
+          "regular": 2022,
+          "discountPercent": 60,
+          "saleEndsAt": "2027-01-08T14:59:00.000Z"
         },
         "psPlus": []
       }
@@ -4083,7 +4061,7 @@
   {
     "slug": "onimusha-way-of-the-sword-ps5",
     "sourceUrl": "https://www.playstation.com/th-th/games/onimusha-way-of-the-sword/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "10013248",
     "editions": [
       {
@@ -4094,10 +4072,10 @@
         ],
         "price": {
           "kind": "paid",
-          "amount": 1890,
-          "regular": null,
-          "discountPercent": null,
-          "saleEndsAt": null
+          "amount": 1512,
+          "regular": 1890,
+          "discountPercent": 20,
+          "saleEndsAt": "2027-01-08T14:59:00.000Z"
         },
         "psPlus": []
       },
@@ -4109,10 +4087,10 @@
         ],
         "price": {
           "kind": "paid",
-          "amount": 2390,
-          "regular": null,
-          "discountPercent": null,
-          "saleEndsAt": null
+          "amount": 1912,
+          "regular": 2390,
+          "discountPercent": 20,
+          "saleEndsAt": "2027-01-08T14:59:00.000Z"
         },
         "psPlus": []
       },
@@ -4124,10 +4102,10 @@
         ],
         "price": {
           "kind": "paid",
-          "amount": 2190,
-          "regular": null,
-          "discountPercent": null,
-          "saleEndsAt": null
+          "amount": 1752,
+          "regular": 2190,
+          "discountPercent": 20,
+          "saleEndsAt": "2027-01-08T14:59:00.000Z"
         },
         "psPlus": []
       },
@@ -4153,7 +4131,7 @@
   {
     "slug": "overwatch-ps5",
     "sourceUrl": "https://www.playstation.com/th-th/games/overwatch/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "216627",
     "editions": [
       {
@@ -4191,7 +4169,7 @@
   {
     "slug": "palworld",
     "sourceUrl": "https://www.playstation.com/th-th/games/palworld/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "10011027",
     "editions": [
       {
@@ -4202,10 +4180,10 @@
         ],
         "price": {
           "kind": "paid",
-          "amount": 845,
-          "regular": null,
-          "discountPercent": null,
-          "saleEndsAt": null
+          "amount": 591,
+          "regular": 845,
+          "discountPercent": 30,
+          "saleEndsAt": "2027-01-08T14:59:00.000Z"
         },
         "psPlus": []
       }
@@ -4222,7 +4200,7 @@
   {
     "slug": "persona-4-revival",
     "sourceUrl": "https://www.playstation.com/th-th/games/persona-4-revival/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "10011107",
     "editions": [
       {
@@ -4283,7 +4261,7 @@
   {
     "slug": "pga-tour-2k",
     "sourceUrl": "https://www.playstation.com/th-th/games/pga-tour-2k/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "10008972",
     "editions": [
       {
@@ -4353,7 +4331,7 @@
   {
     "slug": "phantom-blade-zero",
     "sourceUrl": "https://www.playstation.com/th-th/games/phantom-blade-zero/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "10017620",
     "editions": [
       {
@@ -4399,7 +4377,7 @@
   {
     "slug": "playerunknowns-battlegrounds",
     "sourceUrl": "https://www.playstation.com/th-th/games/playerunknowns-battlegrounds/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "232860",
     "editions": [
       {
@@ -4426,7 +4404,7 @@
   {
     "slug": "ratchet-and-clank-rift-apart",
     "sourceUrl": "https://www.playstation.com/th-th/games/ratchet-and-clank-rift-apart/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "10000669",
     "editions": [
       {
@@ -4474,7 +4452,7 @@
   {
     "slug": "rayman-legends-retold",
     "sourceUrl": "https://www.playstation.com/th-th/games/rayman-legends-retold/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "10017364",
     "editions": [
       {
@@ -4535,7 +4513,7 @@
   {
     "slug": "reanimal",
     "sourceUrl": "https://www.playstation.com/th-th/games/reanimal/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "10010999",
     "editions": [
       {
@@ -4546,10 +4524,10 @@
         ],
         "price": {
           "kind": "paid",
-          "amount": 1380,
-          "regular": null,
-          "discountPercent": null,
-          "saleEndsAt": null
+          "amount": 1035,
+          "regular": 1380,
+          "discountPercent": 25,
+          "saleEndsAt": "2027-01-08T14:59:00.000Z"
         },
         "psPlus": []
       },
@@ -4590,7 +4568,7 @@
   {
     "slug": "rematch",
     "sourceUrl": "https://www.playstation.com/th-th/games/rematch/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "10011349",
     "editions": [
       {
@@ -4601,10 +4579,10 @@
         ],
         "price": {
           "kind": "paid",
-          "amount": 845,
-          "regular": null,
-          "discountPercent": null,
-          "saleEndsAt": null
+          "amount": 422,
+          "regular": 845,
+          "discountPercent": 50,
+          "saleEndsAt": "2027-01-08T14:59:00.000Z"
         },
         "psPlus": []
       },
@@ -4651,7 +4629,7 @@
   {
     "slug": "resident-evil-4-remake",
     "sourceUrl": "https://www.playstation.com/th-th/games/resident-evil-4-remake/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "10004473",
     "editions": [
       {
@@ -4663,10 +4641,10 @@
         ],
         "price": {
           "kind": "paid",
-          "amount": 1398,
-          "regular": null,
-          "discountPercent": null,
-          "saleEndsAt": null
+          "amount": 349,
+          "regular": 1398,
+          "discountPercent": 75,
+          "saleEndsAt": "2027-01-08T14:59:00.000Z"
         },
         "psPlus": []
       },
@@ -4679,10 +4657,10 @@
         ],
         "price": {
           "kind": "paid",
-          "amount": 1890,
-          "regular": null,
-          "discountPercent": null,
-          "saleEndsAt": null
+          "amount": 793,
+          "regular": 1890,
+          "discountPercent": 58,
+          "saleEndsAt": "2027-01-08T14:59:00.000Z"
         },
         "psPlus": []
       },
@@ -4695,10 +4673,10 @@
         ],
         "price": {
           "kind": "paid",
-          "amount": 1683,
-          "regular": null,
-          "discountPercent": null,
-          "saleEndsAt": null
+          "amount": 504,
+          "regular": 1683,
+          "discountPercent": 70,
+          "saleEndsAt": "2027-01-08T14:59:00.000Z"
         },
         "psPlus": []
       },
@@ -4734,7 +4712,7 @@
   {
     "slug": "resonance-a-plague-tale-legacy",
     "sourceUrl": "https://www.playstation.com/th-th/games/resonance-a-plague-tale-legacy/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "10015413",
     "editions": [
       {
@@ -4745,10 +4723,10 @@
         ],
         "price": {
           "kind": "paid",
-          "amount": 2022,
-          "regular": null,
-          "discountPercent": null,
-          "saleEndsAt": null
+          "amount": 1516,
+          "regular": 2022,
+          "discountPercent": 25,
+          "saleEndsAt": "2027-01-08T14:59:00.000Z"
         },
         "psPlus": []
       }
@@ -4765,7 +4743,7 @@
   {
     "slug": "returnal",
     "sourceUrl": "https://www.playstation.com/th-th/games/returnal/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "10000176",
     "editions": [
       {
@@ -4813,7 +4791,7 @@
   {
     "slug": "rise-of-the-ronin",
     "sourceUrl": "https://www.playstation.com/th-th/games/rise-of-the-ronin/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "10003386",
     "editions": [
       {
@@ -4824,10 +4802,10 @@
         ],
         "price": {
           "kind": "paid",
-          "amount": 2290,
-          "regular": null,
-          "discountPercent": null,
-          "saleEndsAt": null
+          "amount": 961,
+          "regular": 2290,
+          "discountPercent": 58,
+          "saleEndsAt": "2027-01-08T14:59:00.000Z"
         },
         "psPlus": [
           "Extra"
@@ -4870,7 +4848,7 @@
   {
     "slug": "roblox",
     "sourceUrl": "https://www.playstation.com/th-th/games/roblox/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "223118",
     "editions": [
       {
@@ -4908,7 +4886,7 @@
   {
     "slug": "sackboy-a-big-adventure",
     "sourceUrl": "https://www.playstation.com/th-th/games/sackboy-a-big-adventure/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "10000177",
     "editions": [
       {
@@ -4920,10 +4898,10 @@
         ],
         "price": {
           "kind": "paid",
-          "amount": 1990,
-          "regular": null,
-          "discountPercent": null,
-          "saleEndsAt": null
+          "amount": 835,
+          "regular": 1990,
+          "discountPercent": 58,
+          "saleEndsAt": "2027-01-08T14:59:00.000Z"
         },
         "psPlus": [
           "Extra"
@@ -4974,7 +4952,7 @@
   {
     "slug": "saros",
     "sourceUrl": "https://www.playstation.com/th-th/games/saros/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "10005069",
     "editions": [
       {
@@ -5020,7 +4998,7 @@
   {
     "slug": "screamer",
     "sourceUrl": "https://www.playstation.com/th-th/games/screamer/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "10012598",
     "editions": [
       {
@@ -5031,10 +5009,10 @@
         ],
         "price": {
           "kind": "paid",
-          "amount": 2022,
-          "regular": null,
-          "discountPercent": null,
-          "saleEndsAt": null
+          "amount": 808,
+          "regular": 2022,
+          "discountPercent": 60,
+          "saleEndsAt": "2027-01-08T14:59:00.000Z"
         },
         "psPlus": []
       },
@@ -5075,7 +5053,7 @@
   {
     "slug": "silent-hill-townfall",
     "sourceUrl": "https://www.playstation.com/th-th/games/silent-hill-townfall/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "10016947",
     "editions": [
       {
@@ -5086,10 +5064,10 @@
         ],
         "price": {
           "kind": "paid",
-          "amount": 1484,
-          "regular": null,
-          "discountPercent": null,
-          "saleEndsAt": null
+          "amount": 1038,
+          "regular": 1484,
+          "discountPercent": 30,
+          "saleEndsAt": "2027-01-08T14:59:00.000Z"
         },
         "psPlus": []
       },
@@ -5121,7 +5099,7 @@
   {
     "slug": "skate",
     "sourceUrl": "https://www.playstation.com/th-th/games/skate/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "10006353",
     "editions": [
       {
@@ -5148,7 +5126,7 @@
   {
     "slug": "smite-2",
     "sourceUrl": "https://www.playstation.com/th-th/games/smite-2/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "10009245",
     "editions": [
       {
@@ -5220,7 +5198,7 @@
   {
     "slug": "south-of-midnight",
     "sourceUrl": "https://www.playstation.com/th-th/games/south-of-midnight/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "10014874",
     "editions": [
       {
@@ -5231,10 +5209,10 @@
         ],
         "price": {
           "kind": "paid",
-          "amount": 1166,
-          "regular": null,
-          "discountPercent": null,
-          "saleEndsAt": null
+          "amount": 874,
+          "regular": 1166,
+          "discountPercent": 25,
+          "saleEndsAt": "2027-01-08T14:59:00.000Z"
         },
         "psPlus": []
       },
@@ -5266,7 +5244,7 @@
   {
     "slug": "spyro-a-realm-beyond",
     "sourceUrl": "https://www.playstation.com/th-th/games/spyro-a-realm-beyond/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "10012907",
     "editions": [
       {
@@ -5328,7 +5306,7 @@
   {
     "slug": "star-wars-galactic-racer",
     "sourceUrl": "https://www.playstation.com/th-th/games/star-wars-galactic-racer/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "10014146",
     "editions": [
       {
@@ -5339,10 +5317,10 @@
         ],
         "price": {
           "kind": "paid",
-          "amount": 2022,
-          "regular": null,
-          "discountPercent": null,
-          "saleEndsAt": null
+          "amount": 1415,
+          "regular": 2022,
+          "discountPercent": 30,
+          "saleEndsAt": "2027-01-08T14:59:00.000Z"
         },
         "psPlus": []
       },
@@ -5374,7 +5352,7 @@
   {
     "slug": "stellar-blade",
     "sourceUrl": "https://www.playstation.com/th-th/games/stellar-blade/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "10006891",
     "editions": [
       {
@@ -5385,10 +5363,10 @@
         ],
         "price": {
           "kind": "paid",
-          "amount": 2290,
-          "regular": null,
-          "discountPercent": null,
-          "saleEndsAt": null
+          "amount": 961,
+          "regular": 2290,
+          "discountPercent": 58,
+          "saleEndsAt": "2027-01-08T14:59:00.000Z"
         },
         "psPlus": []
       },
@@ -5420,7 +5398,7 @@
   {
     "slug": "stranger-than-heaven",
     "sourceUrl": "https://www.playstation.com/th-th/games/stranger-than-heaven/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "10017939",
     "editions": [
       {
@@ -5475,7 +5453,7 @@
   {
     "slug": "suri-the-seventh-note",
     "sourceUrl": "https://www.playstation.com/th-th/games/suri-the-seventh-note/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "10010699",
     "editions": [
       {
@@ -5521,7 +5499,7 @@
   {
     "slug": "synapse",
     "sourceUrl": "https://www.playstation.com/th-th/games/synapse/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "10006846",
     "editions": [
       {
@@ -5552,7 +5530,7 @@
   {
     "slug": "the-adventures-of-elliot-the-millennium-tales-ps5",
     "sourceUrl": "https://www.playstation.com/th-th/games/the-adventures-of-elliot-the-millennium-tales/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "10007935",
     "editions": [
       {
@@ -5563,14 +5541,12 @@
         ],
         "price": {
           "kind": "paid",
-          "amount": 1990,
-          "regular": null,
-          "discountPercent": null,
-          "saleEndsAt": null
+          "amount": 1393,
+          "regular": 1990,
+          "discountPercent": 30,
+          "saleEndsAt": "2027-01-08T14:59:00.000Z"
         },
-        "psPlus": [
-          "PS Plus"
-        ]
+        "psPlus": []
       },
       {
         "name": "Standard Edition (TC/SC/KR)",
@@ -5580,18 +5556,16 @@
         ],
         "price": {
           "kind": "paid",
-          "amount": 1990,
-          "regular": null,
-          "discountPercent": null,
-          "saleEndsAt": null
+          "amount": 1393,
+          "regular": 1990,
+          "discountPercent": 30,
+          "saleEndsAt": "2027-01-08T14:59:00.000Z"
         },
-        "psPlus": [
-          "PS Plus"
-        ]
+        "psPlus": []
       },
       {
-        "name": "Deluxe Edition (TC/SC/KR)",
-        "productId": "HP0082-PPSA32310_00-ELLIOTDDX00000HP",
+        "name": "Digital Deluxe Edition",
+        "productId": "UP0082-PPSA32193_00-ELLIOTDDX00000UP",
         "platforms": [
           "PS5"
         ],
@@ -5605,8 +5579,8 @@
         "psPlus": []
       },
       {
-        "name": "Digital Deluxe Edition",
-        "productId": "UP0082-PPSA32193_00-ELLIOTDDX00000UP",
+        "name": "Deluxe Edition (TC/SC/KR)",
+        "productId": "HP0082-PPSA32310_00-ELLIOTDDX00000HP",
         "platforms": [
           "PS5"
         ],
@@ -5650,7 +5624,7 @@
   {
     "slug": "the-blood-of-dawnwalker",
     "sourceUrl": "https://www.playstation.com/th-th/games/the-blood-of-dawnwalker/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "10013855",
     "editions": [
       {
@@ -5661,10 +5635,10 @@
         ],
         "price": {
           "kind": "paid",
-          "amount": 1990,
-          "regular": null,
-          "discountPercent": null,
-          "saleEndsAt": null
+          "amount": 1592,
+          "regular": 1990,
+          "discountPercent": 20,
+          "saleEndsAt": "2027-01-08T14:59:00.000Z"
         },
         "psPlus": []
       },
@@ -5696,7 +5670,7 @@
   {
     "slug": "the-last-of-us-part-i",
     "sourceUrl": "https://www.playstation.com/th-th/games/the-last-of-us-part-i/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "10002694",
     "editions": [
       {
@@ -5724,10 +5698,10 @@
         ],
         "price": {
           "kind": "paid",
-          "amount": 2590,
-          "regular": null,
-          "discountPercent": null,
-          "saleEndsAt": null
+          "amount": 1295,
+          "regular": 2590,
+          "discountPercent": 50,
+          "saleEndsAt": "2027-01-08T14:59:00.000Z"
         },
         "psPlus": []
       }
@@ -5744,17 +5718,72 @@
   {
     "slug": "the-last-of-us-part-ii-remastered",
     "sourceUrl": "https://www.playstation.com/th-th/games/the-last-of-us-part-ii-remastered/",
-    "checkedAt": "2026-12-19",
-    "conceptId": null,
-    "editions": [],
-    "status": "ambiguous",
-    "note": "หน้า Sony มี conceptId หลายตัว: 230079, 10014811",
-    "image": null
+    "checkedAt": "2026-12-21",
+    "conceptId": "230079",
+    "editions": [
+      {
+        "name": "Standard Edition",
+        "productId": "HP9000-PPSA15512_00-THELASTOFUSPART2",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 1690,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": [
+          "Extra"
+        ]
+      },
+      {
+        "name": "The Last of Us™ Part II Standard Edition",
+        "productId": "HP9000-CUSA14006_00-THELASTOFUS2STND",
+        "platforms": [
+          "PS4"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 645,
+          "regular": 1290,
+          "discountPercent": 50,
+          "saleEndsAt": "2026-12-21T14:59:00.000Z"
+        },
+        "psPlus": [
+          "Extra"
+        ]
+      },
+      {
+        "name": "The Last of Us™ Part II Digital Deluxe Edition",
+        "productId": "HP9000-CUSA14006_00-THELASTOFUS2DLUX",
+        "platforms": [
+          "PS4"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 1690,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      }
+    ],
+    "status": "ok",
+    "note": "หน้า Sony มี conceptId 230079, 10014811 – เลือก 230079 เพราะเป็น concept เดียวที่มีสินค้า PS5 ตรงกับลิงก์สินค้าที่บอสตรวจให้ (บอส 21 ธ.ค. 2026: https://store.playstation.com/en-th/product/HP9000-PPSA15512_00-THELASTOFUSPART2 (+ PS4 HP9000-CUSA14006_00-THELASTOFUS2STND)) (HP9000-PPSA15512_00-THELASTOFUSPART2)",
+    "image": {
+      "url": "https://image.api.playstation.com/vulcan/ap/rnd/202312/0117/7f1d9478fabee95562ace660b90e89b0d87a620e1950874a.png",
+      "width": null,
+      "height": null,
+      "source": "psstore"
+    }
   },
   {
     "slug": "the-sinking-city-2",
     "sourceUrl": "https://www.playstation.com/th-th/games/the-sinking-city-2/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "10009208",
     "editions": [
       {
@@ -5765,10 +5794,10 @@
         ],
         "price": {
           "kind": "paid",
-          "amount": 1701,
-          "regular": null,
-          "discountPercent": null,
-          "saleEndsAt": null
+          "amount": 1190,
+          "regular": 1701,
+          "discountPercent": 30,
+          "saleEndsAt": "2027-01-08T14:59:00.000Z"
         },
         "psPlus": []
       },
@@ -5817,7 +5846,7 @@
   {
     "slug": "tiger-blade",
     "sourceUrl": "https://www.playstation.com/th-th/games/tiger-blade/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "10007116",
     "editions": [
       {
@@ -5848,7 +5877,7 @@
   {
     "slug": "toem-2-ps5",
     "sourceUrl": "https://www.playstation.com/th-th/games/toem-2/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "10018631",
     "editions": [
       {
@@ -5859,10 +5888,10 @@
         ],
         "price": {
           "kind": "paid",
-          "amount": 738,
-          "regular": null,
-          "discountPercent": null,
-          "saleEndsAt": null
+          "amount": 590,
+          "regular": 738,
+          "discountPercent": 20,
+          "saleEndsAt": "2027-01-08T14:59:00.000Z"
         },
         "psPlus": []
       }
@@ -5879,7 +5908,7 @@
   {
     "slug": "tomb-raider-legacy-of-atlantis",
     "sourceUrl": "https://www.playstation.com/th-th/games/tomb-raider-legacy-of-atlantis/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "10014491",
     "editions": [
       {
@@ -5925,7 +5954,7 @@
   {
     "slug": "tony-hawks-pro-skater-3-4",
     "sourceUrl": "https://www.playstation.com/th-th/games/tony-hawks-pro-skater-3-4/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "10009018",
     "editions": [
       {
@@ -5937,10 +5966,10 @@
         ],
         "price": {
           "kind": "paid",
-          "amount": 2412,
-          "regular": null,
-          "discountPercent": null,
-          "saleEndsAt": null
+          "amount": 1206,
+          "regular": 2412,
+          "discountPercent": 50,
+          "saleEndsAt": "2027-01-08T14:59:00.000Z"
         },
         "psPlus": []
       },
@@ -6007,7 +6036,7 @@
   {
     "slug": "topspin-2k25",
     "sourceUrl": "https://www.playstation.com/th-th/games/topspin-2k25/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "10004708",
     "editions": [
       {
@@ -6019,10 +6048,10 @@
         ],
         "price": {
           "kind": "paid",
-          "amount": 640,
-          "regular": null,
-          "discountPercent": null,
-          "saleEndsAt": null
+          "amount": 480,
+          "regular": 640,
+          "discountPercent": 25,
+          "saleEndsAt": "2027-01-08T14:59:00.000Z"
         },
         "psPlus": []
       },
@@ -6051,10 +6080,10 @@
         ],
         "price": {
           "kind": "paid",
-          "amount": 1280,
-          "regular": null,
-          "discountPercent": null,
-          "saleEndsAt": null
+          "amount": 960,
+          "regular": 1280,
+          "discountPercent": 25,
+          "saleEndsAt": "2027-01-08T14:59:00.000Z"
         },
         "psPlus": []
       },
@@ -6080,7 +6109,7 @@
   {
     "slug": "tower-of-fantasy",
     "sourceUrl": "https://www.playstation.com/th-th/games/tower-of-fantasy/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "10005364",
     "editions": [
       {
@@ -6107,7 +6136,7 @@
   {
     "slug": "ea-sports-ufc",
     "sourceUrl": "https://www.playstation.com/th-th/games/ea-sports-ufc/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "10011247",
     "editions": [
       {
@@ -6118,14 +6147,12 @@
         ],
         "price": {
           "kind": "paid",
-          "amount": 2299,
-          "regular": null,
-          "discountPercent": null,
-          "saleEndsAt": null
+          "amount": 1149,
+          "regular": 2299,
+          "discountPercent": 50,
+          "saleEndsAt": "2027-01-08T14:59:00.000Z"
         },
-        "psPlus": [
-          "PS Plus"
-        ]
+        "psPlus": []
       },
       {
         "name": "Ultimate Edition",
@@ -6155,7 +6182,7 @@
   {
     "slug": "uncharted-legacy-of-thieves-collection",
     "sourceUrl": "https://www.playstation.com/th-th/games/uncharted-legacy-of-thieves-collection/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "205354",
     "editions": [
       {
@@ -6225,7 +6252,7 @@
   {
     "slug": "undisputed",
     "sourceUrl": "https://www.playstation.com/th-th/games/undisputed/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "10009297",
     "editions": [
       {
@@ -6271,40 +6298,17 @@
   {
     "slug": "until-dawn",
     "sourceUrl": "https://www.playstation.com/th-th/games/until-dawn/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "10007897",
-    "editions": [
-      {
-        "name": "Until Dawn™",
-        "productId": "EP9000-PPSA15421_00-FULLGAME00000001",
-        "platforms": [
-          "PS5"
-        ],
-        "price": {
-          "kind": "paid",
-          "amount": 995,
-          "regular": 1990,
-          "discountPercent": 50,
-          "saleEndsAt": "2026-12-21T14:59:00.000Z"
-        },
-        "psPlus": [
-          "Extra"
-        ]
-      }
-    ],
-    "status": "ok",
-    "note": null,
-    "image": {
-      "url": "https://image.api.playstation.com/vulcan/ap/rnd/202401/2910/e86b71fe319fe89bb1996094bef2530f6f10fb17b2614a5a.jpg",
-      "width": null,
-      "height": null,
-      "source": "psstore"
-    }
+    "editions": [],
+    "status": "not-found",
+    "note": "หน้าร้านไม่มีข้อมูลสินค้าของ concept นี้",
+    "image": null
   },
   {
     "slug": "until-dawn-2",
     "sourceUrl": "https://www.playstation.com/th-th/games/until-dawn-2/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "10004067",
     "editions": [
       {
@@ -6350,7 +6354,7 @@
   {
     "slug": "valor-mortis",
     "sourceUrl": "https://www.playstation.com/th-th/games/valor-mortis/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "10016571",
     "editions": [
       {
@@ -6361,10 +6365,10 @@
         ],
         "price": {
           "kind": "paid",
-          "amount": 1059,
-          "regular": null,
-          "discountPercent": null,
-          "saleEndsAt": null
+          "amount": 794,
+          "regular": 1059,
+          "discountPercent": 25,
+          "saleEndsAt": "2027-01-08T14:59:00.000Z"
         },
         "psPlus": []
       },
@@ -6396,7 +6400,7 @@
   {
     "slug": "warframe",
     "sourceUrl": "https://www.playstation.com/th-th/games/warframe/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "205342",
     "editions": [
       {
@@ -6434,7 +6438,7 @@
   {
     "slug": "where-winds-meet",
     "sourceUrl": "https://www.playstation.com/th-th/games/where-winds-meet/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "10011142",
     "editions": [
       {
@@ -6461,7 +6465,7 @@
   {
     "slug": "wo-long-2-wings-of-ember",
     "sourceUrl": "https://www.playstation.com/th-th/games/wo-long-2-wings-of-ember/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "10017860",
     "editions": [
       {
@@ -6507,7 +6511,7 @@
   {
     "slug": "ea-sports-wrc",
     "sourceUrl": "https://www.playstation.com/th-th/games/ea-sports-wrc/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "10004258",
     "editions": [
       {
@@ -6518,10 +6522,10 @@
         ],
         "price": {
           "kind": "paid",
-          "amount": 1788,
-          "regular": null,
-          "discountPercent": null,
-          "saleEndsAt": null
+          "amount": 536,
+          "regular": 1788,
+          "discountPercent": 70,
+          "saleEndsAt": "2027-01-08T14:59:00.000Z"
         },
         "psPlus": []
       }
@@ -6538,7 +6542,7 @@
   {
     "slug": "wwe-2k",
     "sourceUrl": "https://www.playstation.com/th-th/games/wwe-2k/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "10015300",
     "editions": [
       {
@@ -6616,7 +6620,7 @@
   {
     "slug": "zenless-zone-zero",
     "sourceUrl": "https://www.playstation.com/th-th/games/zenless-zone-zero/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "10009763",
     "editions": [
       {
@@ -6643,7 +6647,7 @@
   {
     "slug": "zero-parades-for-dead-spies",
     "sourceUrl": "https://www.playstation.com/th-th/games/zero-parades-for-dead-spies/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "10016673",
     "editions": [
       {
@@ -6654,10 +6658,10 @@
         ],
         "price": {
           "kind": "paid",
-          "amount": 1380,
-          "regular": null,
-          "discountPercent": null,
-          "saleEndsAt": null
+          "amount": 1242,
+          "regular": 1380,
+          "discountPercent": 10,
+          "saleEndsAt": "2027-01-08T14:59:00.000Z"
         },
         "psPlus": []
       }
@@ -6674,7 +6678,7 @@
   {
     "slug": "god-of-war-ragnarok",
     "sourceUrl": "https://www.playstation.com/th-th/games/god-of-war-ragnarok/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "10001850",
     "editions": [
       {
@@ -6686,10 +6690,10 @@
         ],
         "price": {
           "kind": "paid",
-          "amount": 2290,
-          "regular": null,
-          "discountPercent": null,
-          "saleEndsAt": null
+          "amount": 961,
+          "regular": 2290,
+          "discountPercent": 58,
+          "saleEndsAt": "2027-01-08T14:59:00.000Z"
         },
         "psPlus": [
           "Extra"
@@ -6719,10 +6723,10 @@
         ],
         "price": {
           "kind": "paid",
-          "amount": 1990,
-          "regular": null,
-          "discountPercent": null,
-          "saleEndsAt": null
+          "amount": 656,
+          "regular": 1990,
+          "discountPercent": 67,
+          "saleEndsAt": "2027-01-08T14:59:00.000Z"
         },
         "psPlus": [
           "Extra"
@@ -6741,7 +6745,7 @@
   {
     "slug": "god-of-war-laufey",
     "sourceUrl": "https://www.playstation.com/th-th/games/god-of-war-laufey/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "10009461",
     "editions": [
       {
@@ -6802,7 +6806,7 @@
   {
     "slug": "horizon-forbidden-west",
     "sourceUrl": "https://www.playstation.com/th-th/games/horizon-forbidden-west/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "10000886",
     "editions": [
       {
@@ -6814,10 +6818,10 @@
         ],
         "price": {
           "kind": "paid",
-          "amount": 1690,
-          "regular": null,
-          "discountPercent": null,
-          "saleEndsAt": null
+          "amount": 1014,
+          "regular": 1690,
+          "discountPercent": 40,
+          "saleEndsAt": "2027-01-08T14:59:00.000Z"
         },
         "psPlus": [
           "Extra"
@@ -6846,10 +6850,10 @@
         ],
         "price": {
           "kind": "paid",
-          "amount": 1290,
-          "regular": null,
-          "discountPercent": null,
-          "saleEndsAt": null
+          "amount": 645,
+          "regular": 1290,
+          "discountPercent": 50,
+          "saleEndsAt": "2027-01-08T14:59:00.000Z"
         },
         "psPlus": [
           "Extra"
