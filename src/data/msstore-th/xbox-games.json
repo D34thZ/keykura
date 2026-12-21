@@ -527,8 +527,8 @@
     "developer": "Visual Concepts",
     "releaseDate": "2026-11-27",
     "platforms": [
-      "Xbox Series X|S",
-      "PC"
+      "PC",
+      "Xbox Series X|S"
     ],
     "thai": {
       "interface": null,
@@ -789,9 +789,9 @@
     "developer": "Playground Games",
     "releaseDate": "2021-11-08",
     "platforms": [
-      "PC",
       "Xbox One",
-      "Xbox Series X|S"
+      "Xbox Series X|S",
+      "PC"
     ],
     "thai": {
       "interface": null,
@@ -1061,9 +1061,9 @@
     "developer": "Avalanche Software",
     "releaseDate": "2023-02-06",
     "platforms": [
+      "PC",
       "Xbox One",
-      "Xbox Series X|S",
-      "PC"
+      "Xbox Series X|S"
     ],
     "thai": {
       "interface": null,
@@ -1503,7 +1503,7 @@
       "saleEndsAt": null
     },
     "gamePass": [
-      "PC Game Pass"
+      "pass:CFQ7TTC0KGQ8"
     ],
     "rating": {
       "stars": null,
@@ -1516,7 +1516,7 @@
       "onDealsList": false
     },
     "status": "ok",
-    "note": null,
+    "note": "หน้ามีรหัส Game Pass แต่ไม่แสดงชื่อแผนในข้อความ – เก็บเป็นรหัสตามที่หน้าให้มา",
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/a-game-about-digging-a-hole-together/9nb9dvk9hxvf",
     "checkedAt": "2026-12-21",
     "image": {
@@ -2337,9 +2337,9 @@
     "developer": "Playground Games",
     "releaseDate": "2021-11-04",
     "platforms": [
-      "PC",
       "Xbox One",
-      "Xbox Series X|S"
+      "Xbox Series X|S",
+      "PC"
     ],
     "thai": {
       "interface": null,
@@ -2800,8 +2800,8 @@
     "developer": "Asobo Studio",
     "releaseDate": "2024-11-19",
     "platforms": [
-      "Xbox Series X|S",
-      "PC"
+      "PC",
+      "Xbox Series X|S"
     ],
     "thai": {
       "interface": false,
@@ -3016,8 +3016,8 @@
     "developer": "Halo Studios",
     "releaseDate": "2026-07-28",
     "platforms": [
-      "Xbox Series X|S",
-      "PC"
+      "PC",
+      "Xbox Series X|S"
     ],
     "thai": {
       "interface": false,
@@ -3125,8 +3125,8 @@
     "developer": "Visual Concepts",
     "releaseDate": "2026-10-16",
     "platforms": [
-      "PC",
-      "Xbox Series X|S"
+      "Xbox Series X|S",
+      "PC"
     ],
     "thai": {
       "interface": null,
@@ -3599,8 +3599,8 @@
     "developer": "Warhorse Studios",
     "releaseDate": "2025-02-04",
     "platforms": [
-      "Xbox Series X|S",
-      "PC"
+      "PC",
+      "Xbox Series X|S"
     ],
     "thai": {
       "interface": false,
@@ -3808,8 +3808,8 @@
     "developer": "HB Studios",
     "releaseDate": "2026-01-06",
     "platforms": [
-      "PC",
-      "Xbox Series X|S"
+      "Xbox Series X|S",
+      "PC"
     ],
     "thai": {
       "interface": null,
@@ -5029,8 +5029,8 @@
     "developer": "NetherRealm Studios",
     "releaseDate": "2025-05-14",
     "platforms": [
-      "Xbox Series X|S",
-      "PC"
+      "PC",
+      "Xbox Series X|S"
     ],
     "thai": {
       "interface": null,
@@ -5080,9 +5080,9 @@
     "developer": "SQUARE ENIX CO., LTD.",
     "releaseDate": "2026-01-21",
     "platforms": [
+      "PC",
       "Xbox One",
-      "Xbox Series X|S",
-      "PC"
+      "Xbox Series X|S"
     ],
     "thai": {
       "interface": false,
@@ -5132,9 +5132,9 @@
     "developer": "Monolith Productions",
     "releaseDate": "2018-08-27",
     "platforms": [
-      "PC",
       "Xbox One",
-      "Xbox Series X|S"
+      "Xbox Series X|S",
+      "PC"
     ],
     "thai": {
       "interface": false,
