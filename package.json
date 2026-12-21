@@ -27,7 +27,7 @@
     "snapshot:msstore-prices": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/snapshot-msstore-prices.ts",
     "import:msstore-th": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/import-msstore-th.ts",
     "import:nintendo-th-languages": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/import-nintendo-th-languages.ts",
-    "import:youtube-trailers": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/import-youtube-trailers.ts",
+    "import:youtube-trailers": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/import-youtube-trailers.ts --search",
     "import:nintendo-th-media": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/import-nintendo-th-media.ts",
     "import:eshop-th": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/import-eshop-th.ts",
     "import:eshop-th-games": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/import-eshop-th-games.ts",
