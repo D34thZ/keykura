@@ -16,12 +16,14 @@ import { fileURLToPath } from "node:url";
 import type { GameImage } from "./lib/image-hosts.ts";
 import type { GameMedia, MediaFile } from "./lib/media.ts";
 import { bangkokDate, normalizeName, UA } from "./lib/eshop-th.ts";
-import { mediaOf, coverOf, fetchProducts, STORE, throttle, toEditions, type Edition, type GqlProduct, type Status } from "./lib/psstore-th.ts";
+import { addonFromProduct, coverOf, fetchProductPage, fetchProducts, mediaOf, onlinePsPlusFromNextData, STORE, throttle, toEditions, type Edition, type GqlProduct, type Status } from "./lib/psstore-th.ts";
 
 type GameRecord = {
   slug: string;
   conceptId: string | null;
   editions: Edition[];
+  addons?: Edition[]; // optional add-on packs from owner-checked product pages (never mixed into `editions`, never the main price)
+  onlinePsPlusRequired?: true; // only when the store's own text says so
   status: Status;
   note: string | null;
   image: GameImage | null; // cover of the main edition (image.api.playstation.com only)
@@ -70,7 +72,10 @@ async function searchConcepts(page: Page, title: string): Promise<string[]> {
 
 
 // Owner-checked store product links for games whose Sony page is ambiguous (src/data/psstore-th/overrides.json).
-type Override = { productIds: string[]; verifiedBy: string };
+// - productIds: PS5 product links that pick between several concepts Sony's page links
+// - conceptId: use this concept directly (skips the choice; the store must still return its products, else not-found)
+// - addons: optional add-on product ids; read from the store's product page, kept in `addons`
+type Override = { productIds?: string[]; conceptId?: string; addons?: string[]; verifiedBy: string };
 const OVERRIDES_FILE = join(ROOT, "src", "data", "psstore-th", "overrides.json");
 const overrides: { [slug: string]: Override } = existsSync(OVERRIDES_FILE) ? JSON.parse(readFileSync(OVERRIDES_FILE, "utf8")) : {};
 
@@ -83,22 +88,27 @@ async function conceptsOfProductPage(page: Page, productId: string): Promise<str
   return [...new Set([...html.matchAll(/\/concept\/(\d+)/g), ...html.matchAll(/"conceptId"\s*:\s*"?(\d+)/g)].map((m) => m[1]))];
 }
 
-async function importGame(page: Page, g: Game, checkedAt: string): Promise<GameRecord> {
+async function importMain(page: Page, g: Game, checkedAt: string): Promise<GameRecord> {
   const base = { slug: g.slug, sourceUrl: g.sourceUrl, checkedAt };
   const miss = (status: Status, note: string, conceptId: string | null = null, idMethod?: string): GameRecord => ({
     ...base, conceptId, editions: [], status, note, image: null, idMethod,
   });
 
   // 1) find the concept id
-  const { concepts, products } = await idsFromGamePage(g.sourceUrl);
+  const ov0 = overrides[g.slug];
+  const { concepts, products } = ov0?.conceptId ? { concepts: [] as string[], products: [] as string[] } : await idsFromGamePage(g.sourceUrl);
   let conceptId: string | null = null;
   let idMethod = "page-conceptId";
   let preFetched: GqlProduct[] | null = null;
   let pickNote: string | null = null;
-  if (concepts.length > 1) {
+  if (ov0?.conceptId) {
+    conceptId = ov0.conceptId;
+    idMethod = "owner-concept";
+    pickNote = `ใช้ concept ${conceptId} ที่บอสตรวจให้ (${ov0.verifiedBy})`;
+  } else if (concepts.length > 1) {
     // Pick only if exactly one concept contains a PS5 product that the game page itself links to.
     const ov = overrides[g.slug];
-    const ps5Links = (ov ? ov.productIds : products).filter((id) => /-PPSA\d/.test(id));
+    const ps5Links = (ov?.productIds ?? products).filter((id) => /-PPSA\d/.test(id));
     const hits: { id: string; gql: GqlProduct[] }[] = [];
     if (ps5Links.length) {
       for (const id of concepts) {
@@ -123,7 +133,7 @@ async function importGame(page: Page, g: Game, checkedAt: string): Promise<GameR
         pickNote = `สินค้าที่บอสตรวจให้ (${ov.verifiedBy}) ไม่อยู่ใน concept ที่หน้า Sony ลิงก์ (${concepts.join(", ")}) – ใช้ concept ${conceptId} ที่หน้าสินค้าในร้านระบุและมีสินค้านี้จริง`;
       }
     }
-    if (conceptId === null && hits.length !== 1) return miss("ambiguous", `หน้า Sony มี conceptId หลายตัว: ${concepts.join(", ")}${ov ? ` (ลิงก์สินค้าที่บอสให้ ${ov.productIds.join(", ")} ตรงกับ ${hits.length} concept)` : ""}`, null, idMethod);
+    if (conceptId === null && hits.length !== 1) return miss("ambiguous", `หน้า Sony มี conceptId หลายตัว: ${concepts.join(", ")}${ov ? ` (ลิงก์สินค้าที่บอสให้ ${(ov.productIds ?? []).join(", ")} ตรงกับ ${hits.length} concept)` : ""}`, null, idMethod);
     if (conceptId === null) {
       conceptId = hits[0].id;
       preFetched = hits[0].gql;
@@ -146,19 +156,39 @@ async function importGame(page: Page, g: Game, checkedAt: string): Promise<GameR
   const gql = preFetched ?? (await fetchProducts(page, conceptId));
   if (!gql || gql.length === 0) return miss("not-found", "หน้าร้านไม่มีข้อมูลสินค้าของ concept นี้", conceptId, idMethod);
   const { editions, foreignCurrency } = toEditions(gql);
+  // PS Plus for online play: only from the store's own text on the concept page we just opened (null = the store says nothing).
+  const onConceptPage = page.url().includes(`/concept/${conceptId}`);
+  const psPlusText = onConceptPage ? await page.evaluate(() => document.getElementById("__NEXT_DATA__")?.textContent ?? "").catch(() => "") : "";
+  const extra = onlinePsPlusFromNextData(psPlusText, gql.map((p) => p.id)) ? { onlinePsPlusRequired: true as const } : {};
   const main = editions[0];
   const mainProduct = gql.find((p) => p.id === main.productId) ?? gql[0];
   const image = coverOf(mainProduct);
   const media = mediaOf(gql, mainProduct, checkedAt);
-  if (!main.platforms.includes("PS5")) return { ...base, conceptId, editions, status: "no-price", note: "ไม่มี edition ที่ลง PS5 ใน concept นี้", image, idMethod, media };
+  if (!main.platforms.includes("PS5")) return { ...base, conceptId, editions, status: "no-price", note: "ไม่มี edition ที่ลง PS5 ใน concept นี้", image, idMethod, media, ...extra };
   if (!main.price) {
     const status: Status = foreignCurrency ? "not-thb" : "no-price";
     const note = foreignCurrency ? `ราคาไม่ใช่บาท (${foreignCurrency}) จึงไม่เก็บ` : "ร้านไม่แสดงราคาซื้อขาดของ edition หลัก (มีแต่ trial/demo หรือราคาสมาชิก PS Plus – ไม่เดาเป็นราคาปกติ)";
-    return { ...base, conceptId, editions, status, note, image, idMethod, media };
+    return { ...base, conceptId, editions, status, note, image, idMethod, media, ...extra };
   }
   const standardPs5 = gql.filter((p) => p.edition?.type === "STANDARD" && p.platforms?.includes("PS5")).length;
   const note = [pickNote, standardPs5 > 1 ? `มี Standard ที่ลง PS5 ${standardPs5} รายการ – ใช้ตัวแรกตามลำดับของร้านเป็นราคาหลัก` : null].filter(Boolean).join(" | ") || null;
-  return { ...base, conceptId, editions, status: "ok", note, image, idMethod, media };
+  return { ...base, conceptId, editions, status: "ok", note, image, idMethod, media, ...extra };
+}
+
+/** The main record + the owner-checked add-ons (product pages). An add-on that cannot be read is skipped and reported in the note. */
+async function importGame(page: Page, g: Game, checkedAt: string): Promise<GameRecord> {
+  const rec = await importMain(page, g, checkedAt);
+  const ids = overrides[g.slug]?.addons;
+  if (!ids?.length || rec.editions.length === 0) return rec;
+  const addons: Edition[] = [];
+  const missed: string[] = [];
+  for (const id of ids) {
+    const p = await fetchProductPage(page, id);
+    if (p) addons.push(addonFromProduct(p));
+    else missed.push(id);
+  }
+  const note = [rec.note, missed.length ? `อ่านหน้าสินค้าภาคเสริมไม่ได้: ${missed.join(", ")}` : null].filter(Boolean).join(" | ") || null;
+  return { ...rec, addons, note };
 }
 
 async function main() {
@@ -226,6 +256,8 @@ async function main() {
     const price = !p ? "-" : p.kind === "free" ? "ฟรี" : p.regular ? `${p.amount} (ปกติ ${p.regular}, -${p.discountPercent}%)` : `${p.amount}`;
     console.log([r.slug, r.conceptId ?? "-", m ? `${m.name} [${m.platforms.join("/")}]` : "-", price, m?.psPlus.join(",") || "-", r.status, r.idMethod ?? "-", r.image?.url ?? "no image"].join(" | "));
     if (r.note) console.log(`    note: ${r.note}`);
+    if (r.onlinePsPlusRequired) console.log("    onlinePsPlusRequired: true (from the store's text)");
+    for (const a of r.addons ?? []) console.log(`    add-on: ${a.name} [${a.platforms.join("/")}] ${a.price ? (a.price.kind === "free" ? "ฟรี" : `${a.price.amount}${a.price.regular ? ` (ปกติ ${a.price.regular}, -${a.price.discountPercent}%, ถึง ${a.price.saleEndsAt ?? "-"})` : ""}`) : "ไม่มีราคา"} | ${a.productId} | ${a.image?.url ?? "no image"}`);
   }
   const by = (s: Status) => results.filter((r) => r.status === s).length;
   const priced = results.filter((r) => r.status === "ok").map((r) => r.editions[0].price);
