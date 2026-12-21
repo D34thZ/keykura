@@ -7768,14 +7768,14 @@
       {
         "type": "video",
         "provider": "store",
-        "src": "https://vulcan.dl.playstation.net/img/rnd/202602/1204/c4648f70ae2b35f8bb50ff27bdf4147e399121840c702d50.mp4",
+        "src": "https://vulcan.dl.playstation.net/img/rnd/202606/0504/8957f55a6a95bcb4c6d3236f611861a5619ce861740a00f7.mp4",
         "youtubeId": null,
         "poster": null,
         "title": null
       },
       {
         "type": "image",
-        "url": "https://image.api.playstation.com/vulcan/ap/rnd/202601/1913/cded0c3a253c33fdacd102ef911bb1fee59269e8eda5965d.jpg",
+        "url": "https://image.api.playstation.com/vulcan/ap/rnd/202601/1912/80ca4a73f418a0caa08329eb817887d4eca6b6011aa36d68.jpg",
         "thumb": null,
         "width": null,
         "height": null
@@ -7796,21 +7796,21 @@
       },
       {
         "type": "image",
-        "url": "https://image.api.playstation.com/vulcan/ap/rnd/202601/1913/ff3e22d96f4152ee14efe4507f0beee84c3daf8ea60a984f.jpg",
+        "url": "https://image.api.playstation.com/vulcan/ap/rnd/202601/1912/67167332415cbb12fbff07c346bb42e8125a9e1fbd2e36a5.jpg",
         "thumb": null,
         "width": null,
         "height": null
       },
       {
         "type": "image",
-        "url": "https://image.api.playstation.com/vulcan/ap/rnd/202601/1913/7cc4992b20435b26f8c52fa262410d7aa92dad3b172e356a.jpg",
+        "url": "https://image.api.playstation.com/vulcan/ap/rnd/202601/1912/33ddbe59ac60d393ca09a8e43088bf63b21bcd5907416710.jpg",
         "thumb": null,
         "width": null,
         "height": null
       },
       {
         "type": "image",
-        "url": "https://image.api.playstation.com/vulcan/ap/rnd/202601/1913/b6a0414b896a7855f70aa8908cc895d62eccb201f4d50260.jpg",
+        "url": "https://image.api.playstation.com/vulcan/ap/rnd/202601/1912/479c5fd8473dea670a4666e4eed718121cc0dc94c3604fe5.jpg",
         "thumb": null,
         "width": null,
         "height": null
@@ -7987,6 +7987,63 @@
       {
         "type": "image",
         "url": "https://image.api.playstation.com/vulcan/ap/rnd/202206/0719/gDSgFF6kTZGcBDL18tUJxPzN.jpg",
+        "thumb": null,
+        "width": null,
+        "height": null
+      }
+    ],
+    "source": "psstore",
+    "checkedAt": "2026-12-21"
+  },
+  "the-last-of-us-part-ii-remastered": {
+    "items": [
+      {
+        "type": "video",
+        "provider": "store",
+        "src": "https://vulcan.dl.playstation.net/img/rnd/202401/1908/03753f5773fe4d0348370ead13b13bb10b76768ba1cc48a7.mp4",
+        "youtubeId": null,
+        "poster": null,
+        "title": null
+      },
+      {
+        "type": "video",
+        "provider": "store",
+        "src": "https://vulcan.dl.playstation.net/img/rnd/202401/1908/beb8e18295cf8b9b2ab8152e3813853726739560fb51e001.mp4",
+        "youtubeId": null,
+        "poster": null,
+        "title": null
+      },
+      {
+        "type": "image",
+        "url": "https://image.api.playstation.com/vulcan/ap/rnd/202401/1716/08d00d4843264b463fbb4ba5ae5ca6fea5ed300e10c670ed.jpg",
+        "thumb": null,
+        "width": null,
+        "height": null
+      },
+      {
+        "type": "image",
+        "url": "https://image.api.playstation.com/vulcan/ap/rnd/202401/1716/bd53476a8f51d9bddc94762833022e996869da36b7fcaa21.jpg",
+        "thumb": null,
+        "width": null,
+        "height": null
+      },
+      {
+        "type": "image",
+        "url": "https://image.api.playstation.com/vulcan/ap/rnd/202401/1716/a57c0d7ca4e901596525ec513b3c707e54bacf8c327ac307.jpg",
+        "thumb": null,
+        "width": null,
+        "height": null
+      },
+      {
+        "type": "image",
+        "url": "https://image.api.playstation.com/vulcan/ap/rnd/202401/1716/ce48a782d7971686642efe4b90343602fc55a23f6bf25e49.jpg",
+        "thumb": null,
+        "width": null,
+        "height": null
+      },
+      {
+        "type": "image",
+        "url": "https://image.api.playstation.com/vulcan/ap/rnd/202504/1719/ccd04caab958319b594cacf6be6a2be94cfe1415bc35c2fe.jpg",
         "thumb": null,
         "width": null,
         "height": null
@@ -8814,7 +8871,7 @@
       }
     ],
     "source": "psstore",
-    "checkedAt": "2026-12-21"
+    "checkedAt": "2026-12-19"
   },
   "until-dawn-2": {
     "items": [

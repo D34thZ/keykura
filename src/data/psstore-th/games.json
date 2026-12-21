@@ -1654,21 +1654,6 @@
     "conceptId": "10016592",
     "editions": [
       {
-        "name": "Standard Edition",
-        "productId": "UP0006-PPSA32814_00-COLLEGEFOOTBAL27",
-        "platforms": [
-          "PS5"
-        ],
-        "price": {
-          "kind": "paid",
-          "amount": 919,
-          "regular": 2299,
-          "discountPercent": 60,
-          "saleEndsAt": "2027-01-08T14:59:00.000Z"
-        },
-        "psPlus": []
-      },
-      {
         "name": "EA SPORTS™ Playoff Bundle",
         "productId": "UP0006-PPSA32814_00-C27KICKOFFBUNDLE",
         "platforms": [
@@ -1679,6 +1664,21 @@
           "amount": 1699,
           "regular": 3399,
           "discountPercent": 50,
+          "saleEndsAt": "2027-01-08T14:59:00.000Z"
+        },
+        "psPlus": []
+      },
+      {
+        "name": "Standard Edition",
+        "productId": "UP0006-PPSA32814_00-COLLEGEFOOTBAL27",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 919,
+          "regular": 2299,
+          "discountPercent": 60,
           "saleEndsAt": "2027-01-08T14:59:00.000Z"
         },
         "psPlus": []
@@ -5534,8 +5534,8 @@
     "conceptId": "10007935",
     "editions": [
       {
-        "name": "Standard Edition (TC/SC/KR)",
-        "productId": "HP0082-PPSA32310_00-MILLENNIUMTALEHP",
+        "name": "The Adventures of Elliot: The Millennium Tales",
+        "productId": "UP0082-PPSA32193_00-MILLENNIUMTALEUP",
         "platforms": [
           "PS5"
         ],
@@ -5549,8 +5549,8 @@
         "psPlus": []
       },
       {
-        "name": "The Adventures of Elliot: The Millennium Tales",
-        "productId": "UP0082-PPSA32193_00-MILLENNIUMTALEUP",
+        "name": "Standard Edition (TC/SC/KR)",
+        "productId": "HP0082-PPSA32310_00-MILLENNIUMTALEHP",
         "platforms": [
           "PS5"
         ],
@@ -5615,7 +5615,7 @@
     "status": "ok",
     "note": "มี Standard ที่ลง PS5 2 รายการ – ใช้ตัวแรกตามลำดับของร้านเป็นราคาหลัก",
     "image": {
-      "url": "https://image.api.playstation.com/vulcan/ap/rnd/202601/1913/e1879001e4b3c0b80d0cf79952fbcff6b4ef3e3bf8061ea4.jpg",
+      "url": "https://image.api.playstation.com/vulcan/ap/rnd/202601/1912/b5a499582e76829925ef74ec1b9b11b7068c93267dfb429b.jpg",
       "width": null,
       "height": null,
       "source": "psstore"
@@ -5719,11 +5719,66 @@
     "slug": "the-last-of-us-part-ii-remastered",
     "sourceUrl": "https://www.playstation.com/th-th/games/the-last-of-us-part-ii-remastered/",
     "checkedAt": "2026-12-21",
-    "conceptId": null,
-    "editions": [],
-    "status": "ambiguous",
-    "note": "หน้า Sony มี conceptId หลายตัว: 230079, 10014811",
-    "image": null
+    "conceptId": "230079",
+    "editions": [
+      {
+        "name": "Standard Edition",
+        "productId": "HP9000-PPSA15512_00-THELASTOFUSPART2",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 1690,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": [
+          "Extra"
+        ]
+      },
+      {
+        "name": "The Last of Us™ Part II Standard Edition",
+        "productId": "HP9000-CUSA14006_00-THELASTOFUS2STND",
+        "platforms": [
+          "PS4"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 645,
+          "regular": 1290,
+          "discountPercent": 50,
+          "saleEndsAt": "2026-12-21T14:59:00.000Z"
+        },
+        "psPlus": [
+          "Extra"
+        ]
+      },
+      {
+        "name": "The Last of Us™ Part II Digital Deluxe Edition",
+        "productId": "HP9000-CUSA14006_00-THELASTOFUS2DLUX",
+        "platforms": [
+          "PS4"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 1690,
+          "regular": null,
+          "discountPercent": null,
+          "saleEndsAt": null
+        },
+        "psPlus": []
+      }
+    ],
+    "status": "ok",
+    "note": "หน้า Sony มี conceptId 230079, 10014811 – เลือก 230079 เพราะเป็น concept เดียวที่มีสินค้า PS5 ตรงกับลิงก์สินค้าที่บอสตรวจให้ (บอส 21 ธ.ค. 2026: https://store.playstation.com/en-th/product/HP9000-PPSA15512_00-THELASTOFUSPART2 (+ PS4 HP9000-CUSA14006_00-THELASTOFUS2STND)) (HP9000-PPSA15512_00-THELASTOFUSPART2)",
+    "image": {
+      "url": "https://image.api.playstation.com/vulcan/ap/rnd/202312/0117/7f1d9478fabee95562ace660b90e89b0d87a620e1950874a.png",
+      "width": null,
+      "height": null,
+      "source": "psstore"
+    }
   },
   {
     "slug": "the-sinking-city-2",
@@ -6243,7 +6298,7 @@
   {
     "slug": "until-dawn",
     "sourceUrl": "https://www.playstation.com/th-th/games/until-dawn/",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-19",
     "conceptId": "10007897",
     "editions": [
       {
