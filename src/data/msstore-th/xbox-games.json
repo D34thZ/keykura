@@ -374,9 +374,9 @@
     "developer": "Eidos-Montréal",
     "releaseDate": "2021-10-25",
     "platforms": [
-      "PC",
       "Xbox One",
-      "Xbox Series X|S"
+      "Xbox Series X|S",
+      "PC"
     ],
     "thai": {
       "interface": false,
@@ -789,9 +789,9 @@
     "developer": "Playground Games",
     "releaseDate": "2021-11-08",
     "platforms": [
-      "PC",
       "Xbox One",
-      "Xbox Series X|S"
+      "Xbox Series X|S",
+      "PC"
     ],
     "thai": {
       "interface": null,
@@ -2127,8 +2127,8 @@
     "developer": "Mojang Studios / ‪Double Eleven Limited",
     "releaseDate": "9998-12-30",
     "platforms": [
-      "PC",
-      "Xbox Series X|S"
+      "Xbox Series X|S",
+      "PC"
     ],
     "thai": {
       "interface": false,
@@ -2233,8 +2233,8 @@
     "developer": "Playground Games",
     "releaseDate": "2026-05-20",
     "platforms": [
-      "Xbox Series X|S",
-      "PC"
+      "PC",
+      "Xbox Series X|S"
     ],
     "thai": {
       "interface": null,
@@ -3125,8 +3125,8 @@
     "developer": "Visual Concepts",
     "releaseDate": "2026-10-16",
     "platforms": [
-      "PC",
-      "Xbox Series X|S"
+      "Xbox Series X|S",
+      "PC"
     ],
     "thai": {
       "interface": null,
@@ -4544,9 +4544,10 @@
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/asphalt-legends/9nzqpt0mwtd0",
     "checkedAt": "2026-12-21",
     "listing": {
-      "inSource": true,
+      "inSource": false,
       "lastSeenInSource": "2026-12-21",
-      "meetsCriteria": true
+      "meetsCriteria": true,
+      "note": "ไม่อยู่ในรายการของแหล่งข้อมูลและดึงข้อมูลไม่ได้ ตรวจเมื่อ 2026-12-21 (คงข้อมูลเดิมไว้)"
     },
     "priceCheckedAt": "2026-12-19"
   },
@@ -4715,8 +4716,8 @@
     "developer": "4A Games",
     "releaseDate": "2020-12-14",
     "platforms": [
-      "PC",
-      "Xbox Series X|S"
+      "Xbox Series X|S",
+      "PC"
     ],
     "thai": {
       "interface": null,
@@ -5029,8 +5030,8 @@
     "developer": "NetherRealm Studios",
     "releaseDate": "2025-05-14",
     "platforms": [
-      "Xbox Series X|S",
-      "PC"
+      "PC",
+      "Xbox Series X|S"
     ],
     "thai": {
       "interface": null,
@@ -5132,9 +5133,9 @@
     "developer": "Monolith Productions",
     "releaseDate": "2018-08-27",
     "platforms": [
-      "PC",
       "Xbox One",
-      "Xbox Series X|S"
+      "Xbox Series X|S",
+      "PC"
     ],
     "thai": {
       "interface": false,
