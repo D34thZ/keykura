@@ -69,6 +69,11 @@ async function searchConcepts(page: Page, title: string): Promise<string[]> {
 }
 
 
+// Owner-checked store product links for games whose Sony page is ambiguous (src/data/psstore-th/overrides.json).
+type Override = { productIds: string[]; verifiedBy: string };
+const OVERRIDES_FILE = join(ROOT, "src", "data", "psstore-th", "overrides.json");
+const overrides: { [slug: string]: Override } = existsSync(OVERRIDES_FILE) ? JSON.parse(readFileSync(OVERRIDES_FILE, "utf8")) : {};
+
 async function importGame(page: Page, g: Game, checkedAt: string): Promise<GameRecord> {
   const base = { slug: g.slug, sourceUrl: g.sourceUrl, checkedAt };
   const miss = (status: Status, note: string, conceptId: string | null = null, idMethod?: string): GameRecord => ({
@@ -83,7 +88,8 @@ async function importGame(page: Page, g: Game, checkedAt: string): Promise<GameR
   let pickNote: string | null = null;
   if (concepts.length > 1) {
     // Pick only if exactly one concept contains a PS5 product that the game page itself links to.
-    const ps5Links = products.filter((id) => /-PPSA\d/.test(id));
+    const ov = overrides[g.slug];
+    const ps5Links = (ov ? ov.productIds : products).filter((id) => /-PPSA\d/.test(id));
     const hits: { id: string; gql: GqlProduct[] }[] = [];
     if (ps5Links.length) {
       for (const id of concepts) {
@@ -91,11 +97,11 @@ async function importGame(page: Page, g: Game, checkedAt: string): Promise<GameR
         if (gql?.some((p) => ps5Links.includes(p.id) && p.platforms?.includes("PS5"))) hits.push({ id, gql });
       }
     }
-    if (hits.length !== 1) return miss("ambiguous", `หน้า Sony มี conceptId หลายตัว: ${concepts.join(", ")}`, null, idMethod);
+    if (hits.length !== 1) return miss("ambiguous", `หน้า Sony มี conceptId หลายตัว: ${concepts.join(", ")}${ov ? ` (ลิงก์สินค้าที่บอสให้ ${ov.productIds.join(", ")} ตรงกับ ${hits.length} concept)` : ""}`, null, idMethod);
     conceptId = hits[0].id;
     preFetched = hits[0].gql;
-    idMethod = "page-conceptId+product";
-    pickNote = `หน้า Sony มี conceptId ${concepts.join(", ")} – เลือก ${conceptId} เพราะเป็น concept เดียวที่มีสินค้า PS5 ตรงกับลิงก์สินค้าในหน้า Sony (${ps5Links.join(", ")})`;
+    idMethod = ov ? "owner-product-link" : "page-conceptId+product";
+    pickNote = `หน้า Sony มี conceptId ${concepts.join(", ")} – เลือก ${conceptId} เพราะเป็น concept เดียวที่มีสินค้า PS5 ตรงกับลิงก์สินค้า${ov ? `ที่บอสตรวจให้ (${ov.verifiedBy})` : "ในหน้า Sony"} (${ps5Links.join(", ")})`;
   } else if (concepts.length === 1) conceptId = concepts[0];
   else {
     idMethod = "store-search";
