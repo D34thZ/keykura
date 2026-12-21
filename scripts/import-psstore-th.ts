@@ -74,6 +74,15 @@ type Override = { productIds: string[]; verifiedBy: string };
 const OVERRIDES_FILE = join(ROOT, "src", "data", "psstore-th", "overrides.json");
 const overrides: { [slug: string]: Override } = existsSync(OVERRIDES_FILE) ? JSON.parse(readFileSync(OVERRIDES_FILE, "utf8")) : {};
 
+/** Concept ids that the store's own product page links to (owner-given product link, used when Sony's game page does not lead to it). */
+async function conceptsOfProductPage(page: Page, productId: string): Promise<string[]> {
+  await throttle();
+  await page.goto(`${STORE}/product/${productId}`, { waitUntil: "domcontentloaded", timeout: 60_000 });
+  await page.waitForTimeout(3_000);
+  const html = await page.content();
+  return [...new Set([...html.matchAll(/\/concept\/(\d+)/g), ...html.matchAll(/"conceptId"\s*:\s*"?(\d+)/g)].map((m) => m[1]))];
+}
+
 async function importGame(page: Page, g: Game, checkedAt: string): Promise<GameRecord> {
   const base = { slug: g.slug, sourceUrl: g.sourceUrl, checkedAt };
   const miss = (status: Status, note: string, conceptId: string | null = null, idMethod?: string): GameRecord => ({
@@ -97,11 +106,30 @@ async function importGame(page: Page, g: Game, checkedAt: string): Promise<GameR
         if (gql?.some((p) => ps5Links.includes(p.id) && p.platforms?.includes("PS5"))) hits.push({ id, gql });
       }
     }
-    if (hits.length !== 1) return miss("ambiguous", `หน้า Sony มี conceptId หลายตัว: ${concepts.join(", ")}${ov ? ` (ลิงก์สินค้าที่บอสให้ ${ov.productIds.join(", ")} ตรงกับ ${hits.length} concept)` : ""}`, null, idMethod);
-    conceptId = hits[0].id;
-    preFetched = hits[0].gql;
-    idMethod = ov ? "owner-product-link" : "page-conceptId+product";
-    pickNote = `หน้า Sony มี conceptId ${concepts.join(", ")} – เลือก ${conceptId} เพราะเป็น concept เดียวที่มีสินค้า PS5 ตรงกับลิงก์สินค้า${ov ? `ที่บอสตรวจให้ (${ov.verifiedBy})` : "ในหน้า Sony"} (${ps5Links.join(", ")})`;
+    if (ov && hits.length === 0) {
+      // The owner-checked product is in none of the concepts Sony's page links: take the concept the store's product page itself names,
+      // and only if that concept really lists the product.
+      const found: { id: string; gql: GqlProduct[] }[] = [];
+      for (const pid of ps5Links) {
+        for (const id of await conceptsOfProductPage(page, pid)) {
+          const gql = await fetchProducts(page, id);
+          if (gql?.some((p) => p.id === pid) && !found.some((h) => h.id === id)) found.push({ id, gql });
+        }
+      }
+      if (found.length === 1) {
+        conceptId = found[0].id;
+        preFetched = found[0].gql;
+        idMethod = "owner-product-link";
+        pickNote = `สินค้าที่บอสตรวจให้ (${ov.verifiedBy}) ไม่อยู่ใน concept ที่หน้า Sony ลิงก์ (${concepts.join(", ")}) – ใช้ concept ${conceptId} ที่หน้าสินค้าในร้านระบุและมีสินค้านี้จริง`;
+      }
+    }
+    if (conceptId === null && hits.length !== 1) return miss("ambiguous", `หน้า Sony มี conceptId หลายตัว: ${concepts.join(", ")}${ov ? ` (ลิงก์สินค้าที่บอสให้ ${ov.productIds.join(", ")} ตรงกับ ${hits.length} concept)` : ""}`, null, idMethod);
+    if (conceptId === null) {
+      conceptId = hits[0].id;
+      preFetched = hits[0].gql;
+      idMethod = ov ? "owner-product-link" : "page-conceptId+product";
+      pickNote = `หน้า Sony มี conceptId ${concepts.join(", ")} – เลือก ${conceptId} เพราะเป็น concept เดียวที่มีสินค้า PS5 ตรงกับลิงก์สินค้า${ov ? `ที่บอสตรวจให้ (${ov.verifiedBy})` : "ในหน้า Sony"} (${ps5Links.join(", ")})`;
+    }
   } else if (concepts.length === 1) conceptId = concepts[0];
   else {
     idMethod = "store-search";
