@@ -1428,7 +1428,7 @@
     "conceptId": null,
     "editions": [],
     "status": "ambiguous",
-    "note": "หน้า Sony มี conceptId หลายตัว: 221852, 10073372",
+    "note": "หน้า Sony มี conceptId หลายตัว: 221852, 10073372 (ลิงก์สินค้าที่บอสให้ JP9200-PPSA02411_00-D2COLLECTION0001 ตรงกับ 0 concept)",
     "image": null
   },
   {
@@ -1717,7 +1717,7 @@
     "status": "ok",
     "note": "มี Standard ที่ลง PS5 2 รายการ – ใช้ตัวแรกตามลำดับของร้านเป็นราคาหลัก",
     "image": {
-      "url": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0412/54ba26e1b21f5414178d513558c4fbd8432bf3e0b007a0e3.png",
+      "url": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0412/1b2c5309f198b2b9a4982c7999188f9ae7c1dbd7bd743cbe.png",
       "width": null,
       "height": null,
       "source": "psstore"

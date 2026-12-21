@@ -1,4 +1,8 @@
 import { expect, test } from "@playwright/test";
+import psGames from "../src/data/psstore-th/games.json";
+
+// GoW Ragnarok goes on sale: expected prices come from the data, not hardcoded
+const gowPrice = (psGames as { slug: string; editions: { price: { amount: number; regular: number | null } | null }[] }[]).find((g) => g.slug === "god-of-war-ragnarok")!.editions[0].price!;
 
 test.describe("/playstation", () => {
   test("list loads with heading, source link and cards", async ({ page }) => {
@@ -82,13 +86,13 @@ test.describe("/playstation prices", () => {
   test("God of War Ragnarok: store price, PS Plus and Sony Store disc block", async ({ page }) => {
     await page.goto("/games/god-of-war-ragnarok");
     await expect(page.getByRole("heading", { name: "ราคา PlayStation Store ไทย" })).toBeVisible();
-    await expect(page.getByText("฿2,290").first()).toBeVisible();
+    await expect(page.getByText(`฿${gowPrice.amount.toLocaleString("en-US")}`).first()).toBeVisible();
     await expect(page.getByText("รวมใน PS Plus Extra")).toBeVisible();
     await expect(page.getByRole("heading", { name: "ราคาแผ่นจาก Sony Store ไทย" })).toBeVisible();
     await expect(page.getByText("ECAS-00026E").first()).toBeVisible();
     await expect(page.getByText("ราคาเวอร์ชันดาวน์โหลด")).toBeVisible();
     const ld = JSON.parse((await page.locator('script[type="application/ld+json"]').textContent()) ?? "{}");
-    expect(ld.offers).toMatchObject({ priceCurrency: "THB", price: 2290 });
+    expect(ld.offers).toMatchObject({ priceCurrency: "THB", price: gowPrice.amount });
   });
 
   test("God of War Ragnarok in English", async ({ page }) => {
