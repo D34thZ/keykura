@@ -72,6 +72,14 @@
   "bioshock-legacy-collection": {
     "items": [
       {
+        "type": "video",
+        "provider": "store",
+        "src": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/xbox/prod/videos/mainprofile/65463610408817762/b9ad5b61-d22a-4829-b952-4156f71da030/manifest.m3u8",
+        "youtubeId": null,
+        "poster": "https://store-images.s-microsoft.com/image/apps.22403.65463610408817762.d8a9b609-c19c-4e18-8e89-efaf5918d1da.c79e226d-7dcd-482a-89b2-10cb998204c3",
+        "title": "BioShock: Legacy Collection"
+      },
+      {
         "type": "image",
         "url": "https://store-images.s-microsoft.com/image/apps.30151.65463610408817762.16ac64e5-a1b8-49fa-87ad-cbc5902fcb27.30089dd8-4e87-4172-ae7c-8f324e2f6071",
         "thumb": null,
@@ -279,6 +287,14 @@
   "minecraft": {
     "items": [
       {
+        "type": "video",
+        "provider": "store",
+        "src": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/717840ca-b4a0-44d1-b725-514098c711a6-AVS.m3u8?packagedStreaming=true",
+        "youtubeId": null,
+        "poster": "https://store-images.s-microsoft.com/image/apps.1390.13850085746326678.c4d2338c-8837-4a2e-8272-a192f58ec161.7b18b2d2-571b-4b8e-895e-bc559cf25619",
+        "title": "Minecraft Xbox Image of Trees Grass and Dirt Blocks."
+      },
+      {
         "type": "image",
         "url": "https://store-images.s-microsoft.com/image/apps.63804.13850085746326678.06e2dc5c-7997-46e9-a8e6-0e48b57cb13b.62e1159f-9fff-425a-9985-86b9dc4f7e69",
         "thumb": null,
@@ -319,6 +335,14 @@
   },
   "forza-horizon-6-xbox": {
     "items": [
+      {
+        "type": "video",
+        "provider": "store",
+        "src": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/cac5d607-36a9-45ed-a27d-22568516a3d0-AVS.m3u8?packagedStreaming=true",
+        "youtubeId": null,
+        "poster": "https://store-images.s-microsoft.com/image/apps.64761.13758467164481545.46e8c80f-0b6f-44b5-9c9c-3d6b4717f8cc.3d85cf0c-5752-4fdc-8d7f-00ef5543061c",
+        "title": "Forza Horizon 6 Accolades Trailer"
+      },
       {
         "type": "image",
         "url": "https://store-images.s-microsoft.com/image/apps.20879.13758467164481545.406aba2e-e576-42d4-8cb0-59ce3a5b930d.e285d8be-e1d3-473e-8fbe-ddd1ee790533",
@@ -388,6 +412,14 @@
   },
   "forza-horizon-6-standard-edition": {
     "items": [
+      {
+        "type": "video",
+        "provider": "store",
+        "src": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/06580214-8309-4ff2-9298-6326cfa6177b-AVS.m3u8?packagedStreaming=true",
+        "youtubeId": null,
+        "poster": "https://store-images.s-microsoft.com/image/apps.7925.13991171452583517.ca8ff2ca-4ae3-4e52-bfea-36bd51412597.32e6cb20-fb84-4b48-b849-73912758cb75",
+        "title": "Forza Horizon 6 Early Access Launch Trailer"
+      },
       {
         "type": "image",
         "url": "https://store-images.s-microsoft.com/image/apps.20879.13547047233571036.9e79112e-954c-4c10-b0fc-2b6f79e6072b.d2ac1c6e-74e9-4a91-9d7a-6966a533c31a",
@@ -464,6 +496,14 @@
         "youtubeId": null,
         "poster": "https://store-images.s-microsoft.com/image/apps.7070.14558280968832263.4b4bde8f-0ce4-4418-b28f-776c9d020975.57b58ef1-9792-44ff-bcbe-03799dadfc5a",
         "title": "Marvel's Guardians of the Galaxy - Launch Trailer"
+      },
+      {
+        "type": "video",
+        "provider": "store",
+        "src": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/b79d6cb2-3dd1-415c-8269-c5af69806a37-AVS.m3u8?packagedStreaming=true",
+        "youtubeId": null,
+        "poster": "https://store-images.s-microsoft.com/image/apps.1168.14183003051629257.493adbfc-7017-4756-a4f9-cc0af92db315.8e7558cc-e215-4e10-a118-0313b89dddd1",
+        "title": "Story Trailer"
       },
       {
         "type": "image",
@@ -633,6 +673,14 @@
   },
   "phasmophobia-game-preview": {
     "items": [
+      {
+        "type": "video",
+        "provider": "store",
+        "src": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/819d99e5-2dd7-47fd-9522-cecc5b17bc41-AVS.m3u8?packagedStreaming=true",
+        "youtubeId": null,
+        "poster": "https://store-images.s-microsoft.com/image/apps.23643.14020606539089642.5b91e309-602f-4f84-980b-0580cfef44dc.221b6c19-885b-4427-aec9-541f3aca52c7",
+        "title": "Release Date Announcement"
+      },
       {
         "type": "image",
         "url": "https://store-images.s-microsoft.com/image/apps.54059.14020606539089642.5be7a7fc-2867-4b50-bd0d-f0c204108474.f0119b11-482d-42e1-81de-37b23c4ff1a0",
@@ -1202,6 +1250,14 @@
   "hogwarts-legacy-xbox": {
     "items": [
       {
+        "type": "video",
+        "provider": "store",
+        "src": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/7203e6ae-6227-4645-8f9c-dc66a14f95dc-AVS.m3u8?packagedStreaming=true",
+        "youtubeId": null,
+        "poster": "https://store-images.s-microsoft.com/image/apps.58893.13814785456466922.2d8543cb-fbc7-4198-9014-55c808a5f8d6.d8874da1-76d5-4639-aed9-7b00ca83cdb8",
+        "title": "Launch Trailer"
+      },
+      {
         "type": "image",
         "url": "https://store-images.s-microsoft.com/image/apps.36022.13814785456466922.4e78e496-4e8c-4f2c-93df-55ea1fa48e05.5871650b-f682-48cc-a882-c003b9d1f725",
         "thumb": null,
@@ -1249,6 +1305,14 @@
         "youtubeId": null,
         "poster": "https://store-images.s-microsoft.com/image/apps.26051.14481391283536320.2e278a9d-b63d-454a-a60e-ac81b25b445c.dc696bbc-6658-462e-b171-2082150960f9",
         "title": "Totally Reliable Delivery Service trailer"
+      },
+      {
+        "type": "video",
+        "provider": "store",
+        "src": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/debf7151-798b-483e-81cf-2ebdf125061a-AVS.m3u8?packagedStreaming=true",
+        "youtubeId": null,
+        "poster": "https://store-images.s-microsoft.com/image/apps.9671.14481391283536320.45718bdd-29ca-4f65-a2c2-6c4e21df7f2c.09997b04-40fd-4297-b2ee-b90fff4fc145",
+        "title": "Totally Reliable Delivery Service Release Trailer"
       },
       {
         "type": "image",
@@ -1429,6 +1493,14 @@
   },
   "hogwarts-legacy-digital-deluxe-edition": {
     "items": [
+      {
+        "type": "video",
+        "provider": "store",
+        "src": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/cf1a7266-50bc-49b8-aa0e-c9b8d7eae84f-AVS.m3u8?packagedStreaming=true",
+        "youtubeId": null,
+        "poster": "https://store-images.s-microsoft.com/image/apps.58893.13853283465555502.124753f9-b8e5-48de-86ff-78cede9f93c0.5dd46bf6-5f53-496d-a9ff-d6ebd7a32d0c",
+        "title": "Launch Trailer"
+      },
       {
         "type": "image",
         "url": "https://store-images.s-microsoft.com/image/apps.36022.13814785456466922.4e78e496-4e8c-4f2c-93df-55ea1fa48e05.5871650b-f682-48cc-a882-c003b9d1f725",
@@ -1655,6 +1727,14 @@
   "final-fantasy-vii-rebirth-xbox": {
     "items": [
       {
+        "type": "video",
+        "provider": "store",
+        "src": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/3a76e012-4277-46b2-9e7b-316e6955bbdd-AVS.m3u8?packagedStreaming=true",
+        "youtubeId": null,
+        "poster": "https://store-images.s-microsoft.com/image/apps.37259.13722499700478908.eac1e9c1-255b-4f29-94dc-03b6ed8ad558.47539e4e-05ba-4527-9be0-d10715def8ba",
+        "title": "Release Date Announce Trailer"
+      },
+      {
         "type": "image",
         "url": "https://store-images.s-microsoft.com/image/apps.1246.13722499700478908.eac1e9c1-255b-4f29-94dc-03b6ed8ad558.c4148dfd-0988-4c7d-a521-f59bd8cd3023",
         "thumb": null,
@@ -1695,6 +1775,14 @@
   },
   "hollow-knight-silksong-xbox": {
     "items": [
+      {
+        "type": "video",
+        "provider": "store",
+        "src": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/8f834578-9fcd-4c25-9159-d6b3b2370fbe-AVS.m3u8?packagedStreaming=true",
+        "youtubeId": null,
+        "poster": "https://store-images.s-microsoft.com/image/apps.55933.13915115277924383.ae7c7073-cdea-4691-b1a9-194955c8b171.3645ac7d-9341-4bf6-bdab-9db232f83fcd",
+        "title": "SS Release Trailer Eng"
+      },
       {
         "type": "image",
         "url": "https://store-images.s-microsoft.com/image/apps.12965.13915115277924383.ae7c7073-cdea-4691-b1a9-194955c8b171.0d3a2015-fe1d-42e8-9a78-e1917a4abb54",
@@ -1771,6 +1859,14 @@
   },
   "a-game-about-digging-a-hole": {
     "items": [
+      {
+        "type": "video",
+        "provider": "store",
+        "src": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/97fc1a85-9da8-4f1e-b0c1-c88e8a0c4a68-AVS.m3u8?packagedStreaming=true",
+        "youtubeId": null,
+        "poster": "https://store-images.s-microsoft.com/image/apps.50991.13643221603035245.ddde7541-3c1c-43b1-8b36-964427f91e73.0e3ce85b-7df5-490e-a504-cd539a79c855",
+        "title": "A Game About Digging A Hole - Trailer"
+      },
       {
         "type": "image",
         "url": "https://store-images.s-microsoft.com/image/apps.61650.13643221603035245.ddde7541-3c1c-43b1-8b36-964427f91e73.bb967ac8-8106-445e-b6c6-36f148efcf70",
@@ -1903,6 +1999,14 @@
   "whos-your-daddy": {
     "items": [
       {
+        "type": "video",
+        "provider": "store",
+        "src": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/df2ad453-ea27-448d-869e-2b5fc1633378-AVS.m3u8?packagedStreaming=true",
+        "youtubeId": null,
+        "poster": "https://store-images.s-microsoft.com/image/apps.34331.13583060481379367.5f04a010-5226-4cb5-9aa2-e7d3fef09acf.b7583cac-b6a0-4fed-b0ac-3ea08ed60957",
+        "title": "Who's Your Daddy?! Trailer"
+      },
+      {
         "type": "image",
         "url": "https://store-images.s-microsoft.com/image/apps.55685.13583060481379367.fc82a529-f19a-4040-977a-bad0a6f019aa.36915bd5-daef-470e-b9f3-10daf6a9fd60",
         "thumb": null,
@@ -1971,6 +2075,14 @@
   },
   "a-game-about-digging-a-hole-together": {
     "items": [
+      {
+        "type": "video",
+        "provider": "store",
+        "src": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/xbox/prod/videos/mainprofile/13517117757993190/d5a6ecf0-889b-4980-bc9d-5e0f438fdf8d/manifest.m3u8",
+        "youtubeId": null,
+        "poster": "https://store-images.s-microsoft.com/image/apps.4276.13517117757993190.0bd45873-7218-4b0e-9875-6f1276b3957b.e1d2f35e-e879-451d-9c90-77f3d4cf2e04",
+        "title": "A Game About Digging A Hole Together - Launch Trailer"
+      },
       {
         "type": "image",
         "url": "https://store-images.s-microsoft.com/image/apps.16312.13517117757993190.63caa139-fd3a-4c85-bfa9-3a782d16fd6a.659a5d7e-c6c7-424a-ad56-e00121a14b2f",
@@ -2047,6 +2159,14 @@
         "youtubeId": null,
         "poster": "https://store-images.s-microsoft.com/image/apps.36508.14378305291947412.bd502b16-8ce7-4985-8334-40c582006123.5d73cc95-5cb3-49dc-8768-2fe35ae7049e",
         "title": "Announce Trailer"
+      },
+      {
+        "type": "video",
+        "provider": "store",
+        "src": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/62f35c2f-762f-47c0-9f35-d2664be43be5-AVS.m3u8?packagedStreaming=true",
+        "youtubeId": null,
+        "poster": "https://store-images.s-microsoft.com/image/apps.49022.14378305291947412.8169bfc2-1844-4581-89fb-5242ec915ea4.2670db50-6782-42ac-861f-3a314f7ee285",
+        "title": "Release Date Trailer"
       },
       {
         "type": "image",
@@ -2210,6 +2330,14 @@
   "bunker-tidy-up": {
     "items": [
       {
+        "type": "video",
+        "provider": "store",
+        "src": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/xbox/prod/videos/mainprofile/13540835241587703/ae125de7-fda2-47a2-903d-bfc804ff3bf0/manifest.m3u8",
+        "youtubeId": null,
+        "poster": "https://store-images.s-microsoft.com/image/apps.57924.13540835241587703.1bd79482-0407-42a4-8af3-95c1262805ad.a796ce1e-8441-4234-8c67-5d78d23040e7",
+        "title": "Trailer"
+      },
+      {
         "type": "image",
         "url": "https://store-images.s-microsoft.com/image/apps.10466.13540835241587703.1bd79482-0407-42a4-8af3-95c1262805ad.e147f5dc-53de-4201-b439-ab383d3d46e5",
         "thumb": null,
@@ -2326,6 +2454,14 @@
   },
   "bioshock-legacy-edition": {
     "items": [
+      {
+        "type": "video",
+        "provider": "store",
+        "src": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/xbox/prod/videos/mainprofile/67843716406394594/80e2cdc3-a012-4def-97cc-8ca2a48b5076/manifest.m3u8",
+        "youtubeId": null,
+        "poster": "https://store-images.s-microsoft.com/image/apps.63985.67843716406394594.7e5aaaf4-9b06-4a27-9e38-a4413c71dec4.7b029d2d-c01b-41d1-a736-ab886b6ba58e",
+        "title": "BioShock: Legacy Edition"
+      },
       {
         "type": "image",
         "url": "https://store-images.s-microsoft.com/image/apps.30151.67843716406394594.55a7c463-ddc8-4485-b916-3ac3e7aa0511.d2eedc99-2016-46d2-bff2-54576aac21c2",
@@ -2578,6 +2714,14 @@
   "gang-beasts": {
     "items": [
       {
+        "type": "video",
+        "provider": "store",
+        "src": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/26a0c938-90a1-400a-801f-fda6d9689bc5-AVS.m3u8?packagedStreaming=true",
+        "youtubeId": null,
+        "poster": "https://store-images.s-microsoft.com/image/apps.15604.68150164172276526.08806fef-ac38-4e48-8ac3-7f54b436e404.75be6454-cdb7-410c-a01b-aca2276024fc",
+        "title": "Sharks don't belong on boats"
+      },
+      {
         "type": "image",
         "url": "https://store-images.s-microsoft.com/image/apps.17230.68150164172276526.ddc374d7-ef5e-43b9-940a-bbc04440bb33.e049c5d8-28fa-4abf-8a59-3bfc84191a9d",
         "thumb": null,
@@ -2654,6 +2798,14 @@
   "final-fantasy-vii-rebirth-digital-deluxe-edition": {
     "items": [
       {
+        "type": "video",
+        "provider": "store",
+        "src": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/7e4e45c3-d3c8-484e-8af6-5c678b4c3190-AVS.m3u8?packagedStreaming=true",
+        "youtubeId": null,
+        "poster": "https://store-images.s-microsoft.com/image/apps.37259.14100080111395730.5e4a6cb8-1ea4-4791-b9be-a51c172596e3.ed792929-ef9f-4e4c-add2-e46cf5793764",
+        "title": "Release Date Announce Trailer"
+      },
+      {
         "type": "image",
         "url": "https://store-images.s-microsoft.com/image/apps.1246.14138155740799712.5555e66a-7f61-4888-8d94-42691494ab24.bc671514-f604-4bd0-8ed7-6d287010e79e",
         "thumb": null,
@@ -2694,6 +2846,14 @@
   },
   "mortal-kombat-11": {
     "items": [
+      {
+        "type": "video",
+        "provider": "store",
+        "src": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/91ad77e5-41c8-4f39-a6c0-ef5d7035721e-AVS.m3u8?packagedStreaming=true",
+        "youtubeId": null,
+        "poster": "https://store-images.s-microsoft.com/image/apps.61405.70804610839547354.3093b780-2948-478a-a6d5-3ba59b384385.2f687b3e-338d-4af8-985a-bc1b558eebb4",
+        "title": "New Era"
+      },
       {
         "type": "image",
         "url": "https://store-images.s-microsoft.com/image/apps.2033.70804610839547354.9477ad2f-9923-4911-b74d-5ed9c834af4a.2d887faf-426e-40ac-9cb4-62ee2f99fb94",
@@ -2777,6 +2937,14 @@
         "youtubeId": null,
         "poster": "https://store-images.s-microsoft.com/image/apps.9192.13596461372408012.a40cd45d-0a41-43b3-a662-4332d0ff94f2.edabc333-028b-4df8-932e-ac983064d01d",
         "title": "MINECRAFT DUNGEONS II | Official Gameplay Trailer"
+      },
+      {
+        "type": "video",
+        "provider": "store",
+        "src": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/xbox/prod/videos/mainprofile/14305479850136392/fd29a7ba-8d4a-4a68-b83c-9e3974c87608/manifest.m3u8",
+        "youtubeId": null,
+        "poster": "https://store-images.s-microsoft.com/image/apps.41717.14305479850136392.db3e6f80-69c1-4da2-97f5-c8b59ab17211.d11f1b7c-790d-48c5-9afc-f896b5398da1",
+        "title": "MINECRAFT DUNGEONS II | Official Launch Trailer"
       },
       {
         "type": "image",
@@ -2923,6 +3091,14 @@
         "youtubeId": null,
         "poster": "https://store-images.s-microsoft.com/image/apps.7925.13974179151698307.3e1b7c46-cb2a-4191-88e2-157bc92c84ef.8c5280e7-020c-439e-a49d-8eec0e6f389f",
         "title": "Forza Horizon 6 Early Access Launch Trailer"
+      },
+      {
+        "type": "video",
+        "provider": "store",
+        "src": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/xbox/prod/videos/mainprofile/13974179151698307/d6e22b1a-4d8f-44e5-8e34-b74f18220aef/manifest.m3u8",
+        "youtubeId": null,
+        "poster": "https://store-images.s-microsoft.com/image/apps.51186.13974179151698307.20b8bd8c-6aae-420e-b891-842cb36fb801.67d2f097-d0de-468d-a5d5-10fed6995ada",
+        "title": "Premium Content"
       },
       {
         "type": "image",
@@ -3256,6 +3432,14 @@
       {
         "type": "video",
         "provider": "store",
+        "src": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/8635d1ce-228b-477a-9a0c-9dc119ec8926-AVS.m3u8?packagedStreaming=true",
+        "youtubeId": null,
+        "poster": "https://store-images.s-microsoft.com/image/apps.35912.14329949037963316.a8135a3c-31d9-4a17-a223-9d5c2fb44557.6ad56ba5-27ea-4f43-84ed-dd4b8c2c81d7",
+        "title": "Starlit KART Racing Trailer English"
+      },
+      {
+        "type": "video",
+        "provider": "store",
         "src": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/c1e2d2fb-379d-423d-97bb-b12b0b80235f-AVS.m3u8?packagedStreaming=true",
         "youtubeId": null,
         "poster": "https://store-images.s-microsoft.com/image/apps.35912.14329949037963316.a8135a3c-31d9-4a17-a223-9d5c2fb44557.6ad56ba5-27ea-4f43-84ed-dd4b8c2c81d7",
@@ -3393,6 +3577,14 @@
   "mortal-kombat-1": {
     "items": [
       {
+        "type": "video",
+        "provider": "store",
+        "src": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/74fcd8e9-d47d-45a5-8cf9-624b8827584d-AVS.m3u8?packagedStreaming=true",
+        "youtubeId": null,
+        "poster": "https://store-images.s-microsoft.com/image/apps.34294.14007497573636681.f58f32fd-0509-45eb-a4c2-5983e5a4069e.0941afbb-cee0-4c98-b207-78bf406c289b",
+        "title": "Accolades Trailer"
+      },
+      {
         "type": "image",
         "url": "https://store-images.s-microsoft.com/image/apps.32856.14007497573636681.4ee0da90-8866-4e78-bc18-31395aa61837.fa2b7956-04b7-4d99-9c32-446eba7dc879",
         "thumb": null,
@@ -3489,6 +3681,14 @@
   "fall-guys": {
     "items": [
       {
+        "type": "video",
+        "provider": "store",
+        "src": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/577b9080-67d0-4454-b563-f63895b81e36-AVS.m3u8?packagedStreaming=true",
+        "youtubeId": null,
+        "poster": "https://store-images.s-microsoft.com/image/apps.2715.14285042010965430.749d90f0-b4ea-409c-9c82-00ed83f65c96.8095d639-b870-492b-a880-8f8cea4098c0",
+        "title": "Fall Guys Trailer"
+      },
+      {
         "type": "image",
         "url": "https://store-images.s-microsoft.com/image/apps.11348.14285042010965430.4a227752-0e7d-4e5a-9e3a-50e46b1a1a15.fd6907f0-b7eb-415a-b7eb-91460e93bfa9",
         "thumb": null,
@@ -3536,6 +3736,14 @@
   },
   "content-warning-xbox": {
     "items": [
+      {
+        "type": "video",
+        "provider": "store",
+        "src": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/b973d0f1-bdd0-4cc7-b4c4-d0af9703dd15-AVS.m3u8?packagedStreaming=true",
+        "youtubeId": null,
+        "poster": "https://store-images.s-microsoft.com/image/apps.42720.13852432964379814.8cf60b96-a78e-4030-98e0-256e5a6886bb.36ada85f-181c-48ca-80c4-11923f29c165",
+        "title": "Launch Trailer"
+      },
       {
         "type": "image",
         "url": "https://store-images.s-microsoft.com/image/apps.59627.13852432964379814.8cf60b96-a78e-4030-98e0-256e5a6886bb.e78a4205-639e-470f-a080-98a39e4f2fbe",
@@ -4383,6 +4591,14 @@
         "title": "JOIN THE PARTY ON XBOX TODAY FOR FREE!"
       },
       {
+        "type": "video",
+        "provider": "store",
+        "src": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/xbox/prod/videos/mainprofile/13535531230137705/b5a183f0-0b9f-4ec5-bd88-45e69a4d887b/manifest.m3u8",
+        "youtubeId": null,
+        "poster": "https://store-images.s-microsoft.com/image/apps.35455.13535531230137705.da10e97f-1db4-41fc-bf82-fc4fe5ddb484.f9d9080c-3466-4bd3-8582-59e89260b520",
+        "title": "JOIN THE PARTY ON XBOX TODAY FOR FREE!"
+      },
+      {
         "type": "image",
         "url": "https://store-images.s-microsoft.com/image/apps.50475.13535531230137705.d16cbc93-ff0a-4c8a-a02e-e292a2253196.d43e644b-a8fe-4ecd-9627-ec568cf0996f",
         "thumb": null,
@@ -4677,6 +4893,14 @@
         "title": "Ready or Not"
       },
       {
+        "type": "video",
+        "provider": "store",
+        "src": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/52035f73-9cd7-443a-a42e-b334960baa17-AVS.m3u8?packagedStreaming=true",
+        "youtubeId": null,
+        "poster": "https://store-images.s-microsoft.com/image/apps.35293.13578379328545234.b5c7ef0b-87c5-47ca-94c3-c6357dcaa8fa.a2d77f6a-4e6e-435f-9e1e-8de9f2e175c6",
+        "title": "Ready or Not - Launch Trailer"
+      },
+      {
         "type": "image",
         "url": "https://store-images.s-microsoft.com/image/apps.27421.13578379328545234.b638302a-d6b5-4f90-acb0-ed74da889c3f.a40db756-74ff-4517-9d63-94a67ff29db0",
         "thumb": null,
@@ -4868,18 +5092,18 @@
       {
         "type": "video",
         "provider": "store",
-        "src": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/ce369ff3-0446-484b-b5eb-8884ed250460-AVS.m3u8?packagedStreaming=true",
+        "src": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/c45953cf-34d9-4242-89a2-824219e0a167-AVS.m3u8?packagedStreaming=true",
         "youtubeId": null,
-        "poster": "https://store-images.s-microsoft.com/image/apps.11813.14278055120361213.515dc33c-7d62-42f3-989b-88151274063e.c4b193b2-418b-4b4b-bd9e-62a6e8f649d1",
-        "title": "Subnautica 2 Early Access Gameplay Trailer"
+        "poster": "https://store-images.s-microsoft.com/image/apps.9368.14278055120361213.e952b78f-89c1-46fb-8f3c-b6908576bc16.705356e4-e5d7-4f69-a3ea-b62340d0fc12",
+        "title": "Subnautica 2 Game Preview Cinematic Trailer"
       },
       {
         "type": "video",
         "provider": "store",
-        "src": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/xbox/prod/videos/mainprofile/14278055120361213/de142271-8e3c-4342-9b67-4cadb85741f1/manifest.m3u8",
+        "src": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/ce369ff3-0446-484b-b5eb-8884ed250460-AVS.m3u8?packagedStreaming=true",
         "youtubeId": null,
-        "poster": "https://store-images.s-microsoft.com/image/apps.16170.14278055120361213.e952b78f-89c1-46fb-8f3c-b6908576bc16.74bee726-e85a-40cb-bf14-d6154025c59b",
-        "title": "Subnautica 2 Tar Trek Update Trailer"
+        "poster": "https://store-images.s-microsoft.com/image/apps.11813.14278055120361213.515dc33c-7d62-42f3-989b-88151274063e.c4b193b2-418b-4b4b-bd9e-62a6e8f649d1",
+        "title": "Subnautica 2 Early Access Gameplay Trailer"
       },
       {
         "type": "image",
@@ -5168,6 +5392,14 @@
   "bioshock-infinite-legacy-edition": {
     "items": [
       {
+        "type": "video",
+        "provider": "store",
+        "src": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/xbox/prod/videos/mainprofile/70803643320167611/a74bf76b-0c0a-4670-864e-26fc816947c7/manifest.m3u8",
+        "youtubeId": null,
+        "poster": "https://store-images.s-microsoft.com/image/apps.58718.70803643320167611.a9e93b9d-3123-4640-8afe-c551b1ebc007.a4d96a23-d5b4-4fe3-bc8a-20960e2bd753",
+        "title": "BioShock Infinite: Legacy Edition"
+      },
+      {
         "type": "image",
         "url": "https://store-images.s-microsoft.com/image/apps.35980.70803643320167611.dce9ac4e-ba95-42fc-8bbc-b6be6f455020.3d6308c1-7916-4a81-a3b1-2b9cab5db5a2",
         "thumb": null,
@@ -5390,6 +5622,14 @@
   "doki-doki-literature-club-plus": {
     "items": [
       {
+        "type": "video",
+        "provider": "store",
+        "src": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/434449a4-98e8-4192-a83e-a22d5bc96631-AVS.m3u8?packagedStreaming=true",
+        "youtubeId": null,
+        "poster": "https://store-images.s-microsoft.com/image/apps.56941.13839137676655214.32676d70-cfb3-41ae-a9da-d88b901d8e72.3266fe23-5c27-4fa4-b431-abd7cec3f3dc",
+        "title": "Doki Doki Literature Club Plus! - Launch Trailer"
+      },
+      {
         "type": "image",
         "url": "https://store-images.s-microsoft.com/image/apps.54712.13839137676655214.78e8467d-950a-4f5f-befe-bb018f7dc433.d45a3f44-9226-436f-b8d5-0166e329765c",
         "thumb": null,
@@ -5542,6 +5782,14 @@
   "rust-console-edition-x-s": {
     "items": [
       {
+        "type": "video",
+        "provider": "store",
+        "src": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/d3c7bee0-98a7-4007-b5eb-1531d05eb2fc-AVS.m3u8?packagedStreaming=true",
+        "youtubeId": null,
+        "poster": "https://store-images.s-microsoft.com/image/apps.61627.14279102623462478.03bcdbab-91a6-4084-9cc9-4a65f382744f.8fb8d001-0c05-4b59-9795-f41c136fe43c",
+        "title": "Launch Trailer"
+      },
+      {
         "type": "image",
         "url": "https://store-images.s-microsoft.com/image/apps.43654.14279102623462478.b92b8ee8-64d3-42b3-8286-37e1fc26da9d.91711eb1-5d92-4a2a-8d4d-c20b2d6d1378",
         "thumb": null,
@@ -5620,18 +5868,18 @@
       {
         "type": "video",
         "provider": "store",
-        "src": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/93a2ce6f-a4f0-45ee-9eb7-5522287711b5-AVS.m3u8?packagedStreaming=true",
+        "src": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/78f571eb-a53e-4014-b520-de841fd36555-AVS.m3u8?packagedStreaming=true",
         "youtubeId": null,
-        "poster": "https://store-images.s-microsoft.com/image/apps.11573.14271146495264987.215e627a-0fea-48f8-8495-1c0fff37ace0.106a4a76-9048-46bb-97ec-b4e452c42d4b",
-        "title": "Second Closed Beta Test - Sign Up Now!"
+        "poster": "https://store-images.s-microsoft.com/image/apps.27529.14271146495264987.215e627a-0fea-48f8-8495-1c0fff37ace0.ea5d2306-b8f0-41f8-90b5-d91ddb0158c2",
+        "title": "Aniimo Announce Trailer"
       },
       {
         "type": "video",
         "provider": "store",
-        "src": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/88236585-b768-43b2-a889-3935ed023c63-AVS.m3u8?packagedStreaming=true",
+        "src": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/93a2ce6f-a4f0-45ee-9eb7-5522287711b5-AVS.m3u8?packagedStreaming=true",
         "youtubeId": null,
-        "poster": "https://store-images.s-microsoft.com/image/apps.37037.14271146495264987.215e627a-0fea-48f8-8495-1c0fff37ace0.ce597424-f3ff-4ad4-bde9-f4ce793812a8",
-        "title": "CBT1"
+        "poster": "https://store-images.s-microsoft.com/image/apps.11573.14271146495264987.215e627a-0fea-48f8-8495-1c0fff37ace0.106a4a76-9048-46bb-97ec-b4e452c42d4b",
+        "title": "Second Closed Beta Test - Sign Up Now!"
       },
       {
         "type": "image",
@@ -5896,18 +6144,18 @@
       {
         "type": "video",
         "provider": "store",
-        "src": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/95dde8df-1ed5-4a76-85a0-9ec39b61330e-AVS.m3u8?packagedStreaming=true",
+        "src": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/3e849652-3f88-4cec-b397-817a18767995-AVS.m3u8?packagedStreaming=true",
         "youtubeId": null,
-        "poster": "https://store-images.s-microsoft.com/image/apps.41915.14442789290930947.cf159fdb-307a-409a-9cb9-668d7c288b59.aa7acc70-0f96-465f-bcb5-8593f6a2c5e2",
-        "title": "SILENT HILL f_4th Trailer"
+        "poster": "https://store-images.s-microsoft.com/image/apps.30547.14361091324581660.79190ec6-7468-446d-9f30-dc1c452a24c4.0964efb7-5558-4b1e-a5d1-aecef6f0acab",
+        "title": "SILENT HILL f_Launch Trailer"
       },
       {
         "type": "video",
         "provider": "store",
-        "src": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/e62e0275-6201-4bf8-8b66-c1d1ca990f08-AVS.m3u8?packagedStreaming=true",
+        "src": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/95dde8df-1ed5-4a76-85a0-9ec39b61330e-AVS.m3u8?packagedStreaming=true",
         "youtubeId": null,
-        "poster": "https://store-images.s-microsoft.com/image/apps.13497.13607175175419988.5c5bee38-b9c7-412b-8761-a6897e47a771.38b58f4f-f5d0-46fc-a1d7-01e610c73ecb",
-        "title": "SILENT HILL f_3rd Trailer"
+        "poster": "https://store-images.s-microsoft.com/image/apps.41915.14442789290930947.cf159fdb-307a-409a-9cb9-668d7c288b59.aa7acc70-0f96-465f-bcb5-8593f6a2c5e2",
+        "title": "SILENT HILL f_4th Trailer"
       },
       {
         "type": "image",
@@ -6026,6 +6274,14 @@
   },
   "pool-blitz": {
     "items": [
+      {
+        "type": "video",
+        "provider": "store",
+        "src": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/edda4184-b7bb-4d61-9d49-352704b447c2-AVS.m3u8?packagedStreaming=true",
+        "youtubeId": null,
+        "poster": "https://store-images.s-microsoft.com/image/apps.58777.14438434831273183.b4669c50-53c5-4e93-b3e7-5c2db013a7ae.fb0126c3-17c7-4b34-b7e4-a8d030252f11",
+        "title": "Pool BLitz Launch Gameplay Trailer"
+      },
       {
         "type": "image",
         "url": "https://store-images.s-microsoft.com/image/apps.30134.14438434831273183.b4669c50-53c5-4e93-b3e7-5c2db013a7ae.c1e13113-d6fc-497f-a15d-12976c4ee887",
@@ -6620,6 +6876,14 @@
   "wand-order-tidy-up-the-magic-shop": {
     "items": [
       {
+        "type": "video",
+        "provider": "store",
+        "src": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/xbox/prod/videos/mainprofile/14027881473664341/cd58ebc5-b29e-48a4-b2a1-6694e3ec1a35/manifest.m3u8",
+        "youtubeId": null,
+        "poster": "https://store-images.s-microsoft.com/image/apps.61763.14027881473664341.4a168d76-7e5c-4260-bebd-23ea760a4953.11b19370-17a9-4625-bf3a-2ae8b1253731",
+        "title": "Wand & Order Trailer"
+      },
+      {
         "type": "image",
         "url": "https://store-images.s-microsoft.com/image/apps.31765.14027881473664341.4a168d76-7e5c-4260-bebd-23ea760a4953.daa3724f-a608-4015-8609-92c4f72d4b9b",
         "thumb": null,
@@ -6674,6 +6938,14 @@
   },
   "the-blood-of-dawnwalker-xbox": {
     "items": [
+      {
+        "type": "video",
+        "provider": "store",
+        "src": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/xbox/prod/videos/mainprofile/13850661213403676/f61368c2-e8d9-41c9-972a-d00046c9f763/manifest.m3u8",
+        "youtubeId": null,
+        "poster": "https://store-images.s-microsoft.com/image/apps.29649.14381806142269482.ba9662ae-8482-4db9-a90e-cf7904535878.9ccb5935-1457-4a2f-989d-bdf8819fab51",
+        "title": "The Blood of Dawnwalker - Features Trailer"
+      },
       {
         "type": "video",
         "provider": "store",
@@ -6758,6 +7030,14 @@
   },
   "shadow-of-the-tomb-raider-definitive-edition": {
     "items": [
+      {
+        "type": "video",
+        "provider": "store",
+        "src": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/f7e1542f-5e6f-43fe-a3cc-403e022a82e8-AVS.m3u8?packagedStreaming=true",
+        "youtubeId": null,
+        "poster": "https://store-images.s-microsoft.com/image/apps.12895.68112460555114547.f599eff6-c432-4510-af15-bfe339796812.ae7b98ac-6fc1-4985-b741-0ffea3222724",
+        "title": "Launch Trailer"
+      },
       {
         "type": "image",
         "url": "https://store-images.s-microsoft.com/image/apps.13421.68112460555114547.f599eff6-c432-4510-af15-bfe339796812.b815a4c9-6fe2-4c3c-954c-55bbb51c897b",
@@ -6884,6 +7164,14 @@
         "title": "Announce Trailer"
       },
       {
+        "type": "video",
+        "provider": "store",
+        "src": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/cd290b3f-317d-4fc2-99dc-efadc0a74423-AVS.m3u8?packagedStreaming=true",
+        "youtubeId": null,
+        "poster": "https://store-images.s-microsoft.com/image/apps.49022.13766021564501406.a4d7cfc8-cacd-474d-930d-a6808bd4f042.5238aecd-b81c-45bb-8e06-c8155a7f0c45",
+        "title": "Release Date Trailer"
+      },
+      {
         "type": "image",
         "url": "https://store-images.s-microsoft.com/image/apps.19531.13766021564501406.a4d7cfc8-cacd-474d-930d-a6808bd4f042.3e5bb59f-1beb-4541-9d4f-a5a4ee9464ea",
         "thumb": null,
@@ -6953,6 +7241,14 @@
   "middle-earth-shadow-of-war-definitive-edition": {
     "items": [
       {
+        "type": "video",
+        "provider": "store",
+        "src": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/9c2a04bd-9455-47c9-ac2f-9cc668156646-AVS.m3u8?packagedStreaming=true",
+        "youtubeId": null,
+        "poster": "https://store-images.s-microsoft.com/image/apps.21657.14384486375154576.2ff7ccd6-8b47-450d-8119-ac2626d2be3b.787bc2af-e6df-4db6-b241-f54cc0724e7c",
+        "title": "Middle-earth™: Shadow of War™ Definitive Edition Trailer"
+      },
+      {
         "type": "image",
         "url": "https://store-images.s-microsoft.com/image/apps.61796.14384486375154576.be639bc5-c582-4f53-b0b3-a79701bd996c.1bd58e62-b184-4635-bb96-ee0206ec248b",
         "thumb": null,
@@ -7007,6 +7303,14 @@
   },
   "mortal-kombat-11-ultimate": {
     "items": [
+      {
+        "type": "video",
+        "provider": "store",
+        "src": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/d391be5b-cd7d-4db7-a53c-2c0237697bc6-AVS.m3u8?packagedStreaming=true",
+        "youtubeId": null,
+        "poster": "https://store-images.s-microsoft.com/image/apps.51914.14189292593912942.d7907da1-d8a0-4449-87b2-d48def4a9f9f.f89c9f16-368d-4113-9379-cd8d91ca217b",
+        "title": "Mortal Kombat 11 Ultimate Launch Trailer"
+      },
       {
         "type": "image",
         "url": "https://store-images.s-microsoft.com/image/apps.42069.14189292593912942.341610e6-d1ca-4699-8cb5-bf6e900e0cee.271b5ba1-6fa8-435d-ba5c-b7ca58bdd891",
@@ -7092,6 +7396,14 @@
         "title": "Halo Infinite - Campaign"
       },
       {
+        "type": "video",
+        "provider": "store",
+        "src": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/d8418c63-6ed6-4bb6-8af1-bf4c382a3606-AVS.m3u8?packagedStreaming=true",
+        "youtubeId": null,
+        "poster": "https://store-images.s-microsoft.com/image/apps.40185.14330850369313893.9c2be8ef-a1ad-4aa7-9a5f-312c5453ecdc.2094f32d-0c00-450b-8b3e-cd03faa02361",
+        "title": "Operation Infinite"
+      },
+      {
         "type": "image",
         "url": "https://store-images.s-microsoft.com/image/apps.43679.14330850369313893.a687698c-b891-44f6-9576-fe28978ce915.3dc9b86b-d9c3-4ebe-86b7-f564a0f4423b",
         "thumb": null,
@@ -7147,6 +7459,14 @@
   "i-am-jesus-christ": {
     "items": [
       {
+        "type": "video",
+        "provider": "store",
+        "src": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/xbox/prod/videos/mainprofile/14266622154607482/a8dd580b-e957-401a-bf70-7349a8fdffe5/manifest.m3u8",
+        "youtubeId": null,
+        "poster": "https://store-images.s-microsoft.com/image/apps.51428.14266622154607482.d96b453b-b3eb-4743-becd-a70353605a2a.502bdb62-ce8c-41c9-aa6e-637081e4f5b3",
+        "title": "I am Jesus Christ Release Trailer"
+      },
+      {
         "type": "image",
         "url": "https://store-images.s-microsoft.com/image/apps.37241.14266622154607482.d96b453b-b3eb-4743-becd-a70353605a2a.2c634ff4-d613-49fa-a201-997a2bd394f4",
         "thumb": null,
@@ -7187,6 +7507,14 @@
   },
   "disney-speedstorm": {
     "items": [
+      {
+        "type": "video",
+        "provider": "store",
+        "src": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/bed4dc14-2cc9-45d8-9028-1d4c43851fe4-AVS.m3u8?packagedStreaming=true",
+        "youtubeId": null,
+        "poster": "https://store-images.s-microsoft.com/image/apps.446.14292625719089336.81ae27b1-f555-404d-830a-1a001fbcf72a.06db9cf2-9c7d-458c-89c4-8481bd2c01c0",
+        "title": "Disney Speedstorm"
+      },
       {
         "type": "image",
         "url": "https://store-images.s-microsoft.com/image/apps.34759.14292625719089336.435fb982-ee47-49f2-b502-203ae783c005.b3ad9d76-a997-4051-8a6e-44f6c1b8f757",
@@ -7266,18 +7594,18 @@
       {
         "type": "video",
         "provider": "store",
-        "src": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/8d7ac4f5-8074-441a-a350-9fcae015616f-AVS.m3u8?packagedStreaming=true",
+        "src": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/4d304204-5f5d-4750-970c-744e60857372-AVS.m3u8?packagedStreaming=true",
         "youtubeId": null,
-        "poster": "https://store-images.s-microsoft.com/image/apps.58059.65494054591008504.6849bca6-5c4a-48bb-af89-54a3e7e7893a.c97415d5-fbec-41ae-a9e1-8e021b5ec9e6",
-        "title": "Gears 5 Operation 5 Trailer"
+        "poster": "https://store-images.s-microsoft.com/image/apps.30526.65494054591008504.5f620ed5-a2e8-4562-98cd-e9a4423fe48f.383f377a-ef59-4ad0-a7be-a2b9bc07e932",
+        "title": "Gears 5 Xbox Series X|S Update Trailer"
       },
       {
         "type": "video",
         "provider": "store",
-        "src": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/9db241b2-757d-4fca-99cb-e8375ab755e4-AVS.m3u8?packagedStreaming=true",
+        "src": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/8d7ac4f5-8074-441a-a350-9fcae015616f-AVS.m3u8?packagedStreaming=true",
         "youtubeId": null,
-        "poster": "https://store-images.s-microsoft.com/image/apps.23761.65494054591008504.f63c7cf7-b53b-4a91-874f-b45fbb6c74d7.bf7e43f7-6939-4a5b-a9f3-2f2778324212",
-        "title": "Gears 5 Operation 4 Reveal Trailer"
+        "poster": "https://store-images.s-microsoft.com/image/apps.58059.65494054591008504.6849bca6-5c4a-48bb-af89-54a3e7e7893a.c97415d5-fbec-41ae-a9e1-8e021b5ec9e6",
+        "title": "Gears 5 Operation 5 Trailer"
       },
       {
         "type": "image",
