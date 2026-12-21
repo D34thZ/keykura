@@ -895,22 +895,6 @@
         "psPlus": []
       },
       {
-        "name": "BO7 Cross-Gen",
-        "productId": "HP0002-PPSA07953_00-CODBO7CROSSGEN01",
-        "platforms": [
-          "PS4",
-          "PS5"
-        ],
-        "price": {
-          "kind": "paid",
-          "amount": 1286,
-          "regular": 2573,
-          "discountPercent": 50,
-          "saleEndsAt": "2027-01-08T14:59:00.000Z"
-        },
-        "psPlus": []
-      },
-      {
         "name": "MWII Cross-Gen",
         "productId": "HP0002-PPSA07953_00-CODMW2CROSSGEN01",
         "platforms": [
@@ -938,6 +922,22 @@
           "amount": 979,
           "regular": 2449,
           "discountPercent": 60,
+          "saleEndsAt": "2027-01-08T14:59:00.000Z"
+        },
+        "psPlus": []
+      },
+      {
+        "name": "BO7 Cross-Gen",
+        "productId": "HP0002-PPSA07953_00-CODBO7CROSSGEN01",
+        "platforms": [
+          "PS4",
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 1286,
+          "regular": 2573,
+          "discountPercent": 50,
           "saleEndsAt": "2027-01-08T14:59:00.000Z"
         },
         "psPlus": []
@@ -1425,11 +1425,53 @@
     "slug": "destiny-2",
     "sourceUrl": "https://www.playstation.com/th-th/games/destiny-2/",
     "checkedAt": "2026-12-21",
-    "conceptId": null,
-    "editions": [],
-    "status": "ambiguous",
-    "note": "หน้า Sony มี conceptId หลายตัว: 221852, 10073372 (ลิงก์สินค้าที่บอสให้ JP9200-PPSA02411_00-D2COLLECTION0001 ตรงกับ 0 concept)",
-    "image": null
+    "conceptId": "221852",
+    "editions": [
+      {
+        "name": "Destiny 2 PS4™ & PS5™",
+        "productId": "JP9200-PPSA02411_00-DESTINYTHEGAME02",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "free"
+        },
+        "psPlus": []
+      }
+    ],
+    "status": "ok",
+    "note": "ใช้ concept 221852 ที่บอสตรวจให้ (บอส + Friday 21 ธ.ค. 2026: https://store.playstation.com/en-th/concept/221852 (Destiny 2 PS4™ & PS5™, ฟรี) + ภาคเสริม https://store.playstation.com/en-th/product/JP9200-PPSA02411_00-D2COLLECTION0001 (Destiny 2: The Collection))",
+    "image": {
+      "url": "https://image.api.playstation.com/vulcan/ap/rnd/202605/2700/9a529f7df9ec397ab984eb76dd577ea4e860f6993062c14f.jpg",
+      "width": null,
+      "height": null,
+      "source": "psstore"
+    },
+    "onlinePsPlusRequired": true,
+    "addons": [
+      {
+        "name": "Destiny 2: The Collection",
+        "productId": "JP9200-PPSA02411_00-D2COLLECTION0001",
+        "platforms": [
+          "PS4",
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 459,
+          "regular": 1839,
+          "discountPercent": 75,
+          "saleEndsAt": "2027-01-08T14:59:00.000Z"
+        },
+        "psPlus": [],
+        "image": {
+          "url": "https://image.api.playstation.com/vulcan/ap/rnd/202605/1518/27821d32badf6c612c2af1d1314614c9ff899b020d19c85c.jpg",
+          "width": null,
+          "height": null,
+          "source": "psstore"
+        }
+      }
+    ]
   },
   {
     "slug": "directive-8020",
@@ -2796,7 +2838,7 @@
       }
     ],
     "status": "ok",
-    "note": null,
+    "note": "หน้า Sony มี conceptId 10000730, 10008506 – เลือก 10000730 เพราะเป็น concept เดียวที่มีสินค้า PS5 ตรงกับลิงก์สินค้าในหน้า Sony (EP1004-PPSA01547_00-GTAVISTANDARD001, EP1004-PPSA01547_00-GTAVIULTIMATE001, EP1004-PPSA01547_00-ULTEDTIONUPGRADE, EP1004-PPSA01547_00-CONTENTPACK00001)",
     "image": {
       "url": "https://image.api.playstation.com/vulcan/ap/rnd/202606/1818/2ebe6fa868c682fcd3d7c5bc866bc95697c02aa4c8f16dc2.jpg",
       "width": null,
@@ -3489,7 +3531,8 @@
       "width": null,
       "height": null,
       "source": "psstore"
-    }
+    },
+    "onlinePsPlusRequired": true
   },
   {
     "slug": "marvel-rivals",
@@ -6298,7 +6341,7 @@
   {
     "slug": "until-dawn",
     "sourceUrl": "https://www.playstation.com/th-th/games/until-dawn/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "10007897",
     "editions": [
       {
