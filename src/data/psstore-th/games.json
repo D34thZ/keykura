@@ -2796,7 +2796,7 @@
       }
     ],
     "status": "ok",
-    "note": null,
+    "note": "หน้า Sony มี conceptId 10000730, 10008506 – เลือก 10000730 เพราะเป็น concept เดียวที่มีสินค้า PS5 ตรงกับลิงก์สินค้าในหน้า Sony (EP1004-PPSA01547_00-GTAVISTANDARD001, EP1004-PPSA01547_00-GTAVIULTIMATE001, EP1004-PPSA01547_00-ULTEDTIONUPGRADE, EP1004-PPSA01547_00-CONTENTPACK00001)",
     "image": {
       "url": "https://image.api.playstation.com/vulcan/ap/rnd/202606/1818/2ebe6fa868c682fcd3d7c5bc866bc95697c02aa4c8f16dc2.jpg",
       "width": null,
@@ -6298,7 +6298,7 @@
   {
     "slug": "until-dawn",
     "sourceUrl": "https://www.playstation.com/th-th/games/until-dawn/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "10007897",
     "editions": [
       {
