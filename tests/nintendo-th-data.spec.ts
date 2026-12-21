@@ -20,7 +20,8 @@ for (const [name, records] of [["games", games], ["editions", editions]] as cons
         expect(r.checkedAt, r.slug).toMatch(/^\d{4}-\d{2}-\d{2}$/);
         expect(r.title.trim(), r.slug).not.toBe("");
         expect(typeof r.bundle, r.slug).toBe("boolean");
-        expect(Object.keys(r).sort(), r.slug).toEqual(
+        // `listing` = keep-approved-games bookkeeping (#83), not a game fact
+        expect(Object.keys(r).filter((k) => k !== "listing").sort(), r.slug).toEqual(
           ["bundle", "checkedAt", "formats", "image", "publisher", "releaseDateTh", "slug", "sourceUrl", "title"],
         );
       }
