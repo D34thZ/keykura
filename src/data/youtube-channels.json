@@ -42,13 +42,21 @@
     "channelId": "UCA5SLTAVA6unn1M-6lbo1NA",
     "name": "Square Enix",
     "owner": "publisher",
-    "verifiedBy": "https://www.square-enix-games.com/en_US/home (links to youtube.com/user/SQEXMembersNA, which redirects to this channel)"
+    "verifiedBy": "https://www.square-enix-games.com/en_US/home (links to youtube.com/user/SQEXMembersNA, which redirects to this channel)",
+    "publishers": [
+      "SQUARE ENIX"
+    ]
   },
   {
     "channelId": "UCWSPqhLRvqjC-vLYA5_n4LQ",
     "name": "KONAMI公式",
     "owner": "publisher",
-    "verifiedBy": "https://www.konami.com/games/ (links to youtube.com/user/KONAMI573ch, which redirects to this channel)"
+    "verifiedBy": "https://www.konami.com/games/ (links to youtube.com/user/KONAMI573ch, which redirects to this channel)",
+    "publishers": [
+      "KONAMI",
+      "Konami Digital Entertainment",
+      "Konami Digital Entertainment GmbH"
+    ]
   },
   {
     "channelId": "UCvZHe-SP3xC7DdOk4Ri8QBw",
@@ -67,26 +75,38 @@
     "owner": "publisher",
     "channelId": "",
     "forHandle": "@capcom",
-    "verifiedBy": "owner-provided 19 Dec 2026 (บอส ส่งลิงก์ช่องทางการ): https://www.youtube.com/@capcom"
+    "verifiedBy": "owner-provided 19 Dec 2026 (บอส ส่งลิงก์ช่องทางการ): https://www.youtube.com/@capcom",
+    "publishers": [
+      "CAPCOM"
+    ]
   },
   {
     "name": "SEGA",
     "owner": "publisher",
     "channelId": "",
     "forHandle": "@SEGA_West",
-    "verifiedBy": "owner-provided 19 Dec 2026 (บอส ส่งลิงก์ช่องทางการ): https://www.youtube.com/@SEGA_West"
+    "verifiedBy": "owner-provided 19 Dec 2026 (บอส ส่งลิงก์ช่องทางการ): https://www.youtube.com/@SEGA_West",
+    "publishers": [
+      "SEGA"
+    ]
   },
   {
     "name": "Ubisoft",
     "owner": "publisher",
     "channelId": "",
     "forHandle": "@Ubisoft",
-    "verifiedBy": "owner-provided 19 Dec 2026 (บอส ส่งลิงก์ช่องทางการ): https://www.youtube.com/@Ubisoft"
+    "verifiedBy": "owner-provided 19 Dec 2026 (บอส ส่งลิงก์ช่องทางการ): https://www.youtube.com/@Ubisoft",
+    "publishers": [
+      "Ubisoft"
+    ]
   },
   {
     "officialSite": "https://www.ea.com/",
     "name": "EA",
-    "owner": "publisher"
+    "owner": "publisher",
+    "publishers": [
+      "Electronic Arts"
+    ]
   },
   {
     "officialSite": "https://www.koeitecmoamerica.com/",

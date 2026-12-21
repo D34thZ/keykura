@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { addDurations, fetchChannelClips, isoSeconds, matchTitle, normalize, pickClips, type Channel, type Clip, type GetJson } from "../../scripts/lib/youtube.ts";
+import { channelForPublisher, gameNames, searchChannelClips, addDurations, fetchChannelClips, isoSeconds, matchTitle, normalize, pickClips, type Channel, type Clip, type GetJson } from "../../scripts/lib/youtube.ts";
 import { mediaVideo } from "../../scripts/lib/media.ts";
 
 const games = [
@@ -160,4 +160,50 @@ test("discoverChannel / resolveOfficialSites: verified from the site, skipped (l
   assert.ok(logs.some((l) => /Down: NOT verified - .* could not be fetched/.test(l)));
   assert.ok(logs.some((l) => /verified 2 \[Good, Deep\]; not verified 2 \[None, Down\]/.test(l)));
   assert.equal(await discoverChannel(get, fetchHtml, { channelId: "", officialSite: "https://none.com/", name: "N", ...base }, { units: 0 }, () => {}), null);
+});
+
+// ---- issue #105: wider but still exact matching ----
+test("edition / platform tails of the store title are not required in the clip title", () => {
+  assert.deepEqual(gameNames("Resident Evil 4 Gold Edition"), ["resident evil 4 gold edition", "resident evil 4"]);
+  assert.equal(gameNames("Sonic Frontiers - Definitive Edition")[1], "sonic frontiers");
+  assert.equal(gameNames("METAL GEAR SOLID 4: Guns of the Patriots - Master Collection Version")[1], "metal gear solid 4 guns of the patriots");
+  assert.equal(gameNames("Suikoden I&II HD Remaster for Nintendo Switch™ 2")[1], "suikoden i and ii hd remaster");
+  assert.equal(matchTitle("Resident Evil 3 Deluxe Edition", "Resident Evil 3 | Launch Trailer"), "launch-trailer");
+  assert.equal(matchTitle("Sonic Frontiers - Definitive Edition", "Sonic Frontiers | Nintendo Switch 2 Trailer"), "switch2-trailer");
+  assert.equal(matchTitle("Kunitsu-Gami: Path of the Goddess", "Kunitsu-Gami Path of the Goddess - Launch Trailer"), "launch-trailer");
+});
+
+test("never another release: remake, other number, DLC/pass, crossover, one-word names", () => {
+  assert.equal(matchTitle("Resident Evil 4", "Resident Evil 4 Remake - Official Trailer"), null);
+  assert.equal(matchTitle("Resident Evil 4 Gold Edition", "Resident Evil 4 Remake - Official Trailer"), null);
+  assert.equal(matchTitle("Resident Evil 4 Remake", "Resident Evil 4 Remake - Official Trailer"), "trailer"); // own title says remake
+  assert.equal(matchTitle("Resident Evil 2 Deluxe Edition", "Resident Evil 3 | Launch Trailer"), null);
+  assert.equal(matchTitle("Sonic Frontiers", "Sonic X Shadow Generations - Launch Trailer"), null);
+  assert.equal(matchTitle("Shadow Generations", "Sonic X Shadow Generations - Launch Trailer"), null);
+  assert.equal(matchTitle("It Takes Two - Friend's Pass", "It Takes Two - Official Trailer"), null); // a pass is not the game
+  assert.equal(matchTitle("KINGDOM HEARTS III + Re Mind (DLC)", "KINGDOM HEARTS III - Trailer"), null);
+  assert.equal(matchTitle("Kingdom Hearts Collection Edition", "Kingdom Trailer"), null);
+  assert.equal(matchTitle("Two Point Museum", "Two Point Hospital Trailer"), null);
+});
+
+test("pickClips: edition game and base game do not steal the clip of a longer-named game", () => {
+  const g = [{ slug: "re4-gold", title: "Resident Evil 4 Gold Edition" }, { slug: "re4-remake", title: "Resident Evil 4 Remake" }];
+  const r = pickClips(g, [clip("a", "Resident Evil 4 Remake - Launch Trailer")]);
+  assert.deepEqual(Object.keys(r), ["re4-remake"]);
+});
+
+test("search.list: only the listed channel, 100 units per call, publisher needs an explicit entry", async () => {
+  const get: GetJson = async (ep, p) => {
+    assert.equal(ep, "search");
+    assert.equal(p.channelId, "UCa");
+    return { items: [{ id: { videoId: "AAAAAAAAAAA" }, snippet: { title: "Persona 3 Reload Trailer", channelId: "UCa", publishedAt: "2026-01-01T00:00:00Z" } }, { id: { videoId: "BBBBBBBBBBB" }, snippet: { title: "Persona 3 Reload Trailer", channelId: "UCother" } }] };
+  };
+  const quota = { units: 0 };
+  const r = await searchChannelClips(get, { channelId: "UCa", name: "SEGA" }, "Persona 3 Reload", quota);
+  assert.deepEqual(r.map((c) => c.youtubeId), ["AAAAAAAAAAA"]);
+  assert.equal(quota.units, 100);
+  const chans = [{ channelId: "UCa", publishers: ["SEGA", "Electronic Arts"] }, { channelId: "UCb" }];
+  assert.equal(channelForPublisher(chans, "sega"), "UCa");
+  assert.equal(channelForPublisher(chans, "Konami"), null);
+  assert.equal(channelForPublisher(chans, undefined), null);
 });
