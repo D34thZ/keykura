@@ -6298,12 +6298,35 @@
   {
     "slug": "until-dawn",
     "sourceUrl": "https://www.playstation.com/th-th/games/until-dawn/",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-19",
     "conceptId": "10007897",
-    "editions": [],
-    "status": "not-found",
-    "note": "หน้าร้านไม่มีข้อมูลสินค้าของ concept นี้",
-    "image": null
+    "editions": [
+      {
+        "name": "Until Dawn™",
+        "productId": "EP9000-PPSA15421_00-FULLGAME00000001",
+        "platforms": [
+          "PS5"
+        ],
+        "price": {
+          "kind": "paid",
+          "amount": 995,
+          "regular": 1990,
+          "discountPercent": 50,
+          "saleEndsAt": "2026-12-21T14:59:00.000Z"
+        },
+        "psPlus": [
+          "Extra"
+        ]
+      }
+    ],
+    "status": "ok",
+    "note": null,
+    "image": {
+      "url": "https://image.api.playstation.com/vulcan/ap/rnd/202401/2910/e86b71fe319fe89bb1996094bef2530f6f10fb17b2614a5a.jpg",
+      "width": null,
+      "height": null,
+      "source": "psstore"
+    }
   },
   {
     "slug": "until-dawn-2",
