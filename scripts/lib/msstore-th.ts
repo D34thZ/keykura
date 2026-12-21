@@ -208,7 +208,7 @@ export function videoDiagnosis(s: Summary): string {
 /** Screenshots (`images.screenshots`) and trailers (`cmsVideos` / `videos`, HLS manifests on cdn.trailers.xboxservices.com) of the product page. */
 export function mediaOf(s: Summary, checkedAt: string): GameMedia | null {
   const shots = (s.images?.screenshots as { url?: string; width?: number; height?: number }[] | undefined) ?? [];
-  const vids = [...(s.cmsVideos ?? []), ...(s.videos ?? [])].filter((v) => !v.purpose || v.purpose === "trailer");
+  const vids = [...(s.cmsVideos ?? []), ...(s.videos ?? [])].filter((v) => !v.purpose || /^(hero)?trailer$/i.test(v.purpose)); // "HeroTrailer" = the main trailer (31 games had only that, run 21 Dec 2026)
   return buildMedia(
     "msstore",
     checkedAt,
