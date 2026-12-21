@@ -1447,13 +1447,13 @@
   ],
   "nobunagas-ambition-awakening-complete-edition": [
     {
-      "youtubeId": "TD3f0j0ba54",
-      "title": "NOBUNAGA'S AMBITION: Awakening Complete Edition: Announcement Trailer",
+      "youtubeId": "60wtdHsV-1s",
+      "title": "Nobunaga's Ambition: Awakening - Launch Trailer",
       "channelId": "UCvGWdOpqf44AChMzqV9Ja5Q",
       "channelName": "KOEI TECMO",
-      "publishedAt": "2025-04-02T14:15:40Z",
-      "durationSec": 164,
-      "matchedBy": "trailer"
+      "publishedAt": "2023-07-20T13:00:04Z",
+      "durationSec": 112,
+      "matchedBy": "launch-trailer"
     }
   ],
   "brigandine-abyss": [
@@ -1569,6 +1569,68 @@
       "publishedAt": "2025-12-16T17:00:56Z",
       "durationSec": 72,
       "matchedBy": "switch2-trailer"
+    }
+  ],
+  "fatal-fury-city-of-the-wolves-standard-edition": [
+    {
+      "youtubeId": "7Za4-IxvxEs",
+      "title": "FATAL FURY: City of the Wolves – Announcement Trailer – Nintendo Switch 2",
+      "channelId": "UCGIY_O-8vW4rfX98KlMkvRg",
+      "channelName": "Nintendo of America",
+      "publishedAt": "2026-09-09T14:49:52Z",
+      "durationSec": 96,
+      "matchedBy": "switch2-trailer"
+    }
+  ],
+  "wwe-2k26-standard-edition": [
+    {
+      "youtubeId": "5b-Q-gapwLQ",
+      "title": "WWE 2K26 – Official Season 3 Trailer – Nintendo Switch 2",
+      "channelId": "UCGIY_O-8vW4rfX98KlMkvRg",
+      "channelName": "Nintendo of America",
+      "publishedAt": "2026-06-22T22:00:22Z",
+      "durationSec": 62,
+      "matchedBy": "switch2-trailer"
+    },
+    {
+      "youtubeId": "Vlg5M-elx7o",
+      "title": "WWE 2K26 – Official Season 2 Trailer – Nintendo Switch 2",
+      "channelId": "UCGIY_O-8vW4rfX98KlMkvRg",
+      "channelName": "Nintendo of America",
+      "publishedAt": "2026-04-24T16:00:52Z",
+      "durationSec": 84,
+      "matchedBy": "switch2-trailer"
+    }
+  ],
+  "granblue-fantasy-relink-endless-ragnarok-standard-edition": [
+    {
+      "youtubeId": "CtE04rcf7tk",
+      "title": "Granblue Fantasy: Relink - Endless Ragnarok – Announcement Trailer – Nintendo Switch 2",
+      "channelId": "UCGIY_O-8vW4rfX98KlMkvRg",
+      "channelName": "Nintendo of America",
+      "publishedAt": "2026-02-06T23:00:30Z",
+      "durationSec": 109,
+      "matchedBy": "switch2-trailer"
+    }
+  ],
+  "sonic-frontiers-definitive-edition": [
+    {
+      "youtubeId": "hv_zibBXjlg",
+      "title": "Sonic Frontiers | Launch Trailer",
+      "channelId": "UCWfXR0-F7MI-TbqikgEdJcQ",
+      "channelName": "SEGA",
+      "publishedAt": "2022-11-08T17:45:03Z",
+      "durationSec": 105,
+      "matchedBy": "launch-trailer"
+    },
+    {
+      "youtubeId": "93Z4FtOXoRU",
+      "title": "Sonic Frontiers | Story Trailer",
+      "channelId": "UCWfXR0-F7MI-TbqikgEdJcQ",
+      "channelName": "SEGA",
+      "publishedAt": "2022-08-23T19:05:05Z",
+      "durationSec": 111,
+      "matchedBy": "launch-trailer"
     }
   ]
 }
