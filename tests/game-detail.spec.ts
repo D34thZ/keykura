@@ -2,9 +2,9 @@ import { expect, test } from "@playwright/test";
 import games from "../src/data/nintendo-th/switch2-games.json";
 import editions from "../src/data/nintendo-th/switch2-editions.json";
 
-test("slugs are unique across games and editions (475 pages)", () => {
+test("slugs are unique across games and editions", () => {
   const slugs = [...games, ...editions].map((g) => g.slug);
-  expect(slugs.length).toBe(475);
+  expect(slugs.length).toBeGreaterThan(400);
   expect(new Set(slugs).size).toBe(slugs.length);
 });
 

@@ -1,15 +1,16 @@
 import { expect, test } from "@playwright/test";
 import packs from "../src/data/eshop-th/upgrade-packs.json";
+import editionList from "../src/data/nintendo-th/switch2-editions.json";
 
 const FREE_COUNT = packs.filter((p) => p.price?.kind === "free").length;
 const PAID_COUNT = packs.filter((p) => p.price?.kind === "paid").length;
 const UNCONFIRMED_COUNT = packs.length - FREE_COUNT - PAID_COUNT;
 
 test.describe("/editions", () => {
-  test("lists all 106 editions in the static HTML", async ({ request }) => {
+  test("lists every edition in the static HTML", async ({ request }) => {
     const html = await (await request.get("/editions")).text();
     expect(html).toContain("Super Mario Bros. Wonder");
-    expect(html.match(/<h3>/g)?.length).toBe(106);
+    expect(html.match(/<h3>/g)?.length).toBe(editionList.length); // count from data: the weekly import adds editions
     expect(html).toContain("Nintendo eShop ไทย");
     expect(html).not.toContain("USD");
   });
