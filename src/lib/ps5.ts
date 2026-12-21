@@ -6,7 +6,7 @@ import type { ThPrice } from "@/lib/editions";
 import { parseImage, type GameImage } from "@/lib/cover";
 
 /** One edition on the PlayStation Store Thailand (THB, digital). `price` is null when the store shows none. */
-export type PsEdition = { name: string; productId: string; platforms: string[]; price: ThPrice | null; psPlus: string[] };
+export type PsEdition = { name: string; productId: string; platforms: string[]; price: ThPrice | null; psPlus: string[]; image?: unknown /* cover, validated with parseImage */ };
 export type PsStoreRecord = {
   slug: string;
   sourceUrl: string;
@@ -15,6 +15,8 @@ export type PsStoreRecord = {
   conceptId: string | null;
   image?: unknown; // cover of the main edition (validated with parseImage before use)
   editions: PsEdition[];
+  addons?: PsEdition[]; // optional add-on packs (own product pages) – never part of the game's price
+  onlinePsPlusRequired?: boolean; // from the store's own text
   status: string;
   note: string | null;
 };
@@ -40,7 +42,10 @@ export type PsPrice = {
   priceDate: string; // priceCheckedAt ?? checkedAt
   conceptId: string | null;
   storeUrl: string | null;
+  addons: PsAddon[]; // shown only in the add-ons section; never in offers, sorting or sale badges
+  onlinePsPlusRequired: boolean;
 };
+export type PsAddon = PsEdition & { cover: GameImage | null; url: string };
 
 export type Ps5Game = {
   slug: string;
@@ -80,6 +85,8 @@ export function psPrice(slug: string): PsPrice | null {
     note: r.note,
     priceDate: r.priceCheckedAt ?? r.checkedAt,
     conceptId: r.conceptId,
+    addons: (r.addons ?? []).map((a) => ({ ...a, cover: parseImage(a.image), url: `https://store.playstation.com/th-th/product/${a.productId}` })),
+    onlinePsPlusRequired: r.onlinePsPlusRequired === true,
     storeUrl: r.conceptId ? `https://store.playstation.com/th-th/concept/${r.conceptId}` : null,
   };
 }

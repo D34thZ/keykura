@@ -103,12 +103,43 @@ test.describe("/playstation prices", () => {
     await expect(page.getByText("ECAS-00026E").first()).toBeVisible();
   });
 
-  test("Destiny 2 (ambiguous match) shows unconfirmed, no offers", async ({ page }) => {
+  // Destiny 2: free game + The Collection as an optional add-on (owner-approved 21 Dec 2026). Reads the data; while the committed
+  // data still says "ambiguous" (the importer has not run on main yet) the free/add-on checks are skipped, like `hasFixture`.
+  const destiny = (games as unknown as (Rec & { addons?: { name: string; price: { kind: string; amount?: number } | null }[]; onlinePsPlusRequired?: boolean })[]).find((r) => r.slug === "destiny-2");
+  const destinyReady = destiny?.status === "ok" && (destiny.addons?.length ?? 0) > 0;
+
+  test("Destiny 2 without confirmed data shows unconfirmed, no offers", async ({ page }) => {
+    test.skip(destinyReady, "data already imported – covered by the add-on test");
     await page.goto("/games/destiny-2");
-    await expect(page.getByText("ยังไม่ยืนยัน").first()).toBeVisible();
     await expect(page.getByText("ราคา: ยังไม่ยืนยัน")).toBeVisible();
     const ld = JSON.parse((await page.locator('script[type="application/ld+json"]').textContent()) ?? "{}");
     expect(ld.offers).toBeUndefined();
+    await expect(page.getByRole("heading", { name: "ภาคเสริม (เลือกซื้อ)" })).toHaveCount(0);
+  });
+
+  test("Destiny 2: free game, add-ons section apart, add-on price never in offers", async ({ page }) => {
+    test.skip(!destinyReady, "destiny-2 not imported with add-ons yet");
+    const addon = destiny!.addons![0];
+    await page.goto("/games/destiny-2");
+    await expect(page.getByRole("heading", { name: "ราคา PlayStation Store ไทย" })).toBeVisible();
+    const priceBlock = page.locator("div").filter({ has: page.getByRole("heading", { name: "ราคา PlayStation Store ไทย" }) }).last();
+    await expect(priceBlock.getByText("ฟรี").first()).toBeVisible();
+    const section = page.locator("div").filter({ has: page.getByRole("heading", { name: "ภาคเสริม (เลือกซื้อ)" }) }).last();
+    await expect(section.getByText(addon.name).first()).toBeVisible();
+    await expect(section.getByRole("link", { name: "ดูในร้าน" })).toHaveAttribute("href", /store\.playstation\.com\/.*\/product\//);
+    await expect(section.getByText("ภาพ: PlayStation Store")).toBeVisible();
+    if (destiny!.onlinePsPlusRequired) await expect(page.getByText("เล่นออนไลน์แบบหลายคนต้องมี PS Plus")).toBeVisible();
+    const ld = JSON.parse((await page.locator('script[type="application/ld+json"]').textContent()) ?? "{}");
+    expect(ld.offers).toMatchObject({ priceCurrency: "THB", price: 0 });
+    // the free game is not on sale because of its add-on
+    await page.goto("/playstation?sale=1");
+    await expect(page.locator("li:has(h2)").filter({ hasText: "Destiny 2" })).toHaveCount(0);
+  });
+
+  test("Destiny 2 add-ons in English", async ({ page }) => {
+    test.skip(!destinyReady, "destiny-2 not imported with add-ons yet");
+    await page.goto("/en/games/destiny-2");
+    await expect(page.getByRole("heading", { name: "Add-ons (optional)" })).toBeVisible();
   });
 
   test("/about lists the new sources", async ({ page }) => {

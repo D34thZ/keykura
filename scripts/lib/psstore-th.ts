@@ -9,7 +9,7 @@ import { buildMedia, mediaImage, mediaVideo, type GameMedia } from "./media.ts";
 export type Price =
   | { kind: "free" }
   | { kind: "paid"; amount: number; regular: number | null; discountPercent: number | null; saleEndsAt: string | null };
-export type Edition = { name: string; productId: string; platforms: string[]; price: Price | null; psPlus: string[] };
+export type Edition = { name: string; productId: string; platforms: string[]; price: Price | null; psPlus: string[]; image?: GameImage | null };
 export type Status = "ok" | "not-found" | "ambiguous" | "no-price" | "not-thb";
 
 // GraphQL shapes (only the fields we read).
@@ -126,6 +126,86 @@ export async function fetchProducts(page: Page, conceptId: string): Promise<GqlP
     media: p.media?.length ? p.media : conceptMedia,
     platforms: p.platforms ?? (/-PPSA\d/.test(p.id) ? ["PS5"] : /-CUSA\d/.test(p.id) ? ["PS4"] : []),
   }));
+}
+
+// ---- Product pages (add-ons) ----
+// A product page /en-th/product/<id> is server-rendered: `__NEXT_DATA__` -> pageProps.batarangs[<block>].text is an HTML snippet
+// with a `<script type="application/json">` holding an Apollo cache (`Product:<id>`, `GameCTA:<id>` ...). Every block carries a
+// different slice of the same cache, so we merge them and follow the `__ref` links.
+type Cache = { [key: string]: Record<string, unknown> | undefined };
+
+export function nextDataCache(nextData: string): Cache {
+  let batarangs: { [name: string]: { text?: string } | undefined };
+  try {
+    batarangs = (JSON.parse(nextData) as { props?: { pageProps?: { batarangs?: typeof batarangs } } }).props?.pageProps?.batarangs ?? {};
+  } catch {
+    return {};
+  }
+  const merged: Cache = {};
+  for (const b of Object.values(batarangs)) {
+    for (const m of (b?.text ?? "").matchAll(/<script[^>]*type="application\/json"[^>]*>([\s\S]*?)<\/script>/g)) {
+      try {
+        const cache = (JSON.parse(m[1]) as { cache?: Cache }).cache ?? {};
+        for (const [k, v] of Object.entries(cache)) merged[k] = { ...merged[k], ...v };
+      } catch {
+        /* not an Apollo cache */
+      }
+    }
+  }
+  return merged;
+}
+
+/** The product (name, platforms, price CTAs, media) of a product page, in the same shape as the concept API gives. Null if the page lacks it. */
+export function productFromNextData(nextData: string, productId: string): GqlProduct | null {
+  const cache = nextDataCache(nextData);
+  const p = cache[`Product:${productId}`];
+  if (!p) return null;
+  const ctas: Cta[] = [];
+  // Blocks repeat `webctas` either as `__ref` links or as partial inline objects, so we take the full `GameCTA:` entries of this product's SKUs.
+  for (const [k, c] of Object.entries(cache)) {
+    if (c && k.startsWith("GameCTA:") && k.includes(`:${productId}-`)) ctas.push({ type: String(c.type ?? ""), action: c.action as Cta["action"], price: (c.price as Cta["price"]) ?? null });
+  }
+  const platforms = (p.platforms as string[] | undefined) ?? (/-PPSA\d/.test(productId) ? ["PS5"] : /-CUSA\d/.test(productId) ? ["PS4"] : []);
+  const name = (p.invariantName ?? p.name) as string | undefined;
+  if (!name || ctas.length === 0) return null;
+  return {
+    id: productId,
+    name: p.name as string | undefined,
+    invariantName: p.invariantName as string | undefined,
+    platforms,
+    edition: (p.edition as GqlProduct["edition"]) ?? null,
+    webctas: ctas,
+    media: (p.media as GqlMedia[] | undefined) ?? null,
+  };
+}
+
+/** Opens a product page and returns its parsed product (null if the store has no such page / no price block). */
+export async function fetchProductPage(page: Page, productId: string): Promise<GqlProduct | null> {
+  await throttle();
+  await page.goto(`${STORE}/product/${productId}`, { waitUntil: "domcontentloaded", timeout: 60_000 });
+  const nd = await page.evaluate(() => document.getElementById("__NEXT_DATA__")?.textContent ?? "").catch(() => "");
+  return productFromNextData(nd, productId);
+}
+
+/** One add-on edition (name, platforms, THB price, cover) from a product page. Price rules are the same as for editions. */
+export function addonFromProduct(p: GqlProduct): Edition {
+  const [e] = toEditions([p]).editions;
+  return { ...e, image: coverOf(p) };
+}
+
+const PS_PLUS_ONLINE = /PlayStation\s*(?:®|&reg;|&#174;)?\s*Plus required for online (?:multiplayer|play)/i;
+
+/**
+ * True only when the store's own text for one of these products says PS Plus is required for online play
+ * (the product's LEGAL description). Null = the page says nothing about it – never guessed.
+ */
+export function onlinePsPlusFromNextData(nextData: string, productIds: string[]): true | null {
+  const cache = nextDataCache(nextData);
+  for (const id of productIds) {
+    const descs = (cache[`Product:${id}`]?.descriptions as { value?: string }[] | undefined) ?? [];
+    if (descs.some((d) => d.value && PS_PLUS_ONLINE.test(d.value))) return true;
+  }
+  return null;
 }
 
 export function toIso(t: string | number | null | undefined): string | null {

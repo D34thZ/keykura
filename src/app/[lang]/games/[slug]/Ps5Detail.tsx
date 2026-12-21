@@ -139,6 +139,7 @@ export function Ps5Detail({ game: g, more, lang, searchParams }: { game: Ps5Game
               )}
               <p className={s.note}>{d.psPriceAsOf} <time dateTime={price!.priceDate}>{formatDate(lang, price!.priceDate)}</time> · {d.priceMayChange}</p>
               <p className={s.note}>{d.psDownloadNote}</p>
+              {price!.onlinePsPlusRequired && <p className={s.note}>{d.psOnlinePlusNote}</p>}
               {stats.lowest && (
                 <p className={s.note}>
                   {d.lowest}: {formatBaht(stats.lowest.price)} (<time dateTime={stats.lowest.date}>{formatDate(lang, stats.lowest.date)}</time>)
@@ -161,6 +162,26 @@ export function Ps5Detail({ game: g, more, lang, searchParams }: { game: Ps5Game
             </>
           )}
         </div>
+
+        {price && price.addons.length > 0 && (
+          <div className={s.panel}>
+            <h2>{d.psAddonsHeading}</h2>
+            <p className={s.note}>{d.psAddonsNote}</p>
+            <ul className={s.unknown}>
+              {price.addons.map((a, i) => (
+                <li key={a.productId}>
+                  <div style={{ inlineSize: "min(100%, 12rem)" }}>
+                    <GameCover image={a.cover} title={a.name} lang={lang} index={i} />
+                  </div>
+                  <span>{a.name} · {a.platforms.join(" / ")}</span>
+                  <ThPrice price={a.price} lang={lang} t={l} showUntil />
+                  <a className={s.link} href={a.url} target="_blank" rel="noopener">{d.psAddonLink}</a>
+                </li>
+              ))}
+            </ul>
+            <p className={s.note}>{d.psPriceAsOf} <time dateTime={price.priceDate}>{formatDate(lang, price.priceDate)}</time> · {d.priceMayChange}</p>
+          </div>
+        )}
 
         {disc && (
           <div className={s.panel}>
