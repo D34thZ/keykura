@@ -2796,7 +2796,7 @@
       }
     ],
     "status": "ok",
-    "note": null,
+    "note": "หน้า Sony มี conceptId 10000730, 10008506 – เลือก 10000730 เพราะเป็น concept เดียวที่มีสินค้า PS5 ตรงกับลิงก์สินค้าในหน้า Sony (EP1004-PPSA01547_00-GTAVISTANDARD001, EP1004-PPSA01547_00-GTAVIULTIMATE001, EP1004-PPSA01547_00-ULTEDTIONUPGRADE, EP1004-PPSA01547_00-CONTENTPACK00001)",
     "image": {
       "url": "https://image.api.playstation.com/vulcan/ap/rnd/202606/1818/2ebe6fa868c682fcd3d7c5bc866bc95697c02aa4c8f16dc2.jpg",
       "width": null,
@@ -4793,57 +4793,10 @@
     "sourceUrl": "https://www.playstation.com/th-th/games/rise-of-the-ronin/",
     "checkedAt": "2026-12-21",
     "conceptId": "10003386",
-    "editions": [
-      {
-        "name": "Standard Edition",
-        "productId": "HP9000-PPSA04558_00-RONINFULLGAME001",
-        "platforms": [
-          "PS5"
-        ],
-        "price": {
-          "kind": "paid",
-          "amount": 961,
-          "regular": 2290,
-          "discountPercent": 58,
-          "saleEndsAt": "2027-01-08T14:59:00.000Z"
-        },
-        "psPlus": [
-          "Extra"
-        ]
-      },
-      {
-        "name": "Rise of the Ronin™ Demo",
-        "productId": "HP9000-PPSA04558_00-RONINDEMO0000000",
-        "platforms": [
-          "PS5"
-        ],
-        "price": null,
-        "psPlus": []
-      },
-      {
-        "name": "Digital Deluxe Edition",
-        "productId": "HP9000-PPSA04558_00-RONINDDELUXE0001",
-        "platforms": [
-          "PS5"
-        ],
-        "price": {
-          "kind": "paid",
-          "amount": 1709,
-          "regular": 2590,
-          "discountPercent": 34,
-          "saleEndsAt": "2026-12-21T14:59:00.000Z"
-        },
-        "psPlus": []
-      }
-    ],
-    "status": "ok",
-    "note": "มี Standard ที่ลง PS5 2 รายการ – ใช้ตัวแรกตามลำดับของร้านเป็นราคาหลัก",
-    "image": {
-      "url": "https://image.api.playstation.com/vulcan/ap/rnd/202312/0610/12844956ef059279e3117ad3d71c0ce73faaac0073d36756.jpg",
-      "width": null,
-      "height": null,
-      "source": "psstore"
-    }
+    "editions": [],
+    "status": "not-found",
+    "note": "หน้าร้านไม่มีข้อมูลสินค้าของ concept นี้",
+    "image": null
   },
   {
     "slug": "roblox",
@@ -6298,7 +6251,7 @@
   {
     "slug": "until-dawn",
     "sourceUrl": "https://www.playstation.com/th-th/games/until-dawn/",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "conceptId": "10007897",
     "editions": [
       {
