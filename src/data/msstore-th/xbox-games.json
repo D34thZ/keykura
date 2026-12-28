@@ -34,13 +34,13 @@
     "firstParty": false,
     "lists": {
       "topPaidRank": 1,
-      "mostPlayedRank": 12,
+      "mostPlayedRank": 16,
       "onDealsList": false
     },
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/schedule-i-game-preview/9nj383m4k6zl",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-28",
     "image": {
       "url": "https://store-images.s-microsoft.com/image/apps.64823.13684501202546767.ce050213-3a58-445d-abb8-2fc2d6a80480.acb89106-dfb4-485e-844b-bf5c8ad4692f",
       "width": 720,
@@ -49,7 +49,7 @@
     },
     "listing": {
       "inSource": true,
-      "lastSeenInSource": "2026-12-21",
+      "lastSeenInSource": "2026-12-28",
       "meetsCriteria": true
     },
     "priceCheckedAt": "2026-12-21"
@@ -88,14 +88,14 @@
     },
     "firstParty": false,
     "lists": {
-      "topPaidRank": 2,
+      "topPaidRank": 3,
       "mostPlayedRank": null,
       "onDealsList": false
     },
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/bioshock-legacy-collection/c2hcdg7l1469",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-28",
     "image": {
       "url": "https://store-images.s-microsoft.com/image/apps.21645.65463610408817762.79858987-3454-4699-81bd-ab83e93fba47.836ba4bd-2b79-4935-995f-b28f280c439b",
       "width": 1440,
@@ -104,7 +104,7 @@
     },
     "listing": {
       "inSource": true,
-      "lastSeenInSource": "2026-12-21",
+      "lastSeenInSource": "2026-12-28",
       "meetsCriteria": true
     },
     "priceCheckedAt": "2026-12-21"
@@ -129,10 +129,10 @@
     },
     "price": {
       "kind": "paid",
-      "amount": 199,
-      "regular": null,
-      "discountPercent": null,
-      "saleEndsAt": null
+      "amount": 159.2,
+      "regular": 199,
+      "discountPercent": 20,
+      "saleEndsAt": "2026-12-29T09:59:59Z"
     },
     "gamePass": [],
     "rating": {
@@ -141,14 +141,14 @@
     },
     "firstParty": false,
     "lists": {
-      "topPaidRank": 4,
+      "topPaidRank": 5,
       "mostPlayedRank": null,
-      "onDealsList": false
+      "onDealsList": true
     },
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/peak/9nmkf7lpvx44",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-28",
     "image": {
       "url": "https://store-images.s-microsoft.com/image/apps.3656.13690576805036811.a692716b-bccb-4296-95be-ce651e257db8.ebfc93b2-fa82-491e-845d-93db854088bc",
       "width": 1440,
@@ -157,7 +157,7 @@
     },
     "listing": {
       "inSource": true,
-      "lastSeenInSource": "2026-12-21",
+      "lastSeenInSource": "2026-12-28",
       "meetsCriteria": true
     },
     "priceCheckedAt": "2026-12-21"
@@ -186,8 +186,8 @@
     },
     "gamePass": [],
     "rating": {
-      "stars": 4.2,
-      "count": 301
+      "stars": 4.3,
+      "count": 303
     },
     "firstParty": false,
     "lists": {
@@ -198,7 +198,7 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/efootball/9nt1zbbv6wh6",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-28",
     "image": {
       "url": "https://store-images.s-microsoft.com/image/apps.3508.14422652290628995.01c7a6fa-e8df-435a-8a0c-0e4cc09c718a.6d71a18f-0866-42fe-8042-8791c4679689",
       "width": 720,
@@ -207,7 +207,7 @@
     },
     "listing": {
       "inSource": true,
-      "lastSeenInSource": "2026-12-21",
+      "lastSeenInSource": "2026-12-28",
       "meetsCriteria": true
     },
     "priceCheckedAt": "2026-12-21"
@@ -243,14 +243,14 @@
     },
     "firstParty": true,
     "lists": {
-      "topPaidRank": 5,
-      "mostPlayedRank": 3,
+      "topPaidRank": 2,
+      "mostPlayedRank": 1,
       "onDealsList": true
     },
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/minecraft/9mvxmvt8zkwc",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-28",
     "image": {
       "url": "https://store-images.s-microsoft.com/image/apps.53095.13850085746326678.06e2dc5c-7997-46e9-a8e6-0e48b57cb13b.419e3c9d-9dd3-4a28-a9f3-a12350215871",
       "width": 720,
@@ -259,7 +259,7 @@
     },
     "listing": {
       "inSource": true,
-      "lastSeenInSource": "2026-12-21",
+      "lastSeenInSource": "2026-12-28",
       "meetsCriteria": true
     },
     "priceCheckedAt": "2026-12-21"
@@ -299,7 +299,7 @@
     "status": "ok",
     "note": "หน้าไม่แสดงราคาซื้อ",
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/forza-horizon-6/9nr1r1xwlcnb",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-28",
     "image": {
       "url": "https://store-images.s-microsoft.com/image/apps.29856.13758467164481545.c998f207-34a5-4a78-8843-178e2acdf371.9472937a-30ec-4ce0-8cd4-62f282fd5d28",
       "width": 1440,
@@ -308,7 +308,7 @@
     },
     "listing": {
       "inSource": true,
-      "lastSeenInSource": "2026-12-21",
+      "lastSeenInSource": "2026-12-28",
       "meetsCriteria": true
     }
   },
@@ -320,8 +320,8 @@
     "developer": "Playground Games",
     "releaseDate": "2026-05-20",
     "platforms": [
-      "Xbox Series X|S",
-      "PC"
+      "PC",
+      "Xbox Series X|S"
     ],
     "thai": {
       "interface": null,
@@ -345,14 +345,14 @@
     },
     "firstParty": true,
     "lists": {
-      "topPaidRank": 12,
+      "topPaidRank": 21,
       "mostPlayedRank": null,
       "onDealsList": true
     },
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/forza-horizon-6-standard-edition/9n431px143p8",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-28",
     "image": {
       "url": "https://store-images.s-microsoft.com/image/apps.29856.14202278764680089.8e4c786a-0a1c-4737-a244-0bdfa34aab7b.64883cac-25a8-4715-a0dc-0dd42b0e5435",
       "width": 1440,
@@ -361,7 +361,7 @@
     },
     "listing": {
       "inSource": true,
-      "lastSeenInSource": "2026-12-21",
+      "lastSeenInSource": "2026-12-28",
       "meetsCriteria": true
     },
     "priceCheckedAt": "2026-12-21"
@@ -398,14 +398,14 @@
     },
     "firstParty": false,
     "lists": {
-      "topPaidRank": 16,
+      "topPaidRank": null,
       "mostPlayedRank": null,
       "onDealsList": false
     },
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/marvels-guardians-of-the-galaxy/9pgll77c201j",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-28",
     "image": {
       "url": "https://store-images.s-microsoft.com/image/apps.65380.14183003051629257.3b865ad2-052d-4fc0-ad6a-2a83af20ce2d.3c9ed066-b31a-42e7-abf2-cd5a3f2c185f",
       "width": 1440,
@@ -413,9 +413,10 @@
       "source": "msstore"
     },
     "listing": {
-      "inSource": true,
+      "inSource": false,
       "lastSeenInSource": "2026-12-21",
-      "meetsCriteria": true
+      "meetsCriteria": true,
+      "note": "ไม่อยู่ในรายการของแหล่งข้อมูลแล้ว (ตรวจเมื่อ 2026-12-28, เห็นล่าสุด 2026-12-21) ยังอัปเดตข้อมูลได้ จึงคงหน้าเกมไว้"
     },
     "priceCheckedAt": "2026-12-21"
   },
@@ -446,13 +447,13 @@
     "firstParty": false,
     "lists": {
       "topPaidRank": null,
-      "mostPlayedRank": 1,
+      "mostPlayedRank": 2,
       "onDealsList": false
     },
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/path-of-exile-2/9nd8n4rw5ghx",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-28",
     "image": {
       "url": "https://store-images.s-microsoft.com/image/apps.4110.13552671025471321.b17538a0-32e2-44bf-8b93-b09ffe80ef71.e289db9b-37d2-4b6a-a200-d8638201346b",
       "width": 1440,
@@ -461,7 +462,7 @@
     },
     "listing": {
       "inSource": true,
-      "lastSeenInSource": "2026-12-21",
+      "lastSeenInSource": "2026-12-28",
       "meetsCriteria": true
     },
     "priceCheckedAt": "2026-12-21"
@@ -498,14 +499,14 @@
     },
     "firstParty": false,
     "lists": {
-      "topPaidRank": 13,
+      "topPaidRank": 10,
       "mostPlayedRank": null,
       "onDealsList": true
     },
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/phasmophobia-game-preview/9n6d60sbzn05",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-28",
     "image": {
       "url": "https://store-images.s-microsoft.com/image/apps.9045.14020606539089642.f080e5a8-2e29-4355-a9e1-8aad7f690719.33b8d401-f715-44b3-97c5-942cb99746f7",
       "width": 720,
@@ -514,7 +515,7 @@
     },
     "listing": {
       "inSource": true,
-      "lastSeenInSource": "2026-12-21",
+      "lastSeenInSource": "2026-12-28",
       "meetsCriteria": true
     },
     "priceCheckedAt": "2026-12-21"
@@ -550,14 +551,14 @@
     },
     "firstParty": false,
     "lists": {
-      "topPaidRank": 8,
+      "topPaidRank": 29,
       "mostPlayedRank": null,
       "onDealsList": false
     },
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/nba-2k27-vice-city-edition/9pdnr3hh2t17",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-28",
     "image": {
       "url": "https://store-images.s-microsoft.com/image/apps.50089.14146148147033134.748442ae-19af-43c2-84f1-87f1b3292483.019be218-b776-4d82-b154-36dec90c10cd",
       "width": 1440,
@@ -566,7 +567,7 @@
     },
     "listing": {
       "inSource": true,
-      "lastSeenInSource": "2026-12-21",
+      "lastSeenInSource": "2026-12-28",
       "meetsCriteria": true
     },
     "priceCheckedAt": "2026-12-21"
@@ -607,7 +608,7 @@
     "status": "ok",
     "note": "หน้าไม่แสดงราคาซื้อ",
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/forza-horizon-5/9nnx1vvr3knq",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-28",
     "image": {
       "url": "https://store-images.s-microsoft.com/image/apps.56329.13734397844529069.202e3fc9-37d6-4853-a58b-fabe504b71e8.b2447b97-7903-48de-8a49-9669d0495c4f",
       "width": 1440,
@@ -616,7 +617,7 @@
     },
     "listing": {
       "inSource": true,
-      "lastSeenInSource": "2026-12-21",
+      "lastSeenInSource": "2026-12-28",
       "meetsCriteria": true
     }
   },
@@ -654,14 +655,14 @@
     },
     "firstParty": false,
     "lists": {
-      "topPaidRank": 27,
-      "mostPlayedRank": 27,
+      "topPaidRank": null,
+      "mostPlayedRank": 39,
       "onDealsList": false
     },
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/hela-of-mice-magic/9nmbdprkk1xf",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-28",
     "image": {
       "url": "https://store-images.s-microsoft.com/image/apps.37680.13695455777746470.b5065f12-4f24-419f-8748-b2862b4eb30c.3be8773f-10df-4d40-a088-e321a9b99f87",
       "width": 1440,
@@ -670,7 +671,7 @@
     },
     "listing": {
       "inSource": true,
-      "lastSeenInSource": "2026-12-21",
+      "lastSeenInSource": "2026-12-28",
       "meetsCriteria": true
     },
     "priceCheckedAt": "2026-12-21"
@@ -705,14 +706,14 @@
     },
     "firstParty": false,
     "lists": {
-      "topPaidRank": 11,
+      "topPaidRank": null,
       "mostPlayedRank": null,
       "onDealsList": false
     },
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/star-wars-galactic-racer/9mxdpxsrvml5",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-28",
     "image": {
       "url": "https://store-images.s-microsoft.com/image/apps.55688.13895904591802218.0ea5fe04-8bbf-42fa-a074-e0f8955f7158.c3e74c61-e9eb-4e81-b0cb-6a926317b587",
       "width": 1440,
@@ -720,9 +721,10 @@
       "source": "msstore"
     },
     "listing": {
-      "inSource": true,
+      "inSource": false,
       "lastSeenInSource": "2026-12-21",
-      "meetsCriteria": true
+      "meetsCriteria": true,
+      "note": "ไม่อยู่ในรายการของแหล่งข้อมูลแล้ว (ตรวจเมื่อ 2026-12-28, เห็นล่าสุด 2026-12-21) ยังอัปเดตข้อมูลได้ จึงคงหน้าเกมไว้"
     },
     "priceCheckedAt": "2026-12-21"
   },
@@ -760,14 +762,14 @@
     },
     "firstParty": true,
     "lists": {
-      "topPaidRank": 20,
-      "mostPlayedRank": 8,
+      "topPaidRank": 36,
+      "mostPlayedRank": 7,
       "onDealsList": true
     },
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/gears-of-war-e-day/9n4pt8hgcdhq",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-28",
     "image": {
       "url": "https://store-images.s-microsoft.com/image/apps.58579.13978914104035031.46ab30c4-87b3-48d6-9e4a-ed44b301b17a.0c0f53d8-d3af-4c48-a1a6-22b31c4ec463",
       "width": 1440,
@@ -776,7 +778,7 @@
     },
     "listing": {
       "inSource": true,
-      "lastSeenInSource": "2026-12-21",
+      "lastSeenInSource": "2026-12-28",
       "meetsCriteria": true
     },
     "priceCheckedAt": "2026-12-21"
@@ -789,9 +791,9 @@
     "developer": "Playground Games",
     "releaseDate": "2021-11-08",
     "platforms": [
+      "PC",
       "Xbox One",
-      "Xbox Series X|S",
-      "PC"
+      "Xbox Series X|S"
     ],
     "thai": {
       "interface": null,
@@ -815,14 +817,14 @@
     },
     "firstParty": true,
     "lists": {
-      "topPaidRank": 18,
+      "topPaidRank": 34,
       "mostPlayedRank": null,
       "onDealsList": true
     },
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/forza-horizon-5-standard-edition/9nkx70bbcdrn",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-28",
     "image": {
       "url": "https://store-images.s-microsoft.com/image/apps.49800.13718773309227929.bebdcc0e-1ed5-4778-8732-f4ef65a2f445.9ac09d39-064d-466c-81ca-2f1b6f0b95c5",
       "width": 1440,
@@ -831,7 +833,7 @@
     },
     "listing": {
       "inSource": true,
-      "lastSeenInSource": "2026-12-21",
+      "lastSeenInSource": "2026-12-28",
       "meetsCriteria": true
     },
     "priceCheckedAt": "2026-12-21"
@@ -871,13 +873,13 @@
     "firstParty": false,
     "lists": {
       "topPaidRank": null,
-      "mostPlayedRank": 7,
+      "mostPlayedRank": 9,
       "onDealsList": false
     },
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/hogwarts-legacy/9mt5nj5w7b8z",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-28",
     "image": {
       "url": "https://store-images.s-microsoft.com/image/apps.11179.13814785456466922.4e78e496-4e8c-4f2c-93df-55ea1fa48e05.0d64da1c-8197-4d17-ba47-9e7494b62f6e",
       "width": 1440,
@@ -886,7 +888,7 @@
     },
     "listing": {
       "inSource": true,
-      "lastSeenInSource": "2026-12-21",
+      "lastSeenInSource": "2026-12-28",
       "meetsCriteria": true
     },
     "priceCheckedAt": "2026-12-21"
@@ -924,14 +926,14 @@
     },
     "firstParty": false,
     "lists": {
-      "topPaidRank": 17,
+      "topPaidRank": null,
       "mostPlayedRank": null,
       "onDealsList": false
     },
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/totally-reliable-delivery-service/9nzg72sh3h4w",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-28",
     "image": {
       "url": "https://store-images.s-microsoft.com/image/apps.430.14481391283536320.2e278a9d-b63d-454a-a60e-ac81b25b445c.8b233a61-1f88-4fa2-9b47-4f02bebcd44c",
       "width": 1440,
@@ -939,9 +941,10 @@
       "source": "msstore"
     },
     "listing": {
-      "inSource": true,
+      "inSource": false,
       "lastSeenInSource": "2026-12-21",
-      "meetsCriteria": true
+      "meetsCriteria": true,
+      "note": "ไม่อยู่ในรายการของแหล่งข้อมูลแล้ว (ตรวจเมื่อ 2026-12-28, เห็นล่าสุด 2026-12-21) ยังอัปเดตข้อมูลได้ จึงคงหน้าเกมไว้"
     },
     "priceCheckedAt": "2026-12-21"
   },
@@ -977,14 +980,14 @@
     },
     "firstParty": false,
     "lists": {
-      "topPaidRank": 26,
+      "topPaidRank": null,
       "mostPlayedRank": null,
       "onDealsList": false
     },
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/metro-last-light-redux/9nm5w1tdnqz3",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-28",
     "image": {
       "url": "https://store-images.s-microsoft.com/image/apps.44903.13698525972908774.1668f9c1-55ce-4592-9005-02b9afbee8b8.bf579f97-1e1b-4514-b359-ec2c055d954d",
       "width": 1440,
@@ -992,9 +995,10 @@
       "source": "msstore"
     },
     "listing": {
-      "inSource": true,
+      "inSource": false,
       "lastSeenInSource": "2026-12-21",
-      "meetsCriteria": true
+      "meetsCriteria": true,
+      "note": "ไม่อยู่ในรายการของแหล่งข้อมูลแล้ว (ตรวจเมื่อ 2026-12-28, เห็นล่าสุด 2026-12-21) ยังอัปเดตข้อมูลได้ จึงคงหน้าเกมไว้"
     },
     "priceCheckedAt": "2026-12-21"
   },
@@ -1033,13 +1037,13 @@
     "firstParty": false,
     "lists": {
       "topPaidRank": null,
-      "mostPlayedRank": 15,
+      "mostPlayedRank": 17,
       "onDealsList": false
     },
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/arc-raiders/9ndf1f263rz4",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-28",
     "image": {
       "url": "https://store-images.s-microsoft.com/image/apps.40178.13550041517005289.7fadc0f3-d2fc-4247-87c6-e0770d2479e6.cd23d778-5a71-4b01-aabc-291325fd514d",
       "width": 1440,
@@ -1048,7 +1052,7 @@
     },
     "listing": {
       "inSource": true,
-      "lastSeenInSource": "2026-12-21",
+      "lastSeenInSource": "2026-12-28",
       "meetsCriteria": true
     },
     "priceCheckedAt": "2026-12-21"
@@ -1085,14 +1089,14 @@
     },
     "firstParty": false,
     "lists": {
-      "topPaidRank": 6,
+      "topPaidRank": 4,
       "mostPlayedRank": null,
       "onDealsList": true
     },
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/hogwarts-legacy-digital-deluxe-edition/9mw10gx140n1",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-28",
     "image": {
       "url": "https://store-images.s-microsoft.com/image/apps.64128.13853283465555502.df9a42b7-95ee-4088-89b3-08a50204f8ef.da71d8cf-7bb7-4f0d-a0e0-9df90aba8b88",
       "width": 1440,
@@ -1101,7 +1105,7 @@
     },
     "listing": {
       "inSource": true,
-      "lastSeenInSource": "2026-12-21",
+      "lastSeenInSource": "2026-12-28",
       "meetsCriteria": true
     },
     "priceCheckedAt": "2026-12-21"
@@ -1133,13 +1137,13 @@
     "firstParty": false,
     "lists": {
       "topPaidRank": null,
-      "mostPlayedRank": 11,
+      "mostPlayedRank": 8,
       "onDealsList": false
     },
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/marvel-rivals/9n8pmw7qmd3d",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-28",
     "image": {
       "url": "https://store-images.s-microsoft.com/image/apps.23057.14045436403630681.776760ff-62f4-4505-8fec-12902142bc01.b9ad83a4-d51b-40f2-8a3e-52f9a536c730",
       "width": 1440,
@@ -1148,7 +1152,7 @@
     },
     "listing": {
       "inSource": true,
-      "lastSeenInSource": "2026-12-21",
+      "lastSeenInSource": "2026-12-28",
       "meetsCriteria": true
     },
     "priceCheckedAt": "2026-12-21"
@@ -1195,7 +1199,7 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/among-us/9ng07qjnk38j",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-28",
     "image": {
       "url": "https://store-images.s-microsoft.com/image/apps.30063.13589262686196899.16e3418a-cbf2-4748-9724-1c9dc9b7a0b9.672da915-9117-4230-960d-4f59f3d7beb5",
       "width": 720,
@@ -1204,7 +1208,7 @@
     },
     "listing": {
       "inSource": true,
-      "lastSeenInSource": "2026-12-21",
+      "lastSeenInSource": "2026-12-28",
       "meetsCriteria": true
     },
     "priceCheckedAt": "2026-12-21"
@@ -1241,14 +1245,14 @@
     },
     "firstParty": false,
     "lists": {
-      "topPaidRank": 7,
-      "mostPlayedRank": 37,
+      "topPaidRank": 11,
+      "mostPlayedRank": 42,
       "onDealsList": true
     },
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/final-fantasy-vii-rebirth/9np9f7wwkrp1",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-28",
     "image": {
       "url": "https://store-images.s-microsoft.com/image/apps.59681.13722499700478908.79be32cb-ccf7-491e-82c9-ae0451eb1de8.f7a452c2-148c-4e06-a88b-27ae5dd62af2",
       "width": 1440,
@@ -1257,7 +1261,7 @@
     },
     "listing": {
       "inSource": true,
-      "lastSeenInSource": "2026-12-21",
+      "lastSeenInSource": "2026-12-28",
       "meetsCriteria": true
     },
     "priceCheckedAt": "2026-12-21"
@@ -1283,10 +1287,10 @@
     },
     "price": {
       "kind": "paid",
-      "amount": 400,
-      "regular": null,
-      "discountPercent": null,
-      "saleEndsAt": null
+      "amount": 300,
+      "regular": 400,
+      "discountPercent": 25,
+      "saleEndsAt": "2026-12-29T09:59:59Z"
     },
     "gamePass": [
       "PC Game Pass"
@@ -1297,14 +1301,14 @@
     },
     "firstParty": false,
     "lists": {
-      "topPaidRank": 19,
-      "mostPlayedRank": 16,
+      "topPaidRank": null,
+      "mostPlayedRank": 15,
       "onDealsList": false
     },
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/hollow-knight-silksong/9n116v0599hb",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-28",
     "image": {
       "url": "https://store-images.s-microsoft.com/image/apps.21346.13915115277924383.ab2daab8-cb71-4e1a-ad73-9e4a3e87c3f3.508fc374-c9ac-44bf-b71a-9d4b29515e2f",
       "width": 1440,
@@ -1313,7 +1317,7 @@
     },
     "listing": {
       "inSource": true,
-      "lastSeenInSource": "2026-12-21",
+      "lastSeenInSource": "2026-12-28",
       "meetsCriteria": true
     },
     "priceCheckedAt": "2026-12-21"
@@ -1351,14 +1355,14 @@
     },
     "firstParty": false,
     "lists": {
-      "topPaidRank": 28,
+      "topPaidRank": 49,
       "mostPlayedRank": null,
       "onDealsList": false
     },
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/a-game-about-digging-a-hole/9nglst31dg26",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-28",
     "image": {
       "url": "https://store-images.s-microsoft.com/image/apps.24203.13643221603035245.ddde7541-3c1c-43b1-8b36-964427f91e73.adc9d42b-63e9-4fae-822c-86eb5c5dae54",
       "width": 1440,
@@ -1367,7 +1371,7 @@
     },
     "listing": {
       "inSource": true,
-      "lastSeenInSource": "2026-12-21",
+      "lastSeenInSource": "2026-12-28",
       "meetsCriteria": true
     },
     "priceCheckedAt": "2026-12-21"
@@ -1404,13 +1408,13 @@
     "firstParty": false,
     "lists": {
       "topPaidRank": null,
-      "mostPlayedRank": 14,
+      "mostPlayedRank": 35,
       "onDealsList": false
     },
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/call-of-duty-modern-warfare-ii/9n872nbw5xg5",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-28",
     "image": {
       "url": "https://store-images.s-microsoft.com/image/apps.39512.14054963169233798.dfad4b83-a18a-4b0a-a364-afa74b0ab375.6a5eb891-c18a-430c-ba6f-d59e1b5e8f03",
       "width": 720,
@@ -1419,7 +1423,7 @@
     },
     "listing": {
       "inSource": true,
-      "lastSeenInSource": "2026-12-21",
+      "lastSeenInSource": "2026-12-28",
       "meetsCriteria": true
     },
     "priceCheckedAt": "2026-12-21"
@@ -1456,14 +1460,14 @@
     },
     "firstParty": false,
     "lists": {
-      "topPaidRank": 35,
+      "topPaidRank": 8,
       "mostPlayedRank": null,
       "onDealsList": true
     },
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/whos-your-daddy/9ng3c8rl2sln",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-28",
     "image": {
       "url": "https://store-images.s-microsoft.com/image/apps.1143.13583060481379367.aa56f16e-6a32-414a-b02c-adcf5c3aa558.ba96db1d-ed62-4c07-adcf-0a47370f1f59",
       "width": 1440,
@@ -1472,7 +1476,7 @@
     },
     "listing": {
       "inSource": true,
-      "lastSeenInSource": "2026-12-21",
+      "lastSeenInSource": "2026-12-28",
       "meetsCriteria": true
     },
     "priceCheckedAt": "2026-12-21"
@@ -1511,14 +1515,14 @@
     },
     "firstParty": false,
     "lists": {
-      "topPaidRank": 30,
+      "topPaidRank": null,
       "mostPlayedRank": null,
       "onDealsList": false
     },
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/a-game-about-digging-a-hole-together/9nb9dvk9hxvf",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-28",
     "image": {
       "url": "https://store-images.s-microsoft.com/image/apps.60211.13517117757993190.63caa139-fd3a-4c85-bfa9-3a782d16fd6a.3b09a287-df84-43ca-864e-d2a8b71a1d8c",
       "width": 1440,
@@ -1526,9 +1530,10 @@
       "source": "msstore"
     },
     "listing": {
-      "inSource": true,
+      "inSource": false,
       "lastSeenInSource": "2026-12-21",
-      "meetsCriteria": true
+      "meetsCriteria": true,
+      "note": "ไม่อยู่ในรายการของแหล่งข้อมูลแล้ว (ตรวจเมื่อ 2026-12-28, เห็นล่าสุด 2026-12-21) ยังอัปเดตข้อมูลได้ จึงคงหน้าเกมไว้"
     },
     "priceCheckedAt": "2026-12-21"
   },
@@ -1566,14 +1571,14 @@
     },
     "firstParty": false,
     "lists": {
-      "topPaidRank": 15,
-      "mostPlayedRank": 20,
+      "topPaidRank": 25,
+      "mostPlayedRank": 26,
       "onDealsList": true
     },
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/final-fantasy-vii-remake-intergrade/9nrqvq7zrm7z",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-28",
     "image": {
       "url": "https://store-images.s-microsoft.com/image/apps.50920.14378305291947412.8d8cbc22-0457-455b-807c-34822c76e54f.91e88811-dea2-4b9e-b0f8-ccebbb29f2aa",
       "width": 1440,
@@ -1582,7 +1587,7 @@
     },
     "listing": {
       "inSource": true,
-      "lastSeenInSource": "2026-12-21",
+      "lastSeenInSource": "2026-12-28",
       "meetsCriteria": true
     },
     "priceCheckedAt": "2026-12-21"
@@ -1621,14 +1626,14 @@
     },
     "firstParty": false,
     "lists": {
-      "topPaidRank": 10,
+      "topPaidRank": 16,
       "mostPlayedRank": null,
       "onDealsList": true
     },
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/ark-survival-ascended/9p33vjgvphvp",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-28",
     "image": {
       "url": "https://store-images.s-microsoft.com/image/apps.47381.14545480955348978.f72b621c-2a7f-403c-8bd4-126f7310ad33.c2cc3983-f689-401d-9deb-e46cb33271be",
       "width": 1440,
@@ -1637,7 +1642,7 @@
     },
     "listing": {
       "inSource": true,
-      "lastSeenInSource": "2026-12-21",
+      "lastSeenInSource": "2026-12-28",
       "meetsCriteria": true
     },
     "priceCheckedAt": "2026-12-21"
@@ -1675,14 +1680,14 @@
     },
     "firstParty": false,
     "lists": {
-      "topPaidRank": 33,
+      "topPaidRank": null,
       "mostPlayedRank": null,
       "onDealsList": false
     },
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/bunker-tidy-up/9n99d6t8zg7g",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-28",
     "image": {
       "url": "https://store-images.s-microsoft.com/image/apps.40355.13540835241587703.1bd79482-0407-42a4-8af3-95c1262805ad.69cd2a7b-ef7e-4689-920c-e0b77ac1dc98",
       "width": 720,
@@ -1690,9 +1695,10 @@
       "source": "msstore"
     },
     "listing": {
-      "inSource": true,
+      "inSource": false,
       "lastSeenInSource": "2026-12-21",
-      "meetsCriteria": true
+      "meetsCriteria": true,
+      "note": "ไม่อยู่ในรายการของแหล่งข้อมูลแล้ว (ตรวจเมื่อ 2026-12-28, เห็นล่าสุด 2026-12-21) ยังอัปเดตข้อมูลได้ จึงคงหน้าเกมไว้"
     },
     "priceCheckedAt": "2026-12-21"
   },
@@ -1704,9 +1710,9 @@
     "developer": "Dimps",
     "releaseDate": "2016-10-25",
     "platforms": [
-      "PC",
       "Xbox One",
-      "Xbox Series X|S"
+      "Xbox Series X|S",
+      "PC"
     ],
     "thai": {
       "interface": null,
@@ -1728,14 +1734,14 @@
     },
     "firstParty": false,
     "lists": {
-      "topPaidRank": 38,
+      "topPaidRank": null,
       "mostPlayedRank": null,
       "onDealsList": false
     },
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/dragon-ball-xenoverse-2-deluxe-edition/c4vhlvcm017t",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-28",
     "image": {
       "url": "https://store-images.s-microsoft.com/image/apps.165.67436861878584280.4769056d-3614-4af0-912a-ea87e9f4ba5d.688d6553-cefc-49d1-bbda-d61c1c0bacf2",
       "width": 1440,
@@ -1743,9 +1749,10 @@
       "source": "msstore"
     },
     "listing": {
-      "inSource": true,
+      "inSource": false,
       "lastSeenInSource": "2026-12-21",
-      "meetsCriteria": true
+      "meetsCriteria": true,
+      "note": "ไม่อยู่ในรายการของแหล่งข้อมูลแล้ว (ตรวจเมื่อ 2026-12-28, เห็นล่าสุด 2026-12-21) ยังอัปเดตข้อมูลได้ จึงคงหน้าเกมไว้"
     },
     "priceCheckedAt": "2026-12-21"
   },
@@ -1785,13 +1792,13 @@
     "firstParty": false,
     "lists": {
       "topPaidRank": null,
-      "mostPlayedRank": 13,
-      "onDealsList": false
+      "mostPlayedRank": 27,
+      "onDealsList": true
     },
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/bioshock-legacy-edition/bncbcs5rjwh7",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-28",
     "image": {
       "url": "https://store-images.s-microsoft.com/image/apps.57022.67843716406394594.40c7cbec-b1dd-49d3-b179-44128c970fe2.03aeab90-713c-4cdb-9afe-dc853742e849",
       "width": 1440,
@@ -1800,7 +1807,7 @@
     },
     "listing": {
       "inSource": true,
-      "lastSeenInSource": "2026-12-21",
+      "lastSeenInSource": "2026-12-28",
       "meetsCriteria": true
     },
     "priceCheckedAt": "2026-12-21"
@@ -1844,7 +1851,7 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/metro-2033-redux/9nq387m27tmv",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-28",
     "image": {
       "url": "https://store-images.s-microsoft.com/image/apps.39755.13781561070841959.3012c98f-763b-4248-b04f-3b3461f99a40.a4c34b60-3b66-4537-be96-c6090d46f2a0",
       "width": 1440,
@@ -1855,7 +1862,7 @@
       "inSource": false,
       "lastSeenInSource": "2026-12-18",
       "meetsCriteria": true,
-      "note": "ไม่อยู่ในรายการของแหล่งข้อมูลแล้ว (ตรวจเมื่อ 2026-12-21, เห็นล่าสุด 2026-12-18) ยังอัปเดตข้อมูลได้ จึงคงหน้าเกมไว้"
+      "note": "ไม่อยู่ในรายการของแหล่งข้อมูลแล้ว (ตรวจเมื่อ 2026-12-28, เห็นล่าสุด 2026-12-18) ยังอัปเดตข้อมูลได้ จึงคงหน้าเกมไว้"
     },
     "priceCheckedAt": "2026-12-21"
   },
@@ -1886,13 +1893,13 @@
     "firstParty": false,
     "lists": {
       "topPaidRank": null,
-      "mostPlayedRank": 17,
+      "mostPlayedRank": 28,
       "onDealsList": false
     },
     "status": "ok",
     "note": "หน้าไม่แสดงราคาซื้อ",
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/007-first-light/9pn198b459vb",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-28",
     "image": {
       "url": "https://store-images.s-microsoft.com/image/apps.191.14287567326939893.ff37a985-9c82-44eb-9262-378859f57481.084bd3ef-2746-41f3-8755-2e8a29d32387",
       "width": 1440,
@@ -1901,7 +1908,7 @@
     },
     "listing": {
       "inSource": true,
-      "lastSeenInSource": "2026-12-21",
+      "lastSeenInSource": "2026-12-28",
       "meetsCriteria": true
     }
   },
@@ -1935,14 +1942,14 @@
     },
     "firstParty": false,
     "lists": {
-      "topPaidRank": 40,
+      "topPaidRank": null,
       "mostPlayedRank": null,
       "onDealsList": false
     },
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/the-exit-8/9mwlqqk52cpp",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-28",
     "image": {
       "url": "https://store-images.s-microsoft.com/image/apps.36613.13836901359206320.6089c56f-6cad-47f1-8f0b-b41f435efc8f.64b48793-26e6-4c26-9214-b52e40212ba8",
       "width": 1440,
@@ -1950,9 +1957,10 @@
       "source": "msstore"
     },
     "listing": {
-      "inSource": true,
+      "inSource": false,
       "lastSeenInSource": "2026-12-21",
-      "meetsCriteria": true
+      "meetsCriteria": true,
+      "note": "ไม่อยู่ในรายการของแหล่งข้อมูลแล้ว (ตรวจเมื่อ 2026-12-28, เห็นล่าสุด 2026-12-21) ยังอัปเดตข้อมูลได้ จึงคงหน้าเกมไว้"
     },
     "priceCheckedAt": "2026-12-21"
   },
@@ -1991,14 +1999,14 @@
     },
     "firstParty": false,
     "lists": {
-      "topPaidRank": null,
-      "mostPlayedRank": 21,
-      "onDealsList": false
+      "topPaidRank": 38,
+      "mostPlayedRank": 13,
+      "onDealsList": true
     },
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/gang-beasts/bpqzt43fwd49",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-28",
     "image": {
       "url": "https://store-images.s-microsoft.com/image/apps.35593.68150164172276526.ddc374d7-ef5e-43b9-940a-bbc04440bb33.e0c05607-881c-449f-826b-fec43403598c",
       "width": 1440,
@@ -2007,7 +2015,7 @@
     },
     "listing": {
       "inSource": true,
-      "lastSeenInSource": "2026-12-21",
+      "lastSeenInSource": "2026-12-28",
       "meetsCriteria": true
     },
     "priceCheckedAt": "2026-12-21"
@@ -2044,14 +2052,14 @@
     },
     "firstParty": false,
     "lists": {
-      "topPaidRank": 9,
+      "topPaidRank": 14,
       "mostPlayedRank": null,
       "onDealsList": true
     },
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/final-fantasy-vii-rebirth-digital-deluxe-edition/9p83gxg3smzm",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-28",
     "image": {
       "url": "https://store-images.s-microsoft.com/image/apps.12426.14138155740799712.5555e66a-7f61-4888-8d94-42691494ab24.a1c4e18c-de91-455e-bd0d-b6a54b4e9561",
       "width": 1440,
@@ -2060,7 +2068,7 @@
     },
     "listing": {
       "inSource": true,
-      "lastSeenInSource": "2026-12-21",
+      "lastSeenInSource": "2026-12-28",
       "meetsCriteria": true
     },
     "priceCheckedAt": "2026-12-21"
@@ -2099,13 +2107,13 @@
     "firstParty": false,
     "lists": {
       "topPaidRank": null,
-      "mostPlayedRank": 22,
+      "mostPlayedRank": 18,
       "onDealsList": false
     },
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/mortal-kombat-11/btc0l0bw6lwc",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-28",
     "image": {
       "url": "https://store-images.s-microsoft.com/image/apps.9688.70804610839547354.8da93c46-fd13-4b16-8ebe-e8e02c53d93e.09c2e91e-28bd-4f6f-bfd6-79d6b241667a",
       "width": 720,
@@ -2114,7 +2122,7 @@
     },
     "listing": {
       "inSource": true,
-      "lastSeenInSource": "2026-12-21",
+      "lastSeenInSource": "2026-12-28",
       "meetsCriteria": true
     },
     "priceCheckedAt": "2026-12-21"
@@ -2127,8 +2135,8 @@
     "developer": "Mojang Studios / ‪Double Eleven Limited",
     "releaseDate": "9998-12-30",
     "platforms": [
-      "Xbox Series X|S",
-      "PC"
+      "PC",
+      "Xbox Series X|S"
     ],
     "thai": {
       "interface": false,
@@ -2152,14 +2160,14 @@
     },
     "firstParty": true,
     "lists": {
-      "topPaidRank": 42,
+      "topPaidRank": null,
       "mostPlayedRank": null,
-      "onDealsList": true
+      "onDealsList": false
     },
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/minecraft-dungeons-ii/9pm3j18qm4q3",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-28",
     "image": {
       "url": "https://store-images.s-microsoft.com/image/apps.26573.14305479850136392.1d44bfb9-b43e-4fae-a421-d6f972529d66.fd3f91b2-3de0-4920-a853-4f5725b2495f",
       "width": 720,
@@ -2167,9 +2175,10 @@
       "source": "msstore"
     },
     "listing": {
-      "inSource": true,
+      "inSource": false,
       "lastSeenInSource": "2026-12-21",
-      "meetsCriteria": true
+      "meetsCriteria": true,
+      "note": "ไม่อยู่ในรายการของแหล่งข้อมูลแล้ว (ตรวจเมื่อ 2026-12-28, เห็นล่าสุด 2026-12-21) ยังอัปเดตข้อมูลได้ จึงคงหน้าเกมไว้"
     },
     "priceCheckedAt": "2026-12-21"
   },
@@ -2205,13 +2214,13 @@
     "firstParty": false,
     "lists": {
       "topPaidRank": null,
-      "mostPlayedRank": 29,
+      "mostPlayedRank": 34,
       "onDealsList": false
     },
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/call-of-duty-modern-warfare-iii/9pmfdkg5f9r7",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-28",
     "image": {
       "url": "https://store-images.s-microsoft.com/image/apps.55183.14294905624066082.fe6438c3-35eb-479e-9a62-93f8c5cb99f9.2f8c7f01-ea95-40bb-b5fb-7e6d7322e568",
       "width": 1440,
@@ -2220,7 +2229,7 @@
     },
     "listing": {
       "inSource": true,
-      "lastSeenInSource": "2026-12-21",
+      "lastSeenInSource": "2026-12-28",
       "meetsCriteria": true
     },
     "priceCheckedAt": "2026-12-21"
@@ -2233,8 +2242,8 @@
     "developer": "Playground Games",
     "releaseDate": "2026-05-20",
     "platforms": [
-      "PC",
-      "Xbox Series X|S"
+      "Xbox Series X|S",
+      "PC"
     ],
     "thai": {
       "interface": null,
@@ -2256,14 +2265,14 @@
     },
     "firstParty": true,
     "lists": {
-      "topPaidRank": 45,
+      "topPaidRank": null,
       "mostPlayedRank": null,
       "onDealsList": true
     },
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/forza-horizon-6-premium-edition/9n4xw3n02mnj",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-28",
     "image": {
       "url": "https://store-images.s-microsoft.com/image/apps.60342.13547047233571036.013c5ec3-a5d7-4e8a-83e7-470299116376.2346f664-c01a-4b06-a92c-4819a43e8f75",
       "width": 1440,
@@ -2271,9 +2280,10 @@
       "source": "msstore"
     },
     "listing": {
-      "inSource": true,
+      "inSource": false,
       "lastSeenInSource": "2026-12-21",
-      "meetsCriteria": true
+      "meetsCriteria": true,
+      "note": "ไม่อยู่ในรายการของแหล่งข้อมูลแล้ว (ตรวจเมื่อ 2026-12-28, เห็นล่าสุด 2026-12-21) ยังอัปเดตข้อมูลได้ จึงคงหน้าเกมไว้"
     },
     "priceCheckedAt": "2026-12-21"
   },
@@ -2309,13 +2319,13 @@
     "firstParty": false,
     "lists": {
       "topPaidRank": null,
-      "mostPlayedRank": 18,
+      "mostPlayedRank": 12,
       "onDealsList": false
     },
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/war-thunder/bx1dtcbd1hxj",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-28",
     "image": {
       "url": "https://store-images.s-microsoft.com/image/apps.30649.63381296256995371.be17fee6-2c85-4df9-885e-06e3d70f9a1b.4a3c1316-a5a3-4604-b6ff-8213da06ca42",
       "width": 1440,
@@ -2324,7 +2334,7 @@
     },
     "listing": {
       "inSource": true,
-      "lastSeenInSource": "2026-12-21",
+      "lastSeenInSource": "2026-12-28",
       "meetsCriteria": true
     },
     "priceCheckedAt": "2026-12-21"
@@ -2337,9 +2347,9 @@
     "developer": "Playground Games",
     "releaseDate": "2021-11-04",
     "platforms": [
-      "PC",
       "Xbox One",
-      "Xbox Series X|S"
+      "Xbox Series X|S",
+      "PC"
     ],
     "thai": {
       "interface": null,
@@ -2363,12 +2373,12 @@
     "lists": {
       "topPaidRank": null,
       "mostPlayedRank": null,
-      "onDealsList": true
+      "onDealsList": false
     },
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/forza-horizon-5-premium-edition/9mtlkm2djmz2",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-28",
     "image": {
       "url": "https://store-images.s-microsoft.com/image/apps.23625.13806078025361171.9723cf5e-1e29-4d9d-ad0a-cc37a95bb75d.e02f4ead-d89b-45cd-8eb5-5dcbf44ae91f",
       "width": 1440,
@@ -2379,7 +2389,7 @@
       "inSource": false,
       "lastSeenInSource": "2026-12-18",
       "meetsCriteria": true,
-      "note": "ไม่อยู่ในรายการของแหล่งข้อมูลแล้ว (ตรวจเมื่อ 2026-12-21, เห็นล่าสุด 2026-12-18) ยังอัปเดตข้อมูลได้ จึงคงหน้าเกมไว้"
+      "note": "ไม่อยู่ในรายการของแหล่งข้อมูลแล้ว (ตรวจเมื่อ 2026-12-28, เห็นล่าสุด 2026-12-18) ยังอัปเดตข้อมูลได้ จึงคงหน้าเกมไว้"
     },
     "priceCheckedAt": "2026-12-21"
   },
@@ -2411,13 +2421,13 @@
     "firstParty": true,
     "lists": {
       "topPaidRank": null,
-      "mostPlayedRank": 44,
+      "mostPlayedRank": 45,
       "onDealsList": false
     },
     "status": "ok",
     "note": "หน้าไม่แสดงราคาซื้อ",
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/forza-horizon-4/9pnqkhfld2wq",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-28",
     "image": {
       "url": "https://store-images.s-microsoft.com/image/apps.36093.14339303838396367.725ab8dd-f8b7-4a29-a351-45ebd5d66edd.ba2a2523-7f32-4f92-a83d-26097b7b6ca1",
       "width": 1440,
@@ -2426,7 +2436,7 @@
     },
     "listing": {
       "inSource": true,
-      "lastSeenInSource": "2026-12-21",
+      "lastSeenInSource": "2026-12-28",
       "meetsCriteria": true
     }
   },
@@ -2458,13 +2468,13 @@
     "firstParty": false,
     "lists": {
       "topPaidRank": null,
-      "mostPlayedRank": 32,
+      "mostPlayedRank": 37,
       "onDealsList": false
     },
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/starlit-kart-racing/9pp6rnf7v71t",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-28",
     "image": {
       "url": "https://store-images.s-microsoft.com/image/apps.12829.14329949037963316.a8135a3c-31d9-4a17-a223-9d5c2fb44557.b12ef3d0-e915-4599-8f49-349d6d3e1b1d",
       "width": 720,
@@ -2473,7 +2483,7 @@
     },
     "listing": {
       "inSource": true,
-      "lastSeenInSource": "2026-12-21",
+      "lastSeenInSource": "2026-12-28",
       "meetsCriteria": true
     },
     "priceCheckedAt": "2026-12-21"
@@ -2513,14 +2523,14 @@
     },
     "firstParty": true,
     "lists": {
-      "topPaidRank": 22,
-      "mostPlayedRank": 48,
+      "topPaidRank": 20,
+      "mostPlayedRank": null,
       "onDealsList": true
     },
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/sea-of-thieves-2026-edition/9p2n57mc619k",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-28",
     "image": {
       "url": "https://store-images.s-microsoft.com/image/apps.29206.14554784103656548.069efce3-9249-4074-a169-183b727043f8.03688f8c-edc0-416b-bebb-9d98a01c25f5",
       "width": 1440,
@@ -2529,7 +2539,7 @@
     },
     "listing": {
       "inSource": true,
-      "lastSeenInSource": "2026-12-21",
+      "lastSeenInSource": "2026-12-28",
       "meetsCriteria": true
     },
     "priceCheckedAt": "2026-12-21"
@@ -2575,7 +2585,7 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/mortal-kombat-1/9n7271qn4sgb",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-28",
     "image": {
       "url": "https://store-images.s-microsoft.com/image/apps.15385.14007497573636681.4ee0da90-8866-4e78-bc18-31395aa61837.794c9932-4346-4da4-86ed-5e5c1110a544",
       "width": 1440,
@@ -2584,7 +2594,7 @@
     },
     "listing": {
       "inSource": true,
-      "lastSeenInSource": "2026-12-21",
+      "lastSeenInSource": "2026-12-28",
       "meetsCriteria": true
     },
     "priceCheckedAt": "2026-12-21"
@@ -2627,7 +2637,7 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/metro-2033-redux-xbox-one/bpptrqzrj341",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-28",
     "image": {
       "url": "https://store-images.s-microsoft.com/image/apps.39755.68664808838028850.d1572a2a-8f45-4868-b7fb-c288162d4697.58224c90-ebe0-4a27-b386-3f64c72ae05f",
       "width": 1440,
@@ -2638,7 +2648,7 @@
       "inSource": false,
       "lastSeenInSource": "2026-12-18",
       "meetsCriteria": true,
-      "note": "ไม่อยู่ในรายการของแหล่งข้อมูลแล้ว (ตรวจเมื่อ 2026-12-21, เห็นล่าสุด 2026-12-18) ยังอัปเดตข้อมูลได้ จึงคงหน้าเกมไว้"
+      "note": "ไม่อยู่ในรายการของแหล่งข้อมูลแล้ว (ตรวจเมื่อ 2026-12-28, เห็นล่าสุด 2026-12-18) ยังอัปเดตข้อมูลได้ จึงคงหน้าเกมไว้"
     },
     "priceCheckedAt": "2026-12-21"
   },
@@ -2670,13 +2680,13 @@
     "firstParty": false,
     "lists": {
       "topPaidRank": null,
-      "mostPlayedRank": 45,
+      "mostPlayedRank": 21,
       "onDealsList": false
     },
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/fall-guys/9pmxh5249dg5",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-28",
     "image": {
       "url": "https://store-images.s-microsoft.com/image/apps.9916.14285042010965430.749d90f0-b4ea-409c-9c82-00ed83f65c96.96222148-9510-4dad-9cda-0570627fd146",
       "width": 720,
@@ -2685,7 +2695,7 @@
     },
     "listing": {
       "inSource": true,
-      "lastSeenInSource": "2026-12-21",
+      "lastSeenInSource": "2026-12-28",
       "meetsCriteria": true
     },
     "priceCheckedAt": "2026-12-21"
@@ -2723,14 +2733,14 @@
     },
     "firstParty": false,
     "lists": {
-      "topPaidRank": null,
+      "topPaidRank": 42,
       "mostPlayedRank": null,
       "onDealsList": true
     },
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/content-warning/9mw267200n81",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-28",
     "image": {
       "url": "https://store-images.s-microsoft.com/image/apps.29720.13852432964379814.8cf60b96-a78e-4030-98e0-256e5a6886bb.e5838f21-d711-4f5c-b2c5-6479aff42078",
       "width": 1440,
@@ -2738,10 +2748,9 @@
       "source": "msstore"
     },
     "listing": {
-      "inSource": false,
-      "lastSeenInSource": "2026-12-18",
-      "meetsCriteria": true,
-      "note": "ไม่อยู่ในรายการของแหล่งข้อมูลแล้ว (ตรวจเมื่อ 2026-12-21, เห็นล่าสุด 2026-12-18) ยังอัปเดตข้อมูลได้ จึงคงหน้าเกมไว้"
+      "inSource": true,
+      "lastSeenInSource": "2026-12-28",
+      "meetsCriteria": true
     },
     "priceCheckedAt": "2026-12-21"
   },
@@ -2773,13 +2782,13 @@
     "firstParty": true,
     "lists": {
       "topPaidRank": null,
-      "mostPlayedRank": 40,
+      "mostPlayedRank": 22,
       "onDealsList": false
     },
     "status": "ok",
     "note": "หน้าไม่แสดงราคาซื้อ",
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/microsoft-flight-simulator-2024/9p38d19t7lrv",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-28",
     "image": {
       "url": "https://store-images.s-microsoft.com/image/apps.17285.14546949033229931.f4e841b6-7779-427d-8821-1b81b953e7fb.948eab19-e79f-4f0f-901d-6677c39b100d",
       "width": 720,
@@ -2788,7 +2797,7 @@
     },
     "listing": {
       "inSource": true,
-      "lastSeenInSource": "2026-12-21",
+      "lastSeenInSource": "2026-12-28",
       "meetsCriteria": true
     }
   },
@@ -2825,14 +2834,14 @@
     },
     "firstParty": true,
     "lists": {
-      "topPaidRank": 50,
+      "topPaidRank": null,
       "mostPlayedRank": null,
-      "onDealsList": true
+      "onDealsList": false
     },
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/microsoft-flight-simulator-2024-standard-edition/9p2vgctbmm52",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-28",
     "image": {
       "url": "https://store-images.s-microsoft.com/image/apps.59000.14550648823552491.458517e5-6b50-4124-b28b-b87004bdb3d1.961d2dcc-23a2-4997-a317-7237e2d47bbc",
       "width": 1440,
@@ -2840,9 +2849,10 @@
       "source": "msstore"
     },
     "listing": {
-      "inSource": true,
+      "inSource": false,
       "lastSeenInSource": "2026-12-21",
-      "meetsCriteria": true
+      "meetsCriteria": true,
+      "note": "ไม่อยู่ในรายการของแหล่งข้อมูลแล้ว (ตรวจเมื่อ 2026-12-28, เห็นล่าสุด 2026-12-21) ยังอัปเดตข้อมูลได้ จึงคงหน้าเกมไว้"
     },
     "priceCheckedAt": "2026-12-21"
   },
@@ -2881,14 +2891,14 @@
     },
     "firstParty": false,
     "lists": {
-      "topPaidRank": 39,
-      "mostPlayedRank": 19,
+      "topPaidRank": null,
+      "mostPlayedRank": 25,
       "onDealsList": true
     },
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/resident-evil-2/bwmh951m3g3p",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-28",
     "image": {
       "url": "https://store-images.s-microsoft.com/image/apps.36567.71571739681700792.c61fa2d7-3d69-4edf-8e51-accc41d47823.a8c614fc-0dcb-4788-89ed-958635753296",
       "width": 720,
@@ -2897,7 +2907,7 @@
     },
     "listing": {
       "inSource": true,
-      "lastSeenInSource": "2026-12-21",
+      "lastSeenInSource": "2026-12-28",
       "meetsCriteria": true
     },
     "priceCheckedAt": "2026-12-21"
@@ -2935,14 +2945,14 @@
     },
     "firstParty": false,
     "lists": {
-      "topPaidRank": null,
+      "topPaidRank": 48,
       "mostPlayedRank": null,
       "onDealsList": true
     },
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/valheim/9ncbl78cg9n7",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-28",
     "image": {
       "url": "https://store-images.s-microsoft.com/image/apps.18542.13571084888216164.64efec07-99a1-43e6-9f9f-994d4517a3a8.f7b6b5f5-12b9-45ee-94de-f768e09e9fce",
       "width": 1440,
@@ -2950,10 +2960,9 @@
       "source": "msstore"
     },
     "listing": {
-      "inSource": false,
-      "lastSeenInSource": "2026-12-18",
-      "meetsCriteria": true,
-      "note": "ไม่อยู่ในรายการของแหล่งข้อมูลแล้ว (ตรวจเมื่อ 2026-12-21, เห็นล่าสุด 2026-12-18) ยังอัปเดตข้อมูลได้ จึงคงหน้าเกมไว้"
+      "inSource": true,
+      "lastSeenInSource": "2026-12-28",
+      "meetsCriteria": true
     },
     "priceCheckedAt": "2026-12-21"
   },
@@ -2965,8 +2974,8 @@
     "developer": "Everstone Studio",
     "releaseDate": "2026-06-07",
     "platforms": [
-      "Xbox Series X|S",
       "PC",
+      "Xbox Series X|S",
       "Handheld"
     ],
     "thai": {
@@ -2988,13 +2997,13 @@
     "firstParty": false,
     "lists": {
       "topPaidRank": null,
-      "mostPlayedRank": 49,
+      "mostPlayedRank": 48,
       "onDealsList": false
     },
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/where-winds-meet/9n76qgds5gjr",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-28",
     "image": {
       "url": "https://store-images.s-microsoft.com/image/apps.63562.14070230506579552.c6e9f089-9089-4b9a-bfba-8fbc01f63cb1.33b56325-7be7-427e-a24f-ab31a40a6721",
       "width": 1440,
@@ -3003,7 +3012,7 @@
     },
     "listing": {
       "inSource": true,
-      "lastSeenInSource": "2026-12-21",
+      "lastSeenInSource": "2026-12-28",
       "meetsCriteria": true
     },
     "priceCheckedAt": "2026-12-21"
@@ -3041,14 +3050,14 @@
     },
     "firstParty": true,
     "lists": {
-      "topPaidRank": 34,
+      "topPaidRank": 35,
       "mostPlayedRank": null,
       "onDealsList": true
     },
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/halo-campaign-evolved-standard-edition/9n6j4rnfpkkl",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-28",
     "image": {
       "url": "https://store-images.s-microsoft.com/image/apps.33604.14013303168404443.9aeddd2c-3066-401b-a64b-fbe89019f14a.d9903df6-1139-45ca-9be8-af50a3290e51",
       "width": 1440,
@@ -3057,7 +3066,7 @@
     },
     "listing": {
       "inSource": true,
-      "lastSeenInSource": "2026-12-21",
+      "lastSeenInSource": "2026-12-28",
       "meetsCriteria": true
     },
     "priceCheckedAt": "2026-12-21"
@@ -3102,7 +3111,7 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/bombanana/9p80x661l0qt",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-28",
     "image": {
       "url": "https://store-images.s-microsoft.com/image/apps.53501.14097153195873930.b88e1b33-6074-494f-a029-230a76c1d2c9.632f524d-cc00-42c9-ab58-8dfe924d879b",
       "width": 1440,
@@ -3113,7 +3122,7 @@
       "inSource": false,
       "lastSeenInSource": "2026-12-18",
       "meetsCriteria": true,
-      "note": "ไม่อยู่ในรายการของแหล่งข้อมูลแล้ว (ตรวจเมื่อ 2026-12-21, เห็นล่าสุด 2026-12-18) ยังอัปเดตข้อมูลได้ จึงคงหน้าเกมไว้"
+      "note": "ไม่อยู่ในรายการของแหล่งข้อมูลแล้ว (ตรวจเมื่อ 2026-12-28, เห็นล่าสุด 2026-12-18) ยังอัปเดตข้อมูลได้ จึงคงหน้าเกมไว้"
     },
     "priceCheckedAt": "2026-12-21"
   },
@@ -3150,14 +3159,14 @@
     },
     "firstParty": false,
     "lists": {
-      "topPaidRank": null,
+      "topPaidRank": 6,
       "mostPlayedRank": null,
       "onDealsList": true
     },
     "status": "ok",
     "note": "หน้ามีรหัส Game Pass แต่ไม่แสดงชื่อแผนในข้อความ – เก็บเป็นรหัสตามที่หน้าให้มา",
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/nba-2k27-standard-edition/9nb8z7tgs7lb",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-28",
     "image": {
       "url": "https://store-images.s-microsoft.com/image/apps.31609.13934234425416393.c16fba18-9d46-4e2f-9891-5efae739df3f.356d4164-080b-449e-ae1e-3c7b8c5e8277",
       "width": 1440,
@@ -3165,10 +3174,9 @@
       "source": "msstore"
     },
     "listing": {
-      "inSource": false,
-      "lastSeenInSource": "2026-12-18",
-      "meetsCriteria": true,
-      "note": "ไม่อยู่ในรายการของแหล่งข้อมูลแล้ว (ตรวจเมื่อ 2026-12-21, เห็นล่าสุด 2026-12-18) ยังอัปเดตข้อมูลได้ จึงคงหน้าเกมไว้"
+      "inSource": true,
+      "lastSeenInSource": "2026-12-28",
+      "meetsCriteria": true
     },
     "priceCheckedAt": "2026-12-21"
   },
@@ -3208,13 +3216,13 @@
     "firstParty": false,
     "lists": {
       "topPaidRank": null,
-      "mostPlayedRank": 28,
+      "mostPlayedRank": 29,
       "onDealsList": false
     },
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/sniper-ghost-warrior-contracts-2/9nv8bwgh15gn",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-28",
     "image": {
       "url": "https://store-images.s-microsoft.com/image/apps.26838.14403486953530579.8b4d5859-c0ba-42f4-a4b1-7157a546eaa8.89013b87-c493-4a18-9bd4-700b28776012",
       "width": 1440,
@@ -3223,7 +3231,7 @@
     },
     "listing": {
       "inSource": true,
-      "lastSeenInSource": "2026-12-21",
+      "lastSeenInSource": "2026-12-28",
       "meetsCriteria": true
     },
     "priceCheckedAt": "2026-12-21"
@@ -3236,9 +3244,9 @@
     "developer": "Studio MDHR",
     "releaseDate": "2022-06-30",
     "platforms": [
-      "PC",
       "Xbox One",
-      "Xbox Series X|S"
+      "Xbox Series X|S",
+      "PC"
     ],
     "thai": {
       "interface": null,
@@ -3260,14 +3268,14 @@
     },
     "firstParty": false,
     "lists": {
-      "topPaidRank": null,
+      "topPaidRank": 24,
       "mostPlayedRank": null,
       "onDealsList": true
     },
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/cuphead-the-delicious-last-course/9nb0115c9wnm",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-28",
     "image": {
       "url": "https://store-images.s-microsoft.com/image/apps.36678.13527301958862136.ffa8c20b-226b-443c-8d6c-cce51dca9945.7170663c-a4e2-46db-a81b-aa22c30d6d44",
       "width": 1440,
@@ -3275,10 +3283,9 @@
       "source": "msstore"
     },
     "listing": {
-      "inSource": false,
-      "lastSeenInSource": "2026-12-18",
-      "meetsCriteria": true,
-      "note": "ไม่อยู่ในรายการของแหล่งข้อมูลแล้ว (ตรวจเมื่อ 2026-12-21, เห็นล่าสุด 2026-12-18) ยังอัปเดตข้อมูลได้ จึงคงหน้าเกมไว้"
+      "inSource": true,
+      "lastSeenInSource": "2026-12-28",
+      "meetsCriteria": true
     },
     "priceCheckedAt": "2026-12-21"
   },
@@ -3316,7 +3323,7 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/stumble-guys/9n9l211hc9lq",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-28",
     "image": {
       "url": "https://store-images.s-microsoft.com/image/apps.20384.13535531230137705.da10e97f-1db4-41fc-bf82-fc4fe5ddb484.a691de53-ee1f-43e1-822f-5ce5cbf35d09",
       "width": 1440,
@@ -3325,7 +3332,7 @@
     },
     "listing": {
       "inSource": true,
-      "lastSeenInSource": "2026-12-21",
+      "lastSeenInSource": "2026-12-28",
       "meetsCriteria": true
     },
     "priceCheckedAt": "2026-12-21"
@@ -3362,12 +3369,12 @@
     "lists": {
       "topPaidRank": null,
       "mostPlayedRank": null,
-      "onDealsList": true
+      "onDealsList": false
     },
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/starship-troopers-extermination-galactic-victory-edition/9nzcfnr85h9d",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-28",
     "image": {
       "url": "https://store-images.s-microsoft.com/image/apps.21158.14478438189903145.74e1952f-8fce-47d9-9aa9-e2af3f78af89.b1590bac-622b-4388-8687-88b478393513",
       "width": 1440,
@@ -3378,7 +3385,7 @@
       "inSource": false,
       "lastSeenInSource": "2026-12-18",
       "meetsCriteria": true,
-      "note": "ไม่อยู่ในรายการของแหล่งข้อมูลแล้ว (ตรวจเมื่อ 2026-12-21, เห็นล่าสุด 2026-12-18) ยังอัปเดตข้อมูลได้ จึงคงหน้าเกมไว้"
+      "note": "ไม่อยู่ในรายการของแหล่งข้อมูลแล้ว (ตรวจเมื่อ 2026-12-28, เห็นล่าสุด 2026-12-18) ยังอัปเดตข้อมูลได้ จึงคงหน้าเกมไว้"
     },
     "priceCheckedAt": "2026-12-21"
   },
@@ -3411,13 +3418,13 @@
     "firstParty": true,
     "lists": {
       "topPaidRank": null,
-      "mostPlayedRank": 36,
+      "mostPlayedRank": 40,
       "onDealsList": false
     },
     "status": "ok",
     "note": "หน้าไม่แสดงราคาซื้อ",
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/minecraft-dungeons-ii/9p5786pjb9rp",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-28",
     "image": {
       "url": "https://store-images.s-microsoft.com/image/apps.26573.14305479850136392.1d44bfb9-b43e-4fae-a421-d6f972529d66.fd3f91b2-3de0-4920-a853-4f5725b2495f",
       "width": 720,
@@ -3426,7 +3433,7 @@
     },
     "listing": {
       "inSource": true,
-      "lastSeenInSource": "2026-12-21",
+      "lastSeenInSource": "2026-12-28",
       "meetsCriteria": true
     }
   },
@@ -3465,13 +3472,13 @@
     "firstParty": false,
     "lists": {
       "topPaidRank": null,
-      "mostPlayedRank": 43,
+      "mostPlayedRank": 32,
       "onDealsList": false
     },
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/descenders/c37xbx7dcbz0",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-28",
     "image": {
       "url": "https://store-images.s-microsoft.com/image/apps.24333.65934155925401073.cdde9208-c05c-4015-852b-3c48d95ed87b.52e0d392-5541-4ba1-84b8-656727390fd5",
       "width": 720,
@@ -3480,7 +3487,7 @@
     },
     "listing": {
       "inSource": true,
-      "lastSeenInSource": "2026-12-21",
+      "lastSeenInSource": "2026-12-28",
       "meetsCriteria": true
     },
     "priceCheckedAt": "2026-12-21"
@@ -3517,14 +3524,14 @@
     },
     "firstParty": false,
     "lists": {
-      "topPaidRank": null,
+      "topPaidRank": 40,
       "mostPlayedRank": null,
       "onDealsList": true
     },
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/ready-or-not/9nbr63pt4fzc",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-28",
     "image": {
       "url": "https://store-images.s-microsoft.com/image/apps.39640.13578379328545234.9a5c7815-319e-44dd-b243-b580c45874f3.35017ade-207d-4d87-811e-3e41624595ad",
       "width": 1440,
@@ -3532,10 +3539,9 @@
       "source": "msstore"
     },
     "listing": {
-      "inSource": false,
-      "lastSeenInSource": "2026-12-18",
-      "meetsCriteria": true,
-      "note": "ไม่อยู่ในรายการของแหล่งข้อมูลแล้ว (ตรวจเมื่อ 2026-12-21, เห็นล่าสุด 2026-12-18) ยังอัปเดตข้อมูลได้ จึงคงหน้าเกมไว้"
+      "inSource": true,
+      "lastSeenInSource": "2026-12-28",
+      "meetsCriteria": true
     },
     "priceCheckedAt": "2026-12-21"
   },
@@ -3571,13 +3577,13 @@
     "firstParty": false,
     "lists": {
       "topPaidRank": null,
-      "mostPlayedRank": 31,
+      "mostPlayedRank": null,
       "onDealsList": false
     },
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/stardew-valley/c3d891z6tnqm",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-28",
     "image": {
       "url": "https://store-images.s-microsoft.com/image/apps.44413.65985311967005000.4f51b5e9-febf-4990-8951-33ba59b634c9.924253ef-36b2-4cc0-8bb1-9a97c88d4828",
       "width": 720,
@@ -3585,9 +3591,10 @@
       "source": "msstore"
     },
     "listing": {
-      "inSource": true,
+      "inSource": false,
       "lastSeenInSource": "2026-12-21",
-      "meetsCriteria": true
+      "meetsCriteria": true,
+      "note": "ไม่อยู่ในรายการของแหล่งข้อมูลแล้ว (ตรวจเมื่อ 2026-12-28, เห็นล่าสุด 2026-12-21) ยังอัปเดตข้อมูลได้ จึงคงหน้าเกมไว้"
     },
     "priceCheckedAt": "2026-12-21"
   },
@@ -3629,7 +3636,7 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/kingdom-come-deliverance-ii-royal-edition/9pbhx1s4dgz4",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-28",
     "image": {
       "url": "https://store-images.s-microsoft.com/image/apps.35162.14118317796561317.2d339886-59d1-413f-90c1-e09f8d1a87e8.c6160860-7dd7-444a-b96d-95ab654f18e1",
       "width": 1440,
@@ -3640,7 +3647,7 @@
       "inSource": false,
       "lastSeenInSource": "2026-12-18",
       "meetsCriteria": true,
-      "note": "ไม่อยู่ในรายการของแหล่งข้อมูลแล้ว (ตรวจเมื่อ 2026-12-21, เห็นล่าสุด 2026-12-18) ยังอัปเดตข้อมูลได้ จึงคงหน้าเกมไว้"
+      "note": "ไม่อยู่ในรายการของแหล่งข้อมูลแล้ว (ตรวจเมื่อ 2026-12-28, เห็นล่าสุด 2026-12-18) ยังอัปเดตข้อมูลได้ จึงคงหน้าเกมไว้"
     },
     "priceCheckedAt": "2026-12-21"
   },
@@ -3685,7 +3692,7 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/subnautica-2-game-preview/9pjpcb188svg",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-28",
     "image": {
       "url": "https://store-images.s-microsoft.com/image/apps.10817.14278055120361213.05cde7c1-588b-4c61-b9b1-c8bb00f314a2.8942c710-7732-4c0c-b401-d76a9d802364",
       "width": 1440,
@@ -3696,7 +3703,7 @@
       "inSource": false,
       "lastSeenInSource": "2026-12-18",
       "meetsCriteria": true,
-      "note": "ไม่อยู่ในรายการของแหล่งข้อมูลแล้ว (ตรวจเมื่อ 2026-12-21, เห็นล่าสุด 2026-12-18) ยังอัปเดตข้อมูลได้ จึงคงหน้าเกมไว้"
+      "note": "ไม่อยู่ในรายการของแหล่งข้อมูลแล้ว (ตรวจเมื่อ 2026-12-28, เห็นล่าสุด 2026-12-18) ยังอัปเดตข้อมูลได้ จึงคงหน้าเกมไว้"
     },
     "priceCheckedAt": "2026-12-21"
   },
@@ -3732,13 +3739,13 @@
     "firstParty": false,
     "lists": {
       "topPaidRank": null,
-      "mostPlayedRank": 26,
+      "mostPlayedRank": 19,
       "onDealsList": false
     },
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/call-of-duty-black-ops-6-launcher/9p22thr57fv7",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-28",
     "image": {
       "url": "https://store-images.s-microsoft.com/image/apps.10491.14346543607136639.d932bf87-6edc-4da6-bbd5-c944ad33bc0d.f78757c0-6542-410f-a0cc-52fc592d79f1",
       "width": 1440,
@@ -3747,7 +3754,7 @@
     },
     "listing": {
       "inSource": true,
-      "lastSeenInSource": "2026-12-21",
+      "lastSeenInSource": "2026-12-28",
       "meetsCriteria": true
     },
     "priceCheckedAt": "2026-12-21"
@@ -3781,13 +3788,13 @@
     "firstParty": false,
     "lists": {
       "topPaidRank": null,
-      "mostPlayedRank": 33,
+      "mostPlayedRank": null,
       "onDealsList": false
     },
     "status": "ok",
     "note": "หน้าไม่แสดงราคาซื้อ",
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/halo-campaign-evolved/9n683tdt5m7r",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-28",
     "image": {
       "url": "https://store-images.s-microsoft.com/image/apps.33604.14018605831064250.443dafeb-7b4f-43fb-9452-0232c2810ba0.ca64edbb-f443-42b5-8863-346fe5e0eb60",
       "width": 1440,
@@ -3795,9 +3802,10 @@
       "source": "msstore"
     },
     "listing": {
-      "inSource": true,
+      "inSource": false,
       "lastSeenInSource": "2026-12-21",
-      "meetsCriteria": true
+      "meetsCriteria": true,
+      "note": "ไม่อยู่ในรายการของแหล่งข้อมูลแล้ว (ตรวจเมื่อ 2026-12-28, เห็นล่าสุด 2026-12-21) ยังอัปเดตข้อมูลได้ จึงคงหน้าเกมไว้"
     }
   },
   {
@@ -3808,8 +3816,8 @@
     "developer": "HB Studios",
     "releaseDate": "2026-01-06",
     "platforms": [
-      "PC",
-      "Xbox Series X|S"
+      "Xbox Series X|S",
+      "PC"
     ],
     "thai": {
       "interface": null,
@@ -3838,7 +3846,7 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/pga-tour-2k25-pro-edition/9n8mpzl62qkb",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-28",
     "image": {
       "url": "https://store-images.s-microsoft.com/image/apps.54664.14046359554077015.9899bdde-1c44-40e4-9233-a29a8f992702.38ebda31-e646-4046-a687-4d4f76bc1f0d",
       "width": 1440,
@@ -3849,7 +3857,7 @@
       "inSource": false,
       "lastSeenInSource": "2026-12-18",
       "meetsCriteria": true,
-      "note": "ไม่อยู่ในรายการของแหล่งข้อมูลแล้ว (ตรวจเมื่อ 2026-12-21, เห็นล่าสุด 2026-12-18) ยังอัปเดตข้อมูลได้ จึงคงหน้าเกมไว้"
+      "note": "ไม่อยู่ในรายการของแหล่งข้อมูลแล้ว (ตรวจเมื่อ 2026-12-28, เห็นล่าสุด 2026-12-18) ยังอัปเดตข้อมูลได้ จึงคงหน้าเกมไว้"
     },
     "priceCheckedAt": "2026-12-21"
   },
@@ -3889,13 +3897,13 @@
     "firstParty": false,
     "lists": {
       "topPaidRank": null,
-      "mostPlayedRank": 35,
+      "mostPlayedRank": null,
       "onDealsList": false
     },
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/bioshock-infinite-legacy-edition/btc8br7v276x",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-28",
     "image": {
       "url": "https://store-images.s-microsoft.com/image/apps.36555.70803643320167611.124bf4f3-f51d-4a9a-8d86-d75f1b18776e.84757452-014f-4196-a702-6f49a8e7975d",
       "width": 1440,
@@ -3903,9 +3911,10 @@
       "source": "msstore"
     },
     "listing": {
-      "inSource": true,
+      "inSource": false,
       "lastSeenInSource": "2026-12-21",
-      "meetsCriteria": true
+      "meetsCriteria": true,
+      "note": "ไม่อยู่ในรายการของแหล่งข้อมูลแล้ว (ตรวจเมื่อ 2026-12-28, เห็นล่าสุด 2026-12-21) ยังอัปเดตข้อมูลได้ จึงคงหน้าเกมไว้"
     },
     "priceCheckedAt": "2026-12-21"
   },
@@ -3945,13 +3954,13 @@
     "firstParty": false,
     "lists": {
       "topPaidRank": null,
-      "mostPlayedRank": 46,
+      "mostPlayedRank": null,
       "onDealsList": false
     },
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/like-a-dragon-infinite-wealth/9p00svgwdjcp",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-28",
     "image": {
       "url": "https://store-images.s-microsoft.com/image/apps.52365.14465728597087432.6e0f939a-1434-4a25-b368-df8616b251aa.e89504d8-6e5f-456f-bbb3-64d1970f0f8f",
       "width": 1440,
@@ -3959,9 +3968,10 @@
       "source": "msstore"
     },
     "listing": {
-      "inSource": true,
+      "inSource": false,
       "lastSeenInSource": "2026-12-21",
-      "meetsCriteria": true
+      "meetsCriteria": true,
+      "note": "ไม่อยู่ในรายการของแหล่งข้อมูลแล้ว (ตรวจเมื่อ 2026-12-28, เห็นล่าสุด 2026-12-21) ยังอัปเดตข้อมูลได้ จึงคงหน้าเกมไว้"
     },
     "priceCheckedAt": "2026-12-21"
   },
@@ -4005,7 +4015,7 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/cuphead/9njrx71m5x9p",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-28",
     "image": {
       "url": "https://store-images.s-microsoft.com/image/apps.37905.13670972585585116.7f29dc82-c969-4e89-aaf9-7c0e3f52d890.2e5a9c92-cf00-4c10-ae28-264c564478c3",
       "width": 720,
@@ -4016,7 +4026,7 @@
       "inSource": false,
       "lastSeenInSource": "2026-12-18",
       "meetsCriteria": true,
-      "note": "ไม่อยู่ในรายการของแหล่งข้อมูลแล้ว (ตรวจเมื่อ 2026-12-21, เห็นล่าสุด 2026-12-18) ยังอัปเดตข้อมูลได้ จึงคงหน้าเกมไว้"
+      "note": "ไม่อยู่ในรายการของแหล่งข้อมูลแล้ว (ตรวจเมื่อ 2026-12-28, เห็นล่าสุด 2026-12-18) ยังอัปเดตข้อมูลได้ จึงคงหน้าเกมไว้"
     },
     "priceCheckedAt": "2026-12-21"
   },
@@ -4062,7 +4072,7 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/doki-doki-literature-club-plus/9mwq4nq5wx37",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-28",
     "image": {
       "url": "https://store-images.s-microsoft.com/image/apps.12718.13839137676655214.0b01fff9-297b-4f4c-a938-ca189d72cc5b.1ae6041b-7258-4b4c-89e5-66fc134224d7",
       "width": 1440,
@@ -4073,7 +4083,7 @@
       "inSource": false,
       "lastSeenInSource": "2026-12-18",
       "meetsCriteria": true,
-      "note": "ไม่อยู่ในรายการของแหล่งข้อมูลแล้ว (ตรวจเมื่อ 2026-12-21, เห็นล่าสุด 2026-12-18) ยังอัปเดตข้อมูลได้ จึงคงหน้าเกมไว้"
+      "note": "ไม่อยู่ในรายการของแหล่งข้อมูลแล้ว (ตรวจเมื่อ 2026-12-28, เห็นล่าสุด 2026-12-18) ยังอัปเดตข้อมูลได้ จึงคงหน้าเกมไว้"
     },
     "priceCheckedAt": "2026-12-21"
   },
@@ -4113,13 +4123,13 @@
     "firstParty": false,
     "lists": {
       "topPaidRank": null,
-      "mostPlayedRank": 34,
+      "mostPlayedRank": 47,
       "onDealsList": false
     },
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/batman-arkham-knight/bslx1rnxr6h7",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-28",
     "image": {
       "url": "https://store-images.s-microsoft.com/image/apps.27638.69836087516172366.d802940c-fd8a-4174-8a68-e41a2475e1a1.f1f791fa-f0bf-4e6a-8e7d-98f86a97b5a1",
       "width": 720,
@@ -4128,7 +4138,7 @@
     },
     "listing": {
       "inSource": true,
-      "lastSeenInSource": "2026-12-21",
+      "lastSeenInSource": "2026-12-28",
       "meetsCriteria": true
     },
     "priceCheckedAt": "2026-12-21"
@@ -4164,13 +4174,13 @@
     "firstParty": false,
     "lists": {
       "topPaidRank": null,
-      "mostPlayedRank": 38,
+      "mostPlayedRank": null,
       "onDealsList": false
     },
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/rust-console-edition-x-s/9pjvj4wf031h",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-28",
     "image": {
       "url": "https://store-images.s-microsoft.com/image/apps.15971.14279102623462478.811a6ed1-1a33-43a8-a844-4c6205f09569.ef09919d-1281-4531-b9ae-2b087fc54a9f",
       "width": 1440,
@@ -4178,9 +4188,10 @@
       "source": "msstore"
     },
     "listing": {
-      "inSource": true,
+      "inSource": false,
       "lastSeenInSource": "2026-12-21",
-      "meetsCriteria": true
+      "meetsCriteria": true,
+      "note": "ไม่อยู่ในรายการของแหล่งข้อมูลแล้ว (ตรวจเมื่อ 2026-12-28, เห็นล่าสุด 2026-12-21) ยังอัปเดตข้อมูลได้ จึงคงหน้าเกมไว้"
     },
     "priceCheckedAt": "2026-12-21"
   },
@@ -4192,8 +4203,8 @@
     "developer": "Pawprint Studio",
     "releaseDate": "2026-09-16",
     "platforms": [
-      "Xbox Series X|S",
       "PC",
+      "Xbox Series X|S",
       "Handheld"
     ],
     "thai": {
@@ -4215,13 +4226,13 @@
     "firstParty": false,
     "lists": {
       "topPaidRank": null,
-      "mostPlayedRank": null,
+      "mostPlayedRank": 41,
       "onDealsList": false
     },
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/aniimo/9pk8phlcqdf6",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-28",
     "image": {
       "url": "https://store-images.s-microsoft.com/image/apps.20974.14271146495264987.a6aae5b4-332e-4c45-a94d-ee68e5bf2f03.850698e7-ed97-4da1-86a5-973a551c06c9",
       "width": 1440,
@@ -4229,10 +4240,9 @@
       "source": "msstore"
     },
     "listing": {
-      "inSource": false,
-      "lastSeenInSource": "2026-12-18",
-      "meetsCriteria": true,
-      "note": "ไม่อยู่ในรายการของแหล่งข้อมูลแล้ว (ตรวจเมื่อ 2026-12-21, เห็นล่าสุด 2026-12-18) ยังอัปเดตข้อมูลได้ จึงคงหน้าเกมไว้"
+      "inSource": true,
+      "lastSeenInSource": "2026-12-28",
+      "meetsCriteria": true
     },
     "priceCheckedAt": "2026-12-21"
   },
@@ -4273,7 +4283,7 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/enlisted/9nhkl695m9f2",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-28",
     "image": {
       "url": "https://store-images.s-microsoft.com/image/apps.18393.13628462776883363.92972fdd-d8d6-426e-94a0-00cd18eb498d.ae04340c-0442-43e4-a0d3-3dd561e0203a",
       "width": 1440,
@@ -4284,7 +4294,7 @@
       "inSource": false,
       "lastSeenInSource": null,
       "meetsCriteria": true,
-      "note": "ไม่อยู่ในรายการของแหล่งข้อมูลแล้ว (ตรวจเมื่อ 2026-12-21, เห็นล่าสุด ไม่ทราบ) ยังอัปเดตข้อมูลได้ จึงคงหน้าเกมไว้"
+      "note": "ไม่อยู่ในรายการของแหล่งข้อมูลแล้ว (ตรวจเมื่อ 2026-12-28, เห็นล่าสุด ไม่ทราบ) ยังอัปเดตข้อมูลได้ จึงคงหน้าเกมไว้"
     },
     "priceCheckedAt": "2026-12-21"
   },
@@ -4320,14 +4330,14 @@
     },
     "firstParty": false,
     "lists": {
-      "topPaidRank": 32,
+      "topPaidRank": 33,
       "mostPlayedRank": null,
       "onDealsList": false
     },
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/onimusha-way-of-the-sword/9pjmhtrc9wkb",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-28",
     "image": {
       "url": "https://store-images.s-microsoft.com/image/apps.47721.13631205803488136.949bebf7-db71-42b3-ad22-004e43af0613.d7aa1cad-9de0-44a4-9234-88e028baf62f",
       "width": 1440,
@@ -4336,7 +4346,7 @@
     },
     "listing": {
       "inSource": true,
-      "lastSeenInSource": "2026-12-21",
+      "lastSeenInSource": "2026-12-28",
       "meetsCriteria": true
     },
     "priceCheckedAt": "2026-12-21"
@@ -4380,7 +4390,7 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/silent-hill-f/9n5nfrqv2hqq",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-28",
     "image": {
       "url": "https://store-images.s-microsoft.com/image/apps.36887.14030507256335121.0bde14a7-81a3-4061-9434-658489d3a45b.fa39bcb9-0c09-4a40-a9d6-44b6573d2771",
       "width": 1440,
@@ -4391,7 +4401,7 @@
       "inSource": false,
       "lastSeenInSource": null,
       "meetsCriteria": true,
-      "note": "ไม่อยู่ในรายการของแหล่งข้อมูลแล้ว (ตรวจเมื่อ 2026-12-21, เห็นล่าสุด ไม่ทราบ) ยังอัปเดตข้อมูลได้ จึงคงหน้าเกมไว้"
+      "note": "ไม่อยู่ในรายการของแหล่งข้อมูลแล้ว (ตรวจเมื่อ 2026-12-28, เห็นล่าสุด ไม่ทราบ) ยังอัปเดตข้อมูลได้ จึงคงหน้าเกมไว้"
     },
     "priceCheckedAt": "2026-12-21"
   },
@@ -4426,14 +4436,14 @@
     },
     "firstParty": false,
     "lists": {
-      "topPaidRank": 44,
-      "mostPlayedRank": null,
+      "topPaidRank": null,
+      "mostPlayedRank": 49,
       "onDealsList": true
     },
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/dead-by-daylight/c0n22p73qz60",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-28",
     "image": {
       "url": "https://store-images.s-microsoft.com/image/apps.57090.64366672042187759.cbefda5a-be6e-404b-9026-557d1b27e814.975f8da6-86b1-44f6-b167-632b7e56b869",
       "width": 1440,
@@ -4442,7 +4452,7 @@
     },
     "listing": {
       "inSource": true,
-      "lastSeenInSource": "2026-12-21",
+      "lastSeenInSource": "2026-12-28",
       "meetsCriteria": true
     },
     "priceCheckedAt": "2026-12-21"
@@ -4483,7 +4493,7 @@
     "status": "ok",
     "note": null,
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/pool-blitz/9nx2fljq8qbn",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-28",
     "image": {
       "url": "https://store-images.s-microsoft.com/image/apps.45809.14438434831273183.b4669c50-53c5-4e93-b3e7-5c2db013a7ae.62090cc8-8327-4e1a-9b96-deea56fe96de",
       "width": 720,
@@ -4494,7 +4504,7 @@
       "inSource": false,
       "lastSeenInSource": "2026-12-18",
       "meetsCriteria": true,
-      "note": "ไม่อยู่ในรายการของแหล่งข้อมูลแล้ว (ตรวจเมื่อ 2026-12-21, เห็นล่าสุด 2026-12-18) ยังอัปเดตข้อมูลได้ จึงคงหน้าเกมไว้"
+      "note": "ไม่อยู่ในรายการของแหล่งข้อมูลแล้ว (ตรวจเมื่อ 2026-12-28, เห็นล่าสุด 2026-12-18) ยังอัปเดตข้อมูลได้ จึงคงหน้าเกมไว้"
     },
     "priceCheckedAt": "2026-12-21"
   },
@@ -4525,12 +4535,12 @@
     ],
     "rating": {
       "stars": 4.8,
-      "count": 6677
+      "count": 6679
     },
     "firstParty": false,
     "lists": {
       "topPaidRank": null,
-      "mostPlayedRank": 9,
+      "mostPlayedRank": 14,
       "onDealsList": false
     },
     "status": "ok",
@@ -4542,12 +4552,11 @@
       "source": "msstore"
     },
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/asphalt-legends/9nzqpt0mwtd0",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-28",
     "listing": {
-      "inSource": false,
-      "lastSeenInSource": "2026-12-21",
-      "meetsCriteria": true,
-      "note": "ไม่อยู่ในรายการของแหล่งข้อมูลและดึงข้อมูลไม่ได้ ตรวจเมื่อ 2026-12-21 (คงข้อมูลเดิมไว้)"
+      "inSource": true,
+      "lastSeenInSource": "2026-12-28",
+      "meetsCriteria": true
     },
     "priceCheckedAt": "2026-12-19"
   },
@@ -4587,7 +4596,7 @@
     "firstParty": false,
     "lists": {
       "topPaidRank": null,
-      "mostPlayedRank": 30,
+      "mostPlayedRank": null,
       "onDealsList": false
     },
     "status": "ok",
@@ -4599,11 +4608,12 @@
       "source": "msstore"
     },
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/the-outlast-trials/9nr13rf1v2wv",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-28",
     "listing": {
-      "inSource": true,
+      "inSource": false,
       "lastSeenInSource": "2026-12-21",
-      "meetsCriteria": true
+      "meetsCriteria": true,
+      "note": "ไม่อยู่ในรายการของแหล่งข้อมูลแล้ว (ตรวจเมื่อ 2026-12-28, เห็นล่าสุด 2026-12-21) ยังอัปเดตข้อมูลได้ จึงคงหน้าเกมไว้"
     },
     "priceCheckedAt": "2026-12-21"
   },
@@ -4649,12 +4659,12 @@
       "source": "msstore"
     },
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/resident-evil-village/9mw7mfv29cmf",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-28",
     "listing": {
       "inSource": false,
       "lastSeenInSource": "2026-12-18",
       "meetsCriteria": true,
-      "note": "ไม่อยู่ในรายการของแหล่งข้อมูลแล้ว (ตรวจเมื่อ 2026-12-21, เห็นล่าสุด 2026-12-18) ยังอัปเดตข้อมูลได้ จึงคงหน้าเกมไว้"
+      "note": "ไม่อยู่ในรายการของแหล่งข้อมูลแล้ว (ตรวจเมื่อ 2026-12-28, เห็นล่าสุด 2026-12-18) ยังอัปเดตข้อมูลได้ จึงคงหน้าเกมไว้"
     }
   },
   {
@@ -4688,7 +4698,7 @@
     },
     "firstParty": false,
     "lists": {
-      "topPaidRank": 14,
+      "topPaidRank": 12,
       "mostPlayedRank": null,
       "onDealsList": true
     },
@@ -4701,10 +4711,10 @@
       "source": "msstore"
     },
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/mortal-kombat-11-ultimate-injustice-2-leg-edition-bundle/9npkfn7m233t",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-28",
     "listing": {
       "inSource": true,
-      "lastSeenInSource": "2026-12-21",
+      "lastSeenInSource": "2026-12-28",
       "meetsCriteria": true
     }
   },
@@ -4739,7 +4749,7 @@
     },
     "firstParty": false,
     "lists": {
-      "topPaidRank": 21,
+      "topPaidRank": 22,
       "mostPlayedRank": null,
       "onDealsList": true
     },
@@ -4752,10 +4762,10 @@
       "source": "msstore"
     },
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/metro-saga-bundle/9plcpc32swlz",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-28",
     "listing": {
       "inSource": true,
-      "lastSeenInSource": "2026-12-21",
+      "lastSeenInSource": "2026-12-28",
       "meetsCriteria": true
     }
   },
@@ -4791,7 +4801,7 @@
     },
     "firstParty": false,
     "lists": {
-      "topPaidRank": 25,
+      "topPaidRank": 13,
       "mostPlayedRank": null,
       "onDealsList": true
     },
@@ -4804,10 +4814,10 @@
       "source": "msstore"
     },
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/tomb-raider-definitive-edition/bqxts0sx4w0n",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-28",
     "listing": {
       "inSource": true,
-      "lastSeenInSource": "2026-12-21",
+      "lastSeenInSource": "2026-12-28",
       "meetsCriteria": true
     }
   },
@@ -4845,7 +4855,7 @@
     },
     "firstParty": false,
     "lists": {
-      "topPaidRank": 36,
+      "topPaidRank": null,
       "mostPlayedRank": null,
       "onDealsList": true
     },
@@ -4858,11 +4868,12 @@
       "source": "msstore"
     },
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/warhammer-40-000-space-marine-2/9n9pczwhvp2l",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-28",
     "listing": {
-      "inSource": true,
+      "inSource": false,
       "lastSeenInSource": "2026-12-21",
-      "meetsCriteria": true
+      "meetsCriteria": true,
+      "note": "ไม่อยู่ในรายการของแหล่งข้อมูลแล้ว (ตรวจเมื่อ 2026-12-28, เห็นล่าสุด 2026-12-21) ยังอัปเดตข้อมูลได้ จึงคงหน้าเกมไว้"
     }
   },
   {
@@ -4886,10 +4897,10 @@
     },
     "price": {
       "kind": "paid",
-      "amount": 173.47,
-      "regular": 209,
-      "discountPercent": 17,
-      "saleEndsAt": "2026-12-21T09:59:59Z"
+      "amount": 209,
+      "regular": null,
+      "discountPercent": null,
+      "saleEndsAt": null
     },
     "gamePass": [],
     "rating": {
@@ -4898,9 +4909,9 @@
     },
     "firstParty": false,
     "lists": {
-      "topPaidRank": 37,
+      "topPaidRank": 30,
       "mostPlayedRank": null,
-      "onDealsList": true
+      "onDealsList": false
     },
     "status": "ok",
     "note": null,
@@ -4911,10 +4922,10 @@
       "source": "msstore"
     },
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/wand-order-tidy-up-the-magic-shop/9n60nv20b61d",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-28",
     "listing": {
       "inSource": true,
-      "lastSeenInSource": "2026-12-21",
+      "lastSeenInSource": "2026-12-28",
       "meetsCriteria": true
     }
   },
@@ -4950,7 +4961,7 @@
     },
     "firstParty": false,
     "lists": {
-      "topPaidRank": 43,
+      "topPaidRank": 46,
       "mostPlayedRank": null,
       "onDealsList": true
     },
@@ -4963,10 +4974,10 @@
       "source": "msstore"
     },
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/the-blood-of-dawnwalker/9mvwt39j9r2c",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-28",
     "listing": {
       "inSource": true,
-      "lastSeenInSource": "2026-12-21",
+      "lastSeenInSource": "2026-12-28",
       "meetsCriteria": true
     }
   },
@@ -5002,7 +5013,7 @@
     },
     "firstParty": false,
     "lists": {
-      "topPaidRank": 46,
+      "topPaidRank": 19,
       "mostPlayedRank": null,
       "onDealsList": true
     },
@@ -5015,10 +5026,10 @@
       "source": "msstore"
     },
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/shadow-of-the-tomb-raider-definitive-edition/bnqq3wvbnzcq",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-28",
     "listing": {
       "inSource": true,
-      "lastSeenInSource": "2026-12-21",
+      "lastSeenInSource": "2026-12-28",
       "meetsCriteria": true
     }
   },
@@ -5030,8 +5041,8 @@
     "developer": "NetherRealm Studios",
     "releaseDate": "2025-05-14",
     "platforms": [
-      "PC",
-      "Xbox Series X|S"
+      "Xbox Series X|S",
+      "PC"
     ],
     "thai": {
       "interface": null,
@@ -5053,7 +5064,7 @@
     },
     "firstParty": false,
     "lists": {
-      "topPaidRank": 48,
+      "topPaidRank": null,
       "mostPlayedRank": null,
       "onDealsList": true
     },
@@ -5066,11 +5077,12 @@
       "source": "msstore"
     },
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/mortal-kombat-1-definitive-edition/9nljkm3mdxqx",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-28",
     "listing": {
-      "inSource": true,
+      "inSource": false,
       "lastSeenInSource": "2026-12-21",
-      "meetsCriteria": true
+      "meetsCriteria": true,
+      "note": "ไม่อยู่ในรายการของแหล่งข้อมูลแล้ว (ตรวจเมื่อ 2026-12-28, เห็นล่าสุด 2026-12-21) ยังอัปเดตข้อมูลได้ จึงคงหน้าเกมไว้"
     }
   },
   {
@@ -5081,9 +5093,9 @@
     "developer": "SQUARE ENIX CO., LTD.",
     "releaseDate": "2026-01-21",
     "platforms": [
+      "PC",
       "Xbox One",
-      "Xbox Series X|S",
-      "PC"
+      "Xbox Series X|S"
     ],
     "thai": {
       "interface": false,
@@ -5105,9 +5117,9 @@
     },
     "firstParty": false,
     "lists": {
-      "topPaidRank": 49,
+      "topPaidRank": null,
       "mostPlayedRank": null,
-      "onDealsList": true
+      "onDealsList": false
     },
     "status": "ok",
     "note": null,
@@ -5118,11 +5130,12 @@
       "source": "msstore"
     },
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/final-fantasy-vii-remake-intergrade-digital-deluxe-edition/9nqndd3h7n6z",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-28",
     "listing": {
-      "inSource": true,
+      "inSource": false,
       "lastSeenInSource": "2026-12-21",
-      "meetsCriteria": true
+      "meetsCriteria": true,
+      "note": "ไม่อยู่ในรายการของแหล่งข้อมูลแล้ว (ตรวจเมื่อ 2026-12-28, เห็นล่าสุด 2026-12-21) ยังอัปเดตข้อมูลได้ จึงคงหน้าเกมไว้"
     }
   },
   {
@@ -5133,9 +5146,9 @@
     "developer": "Monolith Productions",
     "releaseDate": "2018-08-27",
     "platforms": [
+      "PC",
       "Xbox One",
-      "Xbox Series X|S",
-      "PC"
+      "Xbox Series X|S"
     ],
     "thai": {
       "interface": false,
@@ -5157,7 +5170,7 @@
     },
     "firstParty": false,
     "lists": {
-      "topPaidRank": 29,
+      "topPaidRank": 17,
       "mostPlayedRank": null,
       "onDealsList": false
     },
@@ -5170,10 +5183,10 @@
       "source": "msstore"
     },
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/middle-earth-shadow-of-war-definitive-edition/9nrmqnr8h423",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-28",
     "listing": {
       "inSource": true,
-      "lastSeenInSource": "2026-12-21",
+      "lastSeenInSource": "2026-12-28",
       "meetsCriteria": true
     }
   },
@@ -5222,10 +5235,10 @@
       "source": "msstore"
     },
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/mortal-kombat-11-ultimate/9pg26dbx43l1",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-28",
     "listing": {
       "inSource": true,
-      "lastSeenInSource": "2026-12-21",
+      "lastSeenInSource": "2026-12-28",
       "meetsCriteria": true
     }
   },
@@ -5261,7 +5274,7 @@
     "firstParty": true,
     "lists": {
       "topPaidRank": null,
-      "mostPlayedRank": 39,
+      "mostPlayedRank": null,
       "onDealsList": false
     },
     "status": "ok",
@@ -5273,11 +5286,12 @@
       "source": "msstore"
     },
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/halo-infinite/9pp5g1f0c2b6",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-28",
     "listing": {
-      "inSource": true,
+      "inSource": false,
       "lastSeenInSource": "2026-12-21",
-      "meetsCriteria": true
+      "meetsCriteria": true,
+      "note": "ไม่อยู่ในรายการของแหล่งข้อมูลแล้ว (ตรวจเมื่อ 2026-12-28, เห็นล่าสุด 2026-12-21) ยังอัปเดตข้อมูลได้ จึงคงหน้าเกมไว้"
     }
   },
   {
@@ -5312,7 +5326,7 @@
     },
     "firstParty": false,
     "lists": {
-      "topPaidRank": 41,
+      "topPaidRank": null,
       "mostPlayedRank": null,
       "onDealsList": false
     },
@@ -5325,11 +5339,12 @@
       "source": "msstore"
     },
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/i-am-jesus-christ/9pkj0wf7pthh",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-28",
     "listing": {
-      "inSource": true,
+      "inSource": false,
       "lastSeenInSource": "2026-12-21",
-      "meetsCriteria": true
+      "meetsCriteria": true,
+      "note": "ไม่อยู่ในรายการของแหล่งข้อมูลแล้ว (ตรวจเมื่อ 2026-12-28, เห็นล่าสุด 2026-12-21) ยังอัปเดตข้อมูลได้ จึงคงหน้าเกมไว้"
     }
   },
   {
@@ -5362,7 +5377,7 @@
     "firstParty": false,
     "lists": {
       "topPaidRank": null,
-      "mostPlayedRank": 41,
+      "mostPlayedRank": null,
       "onDealsList": false
     },
     "status": "ok",
@@ -5374,11 +5389,12 @@
       "source": "msstore"
     },
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/disney-speedstorm/9pmr3t9nsf8w",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-28",
     "listing": {
-      "inSource": true,
+      "inSource": false,
       "lastSeenInSource": "2026-12-21",
-      "meetsCriteria": true
+      "meetsCriteria": true,
+      "note": "ไม่อยู่ในรายการของแหล่งข้อมูลแล้ว (ตรวจเมื่อ 2026-12-28, เห็นล่าสุด 2026-12-21) ยังอัปเดตข้อมูลได้ จึงคงหน้าเกมไว้"
     }
   },
   {
@@ -5417,7 +5433,7 @@
     "firstParty": true,
     "lists": {
       "topPaidRank": null,
-      "mostPlayedRank": 42,
+      "mostPlayedRank": 31,
       "onDealsList": false
     },
     "status": "ok",
@@ -5429,10 +5445,952 @@
       "source": "msstore"
     },
     "sourceUrl": "https://www.xbox.com/th-TH/games/store/gears-5/c2kdnlt2h7dm",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-28",
     "listing": {
       "inSource": true,
-      "lastSeenInSource": "2026-12-21",
+      "lastSeenInSource": "2026-12-28",
+      "meetsCriteria": true
+    }
+  },
+  {
+    "slug": "007-first-light-standard-edition",
+    "productId": "9NPF9F0DCVKS",
+    "title": "007 First Light - Standard Edition",
+    "publisher": "IO Interactive A/S",
+    "developer": "IO Interactive A/S",
+    "releaseDate": "2026-05-27",
+    "platforms": [
+      "PC",
+      "Xbox Series X|S"
+    ],
+    "thai": {
+      "interface": false,
+      "audio": false,
+      "subtitles": false,
+      "languagesRaw": "เยอรมัน, อังกฤษ (สหราชอาณาจักร), สเปน (สเปน), สเปน (เม็กซิโก), ฝรั่งเศส, อิตาลี, ญี่ปุ่น, เกาหลี, โปแลนด์, โปรตุเกส (บราซิล), รัสเซีย, จีน (ประยุกต์), จีน (ดั้งเดิม), ตุรกี"
+    },
+    "price": {
+      "kind": "paid",
+      "amount": 1229.5,
+      "regular": 2459,
+      "discountPercent": 50,
+      "saleEndsAt": "2027-01-07T09:59:59Z"
+    },
+    "gamePass": [],
+    "rating": {
+      "stars": null,
+      "count": null
+    },
+    "firstParty": false,
+    "lists": {
+      "topPaidRank": 7,
+      "mostPlayedRank": null,
+      "onDealsList": true
+    },
+    "status": "ok",
+    "note": null,
+    "image": {
+      "url": "https://store-images.s-microsoft.com/image/apps.191.13724632036791617.98bbb209-3cdb-4446-9f5d-bb609297f684.261425da-fd03-444f-906e-80930ca39bfb",
+      "width": 1440,
+      "height": 2160,
+      "source": "msstore"
+    },
+    "sourceUrl": "https://www.xbox.com/th-TH/games/store/007-first-light-standard-edition/9npf9f0dcvks",
+    "checkedAt": "2026-12-28",
+    "listing": {
+      "inSource": true,
+      "lastSeenInSource": "2026-12-28",
+      "meetsCriteria": true
+    }
+  },
+  {
+    "slug": "the-lord-of-the-rings-war-in-the-north-legacy-edition",
+    "productId": "9NW5319WVF3H",
+    "title": "The Lord of the Rings: War in the North™ - Legacy Edition",
+    "publisher": "Aspyr Media, Inc.",
+    "developer": "Aspyr Media, Inc.",
+    "releaseDate": "2026-08-11",
+    "platforms": [
+      "Xbox Series X|S"
+    ],
+    "thai": {
+      "interface": false,
+      "audio": false,
+      "subtitles": false,
+      "languagesRaw": "เยอรมัน, อังกฤษ (สหรัฐอเมริกา), สเปน (สเปน), ฝรั่งเศส, โปรตุเกส (บราซิล), รัสเซีย, จีน (ประยุกต์)"
+    },
+    "price": {
+      "kind": "paid",
+      "amount": 349.5,
+      "regular": 699,
+      "discountPercent": 50,
+      "saleEndsAt": "2027-01-07T09:59:59Z"
+    },
+    "gamePass": [],
+    "rating": {
+      "stars": null,
+      "count": null
+    },
+    "firstParty": false,
+    "lists": {
+      "topPaidRank": 15,
+      "mostPlayedRank": null,
+      "onDealsList": true
+    },
+    "status": "ok",
+    "note": null,
+    "image": {
+      "url": "https://store-images.s-microsoft.com/image/apps.20076.14456347487415802.98351e07-f50e-4449-85ea-f85c85995df8.738285d0-d6ef-418d-91b8-a0acc1e04703",
+      "width": 1440,
+      "height": 2160,
+      "source": "msstore"
+    },
+    "sourceUrl": "https://www.xbox.com/th-TH/games/store/the-lord-of-the-rings-war-in-the-north-legacy-edition/9nw5319wvf3h",
+    "checkedAt": "2026-12-28",
+    "listing": {
+      "inSource": true,
+      "lastSeenInSource": "2026-12-28",
+      "meetsCriteria": true
+    }
+  },
+  {
+    "slug": "thehunter-call-of-the-wild",
+    "productId": "BXBJQ1932138",
+    "title": "theHunter: Call of the Wild™",
+    "publisher": "Avalanche Studios",
+    "developer": "Expansive Worlds",
+    "releaseDate": "2024-09-24",
+    "platforms": [
+      "Xbox One",
+      "Xbox Series X|S"
+    ],
+    "thai": {
+      "interface": false,
+      "audio": false,
+      "subtitles": false,
+      "languagesRaw": "เยอรมัน, อังกฤษ (สหรัฐอเมริกา), อังกฤษ (สหราชอาณาจักร), สเปน (สเปน), ฝรั่งเศส, โปแลนด์, โปรตุเกส (บราซิล), รัสเซีย"
+    },
+    "price": {
+      "kind": "paid",
+      "amount": 158.85,
+      "regular": 1059,
+      "discountPercent": 85,
+      "saleEndsAt": "2027-01-07T09:59:59Z"
+    },
+    "gamePass": [],
+    "rating": {
+      "stars": null,
+      "count": null
+    },
+    "firstParty": false,
+    "lists": {
+      "topPaidRank": 18,
+      "mostPlayedRank": null,
+      "onDealsList": true
+    },
+    "status": "ok",
+    "note": null,
+    "image": {
+      "url": "https://store-images.s-microsoft.com/image/apps.31673.63553167684393025.1b31f51e-c4c6-49b1-bf61-a2e65ea14c73.150d2a5d-49a6-4724-8e53-cb908f866746",
+      "width": 720,
+      "height": 1080,
+      "source": "msstore"
+    },
+    "sourceUrl": "https://www.xbox.com/th-TH/games/store/thehunter-call-of-the-wild/bxbjq1932138",
+    "checkedAt": "2026-12-28",
+    "listing": {
+      "inSource": true,
+      "lastSeenInSource": "2026-12-28",
+      "meetsCriteria": true
+    }
+  },
+  {
+    "slug": "fallout-4",
+    "productId": "C3KLDKZBHNCZ",
+    "title": "Fallout 4",
+    "publisher": "Bethesda Softworks",
+    "developer": "Bethesda Game Studios",
+    "releaseDate": "2015-11-10",
+    "platforms": [
+      "Xbox One",
+      "Xbox Series X|S",
+      "PC",
+      "Handheld"
+    ],
+    "thai": {
+      "interface": false,
+      "audio": false,
+      "subtitles": false,
+      "languagesRaw": "เยอรมัน, อังกฤษ (สหรัฐอเมริกา), สเปน (สเปน), สเปน (เม็กซิโก), ฝรั่งเศส, อิตาลี, ญี่ปุ่น, โปแลนด์, โปรตุเกส (บราซิล), รัสเซีย, จีน (ดั้งเดิม)"
+    },
+    "price": {
+      "kind": "paid",
+      "amount": 659,
+      "regular": null,
+      "discountPercent": null,
+      "saleEndsAt": null
+    },
+    "gamePass": [
+      "PC Game Pass"
+    ],
+    "rating": {
+      "stars": 5,
+      "count": 1
+    },
+    "firstParty": false,
+    "lists": {
+      "topPaidRank": null,
+      "mostPlayedRank": 20,
+      "onDealsList": false
+    },
+    "status": "ok",
+    "note": null,
+    "image": {
+      "url": "https://store-images.s-microsoft.com/image/apps.50286.66091604408099736.4cc75ea1-c6a0-40ec-b7f9-7fdb8da581b2.124090f5-4333-4929-af8b-62b4331439d4",
+      "width": 720,
+      "height": 1080,
+      "source": "msstore"
+    },
+    "sourceUrl": "https://www.xbox.com/th-TH/games/store/fallout-4/c3kldkzbhncz",
+    "checkedAt": "2026-12-28",
+    "listing": {
+      "inSource": true,
+      "lastSeenInSource": "2026-12-28",
+      "meetsCriteria": true
+    }
+  },
+  {
+    "slug": "choo-choo-charles",
+    "productId": "9P17KJLSCR59",
+    "title": "Choo-Choo Charles",
+    "publisher": "Two Star Games",
+    "developer": "Two Star Games",
+    "releaseDate": "2023-12-21",
+    "platforms": [
+      "Xbox One",
+      "Xbox Series X|S",
+      "PC",
+      "Handheld"
+    ],
+    "thai": {
+      "interface": true,
+      "audio": false,
+      "subtitles": true,
+      "languagesRaw": "เช็ก, เดนมาร์ก, ดัตช์, เยอรมัน, อังกฤษ (สหรัฐอเมริกา), สเปน (สเปน), สเปน (เม็กซิโก), ฝรั่งเศส, ฮังการี, อิตาลี, ญี่ปุ่น, เกาหลี, โปแลนด์, โปรตุเกส (โปรตุเกส), โปรตุเกส (บราซิล), รัสเซีย, จีน (ประยุกต์), สวีเดน, ไทย, จีน (ดั้งเดิม), ตุรกี, เวียดนาม "
+    },
+    "price": {
+      "kind": "paid",
+      "amount": 69.9,
+      "regular": 699,
+      "discountPercent": 90,
+      "saleEndsAt": "2027-01-07T09:59:59Z"
+    },
+    "gamePass": [],
+    "rating": {
+      "stars": null,
+      "count": null
+    },
+    "firstParty": false,
+    "lists": {
+      "topPaidRank": 28,
+      "mostPlayedRank": null,
+      "onDealsList": true
+    },
+    "status": "ok",
+    "note": null,
+    "image": {
+      "url": "https://store-images.s-microsoft.com/image/apps.4025.14516378790724612.f256042b-eb37-4c1e-a7d4-7301394c0eca.0fb12b13-4d58-454b-a6b4-5d107d03734e",
+      "width": 720,
+      "height": 1080,
+      "source": "msstore"
+    },
+    "sourceUrl": "https://www.xbox.com/th-TH/games/store/choo-choo-charles/9p17kjlscr59",
+    "checkedAt": "2026-12-28",
+    "listing": {
+      "inSource": true,
+      "lastSeenInSource": "2026-12-28",
+      "meetsCriteria": true
+    }
+  },
+  {
+    "slug": "slime-rancher",
+    "productId": "C2NC88M7NWZ1",
+    "title": "Slime Rancher",
+    "publisher": "Monomi Park",
+    "developer": "Monomi Park",
+    "releaseDate": "2017-08-01",
+    "platforms": [
+      "PC",
+      "Xbox One",
+      "Xbox Series X|S"
+    ],
+    "thai": {
+      "interface": false,
+      "audio": false,
+      "subtitles": false,
+      "languagesRaw": "เยอรมัน, อังกฤษ (สหรัฐอเมริกา), อังกฤษ (สหราชอาณาจักร), สเปน (สเปน), ฝรั่งเศส, จีน (ประยุกต์)"
+    },
+    "price": {
+      "kind": "paid",
+      "amount": 84.75,
+      "regular": 339,
+      "discountPercent": 75,
+      "saleEndsAt": "2027-01-07T09:59:59Z"
+    },
+    "gamePass": [],
+    "rating": {
+      "stars": 5,
+      "count": 1
+    },
+    "firstParty": false,
+    "lists": {
+      "topPaidRank": 32,
+      "mostPlayedRank": null,
+      "onDealsList": true
+    },
+    "status": "ok",
+    "note": null,
+    "image": {
+      "url": "https://store-images.s-microsoft.com/image/apps.43883.65571960709588388.6e3322f5-d49a-48f6-ac1e-c5450bd5b3e2.81633a6f-d4ac-4e01-9f1b-ed97cfab5d07",
+      "width": 720,
+      "height": 1080,
+      "source": "msstore"
+    },
+    "sourceUrl": "https://www.xbox.com/th-TH/games/store/slime-rancher/c2nc88m7nwz1",
+    "checkedAt": "2026-12-28",
+    "listing": {
+      "inSource": true,
+      "lastSeenInSource": "2026-12-28",
+      "meetsCriteria": true
+    }
+  },
+  {
+    "slug": "human-fall-flat",
+    "productId": "BSMZH25V6V46",
+    "title": "Human Fall Flat",
+    "publisher": "Curve Games",
+    "developer": "No Brakes Games",
+    "releaseDate": "2017-05-12",
+    "platforms": [
+      "Xbox One",
+      "Xbox Series X|S",
+      "PC",
+      "Handheld"
+    ],
+    "thai": {
+      "interface": false,
+      "audio": false,
+      "subtitles": false,
+      "languagesRaw": "เยอรมัน, อังกฤษ (สหรัฐอเมริกา), สเปน (สเปน), ฝรั่งเศส, ญี่ปุ่น, เกาหลี, รัสเซีย, จีน (ประยุกต์)"
+    },
+    "price": {
+      "kind": "paid",
+      "amount": 134.7,
+      "regular": 449,
+      "discountPercent": 70,
+      "saleEndsAt": "2027-01-07T09:59:59Z"
+    },
+    "gamePass": [
+      "PC Game Pass"
+    ],
+    "rating": {
+      "stars": 3.5,
+      "count": 6
+    },
+    "firstParty": false,
+    "lists": {
+      "topPaidRank": null,
+      "mostPlayedRank": 30,
+      "onDealsList": false
+    },
+    "status": "ok",
+    "note": null,
+    "image": {
+      "url": "https://store-images.s-microsoft.com/image/apps.23779.69811231537758929.8bcd473b-e74d-4560-b091-8192d8c83976.c169b125-5226-4258-b048-aa35f27e4f37",
+      "width": 1440,
+      "height": 2160,
+      "source": "msstore"
+    },
+    "sourceUrl": "https://www.xbox.com/th-TH/games/store/human-fall-flat/bsmzh25v6v46",
+    "checkedAt": "2026-12-28",
+    "listing": {
+      "inSource": true,
+      "lastSeenInSource": "2026-12-28",
+      "meetsCriteria": true
+    }
+  },
+  {
+    "slug": "gears-of-war-4",
+    "productId": "9NBLGGH4PBBM",
+    "title": "Gears of War 4",
+    "publisher": "Microsoft Studios",
+    "developer": "The Coalition",
+    "releaseDate": "2016-10-10",
+    "platforms": [
+      "PC",
+      "Xbox One",
+      "Xbox Series X|S"
+    ],
+    "thai": {
+      "interface": false,
+      "audio": false,
+      "subtitles": false,
+      "languagesRaw": "เยอรมัน, อังกฤษ (สหรัฐอเมริกา), สเปน (สเปน), สเปน (เม็กซิโก), ฝรั่งเศส, อิตาลี, ญี่ปุ่น, เกาหลี, โปแลนด์, โปรตุเกส (บราซิล), รัสเซีย, จีน (ประยุกต์), จีน (ดั้งเดิม)"
+    },
+    "price": {
+      "kind": "paid",
+      "amount": 174.75,
+      "regular": 699,
+      "discountPercent": 75,
+      "saleEndsAt": "2027-01-07T09:59:59Z"
+    },
+    "gamePass": [
+      "PC Game Pass"
+    ],
+    "rating": {
+      "stars": 4.5,
+      "count": 307
+    },
+    "firstParty": true,
+    "lists": {
+      "topPaidRank": 39,
+      "mostPlayedRank": null,
+      "onDealsList": true
+    },
+    "status": "ok",
+    "note": null,
+    "image": {
+      "url": "https://store-images.s-microsoft.com/image/apps.11650.13510798887356280.235dc311-b50e-403c-af16-ceffcc2c2399.99b85445-285f-4bc9-a0ec-53e5c36b1ae3",
+      "width": 720,
+      "height": 1080,
+      "source": "msstore"
+    },
+    "sourceUrl": "https://www.xbox.com/th-TH/games/store/gears-of-war-4/9nblggh4pbbm",
+    "checkedAt": "2026-12-28",
+    "listing": {
+      "inSource": true,
+      "lastSeenInSource": "2026-12-28",
+      "meetsCriteria": true
+    }
+  },
+  {
+    "slug": "stray-xbox",
+    "productId": "9NMPDQ2NRX34",
+    "title": "Stray",
+    "publisher": "Annapurna Interactive",
+    "developer": "BlueTwelve Studio",
+    "releaseDate": "2023-08-10",
+    "platforms": [
+      "PC",
+      "Xbox One",
+      "Xbox Series X|S",
+      "Handheld"
+    ],
+    "thai": {
+      "interface": null,
+      "audio": null,
+      "subtitles": null,
+      "languagesRaw": null
+    },
+    "price": {
+      "kind": "paid",
+      "amount": 529.5,
+      "regular": 1059,
+      "discountPercent": 50,
+      "saleEndsAt": "2027-01-07T09:59:59Z"
+    },
+    "gamePass": [],
+    "rating": {
+      "stars": 5,
+      "count": 1
+    },
+    "firstParty": false,
+    "lists": {
+      "topPaidRank": 41,
+      "mostPlayedRank": null,
+      "onDealsList": true
+    },
+    "status": "ok",
+    "note": null,
+    "image": {
+      "url": "https://store-images.s-microsoft.com/image/apps.15876.13754210357812593.c3c8aa7a-e063-438f-8dc1-02c5d4abfd95.13c1afe0-c06d-46d6-bfdc-6009527cbaff",
+      "width": 1440,
+      "height": 2160,
+      "source": "msstore"
+    },
+    "sourceUrl": "https://www.xbox.com/th-TH/games/store/stray/9nmpdq2nrx34",
+    "checkedAt": "2026-12-28",
+    "listing": {
+      "inSource": true,
+      "lastSeenInSource": "2026-12-28",
+      "meetsCriteria": true
+    }
+  },
+  {
+    "slug": "dayz",
+    "productId": "BSR9NLHVF1KL",
+    "title": "DayZ",
+    "publisher": "Bohemia Interactive a.s.",
+    "developer": "Bohemia Interactive a.s.",
+    "releaseDate": "2019-03-27",
+    "platforms": [
+      "PC",
+      "Xbox One",
+      "Xbox Series X|S",
+      "Handheld"
+    ],
+    "thai": {
+      "interface": false,
+      "audio": false,
+      "subtitles": false,
+      "languagesRaw": "เช็ก, เยอรมัน, อังกฤษ (สหรัฐอเมริกา), สเปน (สเปน), ฝรั่งเศส, อิตาลี, ญี่ปุ่น, โปแลนด์, โปรตุเกส (บราซิล), รัสเซีย, จีน (ประยุกต์), จีน (ดั้งเดิม)"
+    },
+    "price": {
+      "kind": "paid",
+      "amount": 863.55,
+      "regular": 1919,
+      "discountPercent": 55,
+      "saleEndsAt": "2027-01-07T09:59:59Z"
+    },
+    "gamePass": [
+      "PC Game Pass"
+    ],
+    "rating": {
+      "stars": 5,
+      "count": 1
+    },
+    "firstParty": false,
+    "lists": {
+      "topPaidRank": null,
+      "mostPlayedRank": 33,
+      "onDealsList": false
+    },
+    "status": "ok",
+    "note": null,
+    "image": {
+      "url": "https://store-images.s-microsoft.com/image/apps.23097.69886306496288395.9ec42146-6037-4440-b5c7-3a44e5213cc3.0e09163e-a6c4-40f6-9fe1-24a6b4685c64",
+      "width": 1440,
+      "height": 2160,
+      "source": "msstore"
+    },
+    "sourceUrl": "https://www.xbox.com/th-TH/games/store/dayz/bsr9nlhvf1kl",
+    "checkedAt": "2026-12-28",
+    "listing": {
+      "inSource": true,
+      "lastSeenInSource": "2026-12-28",
+      "meetsCriteria": true
+    }
+  },
+  {
+    "slug": "stick-fight-the-game",
+    "productId": "C135285K8B33",
+    "title": "Stick Fight: The Game",
+    "publisher": "Landfall",
+    "developer": "Landfall West",
+    "releaseDate": "2021-12-03",
+    "platforms": [
+      "Xbox One",
+      "Xbox Series X|S"
+    ],
+    "thai": {
+      "interface": false,
+      "audio": false,
+      "subtitles": false,
+      "languagesRaw": "อังกฤษ (สหรัฐอเมริกา), อังกฤษ (สหราชอาณาจักร)"
+    },
+    "price": {
+      "kind": "paid",
+      "amount": 105.6,
+      "regular": 264,
+      "discountPercent": 60,
+      "saleEndsAt": "2027-01-07T09:59:59Z"
+    },
+    "gamePass": [],
+    "rating": {
+      "stars": null,
+      "count": null
+    },
+    "firstParty": false,
+    "lists": {
+      "topPaidRank": 43,
+      "mostPlayedRank": null,
+      "onDealsList": true
+    },
+    "status": "ok",
+    "note": null,
+    "image": {
+      "url": "https://store-images.s-microsoft.com/image/apps.26109.65168763453942994.59189b32-08e8-4571-bf29-57c880d52d11.b2ab7d45-dc97-4459-97d8-74e150cf1d3b",
+      "width": 1440,
+      "height": 2160,
+      "source": "msstore"
+    },
+    "sourceUrl": "https://www.xbox.com/th-TH/games/store/stick-fight-the-game/c135285k8b33",
+    "checkedAt": "2026-12-28",
+    "listing": {
+      "inSource": true,
+      "lastSeenInSource": "2026-12-28",
+      "meetsCriteria": true
+    }
+  },
+  {
+    "slug": "control-resonant-xbox",
+    "productId": "9P092299FSGW",
+    "title": "CONTROL Resonant",
+    "publisher": "Remedy Entertainment",
+    "developer": "Remedy Entertainment",
+    "releaseDate": "2026-09-24",
+    "platforms": [
+      "Xbox Series X|S",
+      "PC",
+      "Handheld"
+    ],
+    "thai": {
+      "interface": false,
+      "audio": false,
+      "subtitles": false,
+      "languagesRaw": "เยอรมัน, อังกฤษ (สหรัฐอเมริกา), สเปน (สเปน), สเปน (เม็กซิโก), ฝรั่งเศส, อิตาลี, ญี่ปุ่น, เกาหลี, โปแลนด์, โปรตุเกส (บราซิล), รัสเซีย, จีน (ประยุกต์), จีน (ดั้งเดิม), ตุรกี"
+    },
+    "price": {
+      "kind": "paid",
+      "amount": 1343.2,
+      "regular": 1679,
+      "discountPercent": 20,
+      "saleEndsAt": "2027-01-07T09:59:59Z"
+    },
+    "gamePass": [],
+    "rating": {
+      "stars": null,
+      "count": null
+    },
+    "firstParty": false,
+    "lists": {
+      "topPaidRank": 44,
+      "mostPlayedRank": null,
+      "onDealsList": true
+    },
+    "status": "ok",
+    "note": null,
+    "image": {
+      "url": "https://store-images.s-microsoft.com/image/apps.15204.13620263320704218.3e4e3672-2523-40bc-888a-b7dcef4d41e4.349d08b2-7dad-415c-81f3-d78c48abea12",
+      "width": 1440,
+      "height": 2160,
+      "source": "msstore"
+    },
+    "sourceUrl": "https://www.xbox.com/th-TH/games/store/control-resonant/9p092299fsgw",
+    "checkedAt": "2026-12-28",
+    "listing": {
+      "inSource": true,
+      "lastSeenInSource": "2026-12-28",
+      "meetsCriteria": true
+    }
+  },
+  {
+    "slug": "alan-wake-remastered",
+    "productId": "9NKB1B50PZLZ",
+    "title": "Alan Wake Remastered",
+    "publisher": "Epic Games",
+    "developer": "Remedy Entertainment",
+    "releaseDate": "2021-10-04",
+    "platforms": [
+      "Xbox One",
+      "Xbox Series X|S"
+    ],
+    "thai": {
+      "interface": null,
+      "audio": null,
+      "subtitles": null,
+      "languagesRaw": null
+    },
+    "price": {
+      "kind": "paid",
+      "amount": 116.85,
+      "regular": 779,
+      "discountPercent": 85,
+      "saleEndsAt": "2027-01-07T09:59:59Z"
+    },
+    "gamePass": [],
+    "rating": {
+      "stars": null,
+      "count": null
+    },
+    "firstParty": false,
+    "lists": {
+      "topPaidRank": 45,
+      "mostPlayedRank": null,
+      "onDealsList": true
+    },
+    "status": "ok",
+    "note": null,
+    "image": {
+      "url": "https://store-images.s-microsoft.com/image/apps.60313.13664496976908034.5ac85762-1269-4eaf-89c5-a7846817f32b.35e707ac-2e17-438d-859d-929bff7ff711",
+      "width": 1440,
+      "height": 2160,
+      "source": "msstore"
+    },
+    "sourceUrl": "https://www.xbox.com/th-TH/games/store/alan-wake-remastered/9nkb1b50pzlz",
+    "checkedAt": "2026-12-28",
+    "listing": {
+      "inSource": true,
+      "lastSeenInSource": "2026-12-28",
+      "meetsCriteria": true
+    }
+  },
+  {
+    "slug": "wobbly-life",
+    "productId": "9NS86BQ33SPX",
+    "title": "Wobbly Life",
+    "publisher": "RubberBandGames",
+    "developer": "RubberBandGames",
+    "releaseDate": "2021-07-16",
+    "platforms": [
+      "PC",
+      "Xbox One",
+      "Xbox Series X|S",
+      "Handheld"
+    ],
+    "thai": {
+      "interface": false,
+      "audio": false,
+      "subtitles": false,
+      "languagesRaw": "เยอรมัน, อังกฤษ (สหรัฐอเมริกา), อังกฤษ (สหราชอาณาจักร), สเปน (สเปน), ฝรั่งเศส, ญี่ปุ่น, เกาหลี, โปแลนด์, โปรตุเกส (โปรตุเกส), โปรตุเกส (บราซิล), รัสเซีย, จีน (ประยุกต์), จีน (ดั้งเดิม)"
+    },
+    "price": {
+      "kind": "paid",
+      "amount": 527.4,
+      "regular": 879,
+      "discountPercent": 40,
+      "saleEndsAt": "2027-01-07T09:59:59Z"
+    },
+    "gamePass": [
+      "PC Game Pass"
+    ],
+    "rating": {
+      "stars": 5,
+      "count": 1
+    },
+    "firstParty": false,
+    "lists": {
+      "topPaidRank": null,
+      "mostPlayedRank": 38,
+      "onDealsList": false
+    },
+    "status": "ok",
+    "note": null,
+    "image": {
+      "url": "https://store-images.s-microsoft.com/image/apps.4650.14372274785244461.706c2fec-9d0d-41b1-843a-98970af758ca.88651a20-dfdb-4372-bf50-18485feb8c30",
+      "width": 720,
+      "height": 1080,
+      "source": "msstore"
+    },
+    "sourceUrl": "https://www.xbox.com/th-TH/games/store/wobbly-life/9ns86bq33spx",
+    "checkedAt": "2026-12-28",
+    "listing": {
+      "inSource": true,
+      "lastSeenInSource": "2026-12-28",
+      "meetsCriteria": true
+    }
+  },
+  {
+    "slug": "control-ultimate-edition",
+    "productId": "9P2WJCRJBMRM",
+    "title": "Control Ultimate Edition",
+    "publisher": "505 Games",
+    "developer": "Remedy Entertainment Plc.",
+    "releaseDate": "2020-09-10",
+    "platforms": [
+      "Xbox One",
+      "Xbox Series X|S"
+    ],
+    "thai": {
+      "interface": null,
+      "audio": null,
+      "subtitles": null,
+      "languagesRaw": null
+    },
+    "price": {
+      "kind": "paid",
+      "amount": 119,
+      "regular": 1190,
+      "discountPercent": 90,
+      "saleEndsAt": "2027-01-07T09:59:59Z"
+    },
+    "gamePass": [],
+    "rating": {
+      "stars": null,
+      "count": null
+    },
+    "firstParty": false,
+    "lists": {
+      "topPaidRank": 47,
+      "mostPlayedRank": null,
+      "onDealsList": true
+    },
+    "status": "ok",
+    "note": null,
+    "image": {
+      "url": "https://store-images.s-microsoft.com/image/apps.3830.14595226950892239.a8daf266-2756-4f3f-9606-6b7b7cef7920.4911518a-4a55-43bb-b9ba-972ae1946dd5",
+      "width": 720,
+      "height": 1080,
+      "source": "msstore"
+    },
+    "sourceUrl": "https://www.xbox.com/th-TH/games/store/control-ultimate-edition/9p2wjcrjbmrm",
+    "checkedAt": "2026-12-28",
+    "listing": {
+      "inSource": true,
+      "lastSeenInSource": "2026-12-28",
+      "meetsCriteria": true
+    }
+  },
+  {
+    "slug": "clive-barkers-hellraiser-revival",
+    "productId": "9NSWRGZBQ2MC",
+    "title": "Clive Barker's Hellraiser: Revival",
+    "publisher": "Saber Interactive Inc.",
+    "developer": "Saber Interactive Inc.",
+    "releaseDate": "2026-10-08",
+    "platforms": [
+      "PC",
+      "Xbox Series X|S",
+      "Handheld"
+    ],
+    "thai": {
+      "interface": false,
+      "audio": false,
+      "subtitles": false,
+      "languagesRaw": "เยอรมัน, อังกฤษ (สหรัฐอเมริกา), สเปน (สเปน), ฝรั่งเศส, อิตาลี, โปรตุเกส (บราซิล), รัสเซีย, จีน (ประยุกต์)"
+    },
+    "price": {
+      "kind": "paid",
+      "amount": 1049.25,
+      "regular": 1399,
+      "discountPercent": 25,
+      "saleEndsAt": "2027-01-07T09:59:59Z"
+    },
+    "gamePass": [],
+    "rating": {
+      "stars": null,
+      "count": null
+    },
+    "firstParty": false,
+    "lists": {
+      "topPaidRank": 50,
+      "mostPlayedRank": null,
+      "onDealsList": true
+    },
+    "status": "ok",
+    "note": null,
+    "image": {
+      "url": "https://store-images.s-microsoft.com/image/apps.962.14355413788272378.77a1b7c3-1920-4f2f-b924-e9e93958335a.1291e2d1-68e3-4d37-9b9d-c2b319acb358",
+      "width": 1440,
+      "height": 2160,
+      "source": "msstore"
+    },
+    "sourceUrl": "https://www.xbox.com/th-TH/games/store/clive-barkers-hellraiser-revival/9nswrgzbq2mc",
+    "checkedAt": "2026-12-28",
+    "listing": {
+      "inSource": true,
+      "lastSeenInSource": "2026-12-28",
+      "meetsCriteria": true
+    }
+  },
+  {
+    "slug": "forza-motorsport",
+    "productId": "9P0TRPTHG7VF",
+    "title": "Forza Motorsport",
+    "publisher": "Xbox Game Studios",
+    "developer": "Turn 10 Studios",
+    "releaseDate": null,
+    "platforms": [
+      "Xbox Series X|S",
+      "PC"
+    ],
+    "thai": {
+      "interface": false,
+      "audio": false,
+      "subtitles": false,
+      "languagesRaw": "เช็ก, ดัตช์, เยอรมัน, อังกฤษ (สหรัฐอเมริกา), สเปน (สเปน), สเปน (เม็กซิโก), ฟินแลนด์, ฝรั่งเศส, ฮังการี, อิตาลี, ญี่ปุ่น, เกาหลี, นอร์เวย์, โปแลนด์, โปรตุเกส (โปรตุเกส), โปรตุเกส (บราซิล), รัสเซีย, จีน (ประยุกต์), สวีเดน, จีน (ดั้งเดิม), ตุรกี"
+    },
+    "price": null,
+    "gamePass": [
+      "PC Game Pass"
+    ],
+    "rating": {
+      "stars": 4.4,
+      "count": 276
+    },
+    "firstParty": true,
+    "lists": {
+      "topPaidRank": null,
+      "mostPlayedRank": 43,
+      "onDealsList": false
+    },
+    "status": "ok",
+    "note": "หน้าไม่แสดงราคาซื้อ",
+    "image": {
+      "url": "https://store-images.s-microsoft.com/image/apps.51644.14520062614241202.dce7e4da-1fb9-4f81-b347-74af80631e33.a1d8bd89-baf5-413b-bf50-f41037beb55e",
+      "width": 1440,
+      "height": 2160,
+      "source": "msstore"
+    },
+    "sourceUrl": "https://www.xbox.com/th-TH/games/store/forza-motorsport/9p0trpthg7vf",
+    "checkedAt": "2026-12-28",
+    "listing": {
+      "inSource": true,
+      "lastSeenInSource": "2026-12-28",
+      "meetsCriteria": true
+    }
+  },
+  {
+    "slug": "rematch-xbox",
+    "productId": "9N5K7HWXL4Q6",
+    "title": "REMATCH",
+    "publisher": "Sloclap, Kepler Interactive",
+    "developer": "Sloclap",
+    "releaseDate": "2025-06-19",
+    "platforms": [
+      "PC",
+      "Xbox Series X|S",
+      "Handheld"
+    ],
+    "thai": {
+      "interface": false,
+      "audio": false,
+      "subtitles": false,
+      "languagesRaw": "อังกฤษ (สหรัฐอเมริกา)"
+    },
+    "price": {
+      "kind": "paid",
+      "amount": 351.6,
+      "regular": 879,
+      "discountPercent": 60,
+      "saleEndsAt": "2027-01-07T09:59:59Z"
+    },
+    "gamePass": [
+      "PC Game Pass"
+    ],
+    "rating": {
+      "stars": 1.9,
+      "count": 9
+    },
+    "firstParty": false,
+    "lists": {
+      "topPaidRank": null,
+      "mostPlayedRank": 46,
+      "onDealsList": false
+    },
+    "status": "ok",
+    "note": null,
+    "image": {
+      "url": "https://store-images.s-microsoft.com/image/apps.51500.14036668029170653.97838000-87b6-4a56-9c79-e4eddcea3b6f.af638a10-8481-45d3-9a46-0be4a02a01d5",
+      "width": 1440,
+      "height": 2160,
+      "source": "msstore"
+    },
+    "sourceUrl": "https://www.xbox.com/th-TH/games/store/rematch/9n5k7hwxl4q6",
+    "checkedAt": "2026-12-28",
+    "listing": {
+      "inSource": true,
+      "lastSeenInSource": "2026-12-28",
       "meetsCriteria": true
     }
   }
